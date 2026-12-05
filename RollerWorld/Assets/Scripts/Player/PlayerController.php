@@ -34,10 +34,7 @@ final class PlayerController extends Behaviour
     #[Tooltip('If the roller falls below this world Y position it snaps back to the respawn point.')]
     #[Range(-50, 5)]
     public float $fallThreshold = -6.0;
-    #[Header("References")]
-    #[SerializeField]
     private SphereRenderer $sphereRenderer;
-    #[SerializeField]
     private Rigidbody3D $body;
     #[Header("Movement")]
     #[SerializeField]
@@ -66,9 +63,6 @@ final class PlayerController extends Behaviour
         }
     }
 
-    #[Header("Audio")]
-    #[Tooltip('Audio source for this roller.')]
-    #[SerializeField]
     private AudioSource $audioSource;
     private bool $resumeAudioAfterPause = false;
 

@@ -468,18 +468,6 @@
           "enabled": true,
           "id": "behaviour-1",
           "properties": {
-            "audioSource": {
-              "__lengaRefKind": "Component",
-              "componentSceneId": "audiosource",
-              "componentType": "AudioSource",
-              "sceneObjectId": "roller"
-            },
-            "body": {
-              "__lengaRefKind": "Component",
-              "componentSceneId": "rigidbody3d",
-              "componentType": "Rigidbody3D",
-              "sceneObjectId": "roller"
-            },
             "collisionColor": {
               "a": 255,
               "b": 92,
@@ -509,8 +497,7 @@
             },
             "rollForce": 40000,
             "spawnEulerAngles": null,
-            "spawnPosition": null,
-            "sphereRenderer": null
+            "spawnPosition": null
           },
           "type": "Behaviour"
         }

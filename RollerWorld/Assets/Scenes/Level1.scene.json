@@ -583,8 +583,6 @@
           "enabled": true,
           "id": "behaviour",
           "properties": {
-            "audioSource": null,
-            "body": null,
             "collisionColor": {
               "a": 255,
               "b": 0,
@@ -611,8 +609,7 @@
             "respawnPoint": null,
             "rollForce": 20000,
             "spawnEulerAngles": null,
-            "spawnPosition": null,
-            "sphereRenderer": null
+            "spawnPosition": null
           },
           "type": "Behaviour"
         },
