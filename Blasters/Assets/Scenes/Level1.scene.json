@@ -291,6 +291,72 @@
             "scoreLabelName": "Score Label"
           },
           "type": "Behaviour"
+        },
+        {
+          "class": "Blasters\\Game\\Scripts\\Level\\StageDirector",
+          "enabled": true,
+          "id": "behaviour-3",
+          "properties": {
+            "enemyTag": "Enemy",
+            "entryX": 10.5,
+            "waves": [
+              {
+                "__className": "Blasters\\Game\\Scripts\\Level\\Wave",
+                "enemy": {
+                  "__lengaAssetReference": 1,
+                  "__lengaRefKind": "PrefabAsset",
+                  "assetId": "d206b87201629a1a770dde00d4cfc49d",
+                  "assetKind": "Prefab",
+                  "assetPath": "Assets/Prefabs/PopcornFighter.prefab.json",
+                  "name": "PopcornFighter"
+                },
+                "entryY": 1.5,
+                "startTime": 2.0
+              },
+              {
+                "__className": "Blasters\\Game\\Scripts\\Level\\Wave",
+                "enemy": {
+                  "__lengaAssetReference": 1,
+                  "__lengaRefKind": "PrefabAsset",
+                  "assetId": "d206b87201629a1a770dde00d4cfc49d",
+                  "assetKind": "Prefab",
+                  "assetPath": "Assets/Prefabs/PopcornFighter.prefab.json",
+                  "name": "PopcornFighter"
+                },
+                "entryY": -1.5,
+                "pattern": "sine",
+                "startTime": 6.0
+              },
+              {
+                "__className": "Blasters\\Game\\Scripts\\Level\\Wave",
+                "enemy": {
+                  "__lengaAssetReference": 1,
+                  "__lengaRefKind": "PrefabAsset",
+                  "assetId": "d206b87201629a1a770dde00d4cfc49d",
+                  "assetKind": "Prefab",
+                  "assetPath": "Assets/Prefabs/PopcornFighter.prefab.json",
+                  "name": "PopcornFighter"
+                },
+                "formation": "v",
+                "startTime": 11.0
+              },
+              {
+                "__className": "Blasters\\Game\\Scripts\\Level\\Wave",
+                "enemy": {
+                  "__lengaAssetReference": 1,
+                  "__lengaRefKind": "PrefabAsset",
+                  "assetId": "d206b87201629a1a770dde00d4cfc49d",
+                  "assetKind": "Prefab",
+                  "assetPath": "Assets/Prefabs/PopcornFighter.prefab.json",
+                  "name": "PopcornFighter"
+                },
+                "formation": "column",
+                "startTime": 14.0,
+                "waitUntilClear": true
+              }
+            ]
+          },
+          "type": "Behaviour"
         }
       ],
       "id": "gameobject",
@@ -1618,6 +1684,6 @@
     "lighting2DEnabled": false,
     "name": "Level1",
     "skyboxPath": "",
-    "version": 5
+    "version": 6
   }
 }

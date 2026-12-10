@@ -1,0 +1,33 @@
+<?php
+
+declare(strict_types=1);
+
+namespace Blasters\Game\Scripts\Level;
+
+use Blasters\Game\Scripts\Enemies\FlightPattern;
+use Lenga\Engine\Attributes\Tooltip;
+use Lenga\Engine\Core\GameObject;
+
+/**
+ * One wave of a stage: which enemy, how many, how they are arranged and when they come.
+ */
+final class Wave
+{
+    #[Tooltip("Seconds on the stage clock when the wave starts.")]
+    public float $startTime = 0.0;
+    #[Tooltip("Wait until no enemies are left before starting, even after the start time.")]
+    public bool $waitUntilClear = false;
+
+    #[Tooltip("The enemy prefab each member is made from.")]
+    public ?GameObject $enemy = null;
+    public int $count = 5;
+    public Formation $formation = Formation::Line;
+    #[Tooltip("Line: seconds between members. V and Column: ignored.")]
+    public float $spacing = 0.35;
+    #[Tooltip("V and Column: world units between neighbouring members.")]
+    public float $gap = 0.8;
+    #[Tooltip("Height where the wave enters, in world units.")]
+    public float $entryY = 0.0;
+
+    public FlightPattern $pattern = FlightPattern::Straight;
+}

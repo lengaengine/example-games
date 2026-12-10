@@ -1,0 +1,103 @@
+<?php
+
+declare(strict_types=1);
+
+namespace Blasters\Game\Scripts\Level;
+
+use Blasters\Game\Scripts\Enemies\Enemy;
+use Generator;
+use Lenga\Engine\Attributes\Header;
+use Lenga\Engine\Attributes\ListOf;
+use Lenga\Engine\Attributes\Tooltip;
+use Lenga\Engine\Core\Behaviour;
+use Lenga\Engine\Core\GameObject;
+use Lenga\Engine\Core\Time;
+use Lenga\Engine\Core\Vector3;
+use Lenga\Engine\Core\WaitForSeconds;
+use Lenga\Engine\Core\WaitUntil;
+
+/**
+ * Sends a stage's enemy waves on one stage clock.
+ *
+ * Each {@see Wave} starts at its start time; a wave marked "wait until clear"
+ * also waits until no enemies are left. The clock runs on gameplay time and
+ * is independent of the scroll speed, so Boost does not change when waves
+ * arrive.
+ */
+final class StageDirector extends Behaviour
+{
+    #[Header("Waves")]
+    /** @var array<int, Wave> */
+    #[ListOf(Wave::class)]
+    public array $waves = [];
+
+    #[Header("Entry")]
+    #[Tooltip("World X where waves appear, just past the right edge of the screen.")]
+    public float $entryX = 10.5;
+    #[Tooltip("Tag the enemies carry; a clear screen has none left.")]
+    public string $enemyTag = 'Enemy';
+
+    /** Seconds since the stage started. */
+    public float $stageTime {
+        get => $this->clock;
+    }
+
+    private float $clock = 0.0;
+    private int $membersStillToSpawn = 0;
+
+    public function start(): void
+    {
+        $this->startCoroutine($this->runStage());
+    }
+
+    public function update(): void
+    {
+        $this->clock += Time::deltaTime();
+    }
+
+    private function runStage(): Generator
+    {
+        $schedule = $this->waves;
+        usort($schedule, static fn (Wave $a, Wave $b): int => $a->startTime <=> $b->startTime);
+
+        foreach ($schedule as $wave) {
+            yield new WaitUntil(fn (): bool => $this->clock >= $wave->startTime);
+            if ($wave->waitUntilClear) {
+                yield new WaitUntil($this->isClear(...));
+            }
+
+            $this->startCoroutine($this->sendWave($wave));
+        }
+    }
+
+    private function sendWave(Wave $wave): Generator
+    {
+        if ($wave->enemy === null || $wave->count < 1) {
+            return;
+        }
+
+        $this->membersStillToSpawn += $wave->count;
+        for ($member = 0; $member < $wave->count; $member++) {
+            if ($member > 0 && $wave->formation->isStaggered()) {
+                yield new WaitForSeconds($wave->spacing);
+            }
+
+            $offset = $wave->formation->offset($member, $wave->count, $wave->gap);
+            $spawned = GameObject::instantiate(
+                $wave->enemy,
+                new Vector3($this->entryX + $offset->x, $wave->entryY + $offset->y, 0.0)
+            );
+            $enemy = $spawned instanceof GameObject ? $spawned->getComponent(Enemy::class) : null;
+            if ($enemy !== null) {
+                $enemy->pattern = $wave->pattern;
+            }
+            $this->membersStillToSpawn--;
+        }
+    }
+
+    private function isClear(): bool
+    {
+        return $this->membersStillToSpawn === 0
+            && GameObject::findGameObjectsWithTag($this->enemyTag) === [];
+    }
+}
