@@ -28,10 +28,6 @@
         }
     },
     "editor": {
-        "activeViewportTab": "Scene",
-        "assetBrowser": {
-            "viewMode": "list"
-        },
         "importDefaults": {
             "audio": {
                 "usage": "SoundEffect"
@@ -44,38 +40,6 @@
             },
             "texture2D": {
                 "filter": "Bilinear"
-            }
-        },
-        "lastEditedScene": "Assets/Scenes/Level1.scene.json",
-        "sceneView": {
-            "gridSpacing2D": 1.0,
-            "gridSpacing3D": 1.0,
-            "orbitSensitivity": 0.004000000189989805,
-            "selectionBounds": {
-                "color": "#3AD3FF",
-                "thickness": 2.0
-            },
-            "showGrid": true,
-            "showParticlePreview": true,
-            "snap": {
-                "enabled": true,
-                "rotateDegrees": 15.0,
-                "scale": 0.10000000149011612,
-                "translate2D": 1.0,
-                "translate3D": 1.0
-            },
-            "statesByScene": {
-                "Assets/Scenes/Level1.scene.json": {
-                    "distance": 16.0,
-                    "pitch": 0.0,
-                    "roll2D": 0.0,
-                    "target": {
-                        "x": -2.418472,
-                        "y": 0.5,
-                        "z": 0.0
-                    },
-                    "yaw": 0.0
-                }
             }
         }
     },
@@ -144,7 +108,7 @@
                     },
                     {
                         "code": 0,
-                        "deadzone": 0.20000000298023224,
+                        "deadzone": 0.2,
                         "gamepad": -1,
                         "invert": false,
                         "scale": 1.0,
@@ -152,7 +116,7 @@
                         "threshold": 0.5
                     }
                 ],
-                "deadzone": 0.0010000000474974513,
+                "deadzone": 0.001,
                 "gravity": 1000.0,
                 "invert": false,
                 "name": "Horizontal",
@@ -218,7 +182,7 @@
                     },
                     {
                         "code": 1,
-                        "deadzone": 0.20000000298023224,
+                        "deadzone": 0.2,
                         "gamepad": -1,
                         "invert": false,
                         "scale": 1.0,
@@ -226,7 +190,7 @@
                         "threshold": 0.5
                     }
                 ],
-                "deadzone": 0.0010000000474974513,
+                "deadzone": 0.001,
                 "gravity": 1000.0,
                 "invert": false,
                 "name": "Vertical",
@@ -255,10 +219,39 @@
                         "threshold": 0.5
                     }
                 ],
-                "deadzone": 0.0010000000474974513,
+                "deadzone": 0.001,
                 "gravity": 1000.0,
                 "invert": false,
-                "name": "Jump",
+                "name": "Fire",
+                "pressThreshold": 0.5,
+                "sensitivity": 1000.0,
+                "snap": false
+            },
+            {
+                "bindings": [
+                    {
+                        "code": 340,
+                        "deadzone": 0.0,
+                        "gamepad": 0,
+                        "invert": false,
+                        "scale": 1.0,
+                        "source": "KeyboardKey",
+                        "threshold": 0.5
+                    },
+                    {
+                        "code": 11,
+                        "deadzone": 0.0,
+                        "gamepad": -1,
+                        "invert": false,
+                        "scale": 1.0,
+                        "source": "GamepadButton",
+                        "threshold": 0.5
+                    }
+                ],
+                "deadzone": 0.001,
+                "gravity": 1000.0,
+                "invert": false,
+                "name": "Boost",
                 "pressThreshold": 0.5,
                 "sensitivity": 1000.0,
                 "snap": false
@@ -276,7 +269,8 @@
     ],
     "tags": [
         "Untagged",
-        "Player"
+        "Player",
+        "Enemy"
     ],
     "targetFps": 60,
     "uncappedFrameRate": false,

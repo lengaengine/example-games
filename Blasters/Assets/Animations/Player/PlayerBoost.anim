@@ -3,13 +3,7 @@
     "events": [],
     "frames": [
       {
-        "sourceRect": {
-          "height": 1400.0,
-          "width": 1400.0,
-          "x": 5600.0,
-          "y": 0.0
-        },
-        "texturePath": "Assets/Sprites/Player Ship/spritesheet.png"
+        "texturePath": "Assets/Art/Player/player-ship.png"
       }
     ],
     "framesPerSecond": 12.0,
