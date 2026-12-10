@@ -30,4 +30,7 @@ final class Wave
     public float $entryY = 0.0;
 
     public FlightPattern $pattern = FlightPattern::Straight;
+
+    #[Tooltip("A pickup the last member to enter leaves when the player destroys it.")]
+    public ?GameObject $drop = null;
 }

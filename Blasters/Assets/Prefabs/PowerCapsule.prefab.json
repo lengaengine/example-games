@@ -1,0 +1,115 @@
+{
+  "prefab": {
+    "name": "PowerCapsule",
+    "rootGameObject": {
+      "active": true,
+      "children": [],
+      "components": [
+        {
+          "id": "transform",
+          "localEulerAngles": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localPosition": {
+            "x": -2.418472,
+            "y": 1.0,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "type": "Transform"
+        },
+        {
+          "color": "#FFFFFF",
+          "drawMode": "Simple",
+          "enabled": true,
+          "flipX": false,
+          "flipY": false,
+          "id": "spriterenderer",
+          "materialPaths": [],
+          "orderInLayer": 0,
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "receive2DShadows": false,
+          "repeatForever": {
+            "x": false,
+            "y": false
+          },
+          "size": {
+            "x": 0.55,
+            "y": 0.67
+          },
+          "sortingLayer": "Default",
+          "sourceRect": {
+            "height": 0.0,
+            "width": 0.0,
+            "x": 0.0,
+            "y": 0.0
+          },
+          "texturePath": "Assets/Art/Pickups/power-up-capsule.png",
+          "tileSize": {
+            "x": 1.0,
+            "y": 1.0
+          },
+          "type": "SpriteRenderer"
+        },
+        {
+          "bodyType": "Kinematic",
+          "collisionDetection": "Discrete",
+          "enabled": true,
+          "freezeRotation": false,
+          "gravityScale": 1.0,
+          "id": "rigidbody2d",
+          "interpolation": "None",
+          "linearDrag": 0.0,
+          "type": "Rigidbody2D",
+          "useGravity": false,
+          "velocity": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          }
+        },
+        {
+          "enabled": true,
+          "id": "boxcollider2d",
+          "isTrigger": true,
+          "materialPath": "",
+          "offset": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "size": {
+            "x": 0.55,
+            "y": 0.67,
+            "z": 0.0
+          },
+          "type": "BoxCollider2D"
+        },
+        {
+          "class": "Blasters\\Game\\Scripts\\Pickups\\PowerCapsule",
+          "enabled": true,
+          "id": "behaviour",
+          "properties": {
+            "despawnX": -11.0,
+            "driftSpeed": 1.5,
+            "playerTag": "Player"
+          },
+          "type": "Behaviour"
+        }
+      ],
+      "layer": 0,
+      "name": "PowerCapsule",
+      "tag": "Untagged"
+    },
+    "version": 3
+  }
+}

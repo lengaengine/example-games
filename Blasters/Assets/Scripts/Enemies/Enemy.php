@@ -6,11 +6,13 @@ namespace Blasters\Game\Scripts\Enemies;
 
 use Blasters\Game\Scripts\Arcade\EnemyDestroyed;
 use Blasters\Game\Scripts\Weapons\Damageable;
+use Blasters\Game\Scripts\Weapons\DamageKind;
 use Lenga\Engine\Attributes\Header;
 use Lenga\Engine\Attributes\Range;
 use Lenga\Engine\Attributes\Tooltip;
 use Lenga\Engine\Core\Behaviour;
 use Lenga\Engine\Core\Collision2D;
+use Lenga\Engine\Core\GameObject;
 use Lenga\Engine\Core\Rigidbody2D;
 use Lenga\Engine\Core\Time;
 
@@ -28,6 +30,8 @@ final class Enemy extends Behaviour implements Damageable
     public int $health = 1;
     #[Tooltip("Points for destroying it, before the chain multiplier.")]
     public int $scoreValue = 100;
+    #[Tooltip("A pickup it leaves where the player destroys it.")]
+    public ?GameObject $drop = null;
 
     #[Header("Flight")]
     public FlightPattern $pattern = FlightPattern::Straight;
@@ -66,7 +70,7 @@ final class Enemy extends Behaviour implements Damageable
         }
     }
 
-    public function takeDamage(int $amount): void
+    public function takeDamage(int $amount, DamageKind $kind): void
     {
         if ($this->defeated) {
             return;
@@ -75,7 +79,11 @@ final class Enemy extends Behaviour implements Damageable
         $this->health -= $amount;
         if ($this->health <= 0) {
             $this->defeated = true;
-            $this->emitEvent(EnemyDestroyed::EVENT, new EnemyDestroyed($this->scoreValue, $this->transform->position));
+            $position = $this->transform->position;
+            $this->emitEvent(EnemyDestroyed::EVENT, new EnemyDestroyed($this->scoreValue, $position, $kind));
+            if ($this->drop !== null) {
+                GameObject::instantiate($this->drop, $position);
+            }
             $this->gameObject->destroy();
         }
     }
@@ -89,7 +97,7 @@ final class Enemy extends Behaviour implements Damageable
 
         foreach ($other->getComponents() as $component) {
             if ($component instanceof Damageable) {
-                $component->takeDamage($this->contactDamage);
+                $component->takeDamage($this->contactDamage, DamageKind::Contact);
             }
         }
 

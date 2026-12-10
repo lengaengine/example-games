@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Blasters\Game\Scripts\Arcade;
 
+use Blasters\Game\Scripts\Weapons\DamageKind;
 use Lenga\Engine\Core\Vector3;
 
 /**
@@ -16,10 +17,12 @@ final readonly class EnemyDestroyed
     /**
      * @param int $scoreValue Points before the chain multiplier.
      * @param Vector3 $position Where the enemy was destroyed.
+     * @param DamageKind $kind What dealt the final hit.
      */
     public function __construct(
         public int $scoreValue,
         public Vector3 $position,
+        public DamageKind $kind,
     ) {
     }
 }

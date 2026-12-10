@@ -1144,9 +1144,9 @@
       },
       {
         "content": {
-          "sha256": "8d46eefc596cfc753f2ba2d0beea435979af6f63fb63308c9ca5436c929ec780",
-          "size": 43236,
-          "stamp": "mac:1796925659:994849479"
+          "sha256": "eec5c1fe4fea21d06a06a453bebf772e4c2586214b6ba50c32f8835e37901f11",
+          "size": 45782,
+          "stamp": "mac:1796926957:393012982"
         },
         "identity": {
           "assetId": "13baba8b90316941f4cccce80d19419d",
@@ -1168,9 +1168,9 @@
       },
       {
         "content": {
-          "sha256": "c75c81e33b50af1664b269d84bb20127b13d090e3d7ea41f0c9cd5322ae4a7c5",
-          "size": 550,
-          "stamp": "mac:1796923919:664714138"
+          "sha256": "07a43e5340d521169974877bb0a5c446466c54d6152c5a75ab4623f83a67808c",
+          "size": 686,
+          "stamp": "mac:1796935728:446760486"
         },
         "identity": {
           "assetId": "9ef3e34a54524cdf546e1fcc33777342",
@@ -1192,9 +1192,9 @@
       },
       {
         "content": {
-          "sha256": "f035e23243c54258220c0d090d135cddbe4c0a8960883bab37f70970891d0d52",
-          "size": 2479,
-          "stamp": "mac:1796924594:989733075"
+          "sha256": "80d9a5707f61b9abd745ffd1d496ac0e447fb53d8042db2866d2af54efa85bae",
+          "size": 2753,
+          "stamp": "mac:1796935728:447398531"
         },
         "identity": {
           "assetId": "9d634a2d0d41da6f48edf4bbfe7ea335",
@@ -1204,9 +1204,9 @@
       },
       {
         "content": {
-          "sha256": "55b8bdab361ac7f2707523c0ce3cfc2b4f0eb6cedbfed4feddeb0902dda0e8fb",
-          "size": 3097,
-          "stamp": "mac:1796923919:705177064"
+          "sha256": "4a96f8fa6965cb4d72cf22f6ecea4eb2a9816864a03a621945f0e43fb0e216db",
+          "size": 3481,
+          "stamp": "mac:1796935728:446924945"
         },
         "identity": {
           "assetId": "3567bcef34aa54971e8b6a399dbce6c5",
@@ -1252,9 +1252,9 @@
       },
       {
         "content": {
-          "sha256": "f00746a475e5b3cc7e89250f7b6dc4d37f29612e808b137d456849989a057ed3",
-          "size": 3114,
-          "stamp": "mac:1796926645:242344335"
+          "sha256": "d3fcff888c7e5fe63a9e2ecd36e8061324dcec2a0ff4a3667e824c352e2a8f3f",
+          "size": 3232,
+          "stamp": "mac:1796935760:920926255"
         },
         "identity": {
           "assetId": "daae2e3c17dda9b24c65f792ecb35baf",
@@ -1264,9 +1264,9 @@
       },
       {
         "content": {
-          "sha256": "b87d02a6ab10e5aaa7df55e84fc804c08a72b096cb785fb04050bf8ccafb3032",
-          "size": 1093,
-          "stamp": "mac:1796926619:290781687"
+          "sha256": "6b4e608aaf18db07021b73a45711aef645529fd5bf407ffda607390024818fab",
+          "size": 1219,
+          "stamp": "mac:1796935760:920396294"
         },
         "identity": {
           "assetId": "5c7c450dc3402f8029002c6cf4b0ff8e",
@@ -1276,9 +1276,21 @@
       },
       {
         "content": {
-          "sha256": "c60f97a065ab56a8e2d5b88e239e72bc46b3915e2c0fe8980a3d49fad4a051be",
-          "size": 3524,
-          "stamp": "mac:1796922524:635017046"
+          "sha256": "6044d0a0b52fe577897f9fc41c6d7d148677643c87ac80efd8f1a3a0f3a37af3",
+          "size": 1472,
+          "stamp": "mac:1796935748:607424821"
+        },
+        "identity": {
+          "assetId": "2a184eff2f6ff80c42bf1af783b92bfa",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Pickups/PowerCapsule.php"
+      },
+      {
+        "content": {
+          "sha256": "d5cdc37144dc65095f7676c803592b7930f9379cd24a7df1153aad06ba03dc89",
+          "size": 3924,
+          "stamp": "mac:1796935769:23135788"
         },
         "identity": {
           "assetId": "e33ef23efc5718afb3dae4b2f67f52d9",
@@ -1288,9 +1300,9 @@
       },
       {
         "content": {
-          "sha256": "956302ec77195e2d793b31e2c0bd25eedeee7b017cb86abeae047314b5b0723a",
-          "size": 2758,
-          "stamp": "mac:1796924594:945367278"
+          "sha256": "f332f49e9e6e0d8399d3d815d330fb1a9efde48420437f5cc85d1965402152c1",
+          "size": 2822,
+          "stamp": "mac:1796935728:447164988"
         },
         "identity": {
           "assetId": "a0f1a15c4e5891aa4b48cb35b5d1dccd",
@@ -1300,9 +1312,45 @@
       },
       {
         "content": {
-          "sha256": "0d301a79233c443ce732f1021c5c2b1ac8a89aa279a47c5857bd4bf5f069046f",
-          "size": 252,
-          "stamp": "mac:1796922507:142803645"
+          "sha256": "8248fba5003806382d7948b46707d14c2c8d83654e2dcc08dba6ead576b80c0e",
+          "size": 846,
+          "stamp": "mac:1796935704:26070898"
+        },
+        "identity": {
+          "assetId": "e91b4b92dc9231c6b364d8f95cd036eb",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Weapons/BlasterLevel.php"
+      },
+      {
+        "content": {
+          "sha256": "8b806f36fdeafca7da005b1bf4050103222156142e1b30315ede653a6235786d",
+          "size": 4264,
+          "stamp": "mac:1796935760:919785416"
+        },
+        "identity": {
+          "assetId": "19371dccb6be9799ca19e97f1ea5e9fc",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Weapons/ChargeShot.php"
+      },
+      {
+        "content": {
+          "sha256": "24e354467037fe2a472d65242c4ba4a772405f70c6078b78c591ea51ed006034",
+          "size": 276,
+          "stamp": "mac:1796935704:19825951"
+        },
+        "identity": {
+          "assetId": "068e956e1bb46a1ccc0fc7a94a8fb768",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Weapons/DamageKind.php"
+      },
+      {
+        "content": {
+          "sha256": "ebf586478c35bb2e2d716df4e28b761bc4f284f9397a3bd7d7796ca6ce121553",
+          "size": 270,
+          "stamp": "mac:1796935704:22827049"
         },
         "identity": {
           "assetId": "53f046f7fe7668bdaedde0761e59e847",
@@ -1312,9 +1360,9 @@
       },
       {
         "content": {
-          "sha256": "61a07fddadaa92607a9e7115b10ffa40a8d58221c6e68909012940c921311516",
-          "size": 1913,
-          "stamp": "mac:1796922507:265409476"
+          "sha256": "ae33d09c09988478aa0bec5d1a3f8f64756be4296763884c21898dac376a2b84",
+          "size": 4359,
+          "stamp": "mac:1796935760:919555331"
         },
         "identity": {
           "assetId": "10fb978621bfbe1d2718a2c1fa6fda2a",
@@ -1324,9 +1372,9 @@
       },
       {
         "content": {
-          "sha256": "7c55e81b5bb06a86003609973ade0607920e500d0be686ef7f55d3bea00a6e2d",
-          "size": 2368,
-          "stamp": "mac:1796922507:224877602"
+          "sha256": "511314a57b3c63afb634b7bb1417bed3879ee8796f1c0bf8ec645a8645445049",
+          "size": 2655,
+          "stamp": "mac:1796935715:654350517"
         },
         "identity": {
           "assetId": "bd9bffc0fb8ef34c290032c769e88868",
@@ -1993,6 +2041,30 @@
           "stamp": "mac:1774839067:859107559"
         },
         "path": "Assets/Sprites/ship.png"
+      },
+      {
+        "content": {
+          "sha256": "669db451f30c130a2d9b47d421c03610d0b7d1b6794309158b18a567e06c4f6c",
+          "size": 2863,
+          "stamp": "mac:1796938146:98788920"
+        },
+        "identity": {
+          "assetId": "59389f54864672350e75c94ede6e533f",
+          "type": "Prefab"
+        },
+        "path": "Assets/Prefabs/PlayerChargeBolt.prefab.json"
+      },
+      {
+        "content": {
+          "sha256": "a5e47e7ccab789a306c6546b1d83c89b824e605dbb4963c78a4fc5c96f14bac4",
+          "size": 2681,
+          "stamp": "mac:1796938388:804244594"
+        },
+        "identity": {
+          "assetId": "6e7a73d43ac4053858c7abe012ae8a29",
+          "type": "Prefab"
+        },
+        "path": "Assets/Prefabs/PowerCapsule.prefab.json"
       }
     ],
     "missing": [

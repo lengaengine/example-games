@@ -6,6 +6,7 @@ namespace Blasters\Game\Scripts\Player;
 
 use Blasters\Game\Scripts\Arcade\PlayerLifeLost;
 use Blasters\Game\Scripts\Weapons\Damageable;
+use Blasters\Game\Scripts\Weapons\DamageKind;
 use Lenga\Engine\Attributes\Header;
 use Lenga\Engine\Attributes\Range;
 use Lenga\Engine\Attributes\Tooltip;
@@ -74,7 +75,7 @@ final class PlayerLives extends Behaviour implements Damageable
         }
     }
 
-    public function takeDamage(int $amount): void
+    public function takeDamage(int $amount, DamageKind $kind): void
     {
         if ($this->isInvulnerable || $this->livesLeft <= 0) {
             return;

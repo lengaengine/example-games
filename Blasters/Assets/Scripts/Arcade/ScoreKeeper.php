@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Blasters\Game\Scripts\Arcade;
 
+use Blasters\Game\Scripts\Weapons\DamageKind;
 use Lenga\Engine\Attributes\Header;
 use Lenga\Engine\Attributes\Range;
 use Lenga\Engine\Attributes\Tooltip;
@@ -25,6 +26,9 @@ final class ScoreKeeper extends Behaviour
     public float $chainWindow = 1.5;
     #[Range(1, 16)]
     public int $maxMultiplier = 8;
+    #[Tooltip("Multiplier steps a charge-shot kill adds; other kills add one.")]
+    #[Range(1, 4)]
+    public int $chargeKillSteps = 2;
 
     /** Points scored in this play. */
     public int $score {
@@ -82,7 +86,8 @@ final class ScoreKeeper extends Behaviour
         $this->points += $kill->scoreValue * $this->chainMultiplier;
         $this->killCount++;
         $this->bestChainMultiplier = max($this->bestChainMultiplier, $this->chainMultiplier);
-        $this->chainMultiplier = min($this->maxMultiplier, $this->chainMultiplier + 1);
+        $steps = $kill->kind === DamageKind::ChargeShot ? $this->chargeKillSteps : 1;
+        $this->chainMultiplier = min($this->maxMultiplier, $this->chainMultiplier + $steps);
         $this->chainTimeLeft = $this->chainWindow;
     }
 }

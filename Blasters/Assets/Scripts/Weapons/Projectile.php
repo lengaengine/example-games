@@ -14,8 +14,9 @@ use Lenga\Engine\Core\Vector2;
 use Lenga\Engine\Core\Vector3;
 
 /**
- * A shot that flies in a straight line, hurts the first target it touches and
- * removes itself when it hits or when its lifetime runs out.
+ * A shot that flies in a straight line, hurts the targets it touches and
+ * removes itself when it hits (unless it pierces) or when its lifetime runs
+ * out.
  *
  * Needs a kinematic Rigidbody2D and a trigger collider on the same object.
  */
@@ -24,13 +25,14 @@ final class Projectile extends Behaviour
     #[Header("Flight")]
     #[Tooltip("World units per second.")]
     public float $speed = 22.0;
-    #[Tooltip("The direction it flies when nothing launches it another way.")]
+    #[Tooltip("The direction it flies when nothing aims it another way.")]
     public ?Vector2 $direction = null;
     #[Tooltip("Seconds before it removes itself.")]
     public float $lifetime = 1.0;
 
     #[Header("Damage")]
     public int $damage = 1;
+    public DamageKind $kind = DamageKind::Shot;
     #[Tooltip("Objects with this tag take damage.")]
     public string $targetTag = 'Enemy';
     #[Tooltip("Keeps flying after a hit.")]
@@ -42,14 +44,18 @@ final class Projectile extends Behaviour
     public function start(): void
     {
         $this->body = $this->gameObject->getComponent(Rigidbody2D::class);
-        $this->launch($this->direction ?? Vector2::right());
+        $this->aim($this->direction ?? Vector2::right());
     }
 
-    /** Sends the projectile along `$direction` at its speed. */
-    public function launch(Vector2 $direction): void
+    /** Points the projectile along `$direction`, turning its sprite to match. */
+    public function aim(Vector2 $direction): void
     {
-        $heading = $direction->normalized;
-        $this->body->velocity = new Vector3($heading->x * $this->speed, $heading->y * $this->speed, 0.0);
+        $this->direction = $direction->normalized;
+        $this->transform->localEulerAngles = new Vector3(0.0, 0.0, rad2deg(atan2($this->direction->y, $this->direction->x)));
+
+        if ($this->body !== null) {
+            $this->body->velocity = new Vector3($this->direction->x * $this->speed, $this->direction->y * $this->speed, 0.0);
+        }
     }
 
     public function update(): void
@@ -69,7 +75,7 @@ final class Projectile extends Behaviour
 
         foreach ($target->getComponents() as $component) {
             if ($component instanceof Damageable) {
-                $component->takeDamage($this->damage);
+                $component->takeDamage($this->damage, $this->kind);
             }
         }
 

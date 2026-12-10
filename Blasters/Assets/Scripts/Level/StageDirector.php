@@ -90,6 +90,9 @@ final class StageDirector extends Behaviour
             $enemy = $spawned instanceof GameObject ? $spawned->getComponent(Enemy::class) : null;
             if ($enemy !== null) {
                 $enemy->pattern = $wave->pattern;
+                if ($member === $wave->count - 1) {
+                    $enemy->drop = $wave->drop;
+                }
             }
             $this->membersStillToSpawn--;
         }

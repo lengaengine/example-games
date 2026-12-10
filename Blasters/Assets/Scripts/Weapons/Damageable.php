@@ -10,5 +10,5 @@ namespace Blasters\Game\Scripts\Weapons;
  */
 interface Damageable
 {
-    public function takeDamage(int $amount): void;
+    public function takeDamage(int $amount, DamageKind $kind): void;
 }

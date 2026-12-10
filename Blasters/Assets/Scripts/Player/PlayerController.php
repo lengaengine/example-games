@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Blasters\Game\Scripts\Player;
 
+use Blasters\Game\Scripts\Weapons\ChargeShot;
 use Blasters\Game\Scripts\Weapons\Gun;
 use Lenga\Engine\Attributes\Header;
 use Lenga\Engine\Attributes\Range;
@@ -41,6 +42,7 @@ final class PlayerController extends Behaviour
     private ?Rigidbody2D $body = null;
     private ?SpriteAnimation $animation = null;
     private ?Gun $gun = null;
+    private ?ChargeShot $chargeShot = null;
     private bool $isBoosting = false;
 
     public function awake(): void
@@ -54,6 +56,7 @@ final class PlayerController extends Behaviour
         $this->body = $this->gameObject->getComponent(Rigidbody2D::class);
         $this->animation = $this->gameObject->getComponent(SpriteAnimation::class);
         $this->gun = $this->gameObject->getComponent(Gun::class);
+        $this->chargeShot = $this->gameObject->getComponent(ChargeShot::class);
 
         $this->minBoundary = new Vector3($this->min->x, $this->min->y, 0);
         $this->maxBoundary = new Vector3($this->max->x, $this->max->y, 0);
@@ -67,8 +70,12 @@ final class PlayerController extends Behaviour
         $input = new Vector2($h, $v);
         $this->direction = $input->magnitude < $this->deadZone ? Vector2::zero() : $input->normalized;
 
+        // Holding Fire keeps the Blaster firing and charges a bolt; letting go releases the bolt.
         if (Input::getButton("Fire")) {
             $this->gun?->fire();
+            $this->chargeShot?->hold();
+        } elseif (Input::getButtonUp("Fire")) {
+            $this->chargeShot?->release();
         }
 
         if ($this->animation) {
