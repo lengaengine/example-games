@@ -1,0 +1,426 @@
+{
+  "prefab": {
+    "name": "MidBoss",
+    "rootGameObject": {
+      "active": true,
+      "children": [
+        {
+          "active": true,
+          "children": [],
+          "components": [
+            {
+              "id": "transform",
+              "localEulerAngles": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "localPosition": {
+                "x": 0.3,
+                "y": -0.72,
+                "z": 0.0
+              },
+              "localScale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+              },
+              "type": "Transform"
+            },
+            {
+              "color": "#FFFFFF",
+              "drawMode": "Simple",
+              "enabled": true,
+              "flipX": false,
+              "flipY": false,
+              "id": "spriterenderer",
+              "materialPaths": [],
+              "orderInLayer": 1,
+              "pivot": {
+                "x": 0.5,
+                "y": 0.5
+              },
+              "receive2DShadows": false,
+              "repeatForever": {
+                "x": false,
+                "y": false
+              },
+              "size": {
+                "x": 1.44,
+                "y": 0.56
+              },
+              "sortingLayer": "Default",
+              "sourceRect": {
+                "height": 0.0,
+                "width": 0.0,
+                "x": 0.0,
+                "y": 0.0
+              },
+              "texturePath": "Assets/Art/Enemies/midboss-upper-cannon.png",
+              "tileSize": {
+                "x": 1.0,
+                "y": 1.0
+              },
+              "type": "SpriteRenderer"
+            },
+            {
+              "bodyType": "Kinematic",
+              "collisionDetection": "Discrete",
+              "enabled": true,
+              "freezeRotation": false,
+              "gravityScale": 1.0,
+              "id": "rigidbody2d",
+              "interpolation": "None",
+              "linearDrag": 0.0,
+              "type": "Rigidbody2D",
+              "useGravity": false,
+              "velocity": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              }
+            },
+            {
+              "enabled": true,
+              "id": "boxcollider2d",
+              "isTrigger": false,
+              "materialPath": "",
+              "offset": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "size": {
+                "x": 1.44,
+                "y": 0.56,
+                "z": 0.0
+              },
+              "type": "BoxCollider2D"
+            },
+            {
+              "class": "Blasters\\Game\\Scripts\\Enemies\\Enemy",
+              "enabled": true,
+              "id": "behaviour",
+              "properties": {
+                "amplitude": 1.2,
+                "contactDamage": 1,
+                "despawnX": -11.0,
+                "drift": null,
+                "drop": null,
+                "frequency": 0.5,
+                "health": 12,
+                "pattern": "none",
+                "playerTag": "Player",
+                "removeOnDefeat": true,
+                "scoreValue": 500,
+                "speed": 4.0,
+                "survivesContact": true
+              },
+              "type": "Behaviour"
+            },
+            {
+              "class": "Blasters\\Game\\Scripts\\Enemies\\Turret",
+              "enabled": true,
+              "id": "behaviour-1",
+              "properties": {
+                "barrel": null,
+                "bullet": {
+                  "__lengaAssetReference": 1,
+                  "__lengaRefKind": "PrefabAsset",
+                  "assetId": "03088e74b7fbde4d79c0795dfacd4ac7",
+                  "assetKind": "Prefab",
+                  "assetPath": "Assets/Prefabs/EnemyBullet.prefab.json",
+                  "name": "EnemyBullet"
+                },
+                "facingDegrees": 180.0,
+                "fireFromX": 8.5,
+                "fireInterval": 1.4,
+                "firstShotDelay": 0.8,
+                "muzzle": null,
+                "playerTag": "Player",
+                "traverseDegrees": 30.0
+              },
+              "type": "Behaviour"
+            }
+          ],
+          "layer": 0,
+          "name": "Upper Cannon",
+          "tag": "Enemy"
+        },
+        {
+          "active": true,
+          "children": [],
+          "components": [
+            {
+              "id": "transform",
+              "localEulerAngles": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "localPosition": {
+                "x": 0.1,
+                "y": 0.62,
+                "z": 0.0
+              },
+              "localScale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+              },
+              "type": "Transform"
+            },
+            {
+              "color": "#FFFFFF",
+              "drawMode": "Simple",
+              "enabled": true,
+              "flipX": false,
+              "flipY": false,
+              "id": "spriterenderer",
+              "materialPaths": [],
+              "orderInLayer": 1,
+              "pivot": {
+                "x": 0.5,
+                "y": 0.5
+              },
+              "receive2DShadows": false,
+              "repeatForever": {
+                "x": false,
+                "y": false
+              },
+              "size": {
+                "x": 1.53,
+                "y": 0.63
+              },
+              "sortingLayer": "Default",
+              "sourceRect": {
+                "height": 0.0,
+                "width": 0.0,
+                "x": 0.0,
+                "y": 0.0
+              },
+              "texturePath": "Assets/Art/Enemies/midboss-lower-cannon.png",
+              "tileSize": {
+                "x": 1.0,
+                "y": 1.0
+              },
+              "type": "SpriteRenderer"
+            },
+            {
+              "bodyType": "Kinematic",
+              "collisionDetection": "Discrete",
+              "enabled": true,
+              "freezeRotation": false,
+              "gravityScale": 1.0,
+              "id": "rigidbody2d",
+              "interpolation": "None",
+              "linearDrag": 0.0,
+              "type": "Rigidbody2D",
+              "useGravity": false,
+              "velocity": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              }
+            },
+            {
+              "enabled": true,
+              "id": "boxcollider2d",
+              "isTrigger": false,
+              "materialPath": "",
+              "offset": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "size": {
+                "x": 1.53,
+                "y": 0.63,
+                "z": 0.0
+              },
+              "type": "BoxCollider2D"
+            },
+            {
+              "class": "Blasters\\Game\\Scripts\\Enemies\\Enemy",
+              "enabled": true,
+              "id": "behaviour",
+              "properties": {
+                "amplitude": 1.2,
+                "contactDamage": 1,
+                "despawnX": -11.0,
+                "drift": null,
+                "drop": null,
+                "frequency": 0.5,
+                "health": 12,
+                "pattern": "none",
+                "playerTag": "Player",
+                "removeOnDefeat": true,
+                "scoreValue": 500,
+                "speed": 4.0,
+                "survivesContact": true
+              },
+              "type": "Behaviour"
+            },
+            {
+              "class": "Blasters\\Game\\Scripts\\Enemies\\Turret",
+              "enabled": true,
+              "id": "behaviour-1",
+              "properties": {
+                "barrel": null,
+                "bullet": {
+                  "__lengaAssetReference": 1,
+                  "__lengaRefKind": "PrefabAsset",
+                  "assetId": "03088e74b7fbde4d79c0795dfacd4ac7",
+                  "assetKind": "Prefab",
+                  "assetPath": "Assets/Prefabs/EnemyBullet.prefab.json",
+                  "name": "EnemyBullet"
+                },
+                "facingDegrees": 180.0,
+                "fireFromX": 8.5,
+                "fireInterval": 1.7,
+                "firstShotDelay": 0.8,
+                "muzzle": null,
+                "playerTag": "Player",
+                "traverseDegrees": 30.0
+              },
+              "type": "Behaviour"
+            }
+          ],
+          "layer": 0,
+          "name": "Lower Cannon",
+          "tag": "Enemy"
+        }
+      ],
+      "components": [
+        {
+          "id": "transform",
+          "localEulerAngles": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localPosition": {
+            "x": -2.418472,
+            "y": 1.0,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "type": "Transform"
+        },
+        {
+          "color": "#FFFFFF",
+          "drawMode": "Simple",
+          "enabled": true,
+          "flipX": false,
+          "flipY": false,
+          "id": "spriterenderer",
+          "materialPaths": [],
+          "orderInLayer": 0,
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "receive2DShadows": false,
+          "repeatForever": {
+            "x": false,
+            "y": false
+          },
+          "size": {
+            "x": 3.2,
+            "y": 1.6
+          },
+          "sortingLayer": "Default",
+          "sourceRect": {
+            "height": 0.0,
+            "width": 0.0,
+            "x": 0.0,
+            "y": 0.0
+          },
+          "texturePath": "Assets/Art/Enemies/midboss-hull.png",
+          "tileSize": {
+            "x": 1.0,
+            "y": 1.0
+          },
+          "type": "SpriteRenderer"
+        },
+        {
+          "bodyType": "Kinematic",
+          "collisionDetection": "Discrete",
+          "enabled": true,
+          "freezeRotation": false,
+          "gravityScale": 1.0,
+          "id": "rigidbody2d",
+          "interpolation": "None",
+          "linearDrag": 0.0,
+          "type": "Rigidbody2D",
+          "useGravity": false,
+          "velocity": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          }
+        },
+        {
+          "enabled": true,
+          "id": "boxcollider2d",
+          "isTrigger": false,
+          "materialPath": "",
+          "offset": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "size": {
+            "x": 3.0,
+            "y": 1.2,
+            "z": 0.0
+          },
+          "type": "BoxCollider2D"
+        },
+        {
+          "class": "Blasters\\Game\\Scripts\\Enemies\\Enemy",
+          "enabled": true,
+          "id": "behaviour",
+          "properties": {
+            "amplitude": 1.2,
+            "contactDamage": 1,
+            "despawnX": -11.0,
+            "drift": null,
+            "drop": null,
+            "frequency": 0.5,
+            "health": 60,
+            "pattern": "none",
+            "playerTag": "Player",
+            "removeOnDefeat": true,
+            "scoreValue": 3000,
+            "speed": 4.0,
+            "survivesContact": true
+          },
+          "type": "Behaviour"
+        },
+        {
+          "class": "Blasters\\Game\\Scripts\\Motion\\Station",
+          "enabled": true,
+          "id": "behaviour-1",
+          "properties": {
+            "approachSpeed": 3.0,
+            "bobAmplitude": 0.6,
+            "bobFrequency": 0.2,
+            "holdTime": 18.0,
+            "holdX": 5.0,
+            "leaveSpeed": 3.5
+          },
+          "type": "Behaviour"
+        }
+      ],
+      "layer": 0,
+      "name": "MidBoss",
+      "tag": "Enemy"
+    },
+    "version": 4
+  }
+}

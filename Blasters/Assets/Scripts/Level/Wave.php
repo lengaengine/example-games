@@ -22,9 +22,9 @@ final class Wave
     public ?GameObject $enemy = null;
     public int $count = 5;
     public Formation $formation = Formation::Line;
-    #[Tooltip("Line: seconds between members. V and Column: ignored.")]
+    #[Tooltip("Line and Scatter: seconds between members. V and Column: ignored.")]
     public float $spacing = 0.35;
-    #[Tooltip("V and Column: world units between neighbouring members.")]
+    #[Tooltip("V and Column: world units between neighbouring members. Scatter: the most a member enters above or below the entry height.")]
     public float $gap = 0.8;
     #[Tooltip("Height where the wave enters, in world units.")]
     public float $entryY = 0.0;

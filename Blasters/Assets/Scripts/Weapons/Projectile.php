@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Blasters\Game\Scripts\Weapons;
 
+use Blasters\Game\Scripts\Arcade\EnemyFireCleared;
 use Lenga\Engine\Attributes\Header;
 use Lenga\Engine\Attributes\Tooltip;
 use Lenga\Engine\Core\Behaviour;
@@ -37,9 +38,18 @@ final class Projectile extends Behaviour
     public string $targetTag = 'Enemy';
     #[Tooltip("Keeps flying after a hit.")]
     public bool $piercing = false;
+    #[Tooltip("Vanishes when enemy fire is cleared, for example when the player loses a life. Set it on enemy bullets.")]
+    public bool $clearable = false;
 
     private float $age = 0.0;
     private ?Rigidbody2D $body = null;
+
+    public function onEnable(): void
+    {
+        if ($this->clearable) {
+            $this->onEvent(EnemyFireCleared::EVENT, fn () => $this->gameObject->destroy());
+        }
+    }
 
     public function start(): void
     {

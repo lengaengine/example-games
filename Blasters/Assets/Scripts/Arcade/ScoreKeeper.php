@@ -81,6 +81,12 @@ final class ScoreKeeper extends Behaviour
         $this->chainTimeLeft = 0.0;
     }
 
+    /** Adds points that the chain multiplier does not affect, such as a Stage Clear bonus. */
+    public function addBonus(int $points): void
+    {
+        $this->points += max(0, $points);
+    }
+
     private function recordKill(EnemyDestroyed $kill): void
     {
         $this->points += $kill->scoreValue * $this->chainMultiplier;

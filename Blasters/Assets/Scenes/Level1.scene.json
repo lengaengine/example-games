@@ -187,6 +187,200 @@
           "underline": false,
           "useSdf": false,
           "visible": true
+        },
+        {
+          "backgroundColor": "#384252",
+          "backgroundImagePath": "",
+          "backgroundSize": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "children": [],
+          "disabledColor": "#384252B4",
+          "disabledFillColor": "#E8413C",
+          "disabledHandleColor": "#767676",
+          "enabled": true,
+          "fillColor": "#22C59B",
+          "fillImagePath": "",
+          "fillSize": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "group": {
+            "alpha": 1.0,
+            "blocksRaycasts": true,
+            "interactable": true
+          },
+          "handleColor": "#FFFFFF",
+          "handleImagePath": "",
+          "handleSize": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "id": "slider",
+          "interactable": false,
+          "maxValue": 1.0,
+          "minValue": 0.0,
+          "name": "Boss Health",
+          "onValueChanged": [],
+          "rectTransform": {
+            "anchorMax": {
+              "x": 0.5,
+              "y": 0.0
+            },
+            "anchorMin": {
+              "x": 0.5,
+              "y": 0.0
+            },
+            "anchoredPosition": {
+              "x": 0.0,
+              "y": 32.0
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.0
+            },
+            "rotation": 0.0,
+            "scale": {
+              "x": 1.0,
+              "y": 1.0
+            },
+            "sizeDelta": {
+              "x": 520.0,
+              "y": 16.0
+            }
+          },
+          "showFocusRing": false,
+          "showHandle": false,
+          "sortOrder": 0,
+          "type": "Slider",
+          "value": 1.0,
+          "visible": true,
+          "wholeNumbers": false
+        },
+        {
+          "alignment": "center",
+          "allCaps": false,
+          "allLower": false,
+          "bold": true,
+          "children": [],
+          "color": "#FFFFFF",
+          "enabled": true,
+          "fontPath": "",
+          "fontSize": 64.0,
+          "group": {
+            "alpha": 1.0,
+            "blocksRaycasts": true,
+            "interactable": true
+          },
+          "id": "text-1",
+          "italic": false,
+          "letterSpacing": 0.0,
+          "name": "Stage Clear Label",
+          "outlineColor": "#000000",
+          "outlineDistance": {
+            "x": 1.0,
+            "y": 1.0
+          },
+          "outlineWidth": 0.0,
+          "overflow": "Overflow",
+          "rectTransform": {
+            "anchorMax": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "anchorMin": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "anchoredPosition": {
+              "x": 0.0,
+              "y": -130.0
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "rotation": 0.0,
+            "scale": {
+              "x": 1.0,
+              "y": 1.0
+            },
+            "sizeDelta": {
+              "x": 800.0,
+              "y": 80.0
+            }
+          },
+          "sdfOutlineWidth": 0.0,
+          "sdfSoftness": 0.5,
+          "sortOrder": 0,
+          "text": "STAGE CLEAR",
+          "type": "Text",
+          "underline": false,
+          "useSdf": false,
+          "visible": true
+        },
+        {
+          "alignment": "center",
+          "allCaps": false,
+          "allLower": false,
+          "bold": false,
+          "children": [],
+          "color": "#FFFFFF",
+          "enabled": true,
+          "fontPath": "",
+          "fontSize": 32.0,
+          "group": {
+            "alpha": 1.0,
+            "blocksRaycasts": true,
+            "interactable": true
+          },
+          "id": "text-2",
+          "italic": false,
+          "letterSpacing": 0.0,
+          "name": "Tally Label",
+          "outlineColor": "#000000",
+          "outlineDistance": {
+            "x": 1.0,
+            "y": 1.0
+          },
+          "outlineWidth": 0.0,
+          "overflow": "Overflow",
+          "rectTransform": {
+            "anchorMax": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "anchorMin": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "anchoredPosition": {
+              "x": 0.0,
+              "y": 20.0
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "rotation": 0.0,
+            "scale": {
+              "x": 1.0,
+              "y": 1.0
+            },
+            "sizeDelta": {
+              "x": 900.0,
+              "y": 260.0
+            }
+          },
+          "sdfOutlineWidth": 0.0,
+          "sdfSoftness": 0.5,
+          "sortOrder": 0,
+          "text": "ENEMIES DESTROYED   0",
+          "type": "Text",
+          "underline": false,
+          "useSdf": false,
+          "visible": true
         }
       ],
       "enabled": true,
@@ -370,8 +564,148 @@
                 "formation": "column",
                 "startTime": 14.0,
                 "waitUntilClear": true
+              },
+              {
+                "__className": "Blasters\\Game\\Scripts\\Level\\Wave",
+                "count": 6,
+                "enemy": {
+                  "__lengaAssetReference": 1,
+                  "__lengaRefKind": "PrefabAsset",
+                  "assetId": "2c6a45675b51f1138b24595807b3a4e5",
+                  "assetKind": "Prefab",
+                  "assetPath": "Assets/Prefabs/AsteroidSmall.prefab.json",
+                  "name": "AsteroidSmall"
+                },
+                "formation": "scatter",
+                "gap": 3.0,
+                "spacing": 0.7,
+                "startTime": 20.0,
+                "waitUntilClear": true
+              },
+              {
+                "__className": "Blasters\\Game\\Scripts\\Level\\Wave",
+                "count": 3,
+                "enemy": {
+                  "__lengaAssetReference": 1,
+                  "__lengaRefKind": "PrefabAsset",
+                  "assetId": "12278f3391cf0ee46830273c07492360",
+                  "assetKind": "Prefab",
+                  "assetPath": "Assets/Prefabs/AsteroidMedium.prefab.json",
+                  "name": "AsteroidMedium"
+                },
+                "formation": "scatter",
+                "gap": 3.0,
+                "spacing": 1.2,
+                "startTime": 24.0
+              },
+              {
+                "__className": "Blasters\\Game\\Scripts\\Level\\Wave",
+                "count": 1,
+                "enemy": {
+                  "__lengaAssetReference": 1,
+                  "__lengaRefKind": "PrefabAsset",
+                  "assetId": "56fcd3daf14af3605619e3f1da19a11e",
+                  "assetKind": "Prefab",
+                  "assetPath": "Assets/Prefabs/AsteroidLarge.prefab.json",
+                  "name": "AsteroidLarge"
+                },
+                "entryY": -1.8,
+                "startTime": 28.0
+              },
+              {
+                "__className": "Blasters\\Game\\Scripts\\Level\\Wave",
+                "count": 8,
+                "drop": {
+                  "__lengaAssetReference": 1,
+                  "__lengaRefKind": "PrefabAsset",
+                  "assetId": "6e7a73d43ac4053858c7abe012ae8a29",
+                  "assetKind": "Prefab",
+                  "assetPath": "Assets/Prefabs/PowerCapsule.prefab.json",
+                  "name": "PowerCapsule"
+                },
+                "enemy": {
+                  "__lengaAssetReference": 1,
+                  "__lengaRefKind": "PrefabAsset",
+                  "assetId": "2c6a45675b51f1138b24595807b3a4e5",
+                  "assetKind": "Prefab",
+                  "assetPath": "Assets/Prefabs/AsteroidSmall.prefab.json",
+                  "name": "AsteroidSmall"
+                },
+                "formation": "scatter",
+                "gap": 3.0,
+                "spacing": 0.7,
+                "startTime": 33.0
+              },
+              {
+                "__className": "Blasters\\Game\\Scripts\\Level\\Wave",
+                "count": 1,
+                "enemy": {
+                  "__lengaAssetReference": 1,
+                  "__lengaRefKind": "PrefabAsset",
+                  "assetId": "56fcd3daf14af3605619e3f1da19a11e",
+                  "assetKind": "Prefab",
+                  "assetPath": "Assets/Prefabs/AsteroidLarge.prefab.json",
+                  "name": "AsteroidLarge"
+                },
+                "entryY": 1.8,
+                "startTime": 38.0
+              },
+              {
+                "__className": "Blasters\\Game\\Scripts\\Level\\Wave",
+                "count": 1,
+                "enemy": {
+                  "__lengaAssetReference": 1,
+                  "__lengaRefKind": "PrefabAsset",
+                  "assetId": "a50c511dced43503ec36cfd0728f1ee3",
+                  "assetKind": "Prefab",
+                  "assetPath": "Assets/Prefabs/MidBoss.prefab.json",
+                  "name": "MidBoss"
+                },
+                "pattern": "none",
+                "startTime": 44.0,
+                "waitUntilClear": true
+              },
+              {
+                "__className": "Blasters\\Game\\Scripts\\Level\\Wave",
+                "count": 1,
+                "enemy": {
+                  "__lengaAssetReference": 1,
+                  "__lengaRefKind": "PrefabAsset",
+                  "assetId": "d133d59b006e3ee4715b678182208b6e",
+                  "assetKind": "Prefab",
+                  "assetPath": "Assets/Prefabs/Boss.prefab.json",
+                  "name": "Boss"
+                },
+                "pattern": "none",
+                "startTime": 50.0,
+                "waitUntilClear": true
               }
             ]
+          },
+          "type": "Behaviour"
+        },
+        {
+          "class": "Blasters\\Game\\Scripts\\Arcade\\BossHealthBar",
+          "enabled": true,
+          "id": "behaviour-4",
+          "properties": {
+            "canvasName": "HUD",
+            "sliderName": "Boss Health"
+          },
+          "type": "Behaviour"
+        },
+        {
+          "class": "Blasters\\Game\\Scripts\\Arcade\\StageClear",
+          "enabled": true,
+          "id": "behaviour-5",
+          "properties": {
+            "canvasName": "HUD",
+            "delay": 1.5,
+            "lifeBonus": 5000,
+            "lineInterval": 0.6,
+            "playerTag": "Player",
+            "tallyLabelName": "Tally Label",
+            "titleLabelName": "Stage Clear Label"
           },
           "type": "Behaviour"
         }

@@ -14,7 +14,10 @@ use Lenga\Engine\Core\Behaviour;
 use Lenga\Engine\Core\Collision2D;
 use Lenga\Engine\Core\GameObject;
 use Lenga\Engine\Core\Rigidbody2D;
+use Lenga\Engine\Core\Signal;
 use Lenga\Engine\Core\Time;
+use Lenga\Engine\Core\Vector2;
+use Lenga\Engine\Core\Vector3;
 
 /**
  * An enemy craft that flies across the screen, takes damage from the player's
@@ -26,8 +29,10 @@ use Lenga\Engine\Core\Time;
 final class Enemy extends Behaviour implements Damageable
 {
     #[Header("Health")]
-    #[Range(1, 50)]
+    #[Range(1, 2000)]
     public int $health = 1;
+    #[Tooltip("Removed as soon as it is destroyed. Turn it off when another component plays a longer destruction, such as a boss's.")]
+    public bool $removeOnDefeat = true;
     #[Tooltip("Points for destroying it, before the chain multiplier.")]
     public int $scoreValue = 100;
     #[Tooltip("A pickup it leaves where the player destroys it.")]
@@ -41,16 +46,30 @@ final class Enemy extends Behaviour implements Damageable
     public float $amplitude = 1.2;
     #[Tooltip("Sine: full waves per second.")]
     public float $frequency = 0.5;
+    #[Tooltip("Extra velocity added to its flight, for example the push from breaking off a larger rock.")]
+    public ?Vector2 $drift = null;
     #[Tooltip("It leaves the game once it passes this world X.")]
     public float $despawnX = -11.0;
 
     #[Header("Contact")]
     public int $contactDamage = 1;
+    #[Tooltip("Stays in play after ramming the player, like a large rock; otherwise it is destroyed.")]
+    public bool $survivesContact = false;
     public string $playerTag = 'Player';
+
+    /** Dispatched with its position when the player destroys it. */
+    public Signal $onDefeated;
 
     private ?Rigidbody2D $body = null;
     private float $age = 0.0;
     private bool $defeated = false;
+    private int $initialHealth = 1;
+
+    public function awake(): void
+    {
+        $this->onDefeated = $this->createSignal();
+        $this->initialHealth = max(1, $this->health);
+    }
 
     public function start(): void
     {
@@ -60,7 +79,14 @@ final class Enemy extends Behaviour implements Damageable
     public function fixedUpdate(): void
     {
         $this->age += Time::fixedDeltaTime();
-        $this->body->velocity = $this->pattern->velocityAt($this->age, $this->speed, $this->amplitude, $this->frequency);
+        $flight = $this->pattern->velocityAt($this->age, $this->speed, $this->amplitude, $this->frequency);
+        if ($flight === null || $this->body === null) {
+            return;
+        }
+
+        $this->body->velocity = $this->drift === null
+            ? $flight
+            : new Vector3($flight->x + $this->drift->x, $flight->y + $this->drift->y, 0.0);
     }
 
     public function update(): void
@@ -84,8 +110,21 @@ final class Enemy extends Behaviour implements Damageable
             if ($this->drop !== null) {
                 GameObject::instantiate($this->drop, $position);
             }
-            $this->gameObject->destroy();
+            $this->onDefeated->dispatch($position);
+            if ($this->removeOnDefeat) {
+                $this->gameObject->destroy();
+            }
         }
+    }
+
+    /** True once the player has destroyed it. */
+    public bool $isDefeated {
+        get => $this->defeated;
+    }
+
+    /** Health at the start, for health bars. */
+    public int $startingHealth {
+        get => $this->initialHealth;
     }
 
     public function onCollisionEnter2D(Collision2D $collision): void
@@ -99,6 +138,10 @@ final class Enemy extends Behaviour implements Damageable
             if ($component instanceof Damageable) {
                 $component->takeDamage($this->contactDamage, DamageKind::Contact);
             }
+        }
+
+        if ($this->survivesContact) {
+            return;
         }
 
         // A collision destroys the enemy but scores nothing.

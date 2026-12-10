@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Blasters\Game\Scripts\Level;
 
+use Lenga\Engine\Core\Random;
 use Lenga\Engine\Core\Vector2;
 
 /**
@@ -17,11 +18,13 @@ enum Formation: string
     case V = 'v';
     /** A vertical stack, all entering together. */
     case Column = 'column';
+    /** One after another at random heights up to gap above or below the entry line. */
+    case Scatter = 'scatter';
 
     /** Whether members enter one at a time rather than all at once. */
     public function isStaggered(): bool
     {
-        return $this === self::Line;
+        return $this === self::Line || $this === self::Scatter;
     }
 
     /**
@@ -37,6 +40,7 @@ enum Formation: string
             self::Line => new Vector2(0.0, 0.0),
             self::Column => new Vector2(0.0, ($index - ($count - 1) / 2.0) * $gap),
             self::V => self::chevron($index, $gap),
+            self::Scatter => new Vector2(0.0, Random::rangeFloat(-$gap, $gap)),
         };
     }
 

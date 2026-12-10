@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Blasters\Game\Scripts\Player;
 
+use Blasters\Game\Scripts\Arcade\EnemyFireCleared;
 use Blasters\Game\Scripts\Arcade\PlayerLifeLost;
 use Blasters\Game\Scripts\Weapons\Damageable;
 use Blasters\Game\Scripts\Weapons\DamageKind;
@@ -15,9 +16,9 @@ use Lenga\Engine\Core\SpriteRenderer;
 use Lenga\Engine\Core\Time;
 
 /**
- * The player's lives. Any hit costs one life; the ship then blinks and
- * ignores hits for a short time. When the last life goes the ship leaves
- * play.
+ * The player's lives. Any hit costs one life and clears all enemy fire;
+ * the ship then blinks and ignores hits for a short time. When the last
+ * life goes the ship leaves play.
  */
 final class PlayerLives extends Behaviour implements Damageable
 {
@@ -83,6 +84,7 @@ final class PlayerLives extends Behaviour implements Damageable
 
         $this->livesLeft--;
         $this->emitEvent(PlayerLifeLost::EVENT, new PlayerLifeLost($this->livesLeft));
+        $this->emitEvent(EnemyFireCleared::EVENT, new EnemyFireCleared());
 
         if ($this->livesLeft <= 0) {
             $this->gameObject->setActive(false);

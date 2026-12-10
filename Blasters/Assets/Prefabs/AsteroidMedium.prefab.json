@@ -1,0 +1,148 @@
+{
+  "prefab": {
+    "name": "AsteroidMedium",
+    "rootGameObject": {
+      "active": true,
+      "children": [],
+      "components": [
+        {
+          "id": "transform",
+          "localEulerAngles": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localPosition": {
+            "x": -2.418472,
+            "y": 1.0,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "type": "Transform"
+        },
+        {
+          "color": "#FFFFFF",
+          "drawMode": "Simple",
+          "enabled": true,
+          "flipX": false,
+          "flipY": false,
+          "id": "spriterenderer",
+          "materialPaths": [],
+          "orderInLayer": 0,
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "receive2DShadows": false,
+          "repeatForever": {
+            "x": false,
+            "y": false
+          },
+          "size": {
+            "x": 1.6,
+            "y": 1.4
+          },
+          "sortingLayer": "Default",
+          "sourceRect": {
+            "height": 0.0,
+            "width": 0.0,
+            "x": 0.0,
+            "y": 0.0
+          },
+          "texturePath": "Assets/Art/Asteroids/asteroid-medium.png",
+          "tileSize": {
+            "x": 1.0,
+            "y": 1.0
+          },
+          "type": "SpriteRenderer"
+        },
+        {
+          "bodyType": "Kinematic",
+          "collisionDetection": "Discrete",
+          "enabled": true,
+          "freezeRotation": false,
+          "gravityScale": 1.0,
+          "id": "rigidbody2d",
+          "interpolation": "None",
+          "linearDrag": 0.0,
+          "type": "Rigidbody2D",
+          "useGravity": false,
+          "velocity": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          }
+        },
+        {
+          "enabled": true,
+          "id": "circlecollider2d",
+          "isTrigger": false,
+          "materialPath": "",
+          "offset": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "radius": 0.66,
+          "type": "CircleCollider2D"
+        },
+        {
+          "class": "Blasters\\Game\\Scripts\\Enemies\\Enemy",
+          "enabled": true,
+          "id": "behaviour",
+          "properties": {
+            "amplitude": 1.2,
+            "contactDamage": 1,
+            "despawnX": -11.0,
+            "drift": null,
+            "drop": null,
+            "frequency": 0.5,
+            "health": 5,
+            "pattern": "straight",
+            "playerTag": "Player",
+            "scoreValue": 150,
+            "speed": 1.9,
+            "survivesContact": false
+          },
+          "type": "Behaviour"
+        },
+        {
+          "class": "Blasters\\Game\\Scripts\\Motion\\Spin",
+          "enabled": true,
+          "id": "behaviour-1",
+          "properties": {
+            "maxDegreesPerSecond": 90.0,
+            "minDegreesPerSecond": 20.0
+          },
+          "type": "Behaviour"
+        },
+        {
+          "class": "Blasters\\Game\\Scripts\\Enemies\\Shatter",
+          "enabled": true,
+          "id": "behaviour-2",
+          "properties": {
+            "count": 2,
+            "piece": {
+              "__lengaAssetReference": 1,
+              "__lengaRefKind": "PrefabAsset",
+              "assetId": "2c6a45675b51f1138b24595807b3a4e5",
+              "assetKind": "Prefab",
+              "assetPath": "Assets/Prefabs/AsteroidSmall.prefab.json",
+              "name": "AsteroidSmall"
+            },
+            "spreadSpeed": 1.5
+          },
+          "type": "Behaviour"
+        }
+      ],
+      "layer": 0,
+      "name": "AsteroidMedium",
+      "tag": "Enemy"
+    },
+    "version": 4
+  }
+}

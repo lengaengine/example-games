@@ -1,0 +1,290 @@
+{
+  "prefab": {
+    "name": "AsteroidLarge",
+    "rootGameObject": {
+      "active": true,
+      "children": [
+        {
+          "active": true,
+          "children": [
+            {
+              "active": true,
+              "children": [],
+              "components": [
+                {
+                  "id": "transform",
+                  "localEulerAngles": {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  },
+                  "localPosition": {
+                    "x": 0.0,
+                    "y": -0.05,
+                    "z": 0.0
+                  },
+                  "localScale": {
+                    "x": 1.0,
+                    "y": 1.0,
+                    "z": 1.0
+                  },
+                  "type": "Transform"
+                },
+                {
+                  "color": "#FFFFFF",
+                  "drawMode": "Simple",
+                  "enabled": true,
+                  "flipX": false,
+                  "flipY": false,
+                  "id": "spriterenderer",
+                  "materialPaths": [],
+                  "orderInLayer": 1,
+                  "pivot": {
+                    "x": 0.15,
+                    "y": 0.5
+                  },
+                  "receive2DShadows": false,
+                  "repeatForever": {
+                    "x": false,
+                    "y": false
+                  },
+                  "size": {
+                    "x": 0.75,
+                    "y": 0.32
+                  },
+                  "sortingLayer": "Default",
+                  "sourceRect": {
+                    "height": 0.0,
+                    "width": 0.0,
+                    "x": 0.0,
+                    "y": 0.0
+                  },
+                  "texturePath": "Assets/Art/Enemies/turret-barrel.png",
+                  "tileSize": {
+                    "x": 1.0,
+                    "y": 1.0
+                  },
+                  "type": "SpriteRenderer"
+                },
+                {
+                  "class": "Blasters\\Game\\Scripts\\Enemies\\Turret",
+                  "enabled": true,
+                  "id": "behaviour",
+                  "properties": {
+                    "barrel": null,
+                    "bullet": {
+                      "__lengaAssetReference": 1,
+                      "__lengaRefKind": "PrefabAsset",
+                      "assetId": "03088e74b7fbde4d79c0795dfacd4ac7",
+                      "assetKind": "Prefab",
+                      "assetPath": "Assets/Prefabs/EnemyBullet.prefab.json",
+                      "name": "EnemyBullet"
+                    },
+                    "fireFromX": 8.5,
+                    "fireInterval": 1.8,
+                    "firstShotDelay": 0.8,
+                    "muzzle": null,
+                    "playerTag": "Player"
+                  },
+                  "type": "Behaviour"
+                }
+              ],
+              "layer": 0,
+              "name": "Barrel",
+              "tag": "Untagged"
+            }
+          ],
+          "components": [
+            {
+              "id": "transform",
+              "localEulerAngles": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "localPosition": {
+                "x": 0.0,
+                "y": -0.95,
+                "z": 0.0
+              },
+              "localScale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+              },
+              "type": "Transform"
+            },
+            {
+              "color": "#FFFFFF",
+              "drawMode": "Simple",
+              "enabled": true,
+              "flipX": false,
+              "flipY": false,
+              "id": "spriterenderer",
+              "materialPaths": [],
+              "orderInLayer": 2,
+              "pivot": {
+                "x": 0.5,
+                "y": 0.5
+              },
+              "receive2DShadows": false,
+              "repeatForever": {
+                "x": false,
+                "y": false
+              },
+              "size": {
+                "x": 0.9,
+                "y": 0.41
+              },
+              "sortingLayer": "Default",
+              "sourceRect": {
+                "height": 0.0,
+                "width": 0.0,
+                "x": 0.0,
+                "y": 0.0
+              },
+              "texturePath": "Assets/Art/Enemies/turret-base.png",
+              "tileSize": {
+                "x": 1.0,
+                "y": 1.0
+              },
+              "type": "SpriteRenderer"
+            }
+          ],
+          "layer": 0,
+          "name": "Turret Pod",
+          "tag": "Untagged"
+        }
+      ],
+      "components": [
+        {
+          "id": "transform",
+          "localEulerAngles": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localPosition": {
+            "x": -2.418472,
+            "y": 1.0,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "type": "Transform"
+        },
+        {
+          "color": "#FFFFFF",
+          "drawMode": "Simple",
+          "enabled": true,
+          "flipX": false,
+          "flipY": false,
+          "id": "spriterenderer",
+          "materialPaths": [],
+          "orderInLayer": 0,
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "receive2DShadows": false,
+          "repeatForever": {
+            "x": false,
+            "y": false
+          },
+          "size": {
+            "x": 2.4,
+            "y": 2.1
+          },
+          "sortingLayer": "Default",
+          "sourceRect": {
+            "height": 0.0,
+            "width": 0.0,
+            "x": 0.0,
+            "y": 0.0
+          },
+          "texturePath": "Assets/Art/Asteroids/asteroid-large.png",
+          "tileSize": {
+            "x": 1.0,
+            "y": 1.0
+          },
+          "type": "SpriteRenderer"
+        },
+        {
+          "bodyType": "Kinematic",
+          "collisionDetection": "Discrete",
+          "enabled": true,
+          "freezeRotation": false,
+          "gravityScale": 1.0,
+          "id": "rigidbody2d",
+          "interpolation": "None",
+          "linearDrag": 0.0,
+          "type": "Rigidbody2D",
+          "useGravity": false,
+          "velocity": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          }
+        },
+        {
+          "enabled": true,
+          "id": "circlecollider2d",
+          "isTrigger": false,
+          "materialPath": "",
+          "offset": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "radius": 0.98,
+          "type": "CircleCollider2D"
+        },
+        {
+          "class": "Blasters\\Game\\Scripts\\Enemies\\Enemy",
+          "enabled": true,
+          "id": "behaviour",
+          "properties": {
+            "amplitude": 1.2,
+            "contactDamage": 1,
+            "despawnX": -11.0,
+            "drift": null,
+            "drop": null,
+            "frequency": 0.5,
+            "health": 14,
+            "pattern": "straight",
+            "playerTag": "Player",
+            "scoreValue": 400,
+            "speed": 1.4,
+            "survivesContact": true
+          },
+          "type": "Behaviour"
+        },
+        {
+          "class": "Blasters\\Game\\Scripts\\Enemies\\Shatter",
+          "enabled": true,
+          "id": "behaviour-1",
+          "properties": {
+            "count": 2,
+            "piece": {
+              "__lengaAssetReference": 1,
+              "__lengaRefKind": "PrefabAsset",
+              "assetId": "12278f3391cf0ee46830273c07492360",
+              "assetKind": "Prefab",
+              "assetPath": "Assets/Prefabs/AsteroidMedium.prefab.json",
+              "name": "AsteroidMedium"
+            },
+            "spreadSpeed": 1.5
+          },
+          "type": "Behaviour"
+        }
+      ],
+      "layer": 0,
+      "name": "AsteroidLarge",
+      "tag": "Enemy"
+    },
+    "version": 4
+  }
+}
