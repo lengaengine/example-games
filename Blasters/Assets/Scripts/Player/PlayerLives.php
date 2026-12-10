@@ -1,0 +1,101 @@
+<?php
+
+declare(strict_types=1);
+
+namespace Blasters\Game\Scripts\Player;
+
+use Blasters\Game\Scripts\Arcade\PlayerLifeLost;
+use Blasters\Game\Scripts\Weapons\Damageable;
+use Lenga\Engine\Attributes\Header;
+use Lenga\Engine\Attributes\Range;
+use Lenga\Engine\Attributes\Tooltip;
+use Lenga\Engine\Core\Behaviour;
+use Lenga\Engine\Core\SpriteRenderer;
+use Lenga\Engine\Core\Time;
+
+/**
+ * The player's lives. Any hit costs one life; the ship then blinks and
+ * ignores hits for a short time. When the last life goes the ship leaves
+ * play.
+ */
+final class PlayerLives extends Behaviour implements Damageable
+{
+    #[Header("Lives")]
+    #[Range(1, 9)]
+    public int $startingLives = 3;
+
+    #[Header("After a hit")]
+    #[Tooltip("Seconds the ship blinks and ignores hits.")]
+    #[Range(0.5, 5)]
+    public float $invulnerableSeconds = 2.5;
+    #[Tooltip("Seconds between the ship showing and hiding while it blinks.")]
+    public float $blinkInterval = 0.08;
+
+    /** Lives left, the one in play included. */
+    public int $lives {
+        get => $this->livesLeft;
+    }
+
+    /** Whether hits are ignored right now. */
+    public bool $isInvulnerable {
+        get => $this->invulnerableTimeLeft > 0.0;
+    }
+
+    private int $livesLeft = 0;
+    private float $invulnerableTimeLeft = 0.0;
+    private float $blinkTimeLeft = 0.0;
+    private ?SpriteRenderer $sprite = null;
+
+    public function awake(): void
+    {
+        $this->livesLeft = $this->startingLives;
+    }
+
+    public function start(): void
+    {
+        $this->sprite = $this->gameObject->getComponent(SpriteRenderer::class);
+    }
+
+    public function update(): void
+    {
+        if (!$this->isInvulnerable) {
+            return;
+        }
+
+        $step = Time::deltaTime();
+        $this->invulnerableTimeLeft -= $step;
+        $this->blinkTimeLeft -= $step;
+
+        if (!$this->isInvulnerable) {
+            $this->setShipVisible(true);
+        } elseif ($this->blinkTimeLeft <= 0.0) {
+            $this->setShipVisible(!($this->sprite?->enabled ?? true));
+            $this->blinkTimeLeft = $this->blinkInterval;
+        }
+    }
+
+    public function takeDamage(int $amount): void
+    {
+        if ($this->isInvulnerable || $this->livesLeft <= 0) {
+            return;
+        }
+
+        $this->livesLeft--;
+        $this->emitEvent(PlayerLifeLost::EVENT, new PlayerLifeLost($this->livesLeft));
+
+        if ($this->livesLeft <= 0) {
+            $this->gameObject->setActive(false);
+            return;
+        }
+
+        $this->invulnerableTimeLeft = $this->invulnerableSeconds;
+        $this->blinkTimeLeft = 0.0;
+    }
+
+    private function setShipVisible(bool $visible): void
+    {
+        if ($this->sprite !== null) {
+            $this->sprite->enabled = $visible;
+        }
+    }
+}

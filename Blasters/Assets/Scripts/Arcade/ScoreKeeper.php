@@ -55,6 +55,7 @@ final class ScoreKeeper extends Behaviour
     public function onEnable(): void
     {
         $this->onEvent(EnemyDestroyed::EVENT, $this->recordKill(...));
+        $this->onEvent(PlayerLifeLost::EVENT, fn (PlayerLifeLost $loss) => $this->breakChain());
     }
 
     public function update(): void

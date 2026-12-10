@@ -1132,15 +1132,39 @@
       },
       {
         "content": {
-          "sha256": "dcf72f2a9c1515897dd560959aa203fe33858ed986ae8e52ebb18ed5c2057ea3",
-          "size": 37524,
-          "stamp": "mac:1796923622:595219534"
+          "sha256": "9aed408a0f2d292d956b6cd89a0e8af57e996184043d5f66274b5dd4f6f87d4b",
+          "size": 2851,
+          "stamp": "mac:1796924254:695777375"
+        },
+        "identity": {
+          "assetId": "d206b87201629a1a770dde00d4cfc49d",
+          "type": "Prefab"
+        },
+        "path": "Assets/Prefabs/PopcornFighter.prefab.json"
+      },
+      {
+        "content": {
+          "sha256": "c1e2035ec51f570867055fa01cac3c4af1c4599e440402d87a627541219ec038",
+          "size": 42811,
+          "stamp": "mac:1796925213:326641506"
         },
         "identity": {
           "assetId": "13baba8b90316941f4cccce80d19419d",
           "type": "Scene"
         },
         "path": "Assets/Scenes/Level1.scene.json"
+      },
+      {
+        "content": {
+          "sha256": "6c8d0487df36b15d6e5cd976bd48078bed663861517a6a8321818cafb501d9ba",
+          "size": 2909,
+          "stamp": "mac:1796925242:43568665"
+        },
+        "identity": {
+          "assetId": "998f133523c3a4316e707bca3091e16f",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Arcade/ArcadeHud.php"
       },
       {
         "content": {
@@ -1156,9 +1180,21 @@
       },
       {
         "content": {
-          "sha256": "97e4729a30d1ab191debe029ae26c9f0c52d4f55f577174e6bf339b7642b6ad5",
-          "size": 2382,
-          "stamp": "mac:1796923919:732191084"
+          "sha256": "5893a828b2cb8543bd138f270721754afaf801806c84be528839a04b7a735fd5",
+          "size": 517,
+          "stamp": "mac:1796924601:264137741"
+        },
+        "identity": {
+          "assetId": "00ff10aa4e0de494983ed536c3c7a048",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Arcade/PlayerLifeLost.php"
+      },
+      {
+        "content": {
+          "sha256": "f035e23243c54258220c0d090d135cddbe4c0a8960883bab37f70970891d0d52",
+          "size": 2479,
+          "stamp": "mac:1796924594:989733075"
         },
         "identity": {
           "assetId": "9d634a2d0d41da6f48edf4bbfe7ea335",
@@ -1213,6 +1249,18 @@
           "type": "Script"
         },
         "path": "Assets/Scripts/Player/PlayerController.php"
+      },
+      {
+        "content": {
+          "sha256": "956302ec77195e2d793b31e2c0bd25eedeee7b017cb86abeae047314b5b0723a",
+          "size": 2758,
+          "stamp": "mac:1796924594:945367278"
+        },
+        "identity": {
+          "assetId": "a0f1a15c4e5891aa4b48cb35b5d1dccd",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Player/PlayerLives.php"
       },
       {
         "content": {
