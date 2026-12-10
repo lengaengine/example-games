@@ -677,8 +677,38 @@
                   "name": "Boss"
                 },
                 "pattern": "none",
-                "startTime": 50.0,
+                "startTime": 56.0,
                 "waitUntilClear": true
+              },
+              {
+                "__className": "Blasters\\Game\\Scripts\\Level\\Wave",
+                "count": 6,
+                "enemy": {
+                  "__lengaAssetReference": 1,
+                  "__lengaRefKind": "PrefabAsset",
+                  "assetId": "d206b87201629a1a770dde00d4cfc49d",
+                  "assetKind": "Prefab",
+                  "assetPath": "Assets/Prefabs/PopcornFighter.prefab.json",
+                  "name": "PopcornFighter"
+                },
+                "entryY": -1.5,
+                "pattern": "sine",
+                "startTime": 46.0,
+                "waitUntilClear": true
+              },
+              {
+                "__className": "Blasters\\Game\\Scripts\\Level\\Wave",
+                "enemy": {
+                  "__lengaAssetReference": 1,
+                  "__lengaRefKind": "PrefabAsset",
+                  "assetId": "d206b87201629a1a770dde00d4cfc49d",
+                  "assetKind": "Prefab",
+                  "assetPath": "Assets/Prefabs/PopcornFighter.prefab.json",
+                  "name": "PopcornFighter"
+                },
+                "entryY": 1.5,
+                "formation": "v",
+                "startTime": 49.0
               }
             ]
           },
