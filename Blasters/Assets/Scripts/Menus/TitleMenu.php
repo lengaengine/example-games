@@ -23,8 +23,8 @@ use Lenga\Engine\UI\UIElement;
 /**
  * The title screen.
  *
- * It opens on Press Start. Start, Fire or the Start Button opens the main
- * menu: Play leads to the mode choice, Options holds the volume sliders and
+ * It opens on Press Start. Start, Submit, Fire or the Start Button opens the
+ * main menu: Play leads to the mode choice, Options holds the volume sliders and
  * the difficulty, and Quit closes the game. Cancel goes back one screen.
  *
  * Story and Time Attack are locked: they take focus like any button, and
@@ -55,9 +55,10 @@ final class TitleMenu extends Behaviour
     public string $startInput = 'Pause';
     #[Tooltip("Also opens the main menu from Press Start.")]
     public string $fireInput = 'Fire';
+    #[Tooltip("Also opens the main menu from Press Start, whichever control is selected.")]
+    public string $submitInput = 'Submit';
     #[Tooltip("Goes back one screen.")]
     public string $cancelInput = 'Cancel';
-    public string $submitInput = 'Submit';
     public string $verticalInput = 'Vertical';
     public string $horizontalInput = 'Horizontal';
 
@@ -185,7 +186,8 @@ final class TitleMenu extends Behaviour
     private function updateStart(): void
     {
         $startPressed = Input::getButtonDown($this->startInput) && !Input::getButtonDown($this->cancelInput);
-        if ($this->startButton?->clicked || $startPressed || Input::getButtonDown($this->fireInput)) {
+        // The press that opens the menu is over by the next frame, so it cannot also choose Play.
+        if ($this->startButton?->clicked || $startPressed || Input::getButtonDown($this->submitInput) || Input::getButtonDown($this->fireInput)) {
             $this->sounds?->confirm();
             $this->show(TitleView::Main);
         } elseif ($this->viewTime >= $this->idleSeconds) {
