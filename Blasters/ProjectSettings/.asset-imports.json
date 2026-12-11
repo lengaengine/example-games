@@ -1317,9 +1317,9 @@
       },
       {
         "content": {
-          "sha256": "d5038127e7107f2ec633b5687228ab72e48554264084fede42392027749b9ba9",
-          "size": 119137,
-          "stamp": "mac:1796983597:147957246"
+          "sha256": "1e8e08dabeb92ef8691f1cde08bc152e0b7a9e1e76956f97721dbb2497c45098",
+          "size": 119240,
+          "stamp": "mac:1796983929:284810920"
         },
         "identity": {
           "assetId": "13baba8b90316941f4cccce80d19419d",
@@ -1425,9 +1425,9 @@
       },
       {
         "content": {
-          "sha256": "701128a427f64fb663a84ffb167b82b912eb3f02b1344af303637c8e0e150094",
-          "size": 388,
-          "stamp": "mac:1796939640:678514538"
+          "sha256": "28816699d4e658953b778e00c3b42c12dfe65def190a0ee8e05ab2ec1002a8f6",
+          "size": 675,
+          "stamp": "mac:1796983998:573878312"
         },
         "identity": {
           "assetId": "b60a1d59ce9e104aacb78d1856f106b0",
@@ -1533,9 +1533,21 @@
       },
       {
         "content": {
-          "sha256": "0eaed3bcd3e37d526b4277d6a90be486926c0cbf1e435feb1df4266e557c01e4",
-          "size": 4786,
-          "stamp": "mac:1796983844:402637857"
+          "sha256": "f9b769d8e3c662911f68f2439959d95d74660939ff1cdb61d63118d454f103a1",
+          "size": 454,
+          "stamp": "mac:1796983998:578249510"
+        },
+        "identity": {
+          "assetId": "2867dc4f7abb695962ff4688c7a0456f",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Arcade/ScoreItemCollected.php"
+      },
+      {
+        "content": {
+          "sha256": "3c069f6a087667aff3bbf7b654b0fcd5935700c91eab7caa35b528ccb0bad0be",
+          "size": 5017,
+          "stamp": "mac:1796984009:717719224"
         },
         "identity": {
           "assetId": "9d634a2d0d41da6f48edf4bbfe7ea335",
@@ -1557,9 +1569,9 @@
       },
       {
         "content": {
-          "sha256": "0936d1cacd1e8f07e41905ecc5de4d55f4f9d450bff75317e794780bc9af8a64",
-          "size": 8556,
-          "stamp": "mac:1796983474:876192202"
+          "sha256": "4568270f89c12f098945e8e3d46aa895adc32b7e24b92fee89cb3edc298afa98",
+          "size": 8607,
+          "stamp": "mac:1796984009:717402183"
         },
         "identity": {
           "assetId": "3df3cef3c3889900891d5ac8f5d66d34",
@@ -1809,6 +1821,18 @@
       },
       {
         "content": {
+          "sha256": "4ffa90814901d038bd5c30a1c977a117b68070e191e57cc746bb3ec5eda8e078",
+          "size": 2875,
+          "stamp": "mac:1796984009:712730361"
+        },
+        "identity": {
+          "assetId": "1b9c92e2ec85711b1b2e8682d5aac360",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Pickups/ScoreMedal.php"
+      },
+      {
+        "content": {
           "sha256": "4d6c199a3f4ced8d944f21dd85ae521d23cbd98d41d245ea12a0ea67d9cf5b21",
           "size": 4286,
           "stamp": "mac:1796980613:971945259"
@@ -1977,15 +2001,27 @@
       },
       {
         "content": {
-          "sha256": "bfc2bd4661f988a82e1a52a9ba97b622e754594aa8f9065ccc516b62fc901d1e",
-          "size": 3048,
-          "stamp": "mac:1796939685:661563527"
+          "sha256": "d11502cd33c195318665b90d40bd5028922fb71113ff9115901655665f69090e",
+          "size": 3484,
+          "stamp": "mac:1796984009:716172478"
         },
         "identity": {
           "assetId": "bd9bffc0fb8ef34c290032c769e88868",
           "type": "Script"
         },
         "path": "Assets/Scripts/Weapons/Projectile.php"
+      },
+      {
+        "content": {
+          "sha256": "a5e47e7ccab789a306c6546b1d83c89b824e605dbb4963c78a4fc5c96f14bac4",
+          "size": 2681,
+          "stamp": "mac:1796984032:185834992"
+        },
+        "identity": {
+          "assetId": "87a6a2d6637ea25e5dca8060d1f653b0",
+          "type": "Prefab"
+        },
+        "path": "Assets/Prefabs/ScoreMedal.prefab.json"
       }
     ],
     "missing": [

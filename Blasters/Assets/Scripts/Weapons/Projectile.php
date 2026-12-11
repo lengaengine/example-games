@@ -9,6 +9,7 @@ use Lenga\Engine\Attributes\Header;
 use Lenga\Engine\Attributes\Tooltip;
 use Lenga\Engine\Core\Behaviour;
 use Lenga\Engine\Core\Collision2D;
+use Lenga\Engine\Core\GameObject;
 use Lenga\Engine\Core\Rigidbody2D;
 use Lenga\Engine\Core\Time;
 use Lenga\Engine\Core\Vector2;
@@ -40,6 +41,8 @@ final class Projectile extends Behaviour
     public bool $piercing = false;
     #[Tooltip("Vanishes when enemy fire is cleared, for example when the player loses a life. Set it on enemy bullets.")]
     public bool $clearable = false;
+    #[Tooltip("Score item left in its place when fire is cleared for points, such as when a boss phase breaks.")]
+    public ?GameObject $scoreItem = null;
 
     private float $age = 0.0;
     private ?Rigidbody2D $body = null;
@@ -47,7 +50,7 @@ final class Projectile extends Behaviour
     public function onEnable(): void
     {
         if ($this->clearable) {
-            $this->onEvent(EnemyFireCleared::EVENT, fn () => $this->gameObject->destroy());
+            $this->onEvent(EnemyFireCleared::EVENT, $this->clear(...));
         }
     }
 
@@ -92,5 +95,13 @@ final class Projectile extends Behaviour
         if (!$this->piercing) {
             $this->gameObject->destroy();
         }
+    }
+
+    private function clear(EnemyFireCleared $clear): void
+    {
+        if ($clear->leavesScore && $this->scoreItem !== null) {
+            GameObject::instantiate($this->scoreItem, $this->transform->position);
+        }
+        $this->gameObject->destroy();
     }
 }

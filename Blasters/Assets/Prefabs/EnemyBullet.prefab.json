@@ -104,16 +104,25 @@
             "kind": "shot",
             "lifetime": 4.0,
             "piercing": false,
+            "scoreItem": {
+              "__lengaAssetReference": 1,
+              "__lengaRefKind": "PrefabAsset",
+              "assetId": "87a6a2d6637ea25e5dca8060d1f653b0",
+              "assetKind": "Prefab",
+              "assetPath": "Assets/Prefabs/ScoreMedal.prefab.json",
+              "name": "ScoreMedal"
+            },
             "speed": 6.0,
             "targetTag": "Player"
           },
           "type": "Behaviour"
         }
       ],
+      "id": "prefab-object-1",
       "layer": 0,
       "name": "EnemyBullet",
       "tag": "Untagged"
     },
-    "version": 3
+    "version": 5
   }
 }

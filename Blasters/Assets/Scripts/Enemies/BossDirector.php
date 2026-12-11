@@ -119,7 +119,7 @@ final class BossDirector extends Behaviour
         $this->phaseIndex = $phase;
         $this->fightGeneration++;
         if (!$isFirst) {
-            $this->emitEvent(EnemyFireCleared::EVENT, new EnemyFireCleared());
+            $this->emitEvent(EnemyFireCleared::EVENT, new EnemyFireCleared(leavesScore: true));
         }
 
         $lull = $this->phases[$phase]->lull ?? 0.0;
@@ -186,7 +186,7 @@ final class BossDirector extends Behaviour
         $this->fighting = false;
         $this->fightGeneration++;
         $this->reportHealth(0.0);
-        $this->emitEvent(EnemyFireCleared::EVENT, new EnemyFireCleared());
+        $this->emitEvent(EnemyFireCleared::EVENT, new EnemyFireCleared(leavesScore: true));
 
         $normalScale = Time::timeScale();
         Time::setTimeScale($this->hitStopScale);
@@ -204,7 +204,7 @@ final class BossDirector extends Behaviour
             yield new WaitForSeconds($this->destructionTime);
         }
 
-        $this->emitEvent(EnemyFireCleared::EVENT, new EnemyFireCleared());
+        $this->emitEvent(EnemyFireCleared::EVENT, new EnemyFireCleared(leavesScore: true));
         $this->emitEvent(BossDefeated::EVENT, new BossDefeated());
         $this->gameObject->destroy();
     }
