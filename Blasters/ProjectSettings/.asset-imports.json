@@ -1120,9 +1120,9 @@
       },
       {
         "content": {
-          "sha256": "58a82e92e3343df3abdc088953ddeca55556c922a3bef5633f1f33d96cf3531e",
-          "size": 8056,
-          "stamp": "mac:1796941713:358944956"
+          "sha256": "c4a51b9e333c8541fd7a47c7095269a8256f5bb44998a79db57cc18bfc12bbc6",
+          "size": 8723,
+          "stamp": "mac:1796947910:274733175"
         },
         "identity": {
           "assetId": "56fcd3daf14af3605619e3f1da19a11e",
@@ -1132,9 +1132,9 @@
       },
       {
         "content": {
-          "sha256": "79a60d7eefd152885aa1f7c24db512eee1667d8ae14b244b120b914119e1b27c",
-          "size": 3766,
-          "stamp": "mac:1796940610:998115365"
+          "sha256": "ceb7b8a9104aebf81e05140e9f7d7a8b88043589a91ca65830bfdba65d2e7337",
+          "size": 4345,
+          "stamp": "mac:1796947849:3012953"
         },
         "identity": {
           "assetId": "12278f3391cf0ee46830273c07492360",
@@ -1144,9 +1144,9 @@
       },
       {
         "content": {
-          "sha256": "1fc5b9039a62eac4d08bf567d99f3b53968d976a042e320342726c8d14ae85e5",
-          "size": 3162,
-          "stamp": "mac:1796940306:338069933"
+          "sha256": "e4aa3be80fce6e7e2be137db35b03ba88ef93e7ea9ef7d0c4f77b3d9917c4f86",
+          "size": 3741,
+          "stamp": "mac:1796947802:836788550"
         },
         "identity": {
           "assetId": "2c6a45675b51f1138b24595807b3a4e5",
@@ -1156,9 +1156,9 @@
       },
       {
         "content": {
-          "sha256": "e231992f2bba5d33eadaa319dd478a415ab50bf404b84ee19df7b242a91890c7",
-          "size": 15392,
-          "stamp": "mac:1796945940:315354718"
+          "sha256": "d4ac1fffcbed3ad6e089510e1b6f6c8108a655411b61661282e9d7d7ea1fabdc",
+          "size": 16905,
+          "stamp": "mac:1796948157:192361671"
         },
         "identity": {
           "assetId": "d133d59b006e3ee4715b678182208b6e",
@@ -1180,9 +1180,9 @@
       },
       {
         "content": {
-          "sha256": "4d20e5fe5d563c6b2849da3552e9b0f6a314c5f55ee8793f45617ab65d754347",
-          "size": 25993,
-          "stamp": "mac:1796947490:738654446"
+          "sha256": "c7f3f942bfac6c3ac77a82f16f0b1b8a99966d8e17fb75624119b1c91b7989db",
+          "size": 25989,
+          "stamp": "mac:1796948341:245466436"
         },
         "identity": {
           "assetId": "0af4da1b9365dcede182a3d431bc6679",
@@ -1192,9 +1192,9 @@
       },
       {
         "content": {
-          "sha256": "b4a7e0b394cdbf713ddd392a681d634356e787316fd01380621a2f15fa59b8d5",
-          "size": 11884,
-          "stamp": "mac:1796944459:576598919"
+          "sha256": "37093714ff96ac5be76c088a314c21559a640ae8b76ec63a7665a358e3f4f1e7",
+          "size": 13641,
+          "stamp": "mac:1796948021:935479759"
         },
         "identity": {
           "assetId": "a50c511dced43503ec36cfd0728f1ee3",
@@ -1228,9 +1228,9 @@
       },
       {
         "content": {
-          "sha256": "9aed408a0f2d292d956b6cd89a0e8af57e996184043d5f66274b5dd4f6f87d4b",
-          "size": 2851,
-          "stamp": "mac:1796924254:695777375"
+          "sha256": "eeef0695854e90b6e4741dcaf1469744684556628c390c7c3590f65dd277ff80",
+          "size": 3521,
+          "stamp": "mac:1796947743:717098620"
         },
         "identity": {
           "assetId": "d206b87201629a1a770dde00d4cfc49d",
@@ -1252,9 +1252,9 @@
       },
       {
         "content": {
-          "sha256": "f329b8ed3ec283dd53b8ae69eaf7ae37b6cedbd3872ca9b819c96e005404e79e",
-          "size": 63046,
-          "stamp": "mac:1796947167:242729415"
+          "sha256": "f89b08e4bbf5c640b20efbd4d01012688a2e013737cab78405f0b012453fefcc",
+          "size": 65169,
+          "stamp": "mac:1796948672:978232616"
         },
         "identity": {
           "assetId": "13baba8b90316941f4cccce80d19419d",
@@ -1264,9 +1264,21 @@
       },
       {
         "content": {
-          "sha256": "6c8d0487df36b15d6e5cd976bd48078bed663861517a6a8321818cafb501d9ba",
-          "size": 2909,
-          "stamp": "mac:1796925242:43568665"
+          "sha256": "c7c8e8dd28c583f760e079bdf68165ab8df5da7694963281f38dbf0e6a3e9980",
+          "size": 1509,
+          "stamp": "mac:1796948711:494789020"
+        },
+        "identity": {
+          "assetId": "0c5b3b01d0a0876ceda74044be09c02e",
+          "type": "Scene"
+        },
+        "path": "Assets/Scenes/Title.scene.json"
+      },
+      {
+        "content": {
+          "sha256": "b37e5b8a94a43835af8d04d0d9a4de602f1c1055f095ed8bd27c0ad0c4a3a062",
+          "size": 3027,
+          "stamp": "mac:1796948518:960287236"
         },
         "identity": {
           "assetId": "998f133523c3a4316e707bca3091e16f",
@@ -1312,6 +1324,30 @@
       },
       {
         "content": {
+          "sha256": "748d31b2e0fef7e0c267fba2efd31e6340fe25e11116bca5193900f9de991788",
+          "size": 4390,
+          "stamp": "mac:1796948503:522355190"
+        },
+        "identity": {
+          "assetId": "04a7dd440e1bee494221c0e624b22f69",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Arcade/ContinueCountdown.php"
+      },
+      {
+        "content": {
+          "sha256": "86d8c855ebb15c3133f78375612c038b2239e644e86d48efbd3d8b2a8f4e2788",
+          "size": 525,
+          "stamp": "mac:1796948503:525534550"
+        },
+        "identity": {
+          "assetId": "e862013dce90f4ebefa57ed259281172",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Arcade/ContinuePhase.php"
+      },
+      {
+        "content": {
           "sha256": "07a43e5340d521169974877bb0a5c446466c54d6152c5a75ab4623f83a67808c",
           "size": 686,
           "stamp": "mac:1796935728:446760486"
@@ -1336,6 +1372,18 @@
       },
       {
         "content": {
+          "sha256": "b0fed2ab8c8f91b96d353024282aa103cec7bbc10974600b7a203e1f28cf600f",
+          "size": 443,
+          "stamp": "mac:1796948503:519146998"
+        },
+        "identity": {
+          "assetId": "75c2129c0752ae3130dc3d2ef4ff77ef",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Arcade/PlayerContinued.php"
+      },
+      {
+        "content": {
           "sha256": "5893a828b2cb8543bd138f270721754afaf801806c84be528839a04b7a735fd5",
           "size": 517,
           "stamp": "mac:1796924601:264137741"
@@ -1348,9 +1396,9 @@
       },
       {
         "content": {
-          "sha256": "2d49989d4fbef9d921e44a81da551f5df240425e61d31719f98883cc9f66b2a6",
-          "size": 2951,
-          "stamp": "mac:1796944518:408874296"
+          "sha256": "996413549317418dbac30888db9c340af45c40dfe93881c6c30fc0cfa6f400b6",
+          "size": 3220,
+          "stamp": "mac:1796948518:959974737"
         },
         "identity": {
           "assetId": "9d634a2d0d41da6f48edf4bbfe7ea335",
@@ -1360,9 +1408,9 @@
       },
       {
         "content": {
-          "sha256": "4b7c0ac22c05ceb5e1a16dc3d93f4a992b7dbfbace1668b9196535e0dfae25ef",
-          "size": 3797,
-          "stamp": "mac:1796944531:126496646"
+          "sha256": "7f2252a646e6c67703e2899a29eb63739f5cb23ce3d36b2483af3695642e4296",
+          "size": 4125,
+          "stamp": "mac:1796948532:305547334"
         },
         "identity": {
           "assetId": "b19228fb6449012c7976b4f886de3d15",
@@ -1372,9 +1420,9 @@
       },
       {
         "content": {
-          "sha256": "1b65d98accf3fd685a36b93bc129de386dd808518e9c6d374de2dc9b41c3bd17",
-          "size": 8684,
-          "stamp": "mac:1796942236:107600349"
+          "sha256": "a9ff1b3282f0fd6ec4d99349756787a920f73d6c8b16181681c9805ddd2de8ff",
+          "size": 8856,
+          "stamp": "mac:1796948538:939120489"
         },
         "identity": {
           "assetId": "3df3cef3c3889900891d5ac8f5d66d34",
@@ -1444,9 +1492,9 @@
       },
       {
         "content": {
-          "sha256": "a65dd97641bb4684205d1701e1ff4ead55d0557e1b60ad264c0d840c32ba8f8b",
-          "size": 3905,
-          "stamp": "mac:1796943239:849871352"
+          "sha256": "dbffc8af627914b29fe68c4ff2218e0eca3f1bed0f464bc5096c7a86f4b6d362",
+          "size": 4060,
+          "stamp": "mac:1796948532:306947035"
         },
         "identity": {
           "assetId": "7a433181fa0c1de88fcf7f6b33301ff5",
@@ -1516,6 +1564,18 @@
       },
       {
         "content": {
+          "sha256": "45484629b2e932f8361e242daed4fd7be02669837a6c18dda40e605a5f23597a",
+          "size": 5773,
+          "stamp": "mac:1796948470:351941967"
+        },
+        "identity": {
+          "assetId": "3b486e7dbe5d039cc75049f0110f0adc",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Menus/TitleMenu.php"
+      },
+      {
+        "content": {
           "sha256": "bf732a1ca5fe0554121dfeeda2fadc43dfc4be0aa31708e5339db7c2e1e74d1a",
           "size": 986,
           "stamp": "mac:1796939640:681559045"
@@ -1576,15 +1636,63 @@
       },
       {
         "content": {
-          "sha256": "295e66d451544e538cb2920cc9681cdf3185c603fae5ace9705376b014e745f4",
-          "size": 2974,
-          "stamp": "mac:1796939693:577423417"
+          "sha256": "94c3fccfadbdc75e7791dcb2e2684c8e8ca153017c9e7608c45aeb694a768cea",
+          "size": 3593,
+          "stamp": "mac:1796948518:959820238"
         },
         "identity": {
           "assetId": "a0f1a15c4e5891aa4b48cb35b5d1dccd",
           "type": "Script"
         },
         "path": "Assets/Scripts/Player/PlayerLives.php"
+      },
+      {
+        "content": {
+          "sha256": "e220bb68479b807b33ef2f79035da3526d97157e461b62bdcaa202a09c9dd23b",
+          "size": 1061,
+          "stamp": "mac:1796948447:620010103"
+        },
+        "identity": {
+          "assetId": "bd0198aca491b0d4a9a680c82dc76f61",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Settings/Difficulty.php"
+      },
+      {
+        "content": {
+          "sha256": "13ef888e4385c72550681eef794f60af2999fe66458c9b6d78e04bea99d483e8",
+          "size": 1994,
+          "stamp": "mac:1796948447:624271624"
+        },
+        "identity": {
+          "assetId": "52d335d8907e49db8c1d641899f6438a",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Settings/GameSettings.php"
+      },
+      {
+        "content": {
+          "sha256": "a9ddd4023a12eb9410739cf881a74f60eb73b0af59b62a42a31a1973d7fe74f0",
+          "size": 323,
+          "stamp": "mac:1796948447:627476025"
+        },
+        "identity": {
+          "assetId": "c07493cf57871ff8694c4882b00aa4b1",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Settings/VolumeChanged.php"
+      },
+      {
+        "content": {
+          "sha256": "6e8be0e441be913f277b2fa8f79f5353ee92a1c94270eb0227e68ad473257d01",
+          "size": 1204,
+          "stamp": "mac:1796948447:631112549"
+        },
+        "identity": {
+          "assetId": "80f75156cf20fa49a5387717afabd559",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Settings/VolumeSettings.php"
       },
       {
         "content": {

@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Blasters\Game\Scripts\Enemies;
 
+use Blasters\Game\Scripts\Settings\GameSettings;
 use Blasters\Game\Scripts\Weapons\Projectile;
 use Lenga\Engine\Attributes\Header;
 use Lenga\Engine\Attributes\Range;
@@ -79,12 +80,12 @@ final class Turret extends Behaviour
 
         if (!$this->armed) {
             $this->armed = true;
-            $this->cooldown = $this->firstShotDelay;
+            $this->cooldown = $this->firstShotDelay * GameSettings::getDifficulty()->fireIntervalScale();
         }
 
         $this->cooldown -= Time::deltaTime();
         if ($this->cooldown <= 0.0) {
-            $this->cooldown = $this->fireInterval;
+            $this->cooldown = $this->fireInterval * GameSettings::getDifficulty()->fireIntervalScale();
             $this->fire($aim);
         }
     }

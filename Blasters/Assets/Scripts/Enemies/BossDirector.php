@@ -8,6 +8,7 @@ use Blasters\Game\Scripts\Arcade\BossDefeated;
 use Blasters\Game\Scripts\Arcade\BossHealthChanged;
 use Blasters\Game\Scripts\Arcade\EnemyFireCleared;
 use Blasters\Game\Scripts\Motion\Station;
+use Blasters\Game\Scripts\Settings\GameSettings;
 use Blasters\Game\Scripts\Weapons\Projectile;
 use Generator;
 use Lenga\Engine\Attributes\Header;
@@ -138,6 +139,7 @@ final class BossDirector extends Behaviour
             return;
         }
 
+        $fireIntervalScale = GameSettings::getDifficulty()->fireIntervalScale();
         while ($generation === $this->fightGeneration) {
             foreach ($volleys as $volley) {
                 for ($burst = 0; $burst < max(1, $volley->bursts); $burst++) {
@@ -147,11 +149,11 @@ final class BossDirector extends Behaviour
 
                     $this->fire($volley);
                     if ($burst < $volley->bursts - 1) {
-                        yield new WaitForSeconds($volley->burstInterval);
+                        yield new WaitForSeconds($volley->burstInterval * $fireIntervalScale);
                     }
                 }
 
-                yield new WaitForSeconds(max(0.05, $volley->restAfter));
+                yield new WaitForSeconds(max(0.05, $volley->restAfter * $fireIntervalScale));
             }
         }
     }

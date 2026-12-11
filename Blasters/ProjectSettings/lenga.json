@@ -1,7 +1,7 @@
 {
     "build": {
         "allowRestrictedPhpApis": false,
-        "entryScene": "Level1",
+        "entryScene": "Title",
         "output": "build/dist",
         "platforms": {
             "macOS": {
@@ -12,8 +12,23 @@
         "scenes": [
             {
                 "enabled": true,
+                "name": "Title",
+                "path": {
+                    "__lengaAssetReference": 1,
+                    "assetId": "0c5b3b01d0a0876ceda74044be09c02e",
+                    "assetKind": "Scene",
+                    "assetPath": "Assets/Scenes/Title.scene.json"
+                }
+            },
+            {
+                "enabled": true,
                 "name": "Level1",
-                "path": "Assets/Scenes/Level1.scene.json"
+                "path": {
+                    "__lengaAssetReference": 1,
+                    "assetId": "13baba8b90316941f4cccce80d19419d",
+                    "assetKind": "Scene",
+                    "assetPath": "Assets/Scenes/Level1.scene.json"
+                }
             }
         ]
     },
@@ -45,7 +60,7 @@
     },
     "engineVersion": "0.11.0",
     "entry": {
-        "scene": "Level1"
+        "scene": "Title"
     },
     "id": "com.lenga.blasters",
     "input": {
@@ -260,7 +275,7 @@
     },
     "name": "Blasters",
     "projectType": "2D",
-    "schemaVersion": 1,
+    "schemaVersion": 2,
     "sortingLayers": [
         "Background",
         "Default",

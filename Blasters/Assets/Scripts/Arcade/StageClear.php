@@ -12,6 +12,7 @@ use Lenga\Engine\Core\Behaviour;
 use Lenga\Engine\Core\GameObject;
 use Lenga\Engine\Core\WaitForSeconds;
 use Lenga\Engine\SceneManagement\Scene;
+use Lenga\Engine\SceneManagement\SceneManager;
 use Lenga\Engine\UI\Text;
 
 /**
@@ -38,6 +39,11 @@ final class StageClear extends Behaviour
     public int $lifeBonus = 5000;
     #[Tooltip("Tag of the object that holds PlayerLives.")]
     public string $playerTag = 'Player';
+
+    #[Header("Afterwards")]
+    #[Tooltip("Seconds the total shows before the title screen.")]
+    public float $returnDelay = 4.0;
+    public string $titleScene = 'Title';
 
     private ?ScoreKeeper $scoreKeeper = null;
     private ?Text $titleLabel = null;
@@ -92,6 +98,9 @@ final class StageClear extends Behaviour
         $lines[] = '';
         $lines[] = 'TOTAL   ' . number_format($this->scoreKeeper?->score ?? 0);
         $this->showLines($lines);
+
+        yield new WaitForSeconds($this->returnDelay);
+        SceneManager::loadScene($this->titleScene);
     }
 
     /** @param list<string> $lines */
