@@ -3150,6 +3150,92 @@
       "parentId": "sprite",
       "prefabSource": "",
       "tag": "Untagged"
+    },
+    {
+      "active": true,
+      "components": [
+        {
+          "id": "transform",
+          "localEulerAngles": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localPosition": {
+            "x": -0.58,
+            "y": -0.03,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "type": "Transform"
+        },
+        {
+          "color": "#FFFFFF",
+          "drawMode": "Simple",
+          "enabled": true,
+          "flipX": false,
+          "flipY": false,
+          "id": "spriterenderer",
+          "materialPaths": [],
+          "orderInLayer": -1,
+          "pivot": {
+            "x": 1.0,
+            "y": 0.5
+          },
+          "receive2DShadows": false,
+          "repeatForever": {
+            "x": false,
+            "y": false
+          },
+          "size": {
+            "x": 0.31,
+            "y": 0.16
+          },
+          "sortingLayer": "Default",
+          "sourceRect": {
+            "height": 0.0,
+            "width": 0.0,
+            "x": 0.0,
+            "y": 0.0
+          },
+          "texturePath": "Assets/Art/Player/thruster-flame.png",
+          "tileSize": {
+            "x": 1.0,
+            "y": 1.0
+          },
+          "type": "SpriteRenderer"
+        },
+        {
+          "clipPath": "",
+          "controllerPath": "Assets/Animations/Player/ThrusterAnimationController.controller",
+          "enabled": true,
+          "id": "spriteanimation",
+          "parameters": {},
+          "playOnAwake": true,
+          "speed": 1.0,
+          "state": "Idle",
+          "type": "SpriteAnimation"
+        },
+        {
+          "class": "Blasters\\Game\\Scripts\\Player\\ThrusterFlame",
+          "enabled": true,
+          "id": "behaviour",
+          "properties": {
+            "boostParameter": "IsBoosting"
+          },
+          "type": "Behaviour"
+        }
+      ],
+      "id": "gameobject-2",
+      "layer": 0,
+      "name": "Thruster Flame",
+      "parentId": "sprite",
+      "prefabSource": "",
+      "tag": "Untagged"
     }
   ],
   "scene": {

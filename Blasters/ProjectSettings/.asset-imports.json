@@ -1328,9 +1328,9 @@
       },
       {
         "content": {
-          "sha256": "b1ecd6c8a008e703c33ee52331b62ce3f992dab9844338b06345565ca720ca2e",
-          "size": 87939,
-          "stamp": "mac:1796979063:79258883"
+          "sha256": "a7fe6e5c90780a99bf18b95a7ee1ae8f1d819642ee4408a1bccf0d041ada8608",
+          "size": 87948,
+          "stamp": "mac:1796979191:561451986"
         },
         "identity": {
           "assetId": "13baba8b90316941f4cccce80d19419d",
@@ -1700,9 +1700,9 @@
       },
       {
         "content": {
-          "sha256": "d5cdc37144dc65095f7676c803592b7930f9379cd24a7df1153aad06ba03dc89",
-          "size": 3924,
-          "stamp": "mac:1796935769:23135788"
+          "sha256": "762065f2a367525447d01d18a7f6cd5c2e989d5d7bd58a86bf909336b7372b17",
+          "size": 4052,
+          "stamp": "mac:1796979335:958873164"
         },
         "identity": {
           "assetId": "e33ef23efc5718afb3dae4b2f67f52d9",
@@ -1721,6 +1721,18 @@
           "type": "Script"
         },
         "path": "Assets/Scripts/Player/PlayerLives.php"
+      },
+      {
+        "content": {
+          "sha256": "ac639b134462892b1ab091f40ec9a95907c6b80a5b7407bd0ea2bd402834c39f",
+          "size": 1253,
+          "stamp": "mac:1796979335:967820184"
+        },
+        "identity": {
+          "assetId": "b9319738190e873dc846747c66ecc52e",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Player/ThrusterFlame.php"
       },
       {
         "content": {

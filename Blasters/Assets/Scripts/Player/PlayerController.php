@@ -45,6 +45,11 @@ final class PlayerController extends Behaviour
     private ?ChargeShot $chargeShot = null;
     private bool $isBoosting = false;
 
+    /** Whether the player is holding Boost this frame. */
+    public bool $boosting {
+        get => $this->isBoosting;
+    }
+
     public function awake(): void
     {
         $this->min ??= Vector2::zero();

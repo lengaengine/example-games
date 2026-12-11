@@ -1,0 +1,16 @@
+{
+  "animationClip": {
+    "events": [],
+    "frames": [
+      {
+        "texturePath": "Assets/Art/Player/thruster-flame.png"
+      },
+      {
+        "texturePath": "Assets/Art/Player/thruster-flame-flicker.png"
+      }
+    ],
+    "framesPerSecond": 16.0,
+    "loop": true,
+    "name": "ThrusterIdle"
+  }
+}

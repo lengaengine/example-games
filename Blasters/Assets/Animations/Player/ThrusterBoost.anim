@@ -1,0 +1,13 @@
+{
+  "animationClip": {
+    "events": [],
+    "frames": [
+      {
+        "texturePath": "Assets/Art/Player/thruster-flame-boost.png"
+      }
+    ],
+    "framesPerSecond": 12.0,
+    "loop": true,
+    "name": "ThrusterBoost"
+  }
+}
