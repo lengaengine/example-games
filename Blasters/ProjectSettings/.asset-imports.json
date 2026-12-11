@@ -1227,9 +1227,9 @@
       },
       {
         "content": {
-          "sha256": "d4ac1fffcbed3ad6e089510e1b6f6c8108a655411b61661282e9d7d7ea1fabdc",
-          "size": 16905,
-          "stamp": "mac:1796948157:192361671"
+          "sha256": "6dae80cde5584fef18133bedc83a05c599e04994b7a2588d972660a4785afb01",
+          "size": 17861,
+          "stamp": "mac:1796984976:678752775"
         },
         "identity": {
           "assetId": "d133d59b006e3ee4715b678182208b6e",
@@ -1248,6 +1248,18 @@
           "type": "Prefab"
         },
         "path": "Assets/Prefabs/EnemyBullet.prefab.json"
+      },
+      {
+        "content": {
+          "sha256": "9bc8a150b385a31d112508b0352052c4926f699b4f5a8ecbffac988ee5f37536",
+          "size": 3178,
+          "stamp": "mac:1796984934:703532285"
+        },
+        "identity": {
+          "assetId": "e5c3cccac40d37c73583cdddb1e1d6e9",
+          "type": "Prefab"
+        },
+        "path": "Assets/Prefabs/EnemyLongBullet.prefab.json"
       },
       {
         "content": {
@@ -1347,9 +1359,9 @@
       },
       {
         "content": {
-          "sha256": "1e8e08dabeb92ef8691f1cde08bc152e0b7a9e1e76956f97721dbb2497c45098",
-          "size": 119240,
-          "stamp": "mac:1796983929:284810920"
+          "sha256": "a01dac913115efdfcf9291046daae21759f8a782f576ceac4a60a35f03f3f4e0",
+          "size": 120773,
+          "stamp": "mac:1796984614:406921485"
         },
         "identity": {
           "assetId": "13baba8b90316941f4cccce80d19419d",

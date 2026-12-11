@@ -107,6 +107,7 @@
                 "despawnX": -11.0,
                 "drift": null,
                 "drop": null,
+                "firesRevenge": false,
                 "frequency": 0.5,
                 "health": 40,
                 "pattern": "none",
@@ -159,6 +160,7 @@
               "type": "Behaviour"
             }
           ],
+          "id": "prefab-object-2",
           "layer": 0,
           "name": "Upper Cannon",
           "tag": "Enemy"
@@ -266,6 +268,7 @@
                 "despawnX": -11.0,
                 "drift": null,
                 "drop": null,
+                "firesRevenge": false,
                 "frequency": 0.5,
                 "health": 40,
                 "pattern": "none",
@@ -318,6 +321,7 @@
               "type": "Behaviour"
             }
           ],
+          "id": "prefab-object-3",
           "layer": 0,
           "name": "Lower Cannon",
           "tag": "Enemy"
@@ -423,6 +427,7 @@
             "despawnX": -11.0,
             "drift": null,
             "drop": null,
+            "firesRevenge": false,
             "frequency": 0.5,
             "health": 400,
             "pattern": "none",
@@ -495,6 +500,14 @@
             "volleys": [
               {
                 "__className": "Blasters\\Game\\Scripts\\Enemies\\Volley",
+                "bullet": {
+                  "__lengaAssetReference": 1,
+                  "__lengaRefKind": "PrefabAsset",
+                  "assetId": "e5c3cccac40d37c73583cdddb1e1d6e9",
+                  "assetKind": "Prefab",
+                  "assetPath": "Assets/Prefabs/EnemyLongBullet.prefab.json",
+                  "name": "EnemyLongBullet"
+                },
                 "offset": {
                   "x": -1.6,
                   "y": 0.0
@@ -538,6 +551,14 @@
               },
               {
                 "__className": "Blasters\\Game\\Scripts\\Enemies\\Volley",
+                "bullet": {
+                  "__lengaAssetReference": 1,
+                  "__lengaRefKind": "PrefabAsset",
+                  "assetId": "e5c3cccac40d37c73583cdddb1e1d6e9",
+                  "assetKind": "Prefab",
+                  "assetPath": "Assets/Prefabs/EnemyLongBullet.prefab.json",
+                  "name": "EnemyLongBullet"
+                },
                 "burstInterval": 0.12,
                 "bursts": 6,
                 "count": 3,
@@ -568,10 +589,11 @@
           "type": "Behaviour"
         }
       ],
+      "id": "prefab-object-1",
       "layer": 0,
       "name": "Boss",
       "tag": "Enemy"
     },
-    "version": 4
+    "version": 5
   }
 }
