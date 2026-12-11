@@ -15,9 +15,9 @@
       },
       {
         "content": {
-          "sha256": "4b08be1995f37e7f04f5beffe42d94d66c6e6860dbe113a8ce422eb2960f447a",
-          "size": 475,
-          "stamp": "mac:1796922198:375766974"
+          "sha256": "6dc6528568389b36640a92d4564492de5083398647c5d4bb7af6c12468c91af2",
+          "size": 640,
+          "stamp": "mac:1796974576:7135092"
         },
         "identity": {
           "assetId": "9c88d5a799880f20d6908379db84a0a1",
@@ -27,9 +27,9 @@
       },
       {
         "content": {
-          "sha256": "44c39dad12824853c92abc96b9eaa877a0d50d28a46de2b7facd0047d120e39d",
-          "size": 471,
-          "stamp": "mac:1796922079:754004059"
+          "sha256": "ccc9a0117b43ef26ba0bd1e50d7c65bc0cd389df1213b3b54a8f6d4f97da5acc",
+          "size": 636,
+          "stamp": "mac:1796974626:911776083"
         },
         "identity": {
           "assetId": "cfff680b76fb7bb97450f622e1009b88",
@@ -39,9 +39,9 @@
       },
       {
         "content": {
-          "sha256": "2ddbe76444202fa47ad0e50d93c29bbfb482b02115b2f430982f719b67b2384a",
-          "size": 484,
-          "stamp": "mac:1796922095:543165371"
+          "sha256": "19999b5c71d65be396f86dd0e0c6e7350329ead9a8975d9dd8cfa01e5eef12b5",
+          "size": 659,
+          "stamp": "mac:1796974674:438006597"
         },
         "identity": {
           "assetId": "a6f9b7af9ce7860ef9815e59b89989a3",
@@ -51,9 +51,9 @@
       },
       {
         "content": {
-          "sha256": "9a8332950c90d925dfb927f27748f1e18a78f93228db41d695b101efe9afe13f",
-          "size": 477,
-          "stamp": "mac:1796922053:493313112"
+          "sha256": "bf0b9ea2f9dd583f877f4a21087f4fd9741cc14ca504a4c2f86b65685878510f",
+          "size": 642,
+          "stamp": "mac:1796974516:579713348"
         },
         "identity": {
           "assetId": "a13166efc906ca48574fcaef909aee3b",
@@ -63,9 +63,9 @@
       },
       {
         "content": {
-          "sha256": "837db84554fd55793d5b6f6a4e8171cbcf9f78ee6389f2acd0fe2eb8a1398cf5",
-          "size": 480,
-          "stamp": "mac:1796922109:205871658"
+          "sha256": "77a4b510c0f0c7bff6857a5b878d2e523037df15c9f7f9e4f9d3a7a10406c91a",
+          "size": 653,
+          "stamp": "mac:1796974721:226871293"
         },
         "identity": {
           "assetId": "2a397645c185f614a751114773b2e592",
@@ -1006,6 +1006,25 @@
       },
       {
         "assetImport": {
+          "assetId": "13f418d221a7371d3e0e70d644da0f17",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false,
+            "wrap": "Repeat"
+          },
+          "type": "Texture2D",
+          "version": 3
+        },
+        "content": {
+          "sha256": "41cde60309d0bb62a37efd727c26ff2f09b17156739a6b3e62834fb9f406fcba",
+          "size": 302,
+          "stamp": "mac:1796974733:289703617"
+        },
+        "path": "Assets/Art/UI/blaster-level-pip.png"
+      },
+      {
+        "assetImport": {
           "assetId": "d62fae98362c86e5d123eca9cced6b86",
           "texture": {
             "alphaIsTransparency": false,
@@ -1822,25 +1841,6 @@
           "type": "Script"
         },
         "path": "Assets/Scripts/Weapons/Projectile.php"
-      },
-      {
-        "assetImport": {
-          "assetId": "c388520093cab8cb71f393930e4208d6",
-          "texture": {
-            "alphaIsTransparency": false,
-            "filter": "Point",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
-          },
-          "type": "Texture2D",
-          "version": 3
-        },
-        "content": {
-          "sha256": "e4091ab391bfffce811d2567030efb5bff93e60478ecaf446ad4c6ca0fbe0701",
-          "size": 5576062,
-          "stamp": "mac:1776934979:973757136"
-        },
-        "path": "Assets/Sprites/Player Ship/spritesheet.png"
       }
     ],
     "missing": [
@@ -2388,6 +2388,25 @@
           "stamp": "mac:1776328703:192566419"
         },
         "path": "Assets/Sprites/SpaceQuestAssets/locust_pop.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "c388520093cab8cb71f393930e4208d6",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Point",
+            "generateMipmaps": false,
+            "wrap": "Repeat"
+          },
+          "type": "Texture2D",
+          "version": 3
+        },
+        "content": {
+          "sha256": "e4091ab391bfffce811d2567030efb5bff93e60478ecaf446ad4c6ca0fbe0701",
+          "size": 5576062,
+          "stamp": "mac:1776934979:973757136"
+        },
+        "path": "Assets/Sprites/Player Ship/spritesheet.png"
       },
       {
         "assetImport": {
