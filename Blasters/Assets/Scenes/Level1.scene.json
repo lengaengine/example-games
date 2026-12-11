@@ -2651,8 +2651,8 @@
             "z": 0.0
           },
           "size": {
-            "x": 1.5,
-            "y": 0.4,
+            "x": 0.2,
+            "y": 0.2,
             "z": 0.0
           },
           "type": "BoxCollider2D"
@@ -4117,6 +4117,73 @@
       "id": "gameobject-2",
       "layer": 0,
       "name": "Thruster Flame",
+      "parentId": "sprite",
+      "prefabSource": "",
+      "tag": "Untagged"
+    },
+    {
+      "active": true,
+      "components": [
+        {
+          "id": "transform",
+          "localEulerAngles": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "type": "Transform"
+        },
+        {
+          "color": "#FFFFFF",
+          "drawMode": "Simple",
+          "enabled": true,
+          "flipX": false,
+          "flipY": false,
+          "id": "spriterenderer",
+          "materialPaths": [],
+          "orderInLayer": 5,
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "receive2DShadows": false,
+          "repeatForever": {
+            "x": false,
+            "y": false
+          },
+          "size": {
+            "x": 0.22,
+            "y": 0.22
+          },
+          "sortingLayer": "Default",
+          "sourceRect": {
+            "height": 0.0,
+            "width": 0.0,
+            "x": 0.0,
+            "y": 0.0
+          },
+          "texturePath": "Assets/Art/Player/hitbox-dot.png",
+          "tileSize": {
+            "x": 1.0,
+            "y": 1.0
+          },
+          "type": "SpriteRenderer",
+          "wrap": "By Draw Mode"
+        }
+      ],
+      "id": "sprite-1",
+      "layer": 0,
+      "name": "Hitbox Dot",
       "parentId": "sprite",
       "prefabSource": "",
       "tag": "Untagged"

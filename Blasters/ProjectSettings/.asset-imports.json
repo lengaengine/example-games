@@ -813,6 +813,24 @@
       },
       {
         "assetImport": {
+          "assetId": "8d6c02fbedb270d58ea264a39d9a266d",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "0e367759b2d8f5d736f86ca54ec4d15d1d1436431765a84ac99bd12e24fd5b78",
+          "size": 2174,
+          "stamp": "mac:1796984501:53220971"
+        },
+        "path": "Assets/Art/Player/hitbox-dot.png"
+      },
+      {
+        "assetImport": {
           "assetId": "6d1b975b34334ef0df66c08313b4b23c",
           "texture": {
             "alphaIsTransparency": false,
@@ -1221,9 +1239,9 @@
       },
       {
         "content": {
-          "sha256": "6c419b9db6f56b465bd004e6d1e09e6729b8f9ab765a37c9642cb01c64e54e7e",
-          "size": 2813,
-          "stamp": "mac:1796940013:993618441"
+          "sha256": "b351f0a2d9f95ac3e1a7c10a57def407065c3f7969dea27cc4dd1faf684b0996",
+          "size": 3176,
+          "stamp": "mac:1796984181:517505073"
         },
         "identity": {
           "assetId": "03088e74b7fbde4d79c0795dfacd4ac7",
@@ -1302,6 +1320,18 @@
           "type": "Prefab"
         },
         "path": "Assets/Prefabs/PowerCapsule.prefab.json"
+      },
+      {
+        "content": {
+          "sha256": "b9cbe39564f38655814139c5cd1a68ab9070d8ba0510c1e53a843505ac549e48",
+          "size": 2783,
+          "stamp": "mac:1796984165:159662593"
+        },
+        "identity": {
+          "assetId": "87a6a2d6637ea25e5dca8060d1f653b0",
+          "type": "Prefab"
+        },
+        "path": "Assets/Prefabs/ScoreMedal.prefab.json"
       },
       {
         "content": {
@@ -2010,18 +2040,6 @@
           "type": "Script"
         },
         "path": "Assets/Scripts/Weapons/Projectile.php"
-      },
-      {
-        "content": {
-          "sha256": "a5e47e7ccab789a306c6546b1d83c89b824e605dbb4963c78a4fc5c96f14bac4",
-          "size": 2681,
-          "stamp": "mac:1796984032:185834992"
-        },
-        "identity": {
-          "assetId": "87a6a2d6637ea25e5dca8060d1f653b0",
-          "type": "Prefab"
-        },
-        "path": "Assets/Prefabs/ScoreMedal.prefab.json"
       }
     ],
     "missing": [
