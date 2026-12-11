@@ -2549,6 +2549,24 @@
             "resultsScene": "HighScores"
           },
           "type": "Behaviour"
+        },
+        {
+          "class": "Blasters\\Game\\Scripts\\Enemies\\RevengeFire",
+          "enabled": true,
+          "id": "behaviour-9",
+          "properties": {
+            "bullet": {
+              "__lengaAssetReference": 1,
+              "__lengaRefKind": "PrefabAsset",
+              "assetId": "03088e74b7fbde4d79c0795dfacd4ac7",
+              "assetKind": "Prefab",
+              "assetPath": "Assets/Prefabs/EnemyBullet.prefab.json",
+              "name": "EnemyBullet"
+            },
+            "playerTag": "Player",
+            "spreadDegrees": 24.0
+          },
+          "type": "Behaviour"
         }
       ],
       "id": "gameobject",

@@ -18,11 +18,13 @@ final readonly class EnemyDestroyed
      * @param int $scoreValue Points before the chain multiplier.
      * @param Vector3 $position Where the enemy was destroyed.
      * @param DamageKind $kind What dealt the final hit.
+     * @param bool $firesRevenge Whether it fires a last shot on the harder difficulties.
      */
     public function __construct(
         public int $scoreValue,
         public Vector3 $position,
         public DamageKind $kind,
+        public bool $firesRevenge = false,
     ) {
     }
 }

@@ -7,6 +7,7 @@ namespace Blasters\Game\Scripts\Player;
 use Blasters\Game\Scripts\Arcade\EnemyFireCleared;
 use Blasters\Game\Scripts\Arcade\PlayerContinued;
 use Blasters\Game\Scripts\Arcade\PlayerLifeLost;
+use Blasters\Game\Scripts\Settings\GameSettings;
 use Blasters\Game\Scripts\Weapons\Damageable;
 use Blasters\Game\Scripts\Weapons\DamageKind;
 use Lenga\Engine\Attributes\Header;
@@ -24,6 +25,7 @@ use Lenga\Engine\Core\Time;
 final class PlayerLives extends Behaviour implements Damageable
 {
     #[Header("Lives")]
+    #[Tooltip("Lives at the start and after a continue. The difficulty can add more.")]
     #[Range(1, 9)]
     public int $startingLives = 3;
 
@@ -51,7 +53,7 @@ final class PlayerLives extends Behaviour implements Damageable
 
     public function awake(): void
     {
-        $this->livesLeft = $this->startingLives;
+        $this->livesLeft = $this->fullLives();
     }
 
     public function start(): void
@@ -103,7 +105,7 @@ final class PlayerLives extends Behaviour implements Damageable
      */
     public function continuePlay(): void
     {
-        $this->livesLeft = $this->startingLives;
+        $this->livesLeft = $this->fullLives();
         $this->gameObject->setActive(true);
         $this->invulnerableTimeLeft = $this->invulnerableSeconds;
         $this->blinkTimeLeft = 0.0;
@@ -114,5 +116,11 @@ final class PlayerLives extends Behaviour implements Damageable
         if ($this->sprite !== null) {
             $this->sprite->enabled = $visible;
         }
+    }
+
+    /** Starting lives plus any the difficulty adds. */
+    private function fullLives(): int
+    {
+        return $this->startingLives + GameSettings::getDifficulty()->tier()->extraLives;
     }
 }

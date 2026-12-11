@@ -1281,9 +1281,9 @@
       },
       {
         "content": {
-          "sha256": "eeef0695854e90b6e4741dcaf1469744684556628c390c7c3590f65dd277ff80",
-          "size": 3521,
-          "stamp": "mac:1796947743:717098620"
+          "sha256": "4df7ab76459a0f9b1dee22725de344aa543c4bc2cc7c6693424d96914b72e129",
+          "size": 3586,
+          "stamp": "mac:1796983621:938003671"
         },
         "identity": {
           "assetId": "d206b87201629a1a770dde00d4cfc49d",
@@ -1317,9 +1317,9 @@
       },
       {
         "content": {
-          "sha256": "b5bee4e1ff2420b589f6cd7bcaeb496868ccc9fb022804d69f5c430ce1874308",
-          "size": 118521,
-          "stamp": "mac:1796982983:989254610"
+          "sha256": "d5038127e7107f2ec633b5687228ab72e48554264084fede42392027749b9ba9",
+          "size": 119137,
+          "stamp": "mac:1796983597:147957246"
         },
         "identity": {
           "assetId": "13baba8b90316941f4cccce80d19419d",
@@ -1413,9 +1413,9 @@
       },
       {
         "content": {
-          "sha256": "07a43e5340d521169974877bb0a5c446466c54d6152c5a75ab4623f83a67808c",
-          "size": 686,
-          "stamp": "mac:1796935728:446760486"
+          "sha256": "1dd5376359c3bac2c27c8c986edf2421f6d9715abd8b1f005477dbaca9c07b56",
+          "size": 819,
+          "stamp": "mac:1796983516:371248553"
         },
         "identity": {
           "assetId": "9ef3e34a54524cdf546e1fcc33777342",
@@ -1521,9 +1521,9 @@
       },
       {
         "content": {
-          "sha256": "2abdf3360e453499fba02f34519580057439db08e22ffaf99b4993f7686b1983",
-          "size": 3667,
-          "stamp": "mac:1796972070:160822586"
+          "sha256": "5215d6c71366d8e6a9f527648cc5d2d875810d646c856ed1c5f916a1d606a0ac",
+          "size": 3948,
+          "stamp": "mac:1796983474:881229690"
         },
         "identity": {
           "assetId": "9d634a2d0d41da6f48edf4bbfe7ea335",
@@ -1545,9 +1545,9 @@
       },
       {
         "content": {
-          "sha256": "a9ff1b3282f0fd6ec4d99349756787a920f73d6c8b16181681c9805ddd2de8ff",
-          "size": 8856,
-          "stamp": "mac:1796948538:939120489"
+          "sha256": "0936d1cacd1e8f07e41905ecc5de4d55f4f9d450bff75317e794780bc9af8a64",
+          "size": 8556,
+          "stamp": "mac:1796983474:876192202"
         },
         "identity": {
           "assetId": "3df3cef3c3889900891d5ac8f5d66d34",
@@ -1581,15 +1581,27 @@
       },
       {
         "content": {
-          "sha256": "35b719e1635920b7c0212ad67aec3b57e80335e1fc13fd470d7a5a8d2e9dee14",
-          "size": 4994,
-          "stamp": "mac:1796942060:610289404"
+          "sha256": "1a7386176db288be8c2a8dfb31583b4fc4db40ed6fb5508c99b0a9b98ca167d2",
+          "size": 5183,
+          "stamp": "mac:1796983516:370273139"
         },
         "identity": {
           "assetId": "3567bcef34aa54971e8b6a399dbce6c5",
           "type": "Script"
         },
         "path": "Assets/Scripts/Enemies/Enemy.php"
+      },
+      {
+        "content": {
+          "sha256": "8fe89a8a6204aa752303050349431ea94922c9dac22c8f80d24761a6a5cf5e02",
+          "size": 1917,
+          "stamp": "mac:1796983474:875342704"
+        },
+        "identity": {
+          "assetId": "2ab58dd7ff64873ee9f1311613c4d5da",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Enemies/EnemyFire.php"
       },
       {
         "content": {
@@ -1605,6 +1617,18 @@
       },
       {
         "content": {
+          "sha256": "801637eb322e269bf4696cd6aad8f9b7dcb8138367925d42411eab3795f6464e",
+          "size": 1639,
+          "stamp": "mac:1796983516:371495511"
+        },
+        "identity": {
+          "assetId": "7392539fbabb50639d79e4dea2488024",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Enemies/RevengeFire.php"
+      },
+      {
+        "content": {
           "sha256": "1a998c42745eecb3dcbda723783a2bf0933270ac775ae8b7b7057af848678806",
           "size": 1831,
           "stamp": "mac:1796939640:684563843"
@@ -1617,9 +1641,9 @@
       },
       {
         "content": {
-          "sha256": "dbffc8af627914b29fe68c4ff2218e0eca3f1bed0f464bc5096c7a86f4b6d362",
-          "size": 4060,
-          "stamp": "mac:1796948532:306947035"
+          "sha256": "2591679c59ed0b89f97c6f222834e8485eb0023bbaef7b157577afde91faef0e",
+          "size": 4038,
+          "stamp": "mac:1796983474:875892036"
         },
         "identity": {
           "assetId": "7a433181fa0c1de88fcf7f6b33301ff5",
@@ -1785,9 +1809,9 @@
       },
       {
         "content": {
-          "sha256": "94c3fccfadbdc75e7791dcb2e2684c8e8ca153017c9e7608c45aeb694a768cea",
-          "size": 3593,
-          "stamp": "mac:1796948518:959820238"
+          "sha256": "463343c835c7baa1be542ea058dad3dd3407fa652b039a2ff4f58e7e18ee0389",
+          "size": 3922,
+          "stamp": "mac:1796983487:737408677"
         },
         "identity": {
           "assetId": "a0f1a15c4e5891aa4b48cb35b5d1dccd",
@@ -1809,15 +1833,27 @@
       },
       {
         "content": {
-          "sha256": "e220bb68479b807b33ef2f79035da3526d97157e461b62bdcaa202a09c9dd23b",
-          "size": 1061,
-          "stamp": "mac:1796948447:620010103"
+          "sha256": "88c9a5eaa67f73d729a6e7d4fcb999c7abdbd43a0853647a779be77730aaa4ba",
+          "size": 1480,
+          "stamp": "mac:1796983429:369729545"
         },
         "identity": {
           "assetId": "bd0198aca491b0d4a9a680c82dc76f61",
           "type": "Script"
         },
         "path": "Assets/Scripts/Settings/Difficulty.php"
+      },
+      {
+        "content": {
+          "sha256": "7031f713bcfaf7c19d7fb32f97eb8cff243304ca93791ad50af883f2e927af33",
+          "size": 1099,
+          "stamp": "mac:1796983429:366122887"
+        },
+        "identity": {
+          "assetId": "f5682683c0451808fc5e8c03e3fd6f6a",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Settings/DifficultyTier.php"
       },
       {
         "content": {

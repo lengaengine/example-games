@@ -4,8 +4,6 @@ declare(strict_types=1);
 
 namespace Blasters\Game\Scripts\Enemies;
 
-use Blasters\Game\Scripts\Settings\GameSettings;
-use Blasters\Game\Scripts\Weapons\Projectile;
 use Lenga\Engine\Attributes\Header;
 use Lenga\Engine\Attributes\Range;
 use Lenga\Engine\Attributes\Tooltip;
@@ -37,6 +35,9 @@ final class Turret extends Behaviour
     #[Tooltip("How far the barrel turns either side of its facing to follow the ship. 180 turns all the way round.")]
     #[Range(0, 180)]
     public float $traverseDegrees = 180.0;
+    #[Tooltip("Degrees between the outermost bullets when the difficulty adds bullets to each shot.")]
+    #[Range(0, 90)]
+    public float $spreadDegrees = 16.0;
 
     #[Header("Timing")]
     #[Tooltip("Seconds after it comes on screen before its first shot.")]
@@ -80,12 +81,12 @@ final class Turret extends Behaviour
 
         if (!$this->armed) {
             $this->armed = true;
-            $this->cooldown = $this->firstShotDelay * GameSettings::getDifficulty()->fireIntervalScale();
+            $this->cooldown = $this->firstShotDelay * EnemyFire::tier()->fireIntervalScale;
         }
 
         $this->cooldown -= Time::deltaTime();
         if ($this->cooldown <= 0.0) {
-            $this->cooldown = $this->fireInterval * GameSettings::getDifficulty()->fireIntervalScale();
+            $this->cooldown = $this->fireInterval * EnemyFire::tier()->fireIntervalScale;
             $this->fire($aim);
         }
     }
@@ -97,10 +98,7 @@ final class Turret extends Behaviour
         }
 
         $origin = ($this->muzzle ?? $this->barrel ?? $this->transform)->position;
-        $spawned = GameObject::instantiate($this->bullet, $origin);
-        if ($spawned instanceof GameObject) {
-            $spawned->getComponent(Projectile::class)?->aim($aim);
-        }
+        EnemyFire::fan($this->bullet, $origin, EnemyFire::burstSize(1), atan2($aim->y, $aim->x), deg2rad($this->spreadDegrees));
     }
 
     private function directionTo(GameObject $target, Transform $from): Vector2

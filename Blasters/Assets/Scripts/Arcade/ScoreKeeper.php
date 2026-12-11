@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Blasters\Game\Scripts\Arcade;
 
+use Blasters\Game\Scripts\Settings\GameSettings;
 use Blasters\Game\Scripts\Weapons\DamageKind;
 use Lenga\Engine\Attributes\Header;
 use Lenga\Engine\Attributes\Range;
@@ -67,6 +68,13 @@ final class ScoreKeeper extends Behaviour
     private int $missCount = 0;
     private int $creditCount = 1;
     private float $chainTimeLeft = 0.0;
+    private float $difficultyMultiplier = 1.0;
+
+    public function start(): void
+    {
+        $this->difficultyMultiplier = GameSettings::getDifficulty()->tier()->scoreMultiplier;
+    }
+
 
     public function onEnable(): void
     {
@@ -110,7 +118,7 @@ final class ScoreKeeper extends Behaviour
 
     private function recordKill(EnemyDestroyed $kill): void
     {
-        $this->points += $kill->scoreValue * $this->chainMultiplier;
+        $this->points += (int) round($kill->scoreValue * $this->chainMultiplier * $this->difficultyMultiplier);
         $this->killCount++;
         $this->bestChainMultiplier = max($this->bestChainMultiplier, $this->chainMultiplier);
         $steps = $kill->kind === DamageKind::ChargeShot ? $this->chargeKillSteps : 1;

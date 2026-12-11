@@ -37,6 +37,8 @@ final class Enemy extends Behaviour implements Damageable
     public int $scoreValue = 100;
     #[Tooltip("A pickup it leaves where the player destroys it.")]
     public ?GameObject $drop = null;
+    #[Tooltip("On the harder difficulties it fires a last shot at the ship when destroyed. Leave it off for rocks and bosses.")]
+    public bool $firesRevenge = false;
 
     #[Header("Flight")]
     public FlightPattern $pattern = FlightPattern::Straight;
@@ -106,7 +108,7 @@ final class Enemy extends Behaviour implements Damageable
         if ($this->health <= 0) {
             $this->defeated = true;
             $position = $this->transform->position;
-            $this->emitEvent(EnemyDestroyed::EVENT, new EnemyDestroyed($this->scoreValue, $position, $kind));
+            $this->emitEvent(EnemyDestroyed::EVENT, new EnemyDestroyed($this->scoreValue, $position, $kind, $this->firesRevenge));
             if ($this->drop !== null) {
                 GameObject::instantiate($this->drop, $position);
             }

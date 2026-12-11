@@ -8,8 +8,6 @@ use Blasters\Game\Scripts\Arcade\BossDefeated;
 use Blasters\Game\Scripts\Arcade\BossHealthChanged;
 use Blasters\Game\Scripts\Arcade\EnemyFireCleared;
 use Blasters\Game\Scripts\Motion\Station;
-use Blasters\Game\Scripts\Settings\GameSettings;
-use Blasters\Game\Scripts\Weapons\Projectile;
 use Generator;
 use Lenga\Engine\Attributes\Header;
 use Lenga\Engine\Attributes\ListOf;
@@ -139,7 +137,7 @@ final class BossDirector extends Behaviour
             return;
         }
 
-        $fireIntervalScale = GameSettings::getDifficulty()->fireIntervalScale();
+        $fireIntervalScale = EnemyFire::tier()->fireIntervalScale;
         while ($generation === $this->fightGeneration) {
             foreach ($volleys as $volley) {
                 for ($burst = 0; $burst < max(1, $volley->bursts); $burst++) {
@@ -173,20 +171,14 @@ final class BossDirector extends Behaviour
         );
 
         $baseAngle = deg2rad($volley->directionDegrees);
-        if ($volley->aimed && $this->player !== null && $this->player->activeInHierarchy) {
+        // Harder difficulties turn some volleys with a set direction towards the ship.
+        $aimed = $volley->aimed || Random::rangeFloat(0.0, 1.0) < EnemyFire::tier()->aimedShare;
+        if ($aimed && $this->player !== null && $this->player->activeInHierarchy) {
             $target = $this->player->transform->position;
             $baseAngle = atan2($target->y - $origin->y, $target->x - $origin->x);
         }
 
-        $count = max(1, $volley->count);
-        $spread = deg2rad($volley->spreadDegrees);
-        for ($index = 0; $index < $count; $index++) {
-            $angle = $count === 1 ? $baseAngle : $baseAngle + $spread * ($index / ($count - 1) - 0.5);
-            $spawned = GameObject::instantiate($bullet, $origin);
-            if ($spawned instanceof GameObject) {
-                $spawned->getComponent(Projectile::class)?->aim(new Vector2(cos($angle), sin($angle)));
-            }
-        }
+        EnemyFire::fan($bullet, $origin, EnemyFire::burstSize($volley->count), $baseAngle, deg2rad($volley->spreadDegrees));
     }
 
     private function breakUp(): Generator
