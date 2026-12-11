@@ -1915,6 +1915,18 @@
       },
       {
         "content": {
+          "sha256": "a4b009197a5907b7ea4e8df1319f8c485c96b9d1f088a4f9d9510e4755b018c8",
+          "size": 542,
+          "stamp": "mac:1797018462:863756621"
+        },
+        "identity": {
+          "assetId": "f7a4db15e9a092dce2c49dfb788a568b",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Arcade/ShotLanded.php"
+      },
+      {
+        "content": {
           "sha256": "144ec133f3664d7ba4b8d9a79e5c8e9c670317a18e726f45e122b7f042b15f35",
           "size": 3836,
           "stamp": "mac:1796982116:693551631"
@@ -1924,6 +1936,66 @@
           "type": "Script"
         },
         "path": "Assets/Scripts/Arcade/StageClear.php"
+      },
+      {
+        "content": {
+          "sha256": "65131c4d745ebbe6b157b397e55dde2021a4834bb2631e3751f115fc77e22b4f",
+          "size": 1500,
+          "stamp": "mac:1797018462:864100539"
+        },
+        "identity": {
+          "assetId": "d4e5ab59567ec4569e1ea3c15adf6516",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Effects/BossFlash.php"
+      },
+      {
+        "content": {
+          "sha256": "04cc2e4a11ea085f830e25567e423ad9d8145c30e7bce57cb0bfc7b9c055fe43",
+          "size": 1938,
+          "stamp": "mac:1797018462:864689541"
+        },
+        "identity": {
+          "assetId": "eb700866ba2f429b3e431096dfb63eb8",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Effects/BreakAway.php"
+      },
+      {
+        "content": {
+          "sha256": "b6b9cd0972b4b1d18ea31e5431368de38cbf063ab2c5286b4e24603daac21365",
+          "size": 1221,
+          "stamp": "mac:1797018462:864237914"
+        },
+        "identity": {
+          "assetId": "f2d565674391806d2361d4e605067666",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Effects/DamageSmoke.php"
+      },
+      {
+        "content": {
+          "sha256": "0bc263e01ad4e0188d10f352e6c8b89fb728ad18c14a92b023a5c62127156f76",
+          "size": 1265,
+          "stamp": "mac:1797018462:863898372"
+        },
+        "identity": {
+          "assetId": "7fafcf97a70e4c5e62e65eef0fac91db",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Effects/HitSparks.php"
+      },
+      {
+        "content": {
+          "sha256": "eb67ee72590af517e2ec2132dbb0a15808f55d50610d97b6b63a163f0b6ac56c",
+          "size": 1727,
+          "stamp": "mac:1797018462:863996372"
+        },
+        "identity": {
+          "assetId": "5a84cdbf62c394b06a5a2fca7f36f5ab",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Effects/ScreenShake.php"
       },
       {
         "content": {
@@ -2083,6 +2155,18 @@
       },
       {
         "content": {
+          "sha256": "7dd292701b54f8a84b2ddf3e7ddb9f41f14c1d83d134eeb909e3a220b6bf154a",
+          "size": 3000,
+          "stamp": "mac:1797018462:865770669"
+        },
+        "identity": {
+          "assetId": "55fe989f10da38fc33617da2ac6cd231",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Level/StageIntro.php"
+      },
+      {
+        "content": {
           "sha256": "09d187c11647e0ac2968f72a146f2295e2600136304b8b71e9c88b59df24f954",
           "size": 1418,
           "stamp": "mac:1796986559:626171254"
@@ -2212,6 +2296,18 @@
           "type": "Script"
         },
         "path": "Assets/Scripts/Pickups/ScoreMedal.php"
+      },
+      {
+        "content": {
+          "sha256": "7dc9c2e7882cf09c70045af3410d10ee21eba89ab3d877d19601ad154a57965e",
+          "size": 965,
+          "stamp": "mac:1797018462:865458085"
+        },
+        "identity": {
+          "assetId": "de5d3bf2e3631403cff472d3e357f189",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Player/BoostTrail.php"
       },
       {
         "content": {
@@ -2371,9 +2467,9 @@
       },
       {
         "content": {
-          "sha256": "5213247d3f2d63b45adfd1362bdffc89393599c21f336b1ec8a27fec3a625d1a",
-          "size": 4543,
-          "stamp": "mac:1796986501:27039739"
+          "sha256": "f7773cc199e3bd993c388c2a5d48092a291882ebc06a78eca95c9a7804000aa2",
+          "size": 4849,
+          "stamp": "mac:1797018462:866876756"
         },
         "identity": {
           "assetId": "10fb978621bfbe1d2718a2c1fa6fda2a",
@@ -2383,9 +2479,9 @@
       },
       {
         "content": {
-          "sha256": "d11502cd33c195318665b90d40bd5028922fb71113ff9115901655665f69090e",
-          "size": 3484,
-          "stamp": "mac:1796984009:716172478"
+          "sha256": "b49ee86eca2fc96a0dd6065988dc5b3e46750dc91a8568a00ea6ab7faa2d421c",
+          "size": 3636,
+          "stamp": "mac:1797018462:867597300"
         },
         "identity": {
           "assetId": "bd9bffc0fb8ef34c290032c769e88868",
