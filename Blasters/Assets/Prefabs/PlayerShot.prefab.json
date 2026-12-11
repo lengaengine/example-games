@@ -99,23 +99,27 @@
           "enabled": true,
           "id": "behaviour",
           "properties": {
+            "clearable": false,
             "damage": 1,
             "direction": {
               "x": 1.0,
               "y": 0.0
             },
+            "kind": "shot",
             "lifetime": 1.0,
             "piercing": false,
+            "scoreItem": null,
             "speed": 22.0,
             "targetTag": "Enemy"
           },
           "type": "Behaviour"
         }
       ],
+      "id": "prefab-object-1",
       "layer": 0,
       "name": "PlayerShot",
       "tag": "Untagged"
     },
-    "version": 3
+    "version": 5
   }
 }

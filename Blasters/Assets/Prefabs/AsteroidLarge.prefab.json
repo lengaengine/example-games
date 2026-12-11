@@ -86,11 +86,13 @@
                     "firstShotDelay": 0.8,
                     "muzzle": null,
                     "playerTag": "Player",
+                    "spreadDegrees": 16.0,
                     "traverseDegrees": 180.0
                   },
                   "type": "Behaviour"
                 }
               ],
+              "id": "prefab-object-3",
               "layer": 0,
               "name": "Barrel",
               "tag": "Untagged"
@@ -153,6 +155,7 @@
               "type": "SpriteRenderer"
             }
           ],
+          "id": "prefab-object-2",
           "layer": 0,
           "name": "Turret Pod",
           "tag": "Untagged"
@@ -254,6 +257,7 @@
             "despawnX": -11.0,
             "drift": null,
             "drop": null,
+            "firesRevenge": false,
             "frequency": 0.5,
             "health": 14,
             "pattern": "straight",
@@ -300,10 +304,11 @@
           "type": "Behaviour"
         }
       ],
+      "id": "prefab-object-1",
       "layer": 0,
       "name": "AsteroidLarge",
       "tag": "Enemy"
     },
-    "version": 4
+    "version": 5
   }
 }

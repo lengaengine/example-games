@@ -106,10 +106,11 @@
           "type": "Behaviour"
         }
       ],
+      "id": "prefab-object-1",
       "layer": 0,
       "name": "PowerCapsule",
       "tag": "Untagged"
     },
-    "version": 3
+    "version": 5
   }
 }

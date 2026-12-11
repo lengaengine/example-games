@@ -99,6 +99,7 @@
           "enabled": true,
           "id": "behaviour",
           "properties": {
+            "clearable": false,
             "damage": 1,
             "direction": {
               "x": 1.0,
@@ -107,16 +108,18 @@
             "kind": "charge-shot",
             "lifetime": 1.4,
             "piercing": true,
+            "scoreItem": null,
             "speed": 18.0,
             "targetTag": "Enemy"
           },
           "type": "Behaviour"
         }
       ],
+      "id": "prefab-object-1",
       "layer": 0,
       "name": "PlayerChargeBolt",
       "tag": "Untagged"
     },
-    "version": 3
+    "version": 5
   }
 }

@@ -100,6 +100,7 @@
             "despawnX": -11.0,
             "drift": null,
             "drop": null,
+            "firesRevenge": false,
             "frequency": 0.5,
             "health": 2,
             "pattern": "straight",
@@ -138,10 +139,11 @@
           "type": "Behaviour"
         }
       ],
+      "id": "prefab-object-1",
       "layer": 0,
       "name": "AsteroidSmall",
       "tag": "Enemy"
     },
-    "version": 4
+    "version": 5
   }
 }
