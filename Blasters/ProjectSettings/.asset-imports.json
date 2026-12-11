@@ -1341,9 +1341,9 @@
       },
       {
         "content": {
-          "sha256": "52194f120401d8669435a1f8802dc72bc405e5960f737a258cebff3e92dd4c68",
-          "size": 4802,
-          "stamp": "mac:1796979116:204939749"
+          "sha256": "a4c024978ca499e6ef203b110669bcf4407d8c7189b5446019d728f4060a5adb",
+          "size": 4581,
+          "stamp": "mac:1796983844:407330762"
         },
         "identity": {
           "assetId": "998f133523c3a4316e707bca3091e16f",
@@ -1437,6 +1437,18 @@
       },
       {
         "content": {
+          "sha256": "375e02643b0354b78316250ca040696ad87d032d6b94218cde2b55c2b4cf0e2f",
+          "size": 277,
+          "stamp": "mac:1796983844:147046507"
+        },
+        "identity": {
+          "assetId": "13630609f4e36bc0c9a18a29d06d7386",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Arcade/ExtraLifeEarned.php"
+      },
+      {
+        "content": {
           "sha256": "a136598a1e155cf8bd74fe5b7e2a73911d379110bfe1e186c0cb6bfd0a6355ba",
           "size": 827,
           "stamp": "mac:1796982107:148413178"
@@ -1521,9 +1533,9 @@
       },
       {
         "content": {
-          "sha256": "5215d6c71366d8e6a9f527648cc5d2d875810d646c856ed1c5f916a1d606a0ac",
-          "size": 3948,
-          "stamp": "mac:1796983474:881229690"
+          "sha256": "0eaed3bcd3e37d526b4277d6a90be486926c0cbf1e435feb1df4266e557c01e4",
+          "size": 4786,
+          "stamp": "mac:1796983844:402637857"
         },
         "identity": {
           "assetId": "9d634a2d0d41da6f48edf4bbfe7ea335",
@@ -1809,9 +1821,9 @@
       },
       {
         "content": {
-          "sha256": "463343c835c7baa1be542ea058dad3dd3407fa652b039a2ff4f58e7e18ee0389",
-          "size": 3922,
-          "stamp": "mac:1796983487:737408677"
+          "sha256": "51c59bca985ec7037f11c2424ee95dcc14738537020baebd9f93475e5a0380f5",
+          "size": 4367,
+          "stamp": "mac:1796983844:404921810"
         },
         "identity": {
           "assetId": "a0f1a15c4e5891aa4b48cb35b5d1dccd",

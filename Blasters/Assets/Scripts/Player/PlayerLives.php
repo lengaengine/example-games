@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace Blasters\Game\Scripts\Player;
 
 use Blasters\Game\Scripts\Arcade\EnemyFireCleared;
+use Blasters\Game\Scripts\Arcade\ExtraLifeEarned;
 use Blasters\Game\Scripts\Arcade\PlayerContinued;
 use Blasters\Game\Scripts\Arcade\PlayerLifeLost;
 use Blasters\Game\Scripts\Settings\GameSettings;
@@ -28,6 +29,9 @@ final class PlayerLives extends Behaviour implements Damageable
     #[Tooltip("Lives at the start and after a continue. The difficulty can add more.")]
     #[Range(1, 9)]
     public int $startingLives = 3;
+    #[Tooltip("Most lives the ship can hold; extra lives beyond it are not kept.")]
+    #[Range(1, 9)]
+    public int $maxLives = 5;
 
     #[Header("After a hit")]
     #[Tooltip("Seconds the ship blinks and ignores hits.")]
@@ -54,6 +58,15 @@ final class PlayerLives extends Behaviour implements Damageable
     public function awake(): void
     {
         $this->livesLeft = $this->fullLives();
+    }
+
+    public function onEnable(): void
+    {
+        $this->onEvent(ExtraLifeEarned::EVENT, function (): void {
+            if ($this->livesLeft > 0) {
+                $this->livesLeft = min($this->maxLives, $this->livesLeft + 1);
+            }
+        });
     }
 
     public function start(): void

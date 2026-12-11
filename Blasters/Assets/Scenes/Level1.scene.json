@@ -2222,6 +2222,8 @@
           "properties": {
             "chainWindow": 1.5,
             "chargeKillSteps": 2,
+            "extraLifeEvery": 70000,
+            "firstExtraLifeAt": 30000,
             "maxMultiplier": 8
           },
           "type": "Behaviour"
@@ -2725,6 +2727,7 @@
           "properties": {
             "blinkInterval": 0.08,
             "invulnerableSeconds": 2.5,
+            "maxLives": 5,
             "startingLives": 3
           },
           "type": "Behaviour"

@@ -82,15 +82,10 @@ final class ArcadeHud extends Behaviour
         $this->showLives($this->playerLives?->lives ?? 0);
     }
 
-    public function onEnable(): void
-    {
-        $this->onEvent(PlayerLifeLost::EVENT, fn (PlayerLifeLost $loss) => $this->showLives($loss->livesLeft));
-        $this->onEvent(PlayerContinued::EVENT, fn (PlayerContinued $continue) => $this->showLives($continue->lives));
-    }
-
     public function update(): void
     {
         $this->showPowerLevel($this->gun?->level ?? 0);
+        $this->showLives($this->playerLives?->lives ?? 0);
 
         if ($this->scoreKeeper === null) {
             return;

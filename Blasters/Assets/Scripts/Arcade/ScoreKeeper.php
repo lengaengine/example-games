@@ -31,6 +31,12 @@ final class ScoreKeeper extends Behaviour
     #[Range(1, 4)]
     public int $chargeKillSteps = 2;
 
+    #[Header("Extra lives")]
+    #[Tooltip("Score that earns the first extra life.")]
+    public int $firstExtraLifeAt = 30000;
+    #[Tooltip("Points between each later extra life.")]
+    public int $extraLifeEvery = 70000;
+
     /** Points scored in this play. */
     public int $score {
         get => $this->points;
@@ -69,10 +75,12 @@ final class ScoreKeeper extends Behaviour
     private int $creditCount = 1;
     private float $chainTimeLeft = 0.0;
     private float $difficultyMultiplier = 1.0;
+    private int $nextExtraLifeAt = 0;
 
     public function start(): void
     {
         $this->difficultyMultiplier = GameSettings::getDifficulty()->tier()->scoreMultiplier;
+        $this->nextExtraLifeAt = $this->firstExtraLifeAt;
     }
 
 
@@ -86,6 +94,7 @@ final class ScoreKeeper extends Behaviour
         // Continuing costs the score, as in an arcade; kills, misses and the best chain stay for the tally.
         $this->onEvent(PlayerContinued::EVENT, function (PlayerContinued $continue): void {
             $this->points = 0;
+            $this->nextExtraLifeAt = $this->firstExtraLifeAt;
             $this->creditCount++;
             $this->breakChain();
         });
@@ -114,15 +123,26 @@ final class ScoreKeeper extends Behaviour
     public function addBonus(int $points): void
     {
         $this->points += max(0, $points);
+        $this->awardExtraLives();
     }
 
     private function recordKill(EnemyDestroyed $kill): void
     {
         $this->points += (int) round($kill->scoreValue * $this->chainMultiplier * $this->difficultyMultiplier);
+        $this->awardExtraLives();
         $this->killCount++;
         $this->bestChainMultiplier = max($this->bestChainMultiplier, $this->chainMultiplier);
         $steps = $kill->kind === DamageKind::ChargeShot ? $this->chargeKillSteps : 1;
         $this->chainMultiplier = min($this->maxMultiplier, $this->chainMultiplier + $steps);
         $this->chainTimeLeft = $this->chainWindow;
+    }
+
+    /** Sends one {@see ExtraLifeEarned} for each threshold the score has passed. */
+    private function awardExtraLives(): void
+    {
+        while ($this->nextExtraLifeAt > 0 && $this->points >= $this->nextExtraLifeAt) {
+            $this->nextExtraLifeAt += max(1, $this->extraLifeEvery);
+            $this->emitEvent(ExtraLifeEarned::EVENT, new ExtraLifeEarned());
+        }
     }
 }
