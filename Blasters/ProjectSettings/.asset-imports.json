@@ -74,16 +74,51 @@
         "path": "Assets/Animations/Player/PlayerFlyUp.anim"
       },
       {
+        "content": {
+          "sha256": "c2d1d2f8750cbf6453a631220e1da0e206e1bfdf844072841782d7add802ec3d",
+          "size": 1769,
+          "stamp": "mac:1796979712:123615472"
+        },
+        "identity": {
+          "assetId": "3b1aa9ac4cd23dc8efe48f1aba9c47a8",
+          "type": "AnimationController"
+        },
+        "path": "Assets/Animations/Player/ThrusterAnimationController.controller"
+      },
+      {
+        "content": {
+          "sha256": "eecb910c2cddb43c24832e086d138874034ab1552d1e08915dd5ae1cd67288cc",
+          "size": 229,
+          "stamp": "mac:1796979518:206446776"
+        },
+        "identity": {
+          "assetId": "2c62cc5a72398b050daf68a6304c30f7",
+          "type": "AnimationClip"
+        },
+        "path": "Assets/Animations/Player/ThrusterBoost.anim"
+      },
+      {
+        "content": {
+          "sha256": "462311fdbb73759e994676ac15a6a72d893e04eae393525f59ffed2f80c91e55",
+          "size": 309,
+          "stamp": "mac:1796979465:994877777"
+        },
+        "identity": {
+          "assetId": "b4e65de64483e4e206eb17c4e941ac09",
+          "type": "AnimationClip"
+        },
+        "path": "Assets/Animations/Player/ThrusterIdle.anim"
+      },
+      {
         "assetImport": {
           "assetId": "139d6a5f0ada2551ecb0dc6cc4b48027",
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "e727df234826e3722760d3afa7255dd510e3610f72bc32bc8e2831505aebbdfd",
@@ -98,11 +133,10 @@
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "9c8bc73e8a55aa854f3c54844fa947bd7a8e5da2c5d202852a772b311a01712b",
@@ -117,11 +151,10 @@
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "7eca8dbe018cd9cec4fd31b4c8a7c956ded1482400f56226292e20b45745a3aa",
@@ -136,11 +169,10 @@
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "be5bf6dc7b676a766e9a193aac777c8c077fda61d5d0123fd8fed0446f8f2f58",
@@ -155,11 +187,10 @@
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "147366eda468a135b16066aa530abc5edf12e9fec82f75564fefbfa11e6bc012",
@@ -174,11 +205,10 @@
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "2c6e0c886c54406db1c523c5a972302c139ce39d71c559cfb7732cf440e9968f",
@@ -193,11 +223,10 @@
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "d1ba2a7ccbfc5c0d9d20c5205bb31fe2bfa8b21e8efc69a36ff9c469910ea188",
@@ -212,11 +241,10 @@
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "cf07a33f3377c0a03de1106377849418e3f8b0f8fe621a873b3926cd30db9b50",
@@ -231,11 +259,10 @@
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "7973efa71e53ffd644802a508eed64c6460a0503867f01190a5b880acfac3e7c",
@@ -250,11 +277,10 @@
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "0935aaec2f0a68191dfab633250d095a653188e49c9d1f81093763a27615aedd",
@@ -269,11 +295,10 @@
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "cea770a20dcb39d6fdbceca9baec5edcaa2e750aace2f4d5339e6a6fbe7b8645",
@@ -288,11 +313,10 @@
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "69513fa1a7699840ed2fe3dbe14cf4f24d42df2ad59fc96e8cd4a0ce2fb5da1e",
@@ -307,11 +331,10 @@
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "4964fc64f1935bfe25c262bf7e7c1249ada4d95c4da64692e19802c1eff89944",
@@ -326,11 +349,10 @@
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "6b4d0decd03d24f75c5f6c0eeb19ec9f5ff0322dc290bfd8af232f43d0344f04",
@@ -345,11 +367,10 @@
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "7745d8b36d40abe76fb9b81e92e0e1323ccc3150de8b562d1af5bf1d6f214b23",
@@ -364,11 +385,10 @@
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "17a84ab987f314554f94de7b85b8610f4c597e398a0a982fe7e1ab77fc447e87",
@@ -383,11 +403,10 @@
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "95d336b4b9443ebee3a9376d321cc6cbb38bbbdb672168da750be0589ebb43fb",
@@ -402,11 +421,10 @@
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "ce49f871ca64e9f4238cbbd9d4faf9a61c5a19a1fe28cc198a7b311b7412be1a",
@@ -421,11 +439,10 @@
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "1a2822368e384ee2242d47c039689e5d18ccad235d526707de3e3721648d2dc7",
@@ -440,11 +457,10 @@
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "cc896a231bd5bdfea46934db7236cc87bcee67ed5e2b41dc4e205c9279456707",
@@ -459,11 +475,10 @@
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "2246130d87f22e6fa5b25e87e185abf79d14e5cac62faaf140b77db05d813a04",
@@ -478,11 +493,10 @@
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "0c038ee21311082d6e4ba4c9912d70aa7c02b4d2ecca8752d11d0daf5257872e",
@@ -497,11 +511,10 @@
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "a77d76ad6dc76ebc80971c0f377ffa0a4e56e97ba21d57aeb1fa849a9fd19987",
@@ -516,11 +529,10 @@
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "df5833a6a064cc4b476189b2b5e1b99fff2d6b44379d247d080161050086a96e",
@@ -535,11 +547,10 @@
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "18b3268fc4e028b235827944078a849e4c413167000f2061209c4976450be56c",
@@ -554,11 +565,10 @@
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "258842dc49a47a37cb95d45bfb0c06b9b95307e521891171b32fac7bb13776a4",
@@ -573,11 +583,10 @@
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "0279e2b8a1be00395a0d5c70c99674636cb3d0c9c9377c94d9e5bd806337bc47",
@@ -592,11 +601,10 @@
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "b2e0af3c74c8c31506c336cf843e378b5024149f23247654f444fac52665cedc",
@@ -611,11 +619,10 @@
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "7dc060364858ac35a30f227dead09d40bca48f5cae18cdbcedf6397c9afcee12",
@@ -630,11 +637,10 @@
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "5adda2a339e10e15e7174281e485a51b8220669644ca74f7cd5db65c6ecded3a",
@@ -649,11 +655,10 @@
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "800f0ecd01c70509e0858be5129d48cceefa04582325436df4e7e58bd84160f1",
@@ -668,11 +673,10 @@
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "e10b37a85100a6a0ccbe941eef928557fcc03a0ac716207a3c5dd0ee014d4624",
@@ -687,11 +691,10 @@
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "9d1f6a09fedfb220421f0e5a972779c62ea72ad6e967a0c2115c69e51879041b",
@@ -706,11 +709,10 @@
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "cc87c2fd0898881c34ccfe440f7960887c949e9b16277b875e98dfd9221d84c1",
@@ -725,11 +727,10 @@
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "9d62ee610c87cf470041bec56585e0c17b13686a8d83456c321fa8d1e931e2c4",
@@ -744,11 +745,10 @@
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "1d8cd4158e323ccb2a7212402842759532ae52711dd257778671c56f56944e8e",
@@ -763,11 +763,10 @@
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "0cad74ccef034a1325efda39d53c50d67c48fbcf322d7669991ae0414b2727f4",
@@ -782,11 +781,10 @@
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "006ad3d9fbb7e33cf56fad30733672a086f13851305dcad47c43f0f723f4b887",
@@ -801,11 +799,10 @@
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "afb37369d3c381979ec435f98fab50a2c35aea759b17ade872b712ce781694aa",
@@ -820,11 +817,10 @@
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "8b2ca787e65a4aac70c27ee6f4924a02c5e285996e766d0020212500c1c42c8f",
@@ -839,11 +835,10 @@
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "f3db8e543cb070162b782bbcd407d060d84440f77317c57892dfc5d3311fe621",
@@ -858,11 +853,10 @@
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "fde7879b5e68770bc87b4bf5999b2c4a9cf0da9714752b7974c38143639200a3",
@@ -877,11 +871,10 @@
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "47c07e7156b4a87fa5c09ab5a74cc9f1699c3a8805a89e19b6934734deab7486",
@@ -896,11 +889,10 @@
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "18515e3cf180ba38831e36f304a6f6efba5a8c42c30e4663da4e87e6ab044cb2",
@@ -915,11 +907,10 @@
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "05884f8576d6437fbfe00c72bb16f148771cf32fb66c29e9442cc7fa16187898",
@@ -934,11 +925,10 @@
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "21400bb5389fea622b6ad9c27521aa8ee213d9822b434529e8289e5ca3d8b0aa",
@@ -953,11 +943,10 @@
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "b38d622518fa31328fb1ffb44d9702c1ab323a07fc2365c7ad8e535a84d9584c",
@@ -972,11 +961,10 @@
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "85c61a17561dd25c9b3c240e9123dca64d0794b63135924e4ef58849644f522f",
@@ -991,11 +979,10 @@
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "65c463030b1a868c5c8166ea80ea3db2f22c9e31f19687cb190206e728deb61e",
@@ -1010,11 +997,10 @@
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "41cde60309d0bb62a37efd727c26ff2f09b17156739a6b3e62834fb9f406fcba",
@@ -1029,11 +1015,10 @@
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "f765ae698f59c3cb7b70cf252170792baad2ee0610be8e7e3ee544efcae6bf7f",
@@ -1048,11 +1033,10 @@
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "1a9f7ab6533a753507bc35067e54c69c662c84c057e0a0bac9508c4df3dbf411",
@@ -1067,11 +1051,10 @@
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "1bcdda6a98e08e9496fda71154495a0237ffb0b8caded0ded42cda8a8b20f584",
@@ -1086,11 +1069,10 @@
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "8026e0b7e166f3adbbe4df6df48e95daf27126879138a12a41c9256dd9d5d58b",
@@ -1105,11 +1087,10 @@
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "fcd151ab06dd6ed057a4be219c6168c3024df1a9b935eb23e4d28820e7a356df",
@@ -1124,11 +1105,10 @@
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "60858ff36717ad72844d0bb5b7da18557ccbcf66d3dbf023f6e7ec31f9da8b44",
@@ -1143,11 +1123,10 @@
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "b51d575180c143c2692d0baa9c23389656775bac102c28b9fcc6b2c7885da251",
@@ -1162,11 +1141,10 @@
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "3cbc85cf27a6353ccc687da243f0d09a627dc15e19363d3b161ab2cf25dfefec",
@@ -1181,11 +1159,10 @@
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "ade54cb48a3a6be77563509be0d27dc98674c5dde434b8560ec2f1f2035f1b07",
@@ -1328,9 +1305,9 @@
       },
       {
         "content": {
-          "sha256": "a7fe6e5c90780a99bf18b95a7ee1ae8f1d819642ee4408a1bccf0d041ada8608",
-          "size": 87948,
-          "stamp": "mac:1796979191:561451986"
+          "sha256": "d268ac8e941a6a2d6bb03c4a2ab10db446ee7f1557981171562b62c1d6b89681",
+          "size": 93022,
+          "stamp": "mac:1796981032:932593910"
         },
         "identity": {
           "assetId": "13baba8b90316941f4cccce80d19419d",
@@ -1640,9 +1617,21 @@
       },
       {
         "content": {
-          "sha256": "45484629b2e932f8361e242daed4fd7be02669837a6c18dda40e605a5f23597a",
-          "size": 5773,
-          "stamp": "mac:1796948470:351941967"
+          "sha256": "02ca2ef21a664bc105d57de2c69db376b834be8ea799150c7ecd7d56ba6f2a19",
+          "size": 4793,
+          "stamp": "mac:1796980657:335730283"
+        },
+        "identity": {
+          "assetId": "eb3757b8117bde55b75ea6a97b9d7a75",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Menus/PauseMenu.php"
+      },
+      {
+        "content": {
+          "sha256": "56002f759e78861f2f1bed79aa27a0c715166cddd9968b873cb23cb6d5be5a12",
+          "size": 5024,
+          "stamp": "mac:1796980631:755645771"
         },
         "identity": {
           "assetId": "3b486e7dbe5d039cc75049f0110f0adc",
@@ -1700,9 +1689,9 @@
       },
       {
         "content": {
-          "sha256": "762065f2a367525447d01d18a7f6cd5c2e989d5d7bd58a86bf909336b7372b17",
-          "size": 4052,
-          "stamp": "mac:1796979335:958873164"
+          "sha256": "4d6c199a3f4ced8d944f21dd85ae521d23cbd98d41d245ea12a0ea67d9cf5b21",
+          "size": 4286,
+          "stamp": "mac:1796980613:971945259"
         },
         "identity": {
           "assetId": "e33ef23efc5718afb3dae4b2f67f52d9",
@@ -1784,6 +1773,18 @@
       },
       {
         "content": {
+          "sha256": "06aa12968455759eec9f785875c01a0636a3b6b6f906512ac9c549e6f0b905d5",
+          "size": 1113,
+          "stamp": "mac:1796980631:582363584"
+        },
+        "identity": {
+          "assetId": "5bee9d4052f57b4b8335c6a96726e772",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Settings/VolumeSliders.php"
+      },
+      {
+        "content": {
           "sha256": "8248fba5003806382d7948b46707d14c2c8d83654e2dcc08dba6ead576b80c0e",
           "size": 846,
           "stamp": "mac:1796935704:26070898"
@@ -1796,9 +1797,9 @@
       },
       {
         "content": {
-          "sha256": "8b806f36fdeafca7da005b1bf4050103222156142e1b30315ede653a6235786d",
-          "size": 4264,
-          "stamp": "mac:1796939514:211650336"
+          "sha256": "72eea53841d504502609636fb214b75424401cb42828da3125e7d9d99c36c04f",
+          "size": 4407,
+          "stamp": "mac:1796980613:971561511"
         },
         "identity": {
           "assetId": "19371dccb6be9799ca19e97f1ea5e9fc",
@@ -1863,7 +1864,7 @@
             "usage": "SoundEffect"
           },
           "type": "Audio",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "75ecf0ead5cdf89bfb35b77463bedcdc4e2c0a2ac706d774dda30e63ef1d264c",
@@ -1878,11 +1879,10 @@
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "34123be9da95c87c6e257160f69f9727b6269cc56d8473dcceefce8788ed2a70",
@@ -1897,11 +1897,10 @@
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "e4557c1e39d4ef64450225bd87fe1f191dd06987924d45a8d3d7da69ef737a88",
@@ -1917,7 +1916,7 @@
             "usage": "SoundEffect"
           },
           "type": "Audio",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "0e04d9d406f1448b1bca6ab207cf986204f16c079c3dd2de4be93c4e97ad461e",
@@ -1932,11 +1931,10 @@
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "301113bc266001cfce4f33b53b0f51f372ef78a1ec0979ac904637148c1e11b4",
@@ -1951,11 +1949,10 @@
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Point",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "72b9c38384fe0938edc6d673cf73df385241627e92027d39494ddd19f5b1c1fe",
@@ -1970,11 +1967,10 @@
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "60687a118235c3fd4b4caf8d318dbf30943420663f6ddef9e8643fb3b98bd746",
@@ -1989,11 +1985,10 @@
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "f491fc82c02bfae2916fbb83c26f59a447bee45bbf9582352686e30cd776da78",
@@ -2008,11 +2003,10 @@
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "84e4bb2ded8f0a5b9f0dedbc9e0087f3bce7a630f20f3421b153fd5ea7a0ec26",
@@ -2027,11 +2021,10 @@
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "b3a6e81a436cbaecdc8c0e3f6c573dcd74dd511366119cd0a22d191a8831a729",
@@ -2046,11 +2039,10 @@
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Point",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "df9280c87970881d734fd6ddffce1a3201e374938d3718fe70d8c7aa95f7b62a",
@@ -2065,11 +2057,10 @@
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "71e1b84fd377c9bf0174e0cc75f53ba7d5c33f069fdd6d79fec61e252ab0190b",
@@ -2085,7 +2076,7 @@
             "usage": "SoundEffect"
           },
           "type": "Audio",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "410077aa2daf1d344ed857547f6e7bcf1e6e877df9e0f5c59e1cf5d3c9d619f5",
@@ -2100,11 +2091,10 @@
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "00c705c16f9c9ea66354e7d8558adb06f4cd7049907104c6618441fc94e8d996",
@@ -2119,11 +2109,10 @@
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "b39bbf4f0de6062172777ddf66b83fd1881960da40f563d42072535f540cc5d5",
@@ -2138,11 +2127,10 @@
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "818546577b6c60845eb57a8e1deccd3f351a6cc3e4fa5c607c58c33dfed998e9",
@@ -2157,11 +2145,10 @@
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "4a1bd77adfaff0cdec680ad73a93eacebc994cee3d0e4b7a0c5da4714fa197d1",
@@ -2176,11 +2163,10 @@
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "dea6814a4de34d710159fff75387f19b3cd643276ec135feabe8d43b2e1b946f",
@@ -2195,11 +2181,10 @@
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "52aa26dff1144557d477b3ac42bd045c6b0feed5c8be45d5518f7073eae01028",
@@ -2227,7 +2212,7 @@
             "usage": "SoundEffect"
           },
           "type": "Audio",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "9496f50923ed6af94d6a175a3f2450ae6c5c971a5fbb2af37d6e29e4675b2a6b",
@@ -2242,11 +2227,10 @@
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "5c8a444442973d27556878192aed62d68cf32c1ba5a5c5f6b2f783ba6167ecf7",
@@ -2261,11 +2245,10 @@
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "a019081704466e52b1fc66f9503bcacb4ddf8dee42455421dc5f50749ac32af2",
@@ -2281,7 +2264,7 @@
             "usage": "SoundEffect"
           },
           "type": "Audio",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "edc54e5d8f800af4e7454794790598be855a655d731182696cc57b05b0effc88",
@@ -2296,11 +2279,10 @@
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Point",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "05c550d804d8196a9b691b4fe82a0b16f7711b9ec1e68cb0f370d676ff6fd647",
@@ -2315,11 +2297,10 @@
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "14fbaf7e3b17ce6a5d372f6352c614b3f22e4a1ba5361f376374d5335b310b1b",
@@ -2335,7 +2316,7 @@
             "usage": "SoundEffect"
           },
           "type": "Audio",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "244b96090b9d44a6d7e70c5e9568e097b88578032edf36f0a4b473f65cac160f",
@@ -2350,11 +2331,10 @@
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "9f6e1899c4b2682b4d0c31f3597cd86673551ce1a3381fd2b6486d10f4d66c51",
@@ -2369,11 +2349,10 @@
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "edce16037782945f0b0466c02c5131b194a1fa3336b0907749a08a298cbc2e96",
@@ -2388,11 +2367,10 @@
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "a7a9d7f13c6aa2c5a0364145ddb15fac6f6c13ae46d670a756c9a3d256f63f13",
@@ -2407,11 +2385,10 @@
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Point",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "e4091ab391bfffce811d2567030efb5bff93e60478ecaf446ad4c6ca0fbe0701",
@@ -2426,11 +2403,10 @@
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Point",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "7c6ca7bff4eaef1004fb8acccc8c7a2f7bf1ddfcd0a87bd1a10f8e52f75993ee",
@@ -2445,11 +2421,10 @@
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "61a43c39ad5155a48bd88d708e54d0b8fa57609452afcfaff6fa1b097528e5d6",
@@ -2464,11 +2439,10 @@
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "43456a7cdbe66b1c3fd4331306a2fbde6dd1c21c9cfbea6f1e022aba79c521d8",
@@ -2484,7 +2458,7 @@
             "usage": "SoundEffect"
           },
           "type": "Audio",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "282a1f060007a851f35454b84e55259fea0c8ff925f17f0bd43ea1d16d7e7431",
@@ -2500,7 +2474,7 @@
             "usage": "SoundEffect"
           },
           "type": "Audio",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "57e72f888ab6767337ec52f2bd9473a158eec016b4e4dda8270f2ce9e75ed8c7",
@@ -2515,11 +2489,10 @@
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "7521d66422f3765f5f1fbf8c2129d531bceced476cea3c8e2c4f2a2bd23a0047",
@@ -2534,11 +2507,10 @@
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 3
+          "version": 4
         },
         "content": {
           "sha256": "bb62212b038c3280750abc6d9f8d33bf387e47db42e8702a4dfdeb2e4fe868a7",

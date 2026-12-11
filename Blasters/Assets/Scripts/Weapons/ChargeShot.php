@@ -57,6 +57,11 @@ final class ChargeShot extends Behaviour
     private float $heldSeconds = 0.0;
 
     /** 0 while not charged, 1 at half charge, 2 at full charge. */
+    /** Whether Fire has been held since the last release. */
+    public bool $holding {
+        get => $this->heldSeconds > 0.0;
+    }
+
     public int $chargeLevel {
         get {
             $charging = $this->heldSeconds - $this->chargeDelay;
@@ -82,7 +87,7 @@ final class ChargeShot extends Behaviour
         $this->spinRings();
     }
 
-    /** Call when Fire is released: fires a bolt if the charge reached half. */
+    /** Call once Fire is no longer held: fires a bolt if the charge reached half. */
     public function release(): void
     {
         $level = $this->chargeLevel;

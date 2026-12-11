@@ -270,6 +270,102 @@
                 "pressThreshold": 0.5,
                 "sensitivity": 1000.0,
                 "snap": false
+            },
+            {
+                "bindings": [
+                    {
+                        "code": 257,
+                        "deadzone": 0.0,
+                        "gamepad": 0,
+                        "invert": false,
+                        "scale": 1.0,
+                        "source": "KeyboardKey",
+                        "threshold": 0.5
+                    },
+                    {
+                        "code": 7,
+                        "deadzone": 0.0,
+                        "gamepad": -1,
+                        "invert": false,
+                        "scale": 1.0,
+                        "source": "GamepadButton",
+                        "threshold": 0.5
+                    }
+                ],
+                "deadzone": 0.001,
+                "gravity": 1000.0,
+                "invert": false,
+                "name": "Submit",
+                "pressThreshold": 0.5,
+                "sensitivity": 1000.0,
+                "snap": false
+            },
+            {
+                "bindings": [
+                    {
+                        "code": 256,
+                        "deadzone": 0.0,
+                        "gamepad": 0,
+                        "invert": false,
+                        "scale": 1.0,
+                        "source": "KeyboardKey",
+                        "threshold": 0.5
+                    },
+                    {
+                        "code": 6,
+                        "deadzone": 0.0,
+                        "gamepad": -1,
+                        "invert": false,
+                        "scale": 1.0,
+                        "source": "GamepadButton",
+                        "threshold": 0.5
+                    }
+                ],
+                "deadzone": 0.001,
+                "gravity": 1000.0,
+                "invert": false,
+                "name": "Cancel",
+                "pressThreshold": 0.5,
+                "sensitivity": 1000.0,
+                "snap": false
+            },
+            {
+                "bindings": [
+                    {
+                        "code": 256,
+                        "deadzone": 0.0,
+                        "gamepad": 0,
+                        "invert": false,
+                        "scale": 1.0,
+                        "source": "KeyboardKey",
+                        "threshold": 0.5
+                    },
+                    {
+                        "code": 15,
+                        "deadzone": 0.0,
+                        "gamepad": -1,
+                        "invert": false,
+                        "scale": 1.0,
+                        "source": "GamepadButton",
+                        "threshold": 0.5
+                    },
+                    {
+                        "code": 80,
+                        "deadzone": 0.0,
+                        "gamepad": 0,
+                        "invert": false,
+                        "scale": 1.0,
+                        "source": "KeyboardKey",
+                        "threshold": 0.5
+                    }
+                ],
+                "deadzone": 0.001,
+                "gravity": 1000.0,
+                "invert": false,
+                "name": "Pause",
+                "pressThreshold": 0.5,
+                "sensitivity": 1000.0,
+                "snap": false
             }
         ]
     },

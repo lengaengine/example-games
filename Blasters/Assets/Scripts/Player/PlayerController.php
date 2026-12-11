@@ -69,18 +69,24 @@ final class PlayerController extends Behaviour
 
     public function update(): void
     {
+        // A pause menu or the continue countdown owns the controls while gameplay is paused.
+        if (Time::isGameplayPaused()) {
+            return;
+        }
+
         $h = Input::getAxisRaw("Horizontal");
         $v = Input::getAxisRaw("Vertical");
         $this->isBoosting = Input::getAxisRaw("Boost") > 0.0;
         $input = new Vector2($h, $v);
         $this->direction = $input->magnitude < $this->deadZone ? Vector2::zero() : $input->normalized;
 
-        // Holding Fire keeps the Blaster firing and charges a bolt; letting go releases the bolt.
+        // Holding Fire keeps the Blaster firing and charges a bolt. The bolt goes once Fire is
+        // no longer held, including when it was let go during a pause.
         if (Input::getButton("Fire")) {
             $this->gun?->fire();
             $this->chargeShot?->hold();
-        } elseif (Input::getButtonUp("Fire")) {
-            $this->chargeShot?->release();
+        } elseif ($this->chargeShot?->holding) {
+            $this->chargeShot->release();
         }
 
         if ($this->animation) {

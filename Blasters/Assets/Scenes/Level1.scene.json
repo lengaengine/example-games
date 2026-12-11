@@ -1297,6 +1297,842 @@
           "spritePath": "Assets/Art/UI/boss-health-frame.png",
           "type": "Image",
           "visible": true
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "alignment": "center",
+                  "allCaps": false,
+                  "allLower": false,
+                  "bold": false,
+                  "children": [],
+                  "color": "#FFFFFF",
+                  "enabled": true,
+                  "fontPath": "",
+                  "fontSize": 36.0,
+                  "group": {
+                    "alpha": 1.0,
+                    "blocksRaycasts": true,
+                    "interactable": true
+                  },
+                  "id": "text-5",
+                  "italic": false,
+                  "letterSpacing": 0.0,
+                  "name": "Pause Heading",
+                  "outlineColor": "#000000",
+                  "outlineDistance": {
+                    "x": 1.0,
+                    "y": 1.0
+                  },
+                  "outlineWidth": 0.0,
+                  "overflow": "Overflow",
+                  "rectTransform": {
+                    "anchorMax": {
+                      "x": 0.5,
+                      "y": 0.5
+                    },
+                    "anchorMin": {
+                      "x": 0.5,
+                      "y": 0.5
+                    },
+                    "anchoredPosition": {
+                      "x": 0.0,
+                      "y": -120.0
+                    },
+                    "pivot": {
+                      "x": 0.5,
+                      "y": 0.5
+                    },
+                    "rotation": 0.0,
+                    "scale": {
+                      "x": 1.0,
+                      "y": 1.0
+                    },
+                    "sizeDelta": {
+                      "x": 400.0,
+                      "y": 48.0
+                    }
+                  },
+                  "sdfOutlineWidth": 0.0,
+                  "sdfSoftness": 0.5,
+                  "sortOrder": 0,
+                  "text": "PAUSED",
+                  "type": "Text",
+                  "underline": false,
+                  "useSdf": false,
+                  "visible": true
+                },
+                {
+                  "backgroundColor": "#244E82",
+                  "children": [],
+                  "disabledColor": "#384252B4",
+                  "disabledImagePath": "Assets/Art/UI/button-disabled.png",
+                  "disabledOutlineColor": "#767676",
+                  "disabledTextColor": "#767676",
+                  "enabled": true,
+                  "fontPath": "",
+                  "fontSize": 30.0,
+                  "group": {
+                    "alpha": 1.0,
+                    "blocksRaycasts": true,
+                    "interactable": true
+                  },
+                  "hoverColor": "#3066A8",
+                  "hoverImagePath": "Assets/Art/UI/button-focused.png",
+                  "id": "button",
+                  "imagePath": "Assets/Art/UI/button-normal.png",
+                  "interactable": true,
+                  "letterSpacing": 0.0,
+                  "name": "Resume Button",
+                  "navigation": {
+                    "down": "",
+                    "left": "",
+                    "right": "",
+                    "up": ""
+                  },
+                  "navigationMode": "Automatic",
+                  "onClick": [],
+                  "outlineColor": "#FFFFFF",
+                  "outlineWidth": 0.0,
+                  "pressedColor": "#183A61",
+                  "pressedImagePath": "Assets/Art/UI/button-focused.png",
+                  "rectTransform": {
+                    "anchorMax": {
+                      "x": 0.5,
+                      "y": 0.5
+                    },
+                    "anchorMin": {
+                      "x": 0.5,
+                      "y": 0.5
+                    },
+                    "anchoredPosition": {
+                      "x": 0.0,
+                      "y": -40.0
+                    },
+                    "pivot": {
+                      "x": 0.5,
+                      "y": 0.5
+                    },
+                    "rotation": 0.0,
+                    "scale": {
+                      "x": 1.0,
+                      "y": 1.0
+                    },
+                    "sizeDelta": {
+                      "x": 320.0,
+                      "y": 64.0
+                    }
+                  },
+                  "showFocusRing": true,
+                  "sortOrder": 0,
+                  "text": "RESUME",
+                  "textColor": "#FFFFFF",
+                  "type": "Button",
+                  "visible": true
+                },
+                {
+                  "backgroundColor": "#244E82",
+                  "children": [],
+                  "disabledColor": "#384252B4",
+                  "disabledImagePath": "Assets/Art/UI/button-disabled.png",
+                  "disabledOutlineColor": "#767676",
+                  "disabledTextColor": "#767676",
+                  "enabled": true,
+                  "fontPath": "",
+                  "fontSize": 30.0,
+                  "group": {
+                    "alpha": 1.0,
+                    "blocksRaycasts": true,
+                    "interactable": true
+                  },
+                  "hoverColor": "#3066A8",
+                  "hoverImagePath": "Assets/Art/UI/button-focused.png",
+                  "id": "resume-button-1",
+                  "imagePath": "Assets/Art/UI/button-normal.png",
+                  "interactable": true,
+                  "letterSpacing": 0.0,
+                  "name": "Pause Options Button",
+                  "navigation": {
+                    "down": "",
+                    "left": "",
+                    "right": "",
+                    "up": ""
+                  },
+                  "navigationMode": "Automatic",
+                  "onClick": [],
+                  "outlineColor": "#FFFFFF",
+                  "outlineWidth": 0.0,
+                  "pressedColor": "#183A61",
+                  "pressedImagePath": "Assets/Art/UI/button-focused.png",
+                  "rectTransform": {
+                    "anchorMax": {
+                      "x": 0.5,
+                      "y": 0.5
+                    },
+                    "anchorMin": {
+                      "x": 0.5,
+                      "y": 0.5
+                    },
+                    "anchoredPosition": {
+                      "x": 0.0,
+                      "y": 34.0
+                    },
+                    "pivot": {
+                      "x": 0.5,
+                      "y": 0.5
+                    },
+                    "rotation": 0.0,
+                    "scale": {
+                      "x": 1.0,
+                      "y": 1.0
+                    },
+                    "sizeDelta": {
+                      "x": 320.0,
+                      "y": 64.0
+                    }
+                  },
+                  "showFocusRing": true,
+                  "sortOrder": 0,
+                  "text": "OPTIONS",
+                  "textColor": "#FFFFFF",
+                  "type": "Button",
+                  "visible": true
+                },
+                {
+                  "backgroundColor": "#244E82",
+                  "children": [],
+                  "disabledColor": "#384252B4",
+                  "disabledImagePath": "Assets/Art/UI/button-disabled.png",
+                  "disabledOutlineColor": "#767676",
+                  "disabledTextColor": "#767676",
+                  "enabled": true,
+                  "fontPath": "",
+                  "fontSize": 30.0,
+                  "group": {
+                    "alpha": 1.0,
+                    "blocksRaycasts": true,
+                    "interactable": true
+                  },
+                  "hoverColor": "#3066A8",
+                  "hoverImagePath": "Assets/Art/UI/button-focused.png",
+                  "id": "pause-options-button-1",
+                  "imagePath": "Assets/Art/UI/button-normal.png",
+                  "interactable": true,
+                  "letterSpacing": 0.0,
+                  "name": "Quit Button",
+                  "navigation": {
+                    "down": "",
+                    "left": "",
+                    "right": "",
+                    "up": ""
+                  },
+                  "navigationMode": "Automatic",
+                  "onClick": [],
+                  "outlineColor": "#FFFFFF",
+                  "outlineWidth": 0.0,
+                  "pressedColor": "#183A61",
+                  "pressedImagePath": "Assets/Art/UI/button-focused.png",
+                  "rectTransform": {
+                    "anchorMax": {
+                      "x": 0.5,
+                      "y": 0.5
+                    },
+                    "anchorMin": {
+                      "x": 0.5,
+                      "y": 0.5
+                    },
+                    "anchoredPosition": {
+                      "x": 0.0,
+                      "y": 108.0
+                    },
+                    "pivot": {
+                      "x": 0.5,
+                      "y": 0.5
+                    },
+                    "rotation": 0.0,
+                    "scale": {
+                      "x": 1.0,
+                      "y": 1.0
+                    },
+                    "sizeDelta": {
+                      "x": 320.0,
+                      "y": 64.0
+                    }
+                  },
+                  "showFocusRing": true,
+                  "sortOrder": 0,
+                  "text": "QUIT TO TITLE",
+                  "textColor": "#FFFFFF",
+                  "type": "Button",
+                  "visible": true
+                }
+              ],
+              "color": "#FFFFFF",
+              "enabled": true,
+              "group": {
+                "alpha": 1.0,
+                "blocksRaycasts": true,
+                "interactable": true
+              },
+              "id": "image-6",
+              "name": "Pause Frame",
+              "rectTransform": {
+                "anchorMax": {
+                  "x": 0.5,
+                  "y": 0.5
+                },
+                "anchorMin": {
+                  "x": 0.5,
+                  "y": 0.5
+                },
+                "anchoredPosition": {
+                  "x": 0.0,
+                  "y": 0.0
+                },
+                "pivot": {
+                  "x": 0.5,
+                  "y": 0.5
+                },
+                "rotation": 0.0,
+                "scale": {
+                  "x": 1.0,
+                  "y": 1.0
+                },
+                "sizeDelta": {
+                  "x": 440.0,
+                  "y": 340.0
+                }
+              },
+              "sortOrder": 0,
+              "spritePath": "Assets/Art/UI/hud-panel.png",
+              "type": "Image",
+              "visible": true
+            }
+          ],
+          "color": "#05081AB4",
+          "enabled": true,
+          "group": {
+            "alpha": 1.0,
+            "blocksRaycasts": true,
+            "interactable": true
+          },
+          "id": "image-5",
+          "name": "Pause Panel",
+          "rectTransform": {
+            "anchorMax": {
+              "x": 1.0,
+              "y": 1.0
+            },
+            "anchorMin": {
+              "x": 0.0,
+              "y": 0.0
+            },
+            "anchoredPosition": {
+              "x": 0.0,
+              "y": 0.0
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "rotation": 0.0,
+            "scale": {
+              "x": 1.0,
+              "y": 1.0
+            },
+            "sizeDelta": {
+              "x": 0.0,
+              "y": 0.0
+            }
+          },
+          "sortOrder": 20,
+          "spritePath": "",
+          "type": "Image",
+          "visible": true
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "alignment": "center",
+                  "allCaps": false,
+                  "allLower": false,
+                  "bold": false,
+                  "children": [],
+                  "color": "#FFFFFF",
+                  "enabled": true,
+                  "fontPath": "",
+                  "fontSize": 36.0,
+                  "group": {
+                    "alpha": 1.0,
+                    "blocksRaycasts": true,
+                    "interactable": true
+                  },
+                  "id": "pause-heading-1",
+                  "italic": false,
+                  "letterSpacing": 0.0,
+                  "name": "Pause Options Heading",
+                  "outlineColor": "#000000",
+                  "outlineDistance": {
+                    "x": 1.0,
+                    "y": 1.0
+                  },
+                  "outlineWidth": 0.0,
+                  "overflow": "Overflow",
+                  "rectTransform": {
+                    "anchorMax": {
+                      "x": 0.5,
+                      "y": 0.5
+                    },
+                    "anchorMin": {
+                      "x": 0.5,
+                      "y": 0.5
+                    },
+                    "anchoredPosition": {
+                      "x": 0.0,
+                      "y": -120.0
+                    },
+                    "pivot": {
+                      "x": 0.5,
+                      "y": 0.5
+                    },
+                    "rotation": 0.0,
+                    "scale": {
+                      "x": 1.0,
+                      "y": 1.0
+                    },
+                    "sizeDelta": {
+                      "x": 400.0,
+                      "y": 48.0
+                    }
+                  },
+                  "sdfOutlineWidth": 0.0,
+                  "sdfSoftness": 0.5,
+                  "sortOrder": 0,
+                  "text": "OPTIONS",
+                  "type": "Text",
+                  "underline": false,
+                  "useSdf": false,
+                  "visible": true
+                },
+                {
+                  "backgroundColor": "#244E82",
+                  "children": [],
+                  "disabledColor": "#384252B4",
+                  "disabledImagePath": "Assets/Art/UI/button-disabled.png",
+                  "disabledOutlineColor": "#767676",
+                  "disabledTextColor": "#767676",
+                  "enabled": true,
+                  "fontPath": "",
+                  "fontSize": 30.0,
+                  "group": {
+                    "alpha": 1.0,
+                    "blocksRaycasts": true,
+                    "interactable": true
+                  },
+                  "hoverColor": "#3066A8",
+                  "hoverImagePath": "Assets/Art/UI/button-focused.png",
+                  "id": "quit-button-1",
+                  "imagePath": "Assets/Art/UI/button-normal.png",
+                  "interactable": true,
+                  "letterSpacing": 0.0,
+                  "name": "Pause Back Button",
+                  "navigation": {
+                    "down": "",
+                    "left": "",
+                    "right": "",
+                    "up": ""
+                  },
+                  "navigationMode": "Automatic",
+                  "onClick": [],
+                  "outlineColor": "#FFFFFF",
+                  "outlineWidth": 0.0,
+                  "pressedColor": "#183A61",
+                  "pressedImagePath": "Assets/Art/UI/button-focused.png",
+                  "rectTransform": {
+                    "anchorMax": {
+                      "x": 0.5,
+                      "y": 0.5
+                    },
+                    "anchorMin": {
+                      "x": 0.5,
+                      "y": 0.5
+                    },
+                    "anchoredPosition": {
+                      "x": 0.0,
+                      "y": 108.0
+                    },
+                    "pivot": {
+                      "x": 0.5,
+                      "y": 0.5
+                    },
+                    "rotation": 0.0,
+                    "scale": {
+                      "x": 1.0,
+                      "y": 1.0
+                    },
+                    "sizeDelta": {
+                      "x": 320.0,
+                      "y": 64.0
+                    }
+                  },
+                  "showFocusRing": true,
+                  "sortOrder": 0,
+                  "text": "BACK",
+                  "textColor": "#FFFFFF",
+                  "type": "Button",
+                  "visible": true
+                },
+                {
+                  "alignment": "left",
+                  "allCaps": false,
+                  "allLower": false,
+                  "bold": false,
+                  "children": [],
+                  "color": "#FFFFFF",
+                  "enabled": true,
+                  "fontPath": "",
+                  "fontSize": 26.0,
+                  "group": {
+                    "alpha": 1.0,
+                    "blocksRaycasts": true,
+                    "interactable": true
+                  },
+                  "id": "text-6",
+                  "italic": false,
+                  "letterSpacing": 0.0,
+                  "name": "Pause Music Label",
+                  "outlineColor": "#000000",
+                  "outlineDistance": {
+                    "x": 1.0,
+                    "y": 1.0
+                  },
+                  "outlineWidth": 0.0,
+                  "overflow": "Overflow",
+                  "rectTransform": {
+                    "anchorMax": {
+                      "x": 0.5,
+                      "y": 0.5
+                    },
+                    "anchorMin": {
+                      "x": 0.5,
+                      "y": 0.5
+                    },
+                    "anchoredPosition": {
+                      "x": -130.0,
+                      "y": -50.0
+                    },
+                    "pivot": {
+                      "x": 0.5,
+                      "y": 0.5
+                    },
+                    "rotation": 0.0,
+                    "scale": {
+                      "x": 1.0,
+                      "y": 1.0
+                    },
+                    "sizeDelta": {
+                      "x": 120.0,
+                      "y": 40.0
+                    }
+                  },
+                  "sdfOutlineWidth": 0.0,
+                  "sdfSoftness": 0.5,
+                  "sortOrder": 0,
+                  "text": "MUSIC",
+                  "type": "Text",
+                  "underline": false,
+                  "useSdf": false,
+                  "visible": true
+                },
+                {
+                  "backgroundColor": "#384252",
+                  "backgroundImagePath": "Assets/Art/UI/slider-track.png",
+                  "backgroundSize": {
+                    "x": 0.0,
+                    "y": 0.0
+                  },
+                  "children": [],
+                  "disabledColor": "#384252B4",
+                  "disabledFillColor": "#767676",
+                  "disabledHandleColor": "#767676",
+                  "enabled": true,
+                  "fillColor": "#22C59B",
+                  "fillImagePath": "Assets/Art/UI/slider-fill.png",
+                  "fillSize": {
+                    "x": 0.0,
+                    "y": 0.0
+                  },
+                  "group": {
+                    "alpha": 1.0,
+                    "blocksRaycasts": true,
+                    "interactable": true
+                  },
+                  "handleColor": "#FFFFFF",
+                  "handleImagePath": "Assets/Art/UI/slider-handle.png",
+                  "handleSize": {
+                    "x": 0.0,
+                    "y": 0.0
+                  },
+                  "id": "slider-1",
+                  "interactable": true,
+                  "maxValue": 1.0,
+                  "minValue": 0.0,
+                  "name": "Pause Music Slider",
+                  "onValueChanged": [],
+                  "rectTransform": {
+                    "anchorMax": {
+                      "x": 0.5,
+                      "y": 0.5
+                    },
+                    "anchorMin": {
+                      "x": 0.5,
+                      "y": 0.5
+                    },
+                    "anchoredPosition": {
+                      "x": 60.0,
+                      "y": -50.0
+                    },
+                    "pivot": {
+                      "x": 0.5,
+                      "y": 0.5
+                    },
+                    "rotation": 0.0,
+                    "scale": {
+                      "x": 1.0,
+                      "y": 1.0
+                    },
+                    "sizeDelta": {
+                      "x": 240.0,
+                      "y": 28.0
+                    }
+                  },
+                  "showFocusRing": true,
+                  "showHandle": true,
+                  "sortOrder": 0,
+                  "type": "Slider",
+                  "value": 1.0,
+                  "visible": true,
+                  "wholeNumbers": false
+                },
+                {
+                  "backgroundColor": "#384252",
+                  "backgroundImagePath": "Assets/Art/UI/slider-track.png",
+                  "backgroundSize": {
+                    "x": 0.0,
+                    "y": 0.0
+                  },
+                  "children": [],
+                  "disabledColor": "#384252B4",
+                  "disabledFillColor": "#767676",
+                  "disabledHandleColor": "#767676",
+                  "enabled": true,
+                  "fillColor": "#22C59B",
+                  "fillImagePath": "Assets/Art/UI/slider-fill.png",
+                  "fillSize": {
+                    "x": 0.0,
+                    "y": 0.0
+                  },
+                  "group": {
+                    "alpha": 1.0,
+                    "blocksRaycasts": true,
+                    "interactable": true
+                  },
+                  "handleColor": "#FFFFFF",
+                  "handleImagePath": "Assets/Art/UI/slider-handle.png",
+                  "handleSize": {
+                    "x": 0.0,
+                    "y": 0.0
+                  },
+                  "id": "pause-music-slider-1",
+                  "interactable": true,
+                  "maxValue": 1.0,
+                  "minValue": 0.0,
+                  "name": "Pause SFX Slider",
+                  "onValueChanged": [],
+                  "rectTransform": {
+                    "anchorMax": {
+                      "x": 0.5,
+                      "y": 0.5
+                    },
+                    "anchorMin": {
+                      "x": 0.5,
+                      "y": 0.5
+                    },
+                    "anchoredPosition": {
+                      "x": 60.0,
+                      "y": 10.0
+                    },
+                    "pivot": {
+                      "x": 0.5,
+                      "y": 0.5
+                    },
+                    "rotation": 0.0,
+                    "scale": {
+                      "x": 1.0,
+                      "y": 1.0
+                    },
+                    "sizeDelta": {
+                      "x": 240.0,
+                      "y": 28.0
+                    }
+                  },
+                  "showFocusRing": true,
+                  "showHandle": true,
+                  "sortOrder": 0,
+                  "type": "Slider",
+                  "value": 1.0,
+                  "visible": true,
+                  "wholeNumbers": false
+                },
+                {
+                  "alignment": "left",
+                  "allCaps": false,
+                  "allLower": false,
+                  "bold": false,
+                  "children": [],
+                  "color": "#FFFFFF",
+                  "enabled": true,
+                  "fontPath": "",
+                  "fontSize": 26.0,
+                  "group": {
+                    "alpha": 1.0,
+                    "blocksRaycasts": true,
+                    "interactable": true
+                  },
+                  "id": "pause-music-label-1",
+                  "italic": false,
+                  "letterSpacing": 0.0,
+                  "name": "Pause SFX Label",
+                  "outlineColor": "#000000",
+                  "outlineDistance": {
+                    "x": 1.0,
+                    "y": 1.0
+                  },
+                  "outlineWidth": 0.0,
+                  "overflow": "Overflow",
+                  "rectTransform": {
+                    "anchorMax": {
+                      "x": 0.5,
+                      "y": 0.5
+                    },
+                    "anchorMin": {
+                      "x": 0.5,
+                      "y": 0.5
+                    },
+                    "anchoredPosition": {
+                      "x": -130.0,
+                      "y": 10.0
+                    },
+                    "pivot": {
+                      "x": 0.5,
+                      "y": 0.5
+                    },
+                    "rotation": 0.0,
+                    "scale": {
+                      "x": 1.0,
+                      "y": 1.0
+                    },
+                    "sizeDelta": {
+                      "x": 120.0,
+                      "y": 40.0
+                    }
+                  },
+                  "sdfOutlineWidth": 0.0,
+                  "sdfSoftness": 0.5,
+                  "sortOrder": 0,
+                  "text": "SFX",
+                  "type": "Text",
+                  "underline": false,
+                  "useSdf": false,
+                  "visible": true
+                }
+              ],
+              "color": "#FFFFFF",
+              "enabled": true,
+              "group": {
+                "alpha": 1.0,
+                "blocksRaycasts": true,
+                "interactable": true
+              },
+              "id": "pause-frame-1",
+              "name": "Pause Options Frame",
+              "rectTransform": {
+                "anchorMax": {
+                  "x": 0.5,
+                  "y": 0.5
+                },
+                "anchorMin": {
+                  "x": 0.5,
+                  "y": 0.5
+                },
+                "anchoredPosition": {
+                  "x": 0.0,
+                  "y": 0.0
+                },
+                "pivot": {
+                  "x": 0.5,
+                  "y": 0.5
+                },
+                "rotation": 0.0,
+                "scale": {
+                  "x": 1.0,
+                  "y": 1.0
+                },
+                "sizeDelta": {
+                  "x": 440.0,
+                  "y": 340.0
+                }
+              },
+              "sortOrder": 0,
+              "spritePath": "Assets/Art/UI/hud-panel.png",
+              "type": "Image",
+              "visible": true
+            }
+          ],
+          "color": "#05081AB4",
+          "enabled": true,
+          "group": {
+            "alpha": 1.0,
+            "blocksRaycasts": true,
+            "interactable": true
+          },
+          "id": "pause-panel-1",
+          "name": "Pause Options Panel",
+          "rectTransform": {
+            "anchorMax": {
+              "x": 1.0,
+              "y": 1.0
+            },
+            "anchorMin": {
+              "x": 0.0,
+              "y": 0.0
+            },
+            "anchoredPosition": {
+              "x": 0.0,
+              "y": 0.0
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "rotation": 0.0,
+            "scale": {
+              "x": 1.0,
+              "y": 1.0
+            },
+            "sizeDelta": {
+              "x": 0.0,
+              "y": 0.0
+            }
+          },
+          "sortOrder": 20,
+          "spritePath": "",
+          "type": "Image",
+          "visible": true
         }
       ],
       "enabled": true,
@@ -1683,6 +2519,26 @@
             "fireButton": "Fire",
             "gameOverTime": 3.0,
             "playerTag": "Player",
+            "titleScene": "Title"
+          },
+          "type": "Behaviour"
+        },
+        {
+          "class": "Blasters\\Game\\Scripts\\Menus\\PauseMenu",
+          "enabled": true,
+          "id": "behaviour-7",
+          "properties": {
+            "backButtonName": "Pause Back Button",
+            "cancelInput": "Cancel",
+            "canvasName": "HUD",
+            "musicSliderName": "Pause Music Slider",
+            "optionsButtonName": "Pause Options Button",
+            "optionsPanelName": "Pause Options Panel",
+            "pauseInput": "Pause",
+            "pausePanelName": "Pause Panel",
+            "quitButtonName": "Quit Button",
+            "resumeButtonName": "Resume Button",
+            "sfxSliderName": "Pause SFX Slider",
             "titleScene": "Title"
           },
           "type": "Behaviour"
@@ -3246,6 +4102,6 @@
     "lighting2DEnabled": false,
     "name": "Level1",
     "skyboxPath": "",
-    "version": 6
+    "version": 7
   }
 }

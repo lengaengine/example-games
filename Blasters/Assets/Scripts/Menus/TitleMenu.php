@@ -5,7 +5,7 @@ declare(strict_types=1);
 namespace Blasters\Game\Scripts\Menus;
 
 use Blasters\Game\Scripts\Settings\GameSettings;
-use Blasters\Game\Scripts\Settings\VolumeChanged;
+use Blasters\Game\Scripts\Settings\VolumeSliders;
 use Lenga\Engine\Attributes\Header;
 use Lenga\Engine\Attributes\Tooltip;
 use Lenga\Engine\Core\Application;
@@ -14,7 +14,6 @@ use Lenga\Engine\SceneManagement\Scene;
 use Lenga\Engine\SceneManagement\SceneManager;
 use Lenga\Engine\UI\Button;
 use Lenga\Engine\UI\Canvas;
-use Lenga\Engine\UI\Slider;
 use Lenga\Engine\UI\UIElement;
 
 /**
@@ -76,16 +75,10 @@ final class TitleMenu extends Behaviour
         $this->difficultyButton = $canvas?->findButtonByName($this->difficultyButtonName);
         $this->optionsBackButton = $canvas?->findButtonByName($this->optionsBackButtonName);
 
-        $musicSlider = $canvas?->findSliderByName($this->musicSliderName);
-        $sfxSlider = $canvas?->findSliderByName($this->sfxSliderName);
-        if ($musicSlider !== null) {
-            $musicSlider->value = GameSettings::getMusicVolume();
-            $musicSlider->valueChanged->add($this->changeMusicVolume(...));
-        }
-        if ($sfxSlider !== null) {
-            $sfxSlider->value = GameSettings::getSfxVolume();
-            $sfxSlider->valueChanged->add($this->changeSfxVolume(...));
-        }
+        VolumeSliders::bind(
+            $canvas?->findSliderByName($this->musicSliderName),
+            $canvas?->findSliderByName($this->sfxSliderName),
+        );
 
         $this->showDifficulty();
         $this->showPanel($this->mainPanel, $this->playButton);
@@ -132,15 +125,4 @@ final class TitleMenu extends Behaviour
         }
     }
 
-    private function changeMusicVolume(float $volume): void
-    {
-        GameSettings::setMusicVolume($volume);
-        $this->emitEvent(VolumeChanged::EVENT, new VolumeChanged());
-    }
-
-    private function changeSfxVolume(float $volume): void
-    {
-        GameSettings::setSfxVolume($volume);
-        $this->emitEvent(VolumeChanged::EVENT, new VolumeChanged());
-    }
 }
