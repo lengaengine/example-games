@@ -104,6 +104,7 @@
             "health": 2,
             "pattern": "straight",
             "playerTag": "Player",
+            "removeOnDefeat": true,
             "scoreValue": 50,
             "speed": 2.4,
             "survivesContact": false
@@ -119,12 +120,28 @@
             "minDegreesPerSecond": 20.0
           },
           "type": "Behaviour"
+        },
+        {
+          "class": "Blasters\\Game\\Scripts\\Enemies\\DefeatEffect",
+          "enabled": true,
+          "id": "behaviour-2",
+          "properties": {
+            "effect": {
+              "__lengaAssetReference": 1,
+              "__lengaRefKind": "PrefabAsset",
+              "assetId": "0af4da1b9365dcede182a3d431bc6679",
+              "assetKind": "Prefab",
+              "assetPath": "Assets/Prefabs/Explosion.prefab.json",
+              "name": "Explosion"
+            }
+          },
+          "type": "Behaviour"
         }
       ],
       "layer": 0,
       "name": "AsteroidSmall",
       "tag": "Enemy"
     },
-    "version": 3
+    "version": 4
   }
 }

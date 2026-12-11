@@ -102,12 +102,32 @@
             "amplitude": 1.2,
             "contactDamage": 1,
             "despawnX": -11.0,
+            "drift": null,
+            "drop": null,
             "frequency": 0.5,
             "health": 1,
             "pattern": "straight",
             "playerTag": "Player",
+            "removeOnDefeat": true,
             "scoreValue": 100,
-            "speed": 4.0
+            "speed": 4.0,
+            "survivesContact": false
+          },
+          "type": "Behaviour"
+        },
+        {
+          "class": "Blasters\\Game\\Scripts\\Enemies\\DefeatEffect",
+          "enabled": true,
+          "id": "behaviour-1",
+          "properties": {
+            "effect": {
+              "__lengaAssetReference": 1,
+              "__lengaRefKind": "PrefabAsset",
+              "assetId": "0af4da1b9365dcede182a3d431bc6679",
+              "assetKind": "Prefab",
+              "assetPath": "Assets/Prefabs/Explosion.prefab.json",
+              "name": "Explosion"
+            }
           },
           "type": "Behaviour"
         }
@@ -116,6 +136,6 @@
       "name": "PopcornFighter",
       "tag": "Enemy"
     },
-    "version": 3
+    "version": 4
   }
 }

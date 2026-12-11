@@ -1100,18 +1100,6 @@
         "path": "Assets/Art/UI/slider-track.png"
       },
       {
-        "content": {
-          "sha256": "58a82e92e3343df3abdc088953ddeca55556c922a3bef5633f1f33d96cf3531e",
-          "size": 8056,
-          "stamp": "mac:1796941713:358944956"
-        },
-        "identity": {
-          "assetId": "56fcd3daf14af3605619e3f1da19a11e",
-          "type": "Prefab"
-        },
-        "path": "Assets/Prefabs/AsteroidLarge.prefab.json"
-      },
-      {
         "assetImport": {
           "assetId": "296e254bb593e74972735a8f6bfebe62",
           "texture": {
@@ -1129,6 +1117,18 @@
           "stamp": "mac:1774838868:987982799"
         },
         "path": "Assets/Images/Space BG.png"
+      },
+      {
+        "content": {
+          "sha256": "58a82e92e3343df3abdc088953ddeca55556c922a3bef5633f1f33d96cf3531e",
+          "size": 8056,
+          "stamp": "mac:1796941713:358944956"
+        },
+        "identity": {
+          "assetId": "56fcd3daf14af3605619e3f1da19a11e",
+          "type": "Prefab"
+        },
+        "path": "Assets/Prefabs/AsteroidLarge.prefab.json"
       },
       {
         "content": {
@@ -1156,6 +1156,18 @@
       },
       {
         "content": {
+          "sha256": "e231992f2bba5d33eadaa319dd478a415ab50bf404b84ee19df7b242a91890c7",
+          "size": 15392,
+          "stamp": "mac:1796945940:315354718"
+        },
+        "identity": {
+          "assetId": "d133d59b006e3ee4715b678182208b6e",
+          "type": "Prefab"
+        },
+        "path": "Assets/Prefabs/Boss.prefab.json"
+      },
+      {
+        "content": {
           "sha256": "6c419b9db6f56b465bd004e6d1e09e6729b8f9ab765a37c9642cb01c64e54e7e",
           "size": 2813,
           "stamp": "mac:1796940013:993618441"
@@ -1165,6 +1177,30 @@
           "type": "Prefab"
         },
         "path": "Assets/Prefabs/EnemyBullet.prefab.json"
+      },
+      {
+        "content": {
+          "sha256": "4d20e5fe5d563c6b2849da3552e9b0f6a314c5f55ee8793f45617ab65d754347",
+          "size": 25993,
+          "stamp": "mac:1796947490:738654446"
+        },
+        "identity": {
+          "assetId": "0af4da1b9365dcede182a3d431bc6679",
+          "type": "Prefab"
+        },
+        "path": "Assets/Prefabs/Explosion.prefab.json"
+      },
+      {
+        "content": {
+          "sha256": "b4a7e0b394cdbf713ddd392a681d634356e787316fd01380621a2f15fa59b8d5",
+          "size": 11884,
+          "stamp": "mac:1796944459:576598919"
+        },
+        "identity": {
+          "assetId": "a50c511dced43503ec36cfd0728f1ee3",
+          "type": "Prefab"
+        },
+        "path": "Assets/Prefabs/MidBoss.prefab.json"
       },
       {
         "content": {
@@ -1216,9 +1252,9 @@
       },
       {
         "content": {
-          "sha256": "4491e7fdddbac437f7b20759d2aa7cf60d46e058b983f1beb6dae9f2d6b9f2cd",
-          "size": 51576,
-          "stamp": "mac:1796938749:861813284"
+          "sha256": "f329b8ed3ec283dd53b8ae69eaf7ae37b6cedbd3872ca9b819c96e005404e79e",
+          "size": 63046,
+          "stamp": "mac:1796947167:242729415"
         },
         "identity": {
           "assetId": "13baba8b90316941f4cccce80d19419d",
@@ -1312,15 +1348,27 @@
       },
       {
         "content": {
-          "sha256": "80d9a5707f61b9abd745ffd1d496ac0e447fb53d8042db2866d2af54efa85bae",
-          "size": 2753,
-          "stamp": "mac:1796939514:216078429"
+          "sha256": "2d49989d4fbef9d921e44a81da551f5df240425e61d31719f98883cc9f66b2a6",
+          "size": 2951,
+          "stamp": "mac:1796944518:408874296"
         },
         "identity": {
           "assetId": "9d634a2d0d41da6f48edf4bbfe7ea335",
           "type": "Script"
         },
         "path": "Assets/Scripts/Arcade/ScoreKeeper.php"
+      },
+      {
+        "content": {
+          "sha256": "4b7c0ac22c05ceb5e1a16dc3d93f4a992b7dbfbace1668b9196535e0dfae25ef",
+          "size": 3797,
+          "stamp": "mac:1796944531:126496646"
+        },
+        "identity": {
+          "assetId": "b19228fb6449012c7976b4f886de3d15",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Arcade/StageClear.php"
       },
       {
         "content": {
@@ -1345,6 +1393,18 @@
           "type": "Script"
         },
         "path": "Assets/Scripts/Enemies/BossPhase.php"
+      },
+      {
+        "content": {
+          "sha256": "8f9fb9dc33e4a82d2288d7a59848a77feb9e3c63cbd5ba6ef0f39a34787fcdfa",
+          "size": 900,
+          "stamp": "mac:1796947524:599643147"
+        },
+        "identity": {
+          "assetId": "69a3f23ac36359562b585508944a55e7",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Enemies/DefeatEffect.php"
       },
       {
         "content": {
@@ -1384,9 +1444,9 @@
       },
       {
         "content": {
-          "sha256": "2f19f3df0fee2802dd25a7fa8d406e85ff161dd587e12a3fd7e5dde759cf0a54",
-          "size": 3105,
-          "stamp": "mac:1796939672:481269365"
+          "sha256": "a65dd97641bb4684205d1701e1ff4ead55d0557e1b60ad264c0d840c32ba8f8b",
+          "size": 3905,
+          "stamp": "mac:1796943239:849871352"
         },
         "identity": {
           "assetId": "7a433181fa0c1de88fcf7f6b33301ff5",
@@ -2257,30 +2317,6 @@
           "stamp": "mac:1774839067:859107559"
         },
         "path": "Assets/Sprites/ship.png"
-      },
-      {
-        "content": {
-          "sha256": "e231992f2bba5d33eadaa319dd478a415ab50bf404b84ee19df7b242a91890c7",
-          "size": 15392,
-          "stamp": "mac:1796945940:315354718"
-        },
-        "identity": {
-          "assetId": "d133d59b006e3ee4715b678182208b6e",
-          "type": "Prefab"
-        },
-        "path": "Assets/Prefabs/Boss.prefab.json"
-      },
-      {
-        "content": {
-          "sha256": "b4a7e0b394cdbf713ddd392a681d634356e787316fd01380621a2f15fa59b8d5",
-          "size": 11884,
-          "stamp": "mac:1796944459:576598919"
-        },
-        "identity": {
-          "assetId": "a50c511dced43503ec36cfd0728f1ee3",
-          "type": "Prefab"
-        },
-        "path": "Assets/Prefabs/MidBoss.prefab.json"
       }
     ],
     "missing": [

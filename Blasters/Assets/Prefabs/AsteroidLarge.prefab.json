@@ -80,11 +80,13 @@
                       "assetPath": "Assets/Prefabs/EnemyBullet.prefab.json",
                       "name": "EnemyBullet"
                     },
+                    "facingDegrees": 0.0,
                     "fireFromX": 8.5,
                     "fireInterval": 1.8,
                     "firstShotDelay": 0.8,
                     "muzzle": null,
-                    "playerTag": "Player"
+                    "playerTag": "Player",
+                    "traverseDegrees": 180.0
                   },
                   "type": "Behaviour"
                 }
@@ -256,6 +258,7 @@
             "health": 14,
             "pattern": "straight",
             "playerTag": "Player",
+            "removeOnDefeat": true,
             "scoreValue": 400,
             "speed": 1.4,
             "survivesContact": true
@@ -277,6 +280,22 @@
               "name": "AsteroidMedium"
             },
             "spreadSpeed": 1.5
+          },
+          "type": "Behaviour"
+        },
+        {
+          "class": "Blasters\\Game\\Scripts\\Enemies\\DefeatEffect",
+          "enabled": true,
+          "id": "behaviour-2",
+          "properties": {
+            "effect": {
+              "__lengaAssetReference": 1,
+              "__lengaRefKind": "PrefabAsset",
+              "assetId": "0af4da1b9365dcede182a3d431bc6679",
+              "assetKind": "Prefab",
+              "assetPath": "Assets/Prefabs/Explosion.prefab.json",
+              "name": "Explosion"
+            }
           },
           "type": "Behaviour"
         }
