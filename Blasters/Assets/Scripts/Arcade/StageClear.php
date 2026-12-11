@@ -4,12 +4,10 @@ declare(strict_types=1);
 
 namespace Blasters\Game\Scripts\Arcade;
 
-use Blasters\Game\Scripts\Player\PlayerLives;
 use Generator;
 use Lenga\Engine\Attributes\Header;
 use Lenga\Engine\Attributes\Tooltip;
 use Lenga\Engine\Core\Behaviour;
-use Lenga\Engine\Core\GameObject;
 use Lenga\Engine\Core\WaitForSeconds;
 use Lenga\Engine\SceneManagement\Scene;
 use Lenga\Engine\SceneManagement\SceneManager;
@@ -17,8 +15,8 @@ use Lenga\Engine\UI\Text;
 
 /**
  * Shows the Stage Clear tally once the stage's boss is destroyed: enemies
- * destroyed, the best chain and a bonus for each life left, which is added
- * to the score.
+ * destroyed, the best chain and the no-miss bonus, which is added to the
+ * score only when no life was lost.
  *
  * Put it on the object that holds the {@see ScoreKeeper}. Add two Text
  * elements to the HUD canvas, named below; they stay hidden until the tally.
@@ -35,10 +33,8 @@ final class StageClear extends Behaviour
     public float $delay = 1.5;
     #[Tooltip("Seconds between the lines of the tally.")]
     public float $lineInterval = 0.6;
-    #[Tooltip("Points for each life left.")]
-    public int $lifeBonus = 5000;
-    #[Tooltip("Tag of the object that holds PlayerLives.")]
-    public string $playerTag = 'Player';
+    #[Tooltip("Points for clearing the stage without losing a life.")]
+    public int $noMissBonus = 20000;
 
     #[Header("Afterwards")]
     #[Tooltip("Seconds the total shows before the title screen.")]
@@ -73,8 +69,7 @@ final class StageClear extends Behaviour
     {
         yield new WaitForSeconds($this->delay);
 
-        $lives = GameObject::findWithTag($this->playerTag)?->getComponent(PlayerLives::class)?->lives ?? 0;
-        $bonus = max(0, $lives) * $this->lifeBonus;
+        $bonus = ($this->scoreKeeper?->misses ?? 0) === 0 ? $this->noMissBonus : 0;
         $lines = [];
 
         if ($this->titleLabel !== null) {
@@ -86,7 +81,7 @@ final class StageClear extends Behaviour
         foreach ([
             'ENEMIES DESTROYED   ' . number_format($this->scoreKeeper?->kills ?? 0),
             'BEST CHAIN   x' . ($this->scoreKeeper?->bestMultiplier ?? 1),
-            'LIVES BONUS   ' . $lives . ' x ' . number_format($this->lifeBonus) . ' = ' . number_format($bonus),
+            'NO-MISS BONUS   ' . number_format($bonus),
         ] as $line) {
             yield new WaitForSeconds($this->lineInterval);
             $lines[] = $line;

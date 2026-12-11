@@ -50,19 +50,35 @@ final class ScoreKeeper extends Behaviour
         get => $this->killCount;
     }
 
+    /** Lives lost in this play, for the no-miss bonus. */
+    public int $misses {
+        get => $this->missCount;
+    }
+
+    /** Credits used in this play: the first one, then one for each continue. */
+    public int $credits {
+        get => $this->creditCount;
+    }
+
     private int $points = 0;
     private int $chainMultiplier = 1;
     private int $bestChainMultiplier = 1;
     private int $killCount = 0;
+    private int $missCount = 0;
+    private int $creditCount = 1;
     private float $chainTimeLeft = 0.0;
 
     public function onEnable(): void
     {
         $this->onEvent(EnemyDestroyed::EVENT, $this->recordKill(...));
-        $this->onEvent(PlayerLifeLost::EVENT, fn (PlayerLifeLost $loss) => $this->breakChain());
-        // Continuing costs the score, as in an arcade; kills and the best chain stay for the tally.
+        $this->onEvent(PlayerLifeLost::EVENT, function (PlayerLifeLost $loss): void {
+            $this->missCount++;
+            $this->breakChain();
+        });
+        // Continuing costs the score, as in an arcade; kills, misses and the best chain stay for the tally.
         $this->onEvent(PlayerContinued::EVENT, function (PlayerContinued $continue): void {
             $this->points = 0;
+            $this->creditCount++;
             $this->breakChain();
         });
     }

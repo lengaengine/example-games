@@ -793,9 +793,8 @@
           "properties": {
             "canvasName": "HUD",
             "delay": 1.5,
-            "lifeBonus": 5000,
             "lineInterval": 0.6,
-            "playerTag": "Player",
+            "noMissBonus": 20000,
             "returnDelay": 4.0,
             "tallyLabelName": "Tally Label",
             "titleLabelName": "Stage Clear Label",
@@ -810,7 +809,8 @@
           "properties": {
             "canvasName": "HUD",
             "continueLabelName": "Continue Label",
-            "countFrom": 9,
+            "continues": 3,
+            "countFrom": 10,
             "delay": 1.0,
             "fireButton": "Fire",
             "gameOverTime": 3.0,

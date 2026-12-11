@@ -17,9 +17,10 @@ use Lenga\Engine\SceneManagement\SceneManager;
 use Lenga\Engine\UI\Text;
 
 /**
- * When the last life goes, pauses play and counts down from nine. Pressing
+ * When the last life goes, pauses play and counts down from ten. Pressing
  * Fire before it reaches zero continues with full lives and the score reset;
- * otherwise GAME OVER shows and the game returns to the title screen.
+ * otherwise, or once every continue is used, GAME OVER shows and the game
+ * returns to the title screen.
  */
 final class ContinueCountdown extends Behaviour
 {
@@ -32,9 +33,14 @@ final class ContinueCountdown extends Behaviour
     public float $delay = 1.0;
     #[Tooltip("The number the countdown starts from.")]
     #[Range(3, 20)]
-    public int $countFrom = 9;
+    public int $countFrom = 10;
     #[Tooltip("Seconds GAME OVER shows before the title screen.")]
     public float $gameOverTime = 3.0;
+
+    #[Header("Rules")]
+    #[Tooltip("Continues allowed in one play.")]
+    #[Range(0, 9)]
+    public int $continues = 3;
 
     #[Header("Scenes")]
     public string $titleScene = 'Title';
@@ -48,6 +54,7 @@ final class ContinueCountdown extends Behaviour
     private ContinuePhase $phase = ContinuePhase::Playing;
     private float $phaseTimeLeft = 0.0;
     private int $shownCount = -1;
+    private int $continuesUsed = 0;
 
     public function start(): void
     {
@@ -89,6 +96,11 @@ final class ContinueCountdown extends Behaviour
         }
 
         Time::pauseGameplay();
+        if ($this->continuesUsed >= $this->continues) {
+            $this->showGameOver();
+            return;
+        }
+
         $this->phase = ContinuePhase::Counting;
         $this->phaseTimeLeft = (float) $this->countFrom + 1.0;
         $this->shownCount = -1;
@@ -103,9 +115,7 @@ final class ContinueCountdown extends Behaviour
 
         $count = (int) floor($this->phaseTimeLeft);
         if ($count < 0) {
-            $this->phase = ContinuePhase::GameOver;
-            $this->phaseTimeLeft = $this->gameOverTime;
-            $this->showText('GAME OVER');
+            $this->showGameOver();
             return;
         }
 
@@ -126,8 +136,16 @@ final class ContinueCountdown extends Behaviour
         SceneManager::loadScene($this->titleScene);
     }
 
+    private function showGameOver(): void
+    {
+        $this->phase = ContinuePhase::GameOver;
+        $this->phaseTimeLeft = $this->gameOverTime;
+        $this->showText('GAME OVER');
+    }
+
     private function continuePlay(): void
     {
+        $this->continuesUsed++;
         $this->phase = ContinuePhase::Playing;
         $this->showText(null);
         Time::resumeGameplay();
