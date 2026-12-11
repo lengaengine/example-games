@@ -381,6 +381,68 @@
           "underline": false,
           "useSdf": false,
           "visible": true
+        },
+        {
+          "alignment": "center",
+          "allCaps": false,
+          "allLower": false,
+          "bold": true,
+          "children": [],
+          "color": "#FFFFFF",
+          "enabled": true,
+          "fontPath": "",
+          "fontSize": 64.0,
+          "group": {
+            "alpha": 1.0,
+            "blocksRaycasts": true,
+            "interactable": true
+          },
+          "id": "stage-clear-label-1",
+          "italic": false,
+          "letterSpacing": 0.0,
+          "name": "Continue Label",
+          "outlineColor": "#000000",
+          "outlineDistance": {
+            "x": 1.0,
+            "y": 1.0
+          },
+          "outlineWidth": 0.0,
+          "overflow": "Overflow",
+          "rectTransform": {
+            "anchorMax": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "anchorMin": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "anchoredPosition": {
+              "x": 0.0,
+              "y": 0.0
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "rotation": 0.0,
+            "scale": {
+              "x": 1.0,
+              "y": 1.0
+            },
+            "sizeDelta": {
+              "x": 800.0,
+              "y": 260.0
+            }
+          },
+          "sdfOutlineWidth": 0.0,
+          "sdfSoftness": 0.5,
+          "sortOrder": 0,
+          "text": "CONTINUE?",
+          "type": "Text",
+          "underline": false,
+          "useSdf": false,
+          "visible": true
         }
       ],
       "enabled": true,
@@ -734,8 +796,26 @@
             "lifeBonus": 5000,
             "lineInterval": 0.6,
             "playerTag": "Player",
+            "returnDelay": 4.0,
             "tallyLabelName": "Tally Label",
-            "titleLabelName": "Stage Clear Label"
+            "titleLabelName": "Stage Clear Label",
+            "titleScene": "Title"
+          },
+          "type": "Behaviour"
+        },
+        {
+          "class": "Blasters\\Game\\Scripts\\Arcade\\ContinueCountdown",
+          "enabled": true,
+          "id": "behaviour-6",
+          "properties": {
+            "canvasName": "HUD",
+            "continueLabelName": "Continue Label",
+            "countFrom": 9,
+            "delay": 1.0,
+            "fireButton": "Fire",
+            "gameOverTime": 3.0,
+            "playerTag": "Player",
+            "titleScene": "Title"
           },
           "type": "Behaviour"
         }

@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace Blasters\Game\Scripts\Player;
 
 use Blasters\Game\Scripts\Arcade\EnemyFireCleared;
+use Blasters\Game\Scripts\Arcade\PlayerContinued;
 use Blasters\Game\Scripts\Arcade\PlayerLifeLost;
 use Blasters\Game\Scripts\Weapons\Damageable;
 use Blasters\Game\Scripts\Weapons\DamageKind;
@@ -18,7 +19,7 @@ use Lenga\Engine\Core\Time;
 /**
  * The player's lives. Any hit costs one life and clears all enemy fire;
  * the ship then blinks and ignores hits for a short time. When the last
- * life goes the ship leaves play.
+ * life goes the ship leaves play until the player continues.
  */
 final class PlayerLives extends Behaviour implements Damageable
 {
@@ -95,6 +96,19 @@ final class PlayerLives extends Behaviour implements Damageable
         $this->blinkTimeLeft = 0.0;
     }
 
+    /**
+     * Brings the ship back with full lives after the last one was lost, as
+     * when the player takes a continue. The ship blinks and ignores hits for
+     * a moment, as after any hit.
+     */
+    public function continuePlay(): void
+    {
+        $this->livesLeft = $this->startingLives;
+        $this->gameObject->setActive(true);
+        $this->invulnerableTimeLeft = $this->invulnerableSeconds;
+        $this->blinkTimeLeft = 0.0;
+        $this->emitEvent(PlayerContinued::EVENT, new PlayerContinued($this->livesLeft));
+    }
     private function setShipVisible(bool $visible): void
     {
         if ($this->sprite !== null) {

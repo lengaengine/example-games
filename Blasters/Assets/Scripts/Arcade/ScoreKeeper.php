@@ -60,6 +60,11 @@ final class ScoreKeeper extends Behaviour
     {
         $this->onEvent(EnemyDestroyed::EVENT, $this->recordKill(...));
         $this->onEvent(PlayerLifeLost::EVENT, fn (PlayerLifeLost $loss) => $this->breakChain());
+        // Continuing costs the score, as in an arcade; kills and the best chain stay for the tally.
+        $this->onEvent(PlayerContinued::EVENT, function (PlayerContinued $continue): void {
+            $this->points = 0;
+            $this->breakChain();
+        });
     }
 
     public function update(): void
