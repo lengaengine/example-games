@@ -11,7 +11,7 @@
           "color": "#FFFFFF",
           "enabled": true,
           "fontPath": "",
-          "fontSize": 32.0,
+          "fontSize": 30.0,
           "group": {
             "alpha": 1.0,
             "blocksRaycasts": true,
@@ -38,8 +38,8 @@
               "y": 0.0
             },
             "anchoredPosition": {
-              "x": 32.0,
-              "y": 24.0
+              "x": 40.0,
+              "y": 38.0
             },
             "pivot": {
               "x": 0.0,
@@ -51,14 +51,14 @@
               "y": 1.0
             },
             "sizeDelta": {
-              "x": 420.0,
-              "y": 40.0
+              "x": 136.0,
+              "y": 34.0
             }
           },
           "sdfOutlineWidth": 0.0,
           "sdfSoftness": 0.5,
           "sortOrder": 0,
-          "text": "SCORE 0",
+          "text": "0",
           "type": "Text",
           "underline": false,
           "useSdf": false,
@@ -73,7 +73,7 @@
           "color": "#FFFFFF",
           "enabled": true,
           "fontPath": "",
-          "fontSize": 24.0,
+          "fontSize": 30.0,
           "group": {
             "alpha": 1.0,
             "blocksRaycasts": true,
@@ -100,8 +100,8 @@
               "y": 0.0
             },
             "anchoredPosition": {
-              "x": 32.0,
-              "y": 64.0
+              "x": 186.0,
+              "y": 38.0
             },
             "pivot": {
               "x": 0.0,
@@ -113,8 +113,8 @@
               "y": 1.0
             },
             "sizeDelta": {
-              "x": 420.0,
-              "y": 40.0
+              "x": 80.0,
+              "y": 34.0
             }
           },
           "sdfOutlineWidth": 0.0,
@@ -125,138 +125,6 @@
           "underline": false,
           "useSdf": false,
           "visible": true
-        },
-        {
-          "alignment": "right",
-          "allCaps": false,
-          "allLower": false,
-          "bold": false,
-          "children": [],
-          "color": "#FFFFFF",
-          "enabled": true,
-          "fontPath": "",
-          "fontSize": 32.0,
-          "group": {
-            "alpha": 1.0,
-            "blocksRaycasts": true,
-            "interactable": true
-          },
-          "id": "multiplier-label-1",
-          "italic": false,
-          "letterSpacing": 0.0,
-          "name": "Lives Label",
-          "outlineColor": "#000000",
-          "outlineDistance": {
-            "x": 1.0,
-            "y": 1.0
-          },
-          "outlineWidth": 0.0,
-          "overflow": "Overflow",
-          "rectTransform": {
-            "anchorMax": {
-              "x": 1.0,
-              "y": 0.0
-            },
-            "anchorMin": {
-              "x": 1.0,
-              "y": 0.0
-            },
-            "anchoredPosition": {
-              "x": -32.0,
-              "y": 24.0
-            },
-            "pivot": {
-              "x": 1.0,
-              "y": 0.0
-            },
-            "rotation": 0.0,
-            "scale": {
-              "x": 1.0,
-              "y": 1.0
-            },
-            "sizeDelta": {
-              "x": 420.0,
-              "y": 40.0
-            }
-          },
-          "sdfOutlineWidth": 0.0,
-          "sdfSoftness": 0.5,
-          "sortOrder": 0,
-          "text": "LIVES 3",
-          "type": "Text",
-          "underline": false,
-          "useSdf": false,
-          "visible": true
-        },
-        {
-          "backgroundColor": "#384252",
-          "backgroundImagePath": "",
-          "backgroundSize": {
-            "x": 0.0,
-            "y": 0.0
-          },
-          "children": [],
-          "disabledColor": "#384252B4",
-          "disabledFillColor": "#E8413C",
-          "disabledHandleColor": "#767676",
-          "enabled": true,
-          "fillColor": "#22C59B",
-          "fillImagePath": "",
-          "fillSize": {
-            "x": 0.0,
-            "y": 0.0
-          },
-          "group": {
-            "alpha": 1.0,
-            "blocksRaycasts": true,
-            "interactable": true
-          },
-          "handleColor": "#FFFFFF",
-          "handleImagePath": "",
-          "handleSize": {
-            "x": 0.0,
-            "y": 0.0
-          },
-          "id": "slider",
-          "interactable": false,
-          "maxValue": 1.0,
-          "minValue": 0.0,
-          "name": "Boss Health",
-          "onValueChanged": [],
-          "rectTransform": {
-            "anchorMax": {
-              "x": 0.5,
-              "y": 0.0
-            },
-            "anchorMin": {
-              "x": 0.5,
-              "y": 0.0
-            },
-            "anchoredPosition": {
-              "x": 0.0,
-              "y": 32.0
-            },
-            "pivot": {
-              "x": 0.5,
-              "y": 0.0
-            },
-            "rotation": 0.0,
-            "scale": {
-              "x": 1.0,
-              "y": 1.0
-            },
-            "sizeDelta": {
-              "x": 520.0,
-              "y": 16.0
-            }
-          },
-          "showFocusRing": false,
-          "showHandle": false,
-          "sortOrder": 0,
-          "type": "Slider",
-          "value": 1.0,
-          "visible": true,
-          "wholeNumbers": false
         },
         {
           "alignment": "center",
@@ -443,6 +311,992 @@
           "underline": false,
           "useSdf": false,
           "visible": true
+        },
+        {
+          "children": [],
+          "color": "#FFFFFF",
+          "enabled": true,
+          "group": {
+            "alpha": 1.0,
+            "blocksRaycasts": true,
+            "interactable": true
+          },
+          "id": "image",
+          "name": "Score Panel",
+          "rectTransform": {
+            "anchorMax": {
+              "x": 0.0,
+              "y": 0.0
+            },
+            "anchorMin": {
+              "x": 0.0,
+              "y": 0.0
+            },
+            "anchoredPosition": {
+              "x": 24.0,
+              "y": 16.0
+            },
+            "pivot": {
+              "x": 0.0,
+              "y": 0.0
+            },
+            "rotation": 0.0,
+            "scale": {
+              "x": 1.0,
+              "y": 1.0
+            },
+            "sizeDelta": {
+              "x": 256.0,
+              "y": 64.0
+            }
+          },
+          "sortOrder": -1,
+          "spritePath": "Assets/Art/UI/hud-panel.png",
+          "type": "Image",
+          "visible": true
+        },
+        {
+          "alignment": "left",
+          "allCaps": false,
+          "allLower": false,
+          "bold": false,
+          "children": [],
+          "color": "#FFFFFF",
+          "enabled": true,
+          "fontPath": "",
+          "fontSize": 14.0,
+          "group": {
+            "alpha": 0.7,
+            "blocksRaycasts": true,
+            "interactable": true
+          },
+          "id": "text-3",
+          "italic": false,
+          "letterSpacing": 0.0,
+          "name": "Score Heading",
+          "outlineColor": "#000000",
+          "outlineDistance": {
+            "x": 1.0,
+            "y": 1.0
+          },
+          "outlineWidth": 0.0,
+          "overflow": "Overflow",
+          "rectTransform": {
+            "anchorMax": {
+              "x": 0.0,
+              "y": 0.0
+            },
+            "anchorMin": {
+              "x": 0.0,
+              "y": 0.0
+            },
+            "anchoredPosition": {
+              "x": 40.0,
+              "y": 22.0
+            },
+            "pivot": {
+              "x": 0.0,
+              "y": 0.0
+            },
+            "rotation": 0.0,
+            "scale": {
+              "x": 1.0,
+              "y": 1.0
+            },
+            "sizeDelta": {
+              "x": 120.0,
+              "y": 18.0
+            }
+          },
+          "sdfOutlineWidth": 0.0,
+          "sdfSoftness": 0.5,
+          "sortOrder": 0,
+          "text": "SCORE",
+          "type": "Text",
+          "underline": false,
+          "useSdf": false,
+          "visible": true
+        },
+        {
+          "alignment": "left",
+          "allCaps": false,
+          "allLower": false,
+          "bold": false,
+          "children": [],
+          "color": "#FFFFFF",
+          "enabled": true,
+          "fontPath": "",
+          "fontSize": 14.0,
+          "group": {
+            "alpha": 0.7,
+            "blocksRaycasts": true,
+            "interactable": true
+          },
+          "id": "score-heading-1",
+          "italic": false,
+          "letterSpacing": 0.0,
+          "name": "Chain Heading",
+          "outlineColor": "#000000",
+          "outlineDistance": {
+            "x": 1.0,
+            "y": 1.0
+          },
+          "outlineWidth": 0.0,
+          "overflow": "Overflow",
+          "rectTransform": {
+            "anchorMax": {
+              "x": 0.0,
+              "y": 0.0
+            },
+            "anchorMin": {
+              "x": 0.0,
+              "y": 0.0
+            },
+            "anchoredPosition": {
+              "x": 186.0,
+              "y": 22.0
+            },
+            "pivot": {
+              "x": 0.0,
+              "y": 0.0
+            },
+            "rotation": 0.0,
+            "scale": {
+              "x": 1.0,
+              "y": 1.0
+            },
+            "sizeDelta": {
+              "x": 80.0,
+              "y": 18.0
+            }
+          },
+          "sdfOutlineWidth": 0.0,
+          "sdfSoftness": 0.5,
+          "sortOrder": 0,
+          "text": "CHAIN",
+          "type": "Text",
+          "underline": false,
+          "useSdf": false,
+          "visible": true
+        },
+        {
+          "children": [
+            {
+              "children": [],
+              "color": "#FFFFFF",
+              "enabled": true,
+              "group": {
+                "alpha": 1.0,
+                "blocksRaycasts": true,
+                "interactable": true
+              },
+              "id": "image-1",
+              "name": "Life 1",
+              "rectTransform": {
+                "anchorMax": {
+                  "x": 0.0,
+                  "y": 0.0
+                },
+                "anchorMin": {
+                  "x": 0.0,
+                  "y": 0.0
+                },
+                "anchoredPosition": {
+                  "x": 16.0,
+                  "y": 34.0
+                },
+                "pivot": {
+                  "x": 0.0,
+                  "y": 0.0
+                },
+                "rotation": 0.0,
+                "scale": {
+                  "x": 1.0,
+                  "y": 1.0
+                },
+                "sizeDelta": {
+                  "x": 40.0,
+                  "y": 18.0
+                }
+              },
+              "sortOrder": 0,
+              "spritePath": "Assets/Art/UI/life-icon.png",
+              "type": "Image",
+              "visible": true
+            },
+            {
+              "children": [],
+              "color": "#FFFFFF",
+              "enabled": true,
+              "group": {
+                "alpha": 1.0,
+                "blocksRaycasts": true,
+                "interactable": true
+              },
+              "id": "life-1-1",
+              "name": "Life 2",
+              "rectTransform": {
+                "anchorMax": {
+                  "x": 0.0,
+                  "y": 0.0
+                },
+                "anchorMin": {
+                  "x": 0.0,
+                  "y": 0.0
+                },
+                "anchoredPosition": {
+                  "x": 62.0,
+                  "y": 34.0
+                },
+                "pivot": {
+                  "x": 0.0,
+                  "y": 0.0
+                },
+                "rotation": 0.0,
+                "scale": {
+                  "x": 1.0,
+                  "y": 1.0
+                },
+                "sizeDelta": {
+                  "x": 40.0,
+                  "y": 18.0
+                }
+              },
+              "sortOrder": 0,
+              "spritePath": "Assets/Art/UI/life-icon.png",
+              "type": "Image",
+              "visible": true
+            },
+            {
+              "children": [],
+              "color": "#FFFFFF",
+              "enabled": true,
+              "group": {
+                "alpha": 1.0,
+                "blocksRaycasts": true,
+                "interactable": true
+              },
+              "id": "life-2-1",
+              "name": "Life 3",
+              "rectTransform": {
+                "anchorMax": {
+                  "x": 0.0,
+                  "y": 0.0
+                },
+                "anchorMin": {
+                  "x": 0.0,
+                  "y": 0.0
+                },
+                "anchoredPosition": {
+                  "x": 108.0,
+                  "y": 34.0
+                },
+                "pivot": {
+                  "x": 0.0,
+                  "y": 0.0
+                },
+                "rotation": 0.0,
+                "scale": {
+                  "x": 1.0,
+                  "y": 1.0
+                },
+                "sizeDelta": {
+                  "x": 40.0,
+                  "y": 18.0
+                }
+              },
+              "sortOrder": 0,
+              "spritePath": "Assets/Art/UI/life-icon.png",
+              "type": "Image",
+              "visible": true
+            },
+            {
+              "children": [],
+              "color": "#FFFFFF",
+              "enabled": true,
+              "group": {
+                "alpha": 1.0,
+                "blocksRaycasts": true,
+                "interactable": true
+              },
+              "id": "life-3-1",
+              "name": "Life 4",
+              "rectTransform": {
+                "anchorMax": {
+                  "x": 0.0,
+                  "y": 0.0
+                },
+                "anchorMin": {
+                  "x": 0.0,
+                  "y": 0.0
+                },
+                "anchoredPosition": {
+                  "x": 154.0,
+                  "y": 34.0
+                },
+                "pivot": {
+                  "x": 0.0,
+                  "y": 0.0
+                },
+                "rotation": 0.0,
+                "scale": {
+                  "x": 1.0,
+                  "y": 1.0
+                },
+                "sizeDelta": {
+                  "x": 40.0,
+                  "y": 18.0
+                }
+              },
+              "sortOrder": 0,
+              "spritePath": "Assets/Art/UI/life-icon.png",
+              "type": "Image",
+              "visible": true
+            },
+            {
+              "children": [],
+              "color": "#FFFFFF",
+              "enabled": true,
+              "group": {
+                "alpha": 1.0,
+                "blocksRaycasts": true,
+                "interactable": true
+              },
+              "id": "life-4-1",
+              "name": "Life 5",
+              "rectTransform": {
+                "anchorMax": {
+                  "x": 0.0,
+                  "y": 0.0
+                },
+                "anchorMin": {
+                  "x": 0.0,
+                  "y": 0.0
+                },
+                "anchoredPosition": {
+                  "x": 200.0,
+                  "y": 34.0
+                },
+                "pivot": {
+                  "x": 0.0,
+                  "y": 0.0
+                },
+                "rotation": 0.0,
+                "scale": {
+                  "x": 1.0,
+                  "y": 1.0
+                },
+                "sizeDelta": {
+                  "x": 40.0,
+                  "y": 18.0
+                }
+              },
+              "sortOrder": 0,
+              "spritePath": "Assets/Art/UI/life-icon.png",
+              "type": "Image",
+              "visible": true
+            }
+          ],
+          "color": "#FFFFFF",
+          "enabled": true,
+          "group": {
+            "alpha": 1.0,
+            "blocksRaycasts": true,
+            "interactable": true
+          },
+          "id": "score-panel-1",
+          "name": "Lives Panel",
+          "rectTransform": {
+            "anchorMax": {
+              "x": 1.0,
+              "y": 0.0
+            },
+            "anchorMin": {
+              "x": 1.0,
+              "y": 0.0
+            },
+            "anchoredPosition": {
+              "x": -280.0,
+              "y": 16.0
+            },
+            "pivot": {
+              "x": 0.0,
+              "y": 0.0
+            },
+            "rotation": 0.0,
+            "scale": {
+              "x": 1.0,
+              "y": 1.0
+            },
+            "sizeDelta": {
+              "x": 256.0,
+              "y": 64.0
+            }
+          },
+          "sortOrder": -1,
+          "spritePath": "Assets/Art/UI/hud-panel.png",
+          "type": "Image",
+          "visible": true
+        },
+        {
+          "alignment": "left",
+          "allCaps": false,
+          "allLower": false,
+          "bold": false,
+          "children": [],
+          "color": "#FFFFFF",
+          "enabled": true,
+          "fontPath": "",
+          "fontSize": 14.0,
+          "group": {
+            "alpha": 0.7,
+            "blocksRaycasts": true,
+            "interactable": true
+          },
+          "id": "chain-heading-1",
+          "italic": false,
+          "letterSpacing": 0.0,
+          "name": "Lives Heading",
+          "outlineColor": "#000000",
+          "outlineDistance": {
+            "x": 1.0,
+            "y": 1.0
+          },
+          "outlineWidth": 0.0,
+          "overflow": "Overflow",
+          "rectTransform": {
+            "anchorMax": {
+              "x": 1.0,
+              "y": 0.0
+            },
+            "anchorMin": {
+              "x": 1.0,
+              "y": 0.0
+            },
+            "anchoredPosition": {
+              "x": -264.0,
+              "y": 22.0
+            },
+            "pivot": {
+              "x": 0.0,
+              "y": 0.0
+            },
+            "rotation": 0.0,
+            "scale": {
+              "x": 1.0,
+              "y": 1.0
+            },
+            "sizeDelta": {
+              "x": 80.0,
+              "y": 18.0
+            }
+          },
+          "sdfOutlineWidth": 0.0,
+          "sdfSoftness": 0.5,
+          "sortOrder": 0,
+          "text": "LIVES",
+          "type": "Text",
+          "underline": false,
+          "useSdf": false,
+          "visible": true
+        },
+        {
+          "children": [
+            {
+              "children": [],
+              "color": "#FFFFFF",
+              "enabled": true,
+              "group": {
+                "alpha": 1.0,
+                "blocksRaycasts": true,
+                "interactable": true
+              },
+              "id": "image-2",
+              "name": "Blaster Pip 1",
+              "rectTransform": {
+                "anchorMax": {
+                  "x": 0.0,
+                  "y": 0.0
+                },
+                "anchorMin": {
+                  "x": 0.0,
+                  "y": 0.0
+                },
+                "anchoredPosition": {
+                  "x": 110.0,
+                  "y": 15.0
+                },
+                "pivot": {
+                  "x": 0.0,
+                  "y": 0.0
+                },
+                "rotation": 0.0,
+                "scale": {
+                  "x": 1.0,
+                  "y": 1.0
+                },
+                "sizeDelta": {
+                  "x": 16.0,
+                  "y": 14.0
+                }
+              },
+              "sortOrder": 0,
+              "spritePath": "Assets/Art/UI/blaster-level-pip.png",
+              "type": "Image",
+              "visible": true
+            },
+            {
+              "children": [],
+              "color": "#FFFFFF",
+              "enabled": true,
+              "group": {
+                "alpha": 1.0,
+                "blocksRaycasts": true,
+                "interactable": true
+              },
+              "id": "blaster-pip-1-1",
+              "name": "Blaster Pip 2",
+              "rectTransform": {
+                "anchorMax": {
+                  "x": 0.0,
+                  "y": 0.0
+                },
+                "anchorMin": {
+                  "x": 0.0,
+                  "y": 0.0
+                },
+                "anchoredPosition": {
+                  "x": 130.0,
+                  "y": 15.0
+                },
+                "pivot": {
+                  "x": 0.0,
+                  "y": 0.0
+                },
+                "rotation": 0.0,
+                "scale": {
+                  "x": 1.0,
+                  "y": 1.0
+                },
+                "sizeDelta": {
+                  "x": 16.0,
+                  "y": 14.0
+                }
+              },
+              "sortOrder": 0,
+              "spritePath": "Assets/Art/UI/blaster-level-pip.png",
+              "type": "Image",
+              "visible": true
+            },
+            {
+              "children": [],
+              "color": "#FFFFFF",
+              "enabled": true,
+              "group": {
+                "alpha": 1.0,
+                "blocksRaycasts": true,
+                "interactable": true
+              },
+              "id": "blaster-pip-2-1",
+              "name": "Blaster Pip 3",
+              "rectTransform": {
+                "anchorMax": {
+                  "x": 0.0,
+                  "y": 0.0
+                },
+                "anchorMin": {
+                  "x": 0.0,
+                  "y": 0.0
+                },
+                "anchoredPosition": {
+                  "x": 150.0,
+                  "y": 15.0
+                },
+                "pivot": {
+                  "x": 0.0,
+                  "y": 0.0
+                },
+                "rotation": 0.0,
+                "scale": {
+                  "x": 1.0,
+                  "y": 1.0
+                },
+                "sizeDelta": {
+                  "x": 16.0,
+                  "y": 14.0
+                }
+              },
+              "sortOrder": 0,
+              "spritePath": "Assets/Art/UI/blaster-level-pip.png",
+              "type": "Image",
+              "visible": true
+            }
+          ],
+          "color": "#FFFFFF",
+          "enabled": true,
+          "group": {
+            "alpha": 1.0,
+            "blocksRaycasts": true,
+            "interactable": true
+          },
+          "id": "score-panel-1-1",
+          "name": "Blaster Panel",
+          "rectTransform": {
+            "anchorMax": {
+              "x": 0.0,
+              "y": 1.0
+            },
+            "anchorMin": {
+              "x": 0.0,
+              "y": 1.0
+            },
+            "anchoredPosition": {
+              "x": 24.0,
+              "y": -24.0
+            },
+            "pivot": {
+              "x": 0.0,
+              "y": 1.0
+            },
+            "rotation": 0.0,
+            "scale": {
+              "x": 1.0,
+              "y": 1.0
+            },
+            "sizeDelta": {
+              "x": 172.0,
+              "y": 44.0
+            }
+          },
+          "sortOrder": -1,
+          "spritePath": "Assets/Art/UI/hud-panel.png",
+          "type": "Image",
+          "visible": true
+        },
+        {
+          "alignment": "left",
+          "allCaps": false,
+          "allLower": false,
+          "bold": false,
+          "children": [],
+          "color": "#FFFFFF",
+          "enabled": true,
+          "fontPath": "",
+          "fontSize": 16.0,
+          "group": {
+            "alpha": 1.0,
+            "blocksRaycasts": true,
+            "interactable": true
+          },
+          "id": "lives-heading-1",
+          "italic": false,
+          "letterSpacing": 0.0,
+          "name": "Blaster Heading",
+          "outlineColor": "#000000",
+          "outlineDistance": {
+            "x": 1.0,
+            "y": 1.0
+          },
+          "outlineWidth": 0.0,
+          "overflow": "Overflow",
+          "rectTransform": {
+            "anchorMax": {
+              "x": 0.0,
+              "y": 1.0
+            },
+            "anchorMin": {
+              "x": 0.0,
+              "y": 1.0
+            },
+            "anchoredPosition": {
+              "x": 40.0,
+              "y": -36.0
+            },
+            "pivot": {
+              "x": 0.0,
+              "y": 1.0
+            },
+            "rotation": 0.0,
+            "scale": {
+              "x": 1.0,
+              "y": 1.0
+            },
+            "sizeDelta": {
+              "x": 90.0,
+              "y": 20.0
+            }
+          },
+          "sdfOutlineWidth": 0.0,
+          "sdfSoftness": 0.5,
+          "sortOrder": 0,
+          "text": "BLASTER",
+          "type": "Text",
+          "underline": false,
+          "useSdf": false,
+          "visible": true
+        },
+        {
+          "children": [
+            {
+              "backgroundColor": "#384252",
+              "backgroundImagePath": "",
+              "backgroundSize": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "children": [
+                {
+                  "children": [],
+                  "color": "#FFFFFF",
+                  "enabled": true,
+                  "group": {
+                    "alpha": 1.0,
+                    "blocksRaycasts": true,
+                    "interactable": true
+                  },
+                  "id": "image-4",
+                  "name": "Phase Marker 1",
+                  "rectTransform": {
+                    "anchorMax": {
+                      "x": 0.6,
+                      "y": 1.0
+                    },
+                    "anchorMin": {
+                      "x": 0.6,
+                      "y": 0.0
+                    },
+                    "anchoredPosition": {
+                      "x": 0.0,
+                      "y": 0.0
+                    },
+                    "pivot": {
+                      "x": 0.5,
+                      "y": 0.5
+                    },
+                    "rotation": 0.0,
+                    "scale": {
+                      "x": 1.0,
+                      "y": 1.0
+                    },
+                    "sizeDelta": {
+                      "x": 2.0,
+                      "y": 6.0
+                    }
+                  },
+                  "sortOrder": 0,
+                  "spritePath": "",
+                  "type": "Image",
+                  "visible": true
+                },
+                {
+                  "children": [],
+                  "color": "#FFFFFF",
+                  "enabled": true,
+                  "group": {
+                    "alpha": 1.0,
+                    "blocksRaycasts": true,
+                    "interactable": true
+                  },
+                  "id": "phase-marker-1-1",
+                  "name": "Phase Marker 2",
+                  "rectTransform": {
+                    "anchorMax": {
+                      "x": 0.3,
+                      "y": 1.0
+                    },
+                    "anchorMin": {
+                      "x": 0.3,
+                      "y": 0.0
+                    },
+                    "anchoredPosition": {
+                      "x": 0.0,
+                      "y": 0.0
+                    },
+                    "pivot": {
+                      "x": 0.5,
+                      "y": 0.5
+                    },
+                    "rotation": 0.0,
+                    "scale": {
+                      "x": 1.0,
+                      "y": 1.0
+                    },
+                    "sizeDelta": {
+                      "x": 2.0,
+                      "y": 6.0
+                    }
+                  },
+                  "sortOrder": 0,
+                  "spritePath": "",
+                  "type": "Image",
+                  "visible": true
+                }
+              ],
+              "disabledColor": "#384252B4",
+              "disabledFillColor": "#E8413C",
+              "disabledHandleColor": "#767676",
+              "enabled": true,
+              "fillColor": "#22C59B",
+              "fillImagePath": "",
+              "fillSize": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "group": {
+                "alpha": 1.0,
+                "blocksRaycasts": true,
+                "interactable": true
+              },
+              "handleColor": "#FFFFFF",
+              "handleImagePath": "",
+              "handleSize": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "id": "slider",
+              "interactable": false,
+              "maxValue": 1.0,
+              "minValue": 0.0,
+              "name": "Boss Health",
+              "onValueChanged": [],
+              "rectTransform": {
+                "anchorMax": {
+                  "x": 0.5,
+                  "y": 0.0
+                },
+                "anchorMin": {
+                  "x": 0.5,
+                  "y": 0.5
+                },
+                "anchoredPosition": {
+                  "x": 0.0,
+                  "y": 0.0
+                },
+                "pivot": {
+                  "x": 0.5,
+                  "y": 0.5
+                },
+                "rotation": 0.0,
+                "scale": {
+                  "x": 1.0,
+                  "y": 1.0
+                },
+                "sizeDelta": {
+                  "x": 470.0,
+                  "y": 9.0
+                }
+              },
+              "showFocusRing": false,
+              "showHandle": false,
+              "sortOrder": 0,
+              "type": "Slider",
+              "value": 1.0,
+              "visible": true,
+              "wholeNumbers": false
+            },
+            {
+              "alignment": "center",
+              "allCaps": false,
+              "allLower": false,
+              "bold": false,
+              "children": [],
+              "color": "#FFFFFF",
+              "enabled": true,
+              "fontPath": "",
+              "fontSize": 18.0,
+              "group": {
+                "alpha": 1.0,
+                "blocksRaycasts": true,
+                "interactable": true
+              },
+              "id": "text-4",
+              "italic": false,
+              "letterSpacing": 0.0,
+              "name": "Boss Heading",
+              "outlineColor": "#000000",
+              "outlineDistance": {
+                "x": 1.0,
+                "y": 1.0
+              },
+              "outlineWidth": 0.0,
+              "overflow": "Overflow",
+              "rectTransform": {
+                "anchorMax": {
+                  "x": 0.5,
+                  "y": 0.0
+                },
+                "anchorMin": {
+                  "x": 0.5,
+                  "y": 0.0
+                },
+                "anchoredPosition": {
+                  "x": 0.0,
+                  "y": -2.0
+                },
+                "pivot": {
+                  "x": 0.5,
+                  "y": 1.0
+                },
+                "rotation": 0.0,
+                "scale": {
+                  "x": 1.0,
+                  "y": 1.0
+                },
+                "sizeDelta": {
+                  "x": 120.0,
+                  "y": 22.0
+                }
+              },
+              "sdfOutlineWidth": 0.0,
+              "sdfSoftness": 0.5,
+              "sortOrder": 0,
+              "text": "BOSS",
+              "type": "Text",
+              "underline": false,
+              "useSdf": false,
+              "visible": true
+            }
+          ],
+          "color": "#FFFFFF",
+          "enabled": true,
+          "group": {
+            "alpha": 1.0,
+            "blocksRaycasts": true,
+            "interactable": true
+          },
+          "id": "image-3",
+          "name": "Boss Health Block",
+          "rectTransform": {
+            "anchorMax": {
+              "x": 0.5,
+              "y": 0.0
+            },
+            "anchorMin": {
+              "x": 0.5,
+              "y": 0.0
+            },
+            "anchoredPosition": {
+              "x": 0.0,
+              "y": 46.0
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.0
+            },
+            "rotation": 0.0,
+            "scale": {
+              "x": 1.0,
+              "y": 1.0
+            },
+            "sizeDelta": {
+              "x": 484.0,
+              "y": 25.0
+            }
+          },
+          "sortOrder": 0,
+          "spritePath": "Assets/Art/UI/boss-health-frame.png",
+          "type": "Image",
+          "visible": true
         }
       ],
       "enabled": true,
@@ -541,11 +1395,24 @@
           "enabled": true,
           "id": "behaviour-2",
           "properties": {
+            "blasterPanelName": "Blaster Panel",
             "canvasName": "HUD",
-            "livesLabelName": "Lives Label",
+            "litPipColor": {
+              "a": 255,
+              "b": 255,
+              "g": 212,
+              "r": 119
+            },
+            "livesPanelName": "Lives Panel",
             "multiplierLabelName": "Multiplier Label",
             "playerTag": "Player",
-            "scoreLabelName": "Score Label"
+            "scoreLabelName": "Score Label",
+            "unlitPipColor": {
+              "a": 255,
+              "b": 91,
+              "g": 62,
+              "r": 48
+            }
           },
           "type": "Behaviour"
         },
@@ -781,6 +1648,7 @@
           "enabled": true,
           "id": "behaviour-4",
           "properties": {
+            "blockName": "Boss Health Block",
             "canvasName": "HUD",
             "sliderName": "Boss Health"
           },

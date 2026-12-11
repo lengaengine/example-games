@@ -5,18 +5,26 @@ declare(strict_types=1);
 namespace Blasters\Game\Scripts\Arcade;
 
 use Blasters\Game\Scripts\Player\PlayerLives;
+use Blasters\Game\Scripts\Weapons\Gun;
 use Lenga\Engine\Attributes\Header;
 use Lenga\Engine\Attributes\Tooltip;
 use Lenga\Engine\Core\Behaviour;
+use Lenga\Engine\Core\Color;
 use Lenga\Engine\Core\GameObject;
 use Lenga\Engine\SceneManagement\Scene;
+use Lenga\Engine\UI\Image;
 use Lenga\Engine\UI\Text;
+use Lenga\Engine\UI\UIElement;
 
 /**
- * Shows the score, the chain multiplier and the lives left on the HUD canvas.
+ * Shows the score, the chain multiplier, the lives left and the Blaster's
+ * power level on the HUD canvas.
  *
- * Put it on the object that holds the {@see ScoreKeeper}. Labels are only
- * rewritten when their value changes.
+ * Put it on the object that holds the {@see ScoreKeeper}. Lives show as the
+ * children of the lives panel: one ship icon per life, so give the panel as
+ * many icons as a player can hold. The Blaster gauge lights the first pips of
+ * its panel up to the Gun's power level. Everything is only redrawn when its value
+ * changes.
  */
 final class ArcadeHud extends Behaviour
 {
@@ -24,30 +32,52 @@ final class ArcadeHud extends Behaviour
     public string $canvasName = 'HUD';
     public string $scoreLabelName = 'Score Label';
     public string $multiplierLabelName = 'Multiplier Label';
-    public string $livesLabelName = 'Lives Label';
+
+    #[Header("Lives")]
+    #[Tooltip("Panel whose child images are the life icons, one per life.")]
+    public string $livesPanelName = 'Lives Panel';
+
+    #[Header("Blaster gauge")]
+    #[Tooltip("Panel whose child images are the power pips, weakest first.")]
+    public string $blasterPanelName = 'Blaster Panel';
+    #[Tooltip("Colour of a pip at or below the current power level.")]
+    public Color $litPipColor;
+    #[Tooltip("Colour of a pip above the current power level.")]
+    public Color $unlitPipColor;
 
     #[Header("Player")]
-    #[Tooltip("Tag of the object that holds PlayerLives.")]
+    #[Tooltip("Tag of the object that holds PlayerLives and the Gun.")]
     public string $playerTag = 'Player';
 
     private ?ScoreKeeper $scoreKeeper = null;
     private ?PlayerLives $playerLives = null;
+    private ?Gun $gun = null;
     private ?Text $scoreLabel = null;
     private ?Text $multiplierLabel = null;
-    private ?Text $livesLabel = null;
+    /** @var list<UIElement> */
+    private array $lifeIcons = [];
+    /** @var list<Image> */
+    private array $blasterPips = [];
     private ?int $shownScore = null;
     private ?int $shownMultiplier = null;
     private ?int $shownLives = null;
+    private ?int $shownPowerLevel = null;
 
     public function start(): void
     {
         $this->scoreKeeper = $this->gameObject->getComponent(ScoreKeeper::class);
-        $this->playerLives = GameObject::findWithTag($this->playerTag)?->getComponent(PlayerLives::class);
+        $player = GameObject::findWithTag($this->playerTag);
+        $this->playerLives = $player?->getComponent(PlayerLives::class);
+        $this->gun = $player?->getComponent(Gun::class);
 
         $canvas = Scene::getActive()?->findCanvas($this->canvasName);
         $this->scoreLabel = $canvas?->findTextByName($this->scoreLabelName);
         $this->multiplierLabel = $canvas?->findTextByName($this->multiplierLabelName);
-        $this->livesLabel = $canvas?->findTextByName($this->livesLabelName);
+        $this->lifeIcons = $canvas?->findElementByName($this->livesPanelName)?->getChildren() ?? [];
+        $this->blasterPips = array_values(array_filter(
+            $canvas?->findElementByName($this->blasterPanelName)?->getChildren() ?? [],
+            static fn (UIElement $element): bool => $element instanceof Image,
+        ));
 
         $this->showLives($this->playerLives?->lives ?? 0);
     }
@@ -60,13 +90,15 @@ final class ArcadeHud extends Behaviour
 
     public function update(): void
     {
+        $this->showPowerLevel($this->gun?->level ?? 0);
+
         if ($this->scoreKeeper === null) {
             return;
         }
 
         $score = $this->scoreKeeper->score;
         if ($score !== $this->shownScore && $this->scoreLabel !== null) {
-            $this->scoreLabel->text = 'SCORE ' . number_format($score);
+            $this->scoreLabel->text = number_format($score);
             $this->shownScore = $score;
         }
 
@@ -79,11 +111,25 @@ final class ArcadeHud extends Behaviour
 
     private function showLives(int $lives): void
     {
-        if ($lives === $this->shownLives || $this->livesLabel === null) {
+        if ($lives === $this->shownLives) {
             return;
         }
 
-        $this->livesLabel->text = 'LIVES ' . $lives;
+        foreach ($this->lifeIcons as $index => $icon) {
+            $icon->visible = $index < $lives;
+        }
         $this->shownLives = $lives;
+    }
+
+    private function showPowerLevel(int $level): void
+    {
+        if ($level === $this->shownPowerLevel) {
+            return;
+        }
+
+        foreach ($this->blasterPips as $index => $pip) {
+            $pip->color = $index < $level ? $this->litPipColor : $this->unlitPipColor;
+        }
+        $this->shownPowerLevel = $level;
     }
 }
