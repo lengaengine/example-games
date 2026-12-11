@@ -31,7 +31,7 @@ final class ContinueCountdown extends Behaviour
     #[Header("Timing")]
     #[Tooltip("Seconds after the ship is lost before the countdown appears.")]
     public float $delay = 1.0;
-    #[Tooltip("The number the countdown starts from.")]
+    #[Tooltip("The number the countdown starts from; it lasts this many seconds.")]
     #[Range(3, 20)]
     public int $countFrom = 10;
     #[Tooltip("Seconds GAME OVER shows before the title screen.")]
@@ -102,7 +102,7 @@ final class ContinueCountdown extends Behaviour
         }
 
         $this->phase = ContinuePhase::Counting;
-        $this->phaseTimeLeft = (float) $this->countFrom + 1.0;
+        $this->phaseTimeLeft = (float) $this->countFrom;
         $this->shownCount = -1;
     }
 
@@ -113,12 +113,13 @@ final class ContinueCountdown extends Behaviour
             return;
         }
 
-        $count = (int) floor($this->phaseTimeLeft);
-        if ($count < 0) {
+        if ($this->phaseTimeLeft <= 0.0) {
             $this->showGameOver();
             return;
         }
 
+        // Shows countFrom down to 1, one number a second, so the countdown lasts countFrom seconds.
+        $count = (int) ceil($this->phaseTimeLeft);
         if ($count !== $this->shownCount) {
             $this->shownCount = $count;
             $this->showText("CONTINUE?\n" . $count . "\nPRESS FIRE");
