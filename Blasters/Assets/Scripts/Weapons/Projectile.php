@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace Blasters\Game\Scripts\Weapons;
 
 use Blasters\Game\Scripts\Arcade\EnemyFireCleared;
+use Blasters\Game\Scripts\Arcade\ShotLanded;
 use Lenga\Engine\Attributes\Header;
 use Lenga\Engine\Attributes\Tooltip;
 use Lenga\Engine\Core\Behaviour;
@@ -86,6 +87,7 @@ final class Projectile extends Behaviour
             return;
         }
 
+        $this->emitEvent(ShotLanded::EVENT, new ShotLanded($this->transform->position, $this->targetTag));
         foreach ($target->getComponents() as $component) {
             if ($component instanceof Damageable) {
                 $component->takeDamage($this->damage, $this->kind);

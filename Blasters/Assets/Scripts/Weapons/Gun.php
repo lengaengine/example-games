@@ -13,6 +13,7 @@ use Lenga\Engine\Audio\AudioSource;
 use Lenga\Engine\Core\Behaviour;
 use Lenga\Engine\Core\Debug;
 use Lenga\Engine\Core\GameObject;
+use Lenga\Engine\Core\ParticleSystem;
 use Lenga\Engine\Core\Time;
 use Lenga\Engine\Core\Transform;
 use Lenga\Engine\Core\Vector2;
@@ -43,6 +44,12 @@ final class Gun extends Behaviour
     #[Tooltip("The level the ship starts with, counted from 1.")]
     #[Range(1, 5)]
     public int $startingLevel = 1;
+
+    #[Header("Muzzle flash")]
+    #[Tooltip("Bursts once for each volley. Set its emission rate to 0.")]
+    public ?ParticleSystem $muzzleFlash = null;
+    #[Range(1, 20)]
+    public int $flashParticles = 3;
 
     #[Header("Sound")]
     #[Tooltip("Plays once for each volley.")]
@@ -121,6 +128,7 @@ final class Gun extends Behaviour
 
         $this->cooldown = 1.0 / $this->shotsPerSecond;
         $this->shotSound?->play();
+        $this->muzzleFlash?->emit($this->flashParticles);
 
         return true;
     }
