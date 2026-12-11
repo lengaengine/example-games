@@ -18,6 +18,8 @@ use Lenga\Engine\SceneManagement\Scene;
 use Lenga\Engine\SceneManagement\SceneManager;
 use Lenga\Engine\UI\Button;
 use Lenga\Engine\UI\Canvas;
+use Lenga\Engine\UI\Slider;
+use Lenga\Engine\UI\Text;
 use Lenga\Engine\UI\UIElement;
 
 /**
@@ -43,7 +45,11 @@ use Lenga\Engine\UI\UIElement;
  * A {@see TitleMotion} on the same object animates the Wordmark, Press Start
  * and the Background. The Focus Cursor moves under whichever control has focus on the menu screens,
  * so author it as a child of a row, placed relative to that row: for example
- * anchored to its left middle. It hides on Press Start and the scores.
+ * anchored to its left middle. It hides on Press Start and the scores. Its
+ * child Focus Rail shows beside buttons and hides beside sliders.
+ *
+ * Options shows each volume as a percentage in Music Value and SFX Value, and
+ * the difficulty in Difficulty Value.
  */
 final class TitleMenu extends Behaviour
 {
@@ -64,6 +70,8 @@ final class TitleMenu extends Behaviour
 
     #[Header("Focus cursor")]
     public string $focusCursorName = 'Focus Cursor';
+    #[Tooltip("A child of the Focus Cursor that shows beside buttons only.")]
+    public string $focusRailName = 'Focus Rail';
 
     #[Header("Start panel")]
     public string $startPanelName = 'Start Panel';
@@ -100,7 +108,10 @@ final class TitleMenu extends Behaviour
     public string $optionsPanelName = 'Options Panel';
     public string $musicSliderName = 'Music Slider';
     public string $sfxSliderName = 'SFX Slider';
+    public string $musicValueName = 'Music Value';
+    public string $sfxValueName = 'SFX Value';
     public string $difficultyButtonName = 'Difficulty Button';
+    public string $difficultyValueName = 'Difficulty Value';
     public string $optionsBackButtonName = 'Options Back Button';
 
     private ?Canvas $canvas = null;
@@ -117,11 +128,14 @@ final class TitleMenu extends Behaviour
     private ?Button $storyButton = null;
     private ?Button $timeAttackButton = null;
     private ?Button $modeBackButton = null;
+    private ?Slider $musicSlider = null;
     private ?Button $difficultyButton = null;
+    private ?Text $difficultyValue = null;
     private ?Button $optionsBackButton = null;
     private ?HighScoreColumns $attractScores = null;
     private ?TitleMotion $motion = null;
     private ?UIElement $focusCursor = null;
+    private ?UIElement $focusRail = null;
     private ?int $cursorRowId = null;
     private ?MenuSounds $sounds = null;
     private TitleView $view = TitleView::Start;
@@ -150,6 +164,8 @@ final class TitleMenu extends Behaviour
         $this->difficultyButton = $canvas?->findButtonByName($this->difficultyButtonName);
         $this->optionsBackButton = $canvas?->findButtonByName($this->optionsBackButtonName);
         $this->focusCursor = $canvas?->findElementByName($this->focusCursorName);
+        $this->focusRail = $canvas?->findElementByName($this->focusRailName);
+        $this->difficultyValue = $canvas?->findTextByName($this->difficultyValueName);
         $this->attractScores = HighScoreColumns::find(
             $canvas,
             $this->attractHeadingName,
@@ -159,9 +175,12 @@ final class TitleMenu extends Behaviour
             $this->attractCreditsColumnName,
         );
 
+        $this->musicSlider = $canvas?->findSliderByName($this->musicSliderName);
         VolumeSliders::bind(
-            $canvas?->findSliderByName($this->musicSliderName),
+            $this->musicSlider,
             $canvas?->findSliderByName($this->sfxSliderName),
+            $canvas?->findTextByName($this->musicValueName),
+            $canvas?->findTextByName($this->sfxValueName),
         );
 
         $this->showDifficulty();
@@ -290,6 +309,9 @@ final class TitleMenu extends Behaviour
         $this->focusCursor->visible = $focused !== null;
         if ($focused !== null && $focused->getId() !== $this->cursorRowId) {
             $this->focusCursor->setParent($focused);
+            if ($this->focusRail !== null) {
+                $this->focusRail->visible = $focused instanceof Button;
+            }
         }
         $this->cursorRowId = $focused?->getId();
     }
@@ -312,7 +334,7 @@ final class TitleMenu extends Behaviour
             TitleView::Attract => null,
             TitleView::Main => $this->playButton,
             TitleView::Mode => $this->arcadeButton,
-            TitleView::Options => $this->difficultyButton,
+            TitleView::Options => $this->musicSlider,
         };
     }
 
@@ -330,8 +352,8 @@ final class TitleMenu extends Behaviour
 
     private function showDifficulty(): void
     {
-        if ($this->difficultyButton !== null) {
-            $this->difficultyButton->text = 'DIFFICULTY  ' . GameSettings::getDifficulty()->label();
+        if ($this->difficultyValue !== null) {
+            $this->difficultyValue->text = GameSettings::getDifficulty()->label();
         }
     }
 }
