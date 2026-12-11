@@ -17,7 +17,13 @@
       "maxFrames": 1,
       "spacingX": 0,
       "spacingY": 0,
-      "texturePath": "Assets/Sprites/Player Ship/spritesheet.png"
-    }
+      "texturePath": {
+        "__lengaAssetReference": 1,
+        "assetId": "6d1b975b34334ef0df66c08313b4b23c",
+        "assetKind": "Texture2D",
+        "assetPath": "Assets/Art/Player/player-ship-bank-down.png"
+      }
+    },
+    "version": 2
   }
 }

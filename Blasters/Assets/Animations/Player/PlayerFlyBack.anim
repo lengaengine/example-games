@@ -17,7 +17,13 @@
       "maxFrames": 1,
       "spacingX": 0,
       "spacingY": 0,
-      "texturePath": "Assets/Sprites/Player Ship/spritesheet.png"
-    }
+      "texturePath": {
+        "__lengaAssetReference": 1,
+        "assetId": "53fc2b271169fdad0ae76672544f7a24",
+        "assetKind": "Texture2D",
+        "assetPath": "Assets/Art/Player/player-ship.png"
+      }
+    },
+    "version": 2
   }
 }
