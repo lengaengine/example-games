@@ -485,9 +485,9 @@
           "version": 3
         },
         "content": {
-          "sha256": "19eb65af460290e61daf03152e982d3cef5ab71b82ac4e6f2305201111790232",
-          "size": 1547431,
-          "stamp": "mac:1796970194:675953804"
+          "sha256": "0c038ee21311082d6e4ba4c9912d70aa7c02b4d2ecca8752d11d0daf5257872e",
+          "size": 2016705,
+          "stamp": "mac:1796974068:754077592"
         },
         "path": "Assets/Art/Branding/blasters-title-art.png"
       },
@@ -827,9 +827,9 @@
           "version": 3
         },
         "content": {
-          "sha256": "4d8d268f7cc5a50d809c17f099490dc3f9aa4a87605de6b701f22f10ee88c883",
-          "size": 20761,
-          "stamp": "mac:1796916679:684486345"
+          "sha256": "8b2ca787e65a4aac70c27ee6f4924a02c5e285996e766d0020212500c1c42c8f",
+          "size": 22903,
+          "stamp": "mac:1796974068:746845996"
         },
         "path": "Assets/Art/Player/player-ship-bank-down.png"
       },
@@ -846,9 +846,9 @@
           "version": 3
         },
         "content": {
-          "sha256": "503cdcbec7c51a8045c5ba3b011cbf491ed9fd2baea2ecaf15d8ba25a6673c2c",
-          "size": 19381,
-          "stamp": "mac:1796916679:697424044"
+          "sha256": "f3db8e543cb070162b782bbcd407d060d84440f77317c57892dfc5d3311fe621",
+          "size": 21407,
+          "stamp": "mac:1796974068:743647901"
         },
         "path": "Assets/Art/Player/player-ship-bank-up.png"
       },
@@ -865,9 +865,9 @@
           "version": 3
         },
         "content": {
-          "sha256": "ab4bcbae7b620dbee4e999490bf3a0042f97ab990eecd296f33ca736a8a8beb0",
-          "size": 18299,
-          "stamp": "mac:1796916679:705980578"
+          "sha256": "fde7879b5e68770bc87b4bf5999b2c4a9cf0da9714752b7974c38143639200a3",
+          "size": 19062,
+          "stamp": "mac:1796974068:740576014"
         },
         "path": "Assets/Art/Player/player-ship.png"
       },
@@ -1112,9 +1112,9 @@
           "version": 3
         },
         "content": {
-          "sha256": "d001f8c8514d4636535990333d089778ec49f9ce22a463b14bab373ac17bfce9",
-          "size": 2128,
-          "stamp": "mac:1796916839:738014983"
+          "sha256": "60858ff36717ad72844d0bb5b7da18557ccbcf66d3dbf023f6e7ec31f9da8b44",
+          "size": 2208,
+          "stamp": "mac:1796974068:749570886"
         },
         "path": "Assets/Art/UI/life-icon.png"
       },
@@ -1309,9 +1309,9 @@
       },
       {
         "content": {
-          "sha256": "7e4dd9932ced77969adc016a52419e6bf5c95924d2ee50c1346fc1ee600d2734",
-          "size": 64265,
-          "stamp": "mac:1796971161:672924742"
+          "sha256": "2a8465a2b97f28d22f936304f9d4689e6b8641a4d725be5da6f0147679dff707",
+          "size": 64262,
+          "stamp": "mac:1796972146:737672163"
         },
         "identity": {
           "assetId": "13baba8b90316941f4cccce80d19419d",
@@ -1381,9 +1381,9 @@
       },
       {
         "content": {
-          "sha256": "0c3edf6c918518015ccb59cb3854a8c6ebbe75f1a7826eda50e8d4ce055eabd5",
-          "size": 4817,
-          "stamp": "mac:1796972092:399825450"
+          "sha256": "0c890bda593fbb829b8957f9d469952f34e29fd4d92d54d2507cf078d7100c3a",
+          "size": 4956,
+          "stamp": "mac:1796972281:4864369"
         },
         "identity": {
           "assetId": "04a7dd440e1bee494221c0e624b22f69",
