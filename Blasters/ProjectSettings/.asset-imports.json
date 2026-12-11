@@ -507,6 +507,42 @@
       },
       {
         "assetImport": {
+          "assetId": "58d40f2c85abee6c896af8c12c7fe81d",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "5776f58fad281317b1e78446e62785994033070b484f32dfe1fca2580c38ce6b",
+          "size": 2294768,
+          "stamp": "mac:1797024478:713894029"
+        },
+        "path": "Assets/Art/Branding/blasters-title-orbital-dawn-1080p.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "3452c4005048de59c64aa283de432187",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "4acc734d290ce955bba0a973a046ba9490bf3e324bc06300cb585a9b2f8429cd",
+          "size": 1129601,
+          "stamp": "mac:1797024478:462844527"
+        },
+        "path": "Assets/Art/Branding/blasters-title-orbital-dawn.png"
+      },
+      {
+        "assetImport": {
           "assetId": "e67f417eb0af5f6cec0013e0e4ff153a",
           "texture": {
             "alphaIsTransparency": false,
@@ -540,6 +576,42 @@
           "stamp": "mac:1796916589:151846014"
         },
         "path": "Assets/Art/Branding/blasters-wordmark.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "c1ed9bac357ab86ef41fc9c934739f18",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "03b907f34a3d47dc00787f42cb903896db2d57187029f5be90c7c1071a0ae9a3",
+          "size": 273,
+          "stamp": "mac:1797024478:793544785"
+        },
+        "path": "Assets/Art/Branding/title-focus-cursor.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "5d0588086d2689db3a48765939fd9342",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "c325922e989ca2dd724de76f52362e7dc4c4fa5a70f4814703f91f11d0363791",
+          "size": 377,
+          "stamp": "mac:1797024478:793048572"
+        },
+        "path": "Assets/Art/Branding/title-mode-lock.png"
       },
       {
         "assetImport": {
