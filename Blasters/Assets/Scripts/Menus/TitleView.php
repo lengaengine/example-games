@@ -1,0 +1,23 @@
+<?php
+
+declare(strict_types=1);
+
+namespace Blasters\Game\Scripts\Menus;
+
+/**
+ * The screens of the title menu. Each one is a panel on the menu canvas, and
+ * only one shows at a time.
+ */
+enum TitleView
+{
+    /** The wordmark and Press Start. */
+    case Start;
+    /** The high score table, shown when the title is left alone. */
+    case Attract;
+    /** Play, Options and Quit. */
+    case Main;
+    /** Arcade, the locked modes and Back. */
+    case Mode;
+    /** The volume sliders, Difficulty and Back. */
+    case Options;
+}

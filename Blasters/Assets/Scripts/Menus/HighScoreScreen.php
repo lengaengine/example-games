@@ -25,9 +25,8 @@ use Lenga\Engine\UI\Text;
  * score makes the table, the player enters three initials first: Up and Down
  * change the letter, Fire or Right takes it, Cancel or Left goes back one.
  *
- * The table is four Text columns, each a heading line and then one line per
- * place. Place the row highlight over the first place; it moves to the new
- * score's line.
+ * The table is four Text columns, written by {@see HighScoreColumns}. Place
+ * the row highlight over the first place; it moves to the new score's line.
  *
  * A {@see MenuSounds} on the same object plays a tick for each letter change,
  * the confirm sound for each initial taken and the cancel sound for going back.
@@ -65,10 +64,7 @@ final class HighScoreScreen extends Behaviour
     public float $showTime = 12.0;
     public string $titleScene = 'Title';
 
-    private ?Text $rankColumn = null;
-    private ?Text $nameColumn = null;
-    private ?Text $scoreColumn = null;
-    private ?Text $creditsColumn = null;
+    private ?HighScoreColumns $columns = null;
     private ?Text $promptLabel = null;
     private ?Image $rowHighlight = null;
     private ?FinishedRun $run = null;
@@ -90,21 +86,20 @@ final class HighScoreScreen extends Behaviour
     {
         $this->sounds = $this->gameObject->getComponent(MenuSounds::class);
         $canvas = Scene::getActive()?->findCanvas($this->canvasName);
-        $this->rankColumn = $canvas?->findTextByName($this->rankColumnName);
-        $this->nameColumn = $canvas?->findTextByName($this->nameColumnName);
-        $this->scoreColumn = $canvas?->findTextByName($this->scoreColumnName);
-        $this->creditsColumn = $canvas?->findTextByName($this->creditsColumnName);
+        $this->columns = HighScoreColumns::find(
+            $canvas,
+            $this->headingLabelName,
+            $this->rankColumnName,
+            $this->nameColumnName,
+            $this->scoreColumnName,
+            $this->creditsColumnName,
+        );
         $this->promptLabel = $canvas?->findTextByName($this->promptLabelName);
         $element = $canvas?->findElementByName($this->rowHighlightName);
         $this->rowHighlight = $element instanceof Image ? $element : null;
 
         $this->run = FinishedRun::take();
         $this->difficulty = $this->run?->difficulty ?? GameSettings::getDifficulty();
-        $heading = $canvas?->findTextByName($this->headingLabelName);
-        if ($heading !== null) {
-            $heading->text = 'HIGH SCORES - ' . $this->difficulty->label();
-        }
-
         $this->newPlace = $this->run === null ? null : HighScoreTable::placeFor($this->difficulty, $this->run->score);
         $this->entering = $this->newPlace !== null;
         $this->placeHighlight();
@@ -198,22 +193,7 @@ final class HighScoreScreen extends Behaviour
             array_splice($scores, $this->newPlace, 0, [new HighScore($this->initialsBeingEntered(), $this->run->score, $this->run->credits)]);
         }
 
-        $ranks = ['RANK'];
-        $names = ['NAME'];
-        $points = ['SCORE'];
-        $credits = ['CREDITS'];
-        for ($place = 0; $place < HighScoreTable::SIZE; $place++) {
-            $entry = $scores[$place] ?? null;
-            $ranks[] = self::ordinal($place + 1);
-            $names[] = $entry?->initials ?? '---';
-            $points[] = $entry === null ? '-' : number_format($entry->score);
-            $credits[] = $entry === null ? '-' : (string) $entry->credits;
-        }
-
-        $this->setText($this->rankColumn, implode("\n", $ranks));
-        $this->setText($this->nameColumn, implode("\n", $names));
-        $this->setText($this->scoreColumn, implode("\n", $points));
-        $this->setText($this->creditsColumn, implode("\n", $credits));
+        $this->columns?->show($this->difficulty, $scores);
         $this->setText($this->promptLabel, match (true) {
             $this->entering => 'NEW HIGH SCORE!   ENTER YOUR INITIALS',
             $this->run !== null && $this->newPlace === null => 'YOUR SCORE   ' . number_format($this->run->score) . '   PRESS FIRE',
@@ -254,16 +234,5 @@ final class HighScoreScreen extends Behaviour
         if ($label !== null && $label->text !== $text) {
             $label->text = $text;
         }
-    }
-
-    private static function ordinal(int $place): string
-    {
-        return $place . match (true) {
-            $place % 100 >= 11 && $place % 100 <= 13 => 'TH',
-            $place % 10 === 1 => 'ST',
-            $place % 10 === 2 => 'ND',
-            $place % 10 === 3 => 'RD',
-            default => 'TH',
-        };
     }
 }
