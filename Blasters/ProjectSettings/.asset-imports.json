@@ -1176,25 +1176,6 @@
         "path": "Assets/Art/UI/slider-track.png"
       },
       {
-        "assetImport": {
-          "assetId": "296e254bb593e74972735a8f6bfebe62",
-          "texture": {
-            "alphaIsTransparency": false,
-            "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
-          },
-          "type": "Texture2D",
-          "version": 3
-        },
-        "content": {
-          "sha256": "60687a118235c3fd4b4caf8d318dbf30943420663f6ddef9e8643fb3b98bd746",
-          "size": 3231094,
-          "stamp": "mac:1774838868:987982799"
-        },
-        "path": "Assets/Images/Space BG.png"
-      },
-      {
         "content": {
           "sha256": "c4a51b9e333c8541fd7a47c7095269a8256f5bb44998a79db57cc18bfc12bbc6",
           "size": 8723,
@@ -1328,9 +1309,9 @@
       },
       {
         "content": {
-          "sha256": "f89b08e4bbf5c640b20efbd4d01012688a2e013737cab78405f0b012453fefcc",
-          "size": 65169,
-          "stamp": "mac:1796948672:978232616"
+          "sha256": "7e4dd9932ced77969adc016a52419e6bf5c95924d2ee50c1346fc1ee600d2734",
+          "size": 64265,
+          "stamp": "mac:1796971161:672924742"
         },
         "identity": {
           "assetId": "13baba8b90316941f4cccce80d19419d",
@@ -1860,10 +1841,12 @@
           "stamp": "mac:1776934979:973757136"
         },
         "path": "Assets/Sprites/Player Ship/spritesheet.png"
-      },
+      }
+    ],
+    "missing": [
       {
         "assetImport": {
-          "assetId": "6fc57b08b414e16e29c67d9e2f2a7ace",
+          "assetId": "08d58699a4a3fc7532c000db7b63c323",
           "audio": {
             "usage": "SoundEffect"
           },
@@ -1871,31 +1854,15 @@
           "version": 3
         },
         "content": {
-          "sha256": "9496f50923ed6af94d6a175a3f2450ae6c5c971a5fbb2af37d6e29e4675b2a6b",
-          "size": 60150,
-          "stamp": "mac:1776328703:184452547"
+          "sha256": "75ecf0ead5cdf89bfb35b77463bedcdc4e2c0a2ac706d774dda30e63ef1d264c",
+          "size": 21008,
+          "stamp": "mac:1776328703:189186500"
         },
-        "path": "Assets/Sprites/SpaceQuestAssets/Boss_Spawn.mp3"
+        "path": "Assets/Sprites/SpaceQuestAssets/locustCharge.mp3"
       },
       {
         "assetImport": {
-          "assetId": "a48746a9545d9172a35ae19078fec12c",
-          "audio": {
-            "usage": "SoundEffect"
-          },
-          "type": "Audio",
-          "version": 3
-        },
-        "content": {
-          "sha256": "244b96090b9d44a6d7e70c5e9568e097b88578032edf36f0a4b473f65cac160f",
-          "size": 19105,
-          "stamp": "mac:1776328703:192219786"
-        },
-        "path": "Assets/Sprites/SpaceQuestAssets/Swipe.mp3"
-      },
-      {
-        "assetImport": {
-          "assetId": "97b5e231ae642dcb011ed1c2bd3d819b",
+          "assetId": "0a0f194ae0424741af159a35d8b13ddd",
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
@@ -1906,27 +1873,30 @@
           "version": 3
         },
         "content": {
-          "sha256": "a019081704466e52b1fc66f9503bcacb4ddf8dee42455421dc5f50749ac32af2",
-          "size": 46256,
-          "stamp": "mac:1776328703:178140500"
+          "sha256": "34123be9da95c87c6e257160f69f9727b6269cc56d8473dcceefce8788ed2a70",
+          "size": 563755,
+          "stamp": "mac:1774839087:289719009"
         },
-        "path": "Assets/Sprites/SpaceQuestAssets/asteroid_sprite.png"
+        "path": "Assets/Sprites/enemy-ship-1.png"
       },
       {
         "assetImport": {
-          "assetId": "dc3555c16ee301180d064f44b9d0bbd8",
-          "audio": {
-            "usage": "SoundEffect"
+          "assetId": "0a554ac0db0891e14b15bf1bbaaadf8b",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false,
+            "wrap": "Repeat"
           },
-          "type": "Audio",
+          "type": "Texture2D",
           "version": 3
         },
         "content": {
-          "sha256": "282a1f060007a851f35454b84e55259fea0c8ff925f17f0bd43ea1d16d7e7431",
-          "size": 20415,
-          "stamp": "mac:1776328703:191537603"
+          "sha256": "e4557c1e39d4ef64450225bd87fe1f191dd06987924d45a8d3d7da69ef737a88",
+          "size": 13514,
+          "stamp": "mac:1776328703:186941095"
         },
-        "path": "Assets/Sprites/SpaceQuestAssets/beetleDestroy.mp3"
+        "path": "Assets/Sprites/SpaceQuestAssets/player_sprite.png"
       },
       {
         "assetImport": {
@@ -1946,7 +1916,7 @@
       },
       {
         "assetImport": {
-          "assetId": "9bb74a3997d2fb8afb6639986c85d4e2",
+          "assetId": "1a0dc37ca24cbda3b78b1172b3281fed",
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
@@ -1957,258 +1927,11 @@
           "version": 3
         },
         "content": {
-          "sha256": "14fbaf7e3b17ce6a5d372f6352c614b3f22e4a1ba5361f376374d5335b310b1b",
-          "size": 40020,
-          "stamp": "mac:1776328703:189546631"
+          "sha256": "301113bc266001cfce4f33b53b0f51f372ef78a1ec0979ac904637148c1e11b4",
+          "size": 245058,
+          "stamp": "mac:1776349431:395879949"
         },
-        "path": "Assets/Sprites/SpaceQuestAssets/beetle_pop.png"
-      },
-      {
-        "assetImport": {
-          "assetId": "3980c6f2ae85f3fe0ed6ab245ea282e1",
-          "texture": {
-            "alphaIsTransparency": false,
-            "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
-          },
-          "type": "Texture2D",
-          "version": 3
-        },
-        "content": {
-          "sha256": "71e1b84fd377c9bf0174e0cc75f53ba7d5c33f069fdd6d79fec61e252ab0190b",
-          "size": 23050,
-          "stamp": "mac:1776328703:188401202"
-        },
-        "path": "Assets/Sprites/SpaceQuestAssets/beetlemorph.png"
-      },
-      {
-        "assetImport": {
-          "assetId": "31de967bda6b1b066bfe0a3b2a134ab6",
-          "texture": {
-            "alphaIsTransparency": false,
-            "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
-          },
-          "type": "Texture2D",
-          "version": 3
-        },
-        "content": {
-          "sha256": "b3a6e81a436cbaecdc8c0e3f6c573dcd74dd511366119cd0a22d191a8831a729",
-          "size": 239547,
-          "stamp": "mac:1776328703:175084299"
-        },
-        "path": "Assets/Sprites/SpaceQuestAssets/boom1.png"
-      },
-      {
-        "assetImport": {
-          "assetId": "5da6402be7b81cf02bad9490a8a18967",
-          "texture": {
-            "alphaIsTransparency": false,
-            "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
-          },
-          "type": "Texture2D",
-          "version": 3
-        },
-        "content": {
-          "sha256": "dea6814a4de34d710159fff75387f19b3cd643276ec135feabe8d43b2e1b946f",
-          "size": 1038602,
-          "stamp": "mac:1776328703:183266997"
-        },
-        "path": "Assets/Sprites/SpaceQuestAssets/boom2.png"
-      },
-      {
-        "assetImport": {
-          "assetId": "4bc589fc7fc6bbd2b6ace8d1b287242d",
-          "texture": {
-            "alphaIsTransparency": false,
-            "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
-          },
-          "type": "Texture2D",
-          "version": 3
-        },
-        "content": {
-          "sha256": "4a1bd77adfaff0cdec680ad73a93eacebc994cee3d0e4b7a0c5da4714fa197d1",
-          "size": 748626,
-          "stamp": "mac:1776328703:176063536"
-        },
-        "path": "Assets/Sprites/SpaceQuestAssets/boom3.png"
-      },
-      {
-        "assetImport": {
-          "assetId": "4558e837506e89cd32ce19f8e430e2c1",
-          "texture": {
-            "alphaIsTransparency": false,
-            "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
-          },
-          "type": "Texture2D",
-          "version": 3
-        },
-        "content": {
-          "sha256": "b39bbf4f0de6062172777ddf66b83fd1881960da40f563d42072535f540cc5d5",
-          "size": 2132982,
-          "stamp": "mac:1776328703:174060191"
-        },
-        "path": "Assets/Sprites/SpaceQuestAssets/boss1.png"
-      },
-      {
-        "assetImport": {
-          "assetId": "d23e500c37623ffc5d5c490523bde8bd",
-          "texture": {
-            "alphaIsTransparency": false,
-            "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
-          },
-          "type": "Texture2D",
-          "version": 3
-        },
-        "content": {
-          "sha256": "43456a7cdbe66b1c3fd4331306a2fbde6dd1c21c9cfbea6f1e022aba79c521d8",
-          "size": 1540100,
-          "stamp": "mac:1776328703:181925629"
-        },
-        "path": "Assets/Sprites/SpaceQuestAssets/boss2.png"
-      },
-      {
-        "assetImport": {
-          "assetId": "62357ebd434d761299a2cf66ab50e97d",
-          "texture": {
-            "alphaIsTransparency": false,
-            "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
-          },
-          "type": "Texture2D",
-          "version": 3
-        },
-        "content": {
-          "sha256": "52aa26dff1144557d477b3ac42bd045c6b0feed5c8be45d5518f7073eae01028",
-          "size": 1552,
-          "stamp": "mac:1776328703:190163904"
-        },
-        "path": "Assets/Sprites/SpaceQuestAssets/bullet1.png"
-      },
-      {
-        "assetImport": {
-          "assetId": "2dd3d2810d4aecb095b33530059dfa67",
-          "texture": {
-            "alphaIsTransparency": false,
-            "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
-          },
-          "type": "Texture2D",
-          "version": 3
-        },
-        "content": {
-          "sha256": "f491fc82c02bfae2916fbb83c26f59a447bee45bbf9582352686e30cd776da78",
-          "size": 22384,
-          "stamp": "mac:1776328703:192781398"
-        },
-        "path": "Assets/Sprites/SpaceQuestAssets/critter1_burn.png"
-      },
-      {
-        "assetImport": {
-          "assetId": "b4cbdb11a965d881ed0e1dd490e8fc25",
-          "texture": {
-            "alphaIsTransparency": false,
-            "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
-          },
-          "type": "Texture2D",
-          "version": 3
-        },
-        "content": {
-          "sha256": "9f6e1899c4b2682b4d0c31f3597cd86673551ce1a3381fd2b6486d10f4d66c51",
-          "size": 11960,
-          "stamp": "mac:1776328703:188071734"
-        },
-        "path": "Assets/Sprites/SpaceQuestAssets/critter1_sprite.png"
-      },
-      {
-        "assetImport": {
-          "assetId": "45ee845e5b9bc02f1662a5c687e66f9b",
-          "texture": {
-            "alphaIsTransparency": false,
-            "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
-          },
-          "type": "Texture2D",
-          "version": 3
-        },
-        "content": {
-          "sha256": "818546577b6c60845eb57a8e1deccd3f351a6cc3e4fa5c607c58c33dfed998e9",
-          "size": 47772,
-          "stamp": "mac:1776328703:191906067"
-        },
-        "path": "Assets/Sprites/SpaceQuestAssets/critter1_zapped.png"
-      },
-      {
-        "assetImport": {
-          "assetId": "cbb8177184fc9049cd32ee14a2f3a48b",
-          "texture": {
-            "alphaIsTransparency": false,
-            "filter": "Point",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
-          },
-          "type": "Texture2D",
-          "version": 3
-        },
-        "content": {
-          "sha256": "7c6ca7bff4eaef1004fb8acccc8c7a2f7bf1ddfcd0a87bd1a10f8e52f75993ee",
-          "size": 3852,
-          "stamp": "mac:1776328703:169704035"
-        },
-        "path": "Assets/Sprites/SpaceQuestAssets/layer1.png"
-      },
-      {
-        "assetImport": {
-          "assetId": "9a673fb1676fb0e22d045ba3249c7657",
-          "texture": {
-            "alphaIsTransparency": false,
-            "filter": "Point",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
-          },
-          "type": "Texture2D",
-          "version": 3
-        },
-        "content": {
-          "sha256": "05c550d804d8196a9b691b4fe82a0b16f7711b9ec1e68cb0f370d676ff6fd647",
-          "size": 28327,
-          "stamp": "mac:1776328703:180098308"
-        },
-        "path": "Assets/Sprites/SpaceQuestAssets/layer2.png"
-      },
-      {
-        "assetImport": {
-          "assetId": "36577f8b236765261ab436803641e265",
-          "texture": {
-            "alphaIsTransparency": false,
-            "filter": "Point",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
-          },
-          "type": "Texture2D",
-          "version": 3
-        },
-        "content": {
-          "sha256": "df9280c87970881d734fd6ddffce1a3201e374938d3718fe70d8c7aa95f7b62a",
-          "size": 7100,
-          "stamp": "mac:1776328703:177415862"
-        },
-        "path": "Assets/Sprites/SpaceQuestAssets/layer3.png"
+        "path": "Assets/Sprites/particle-material-01.png"
       },
       {
         "assetImport": {
@@ -2231,55 +1954,7 @@
       },
       {
         "assetImport": {
-          "assetId": "08d58699a4a3fc7532c000db7b63c323",
-          "audio": {
-            "usage": "SoundEffect"
-          },
-          "type": "Audio",
-          "version": 3
-        },
-        "content": {
-          "sha256": "75ecf0ead5cdf89bfb35b77463bedcdc4e2c0a2ac706d774dda30e63ef1d264c",
-          "size": 21008,
-          "stamp": "mac:1776328703:189186500"
-        },
-        "path": "Assets/Sprites/SpaceQuestAssets/locustCharge.mp3"
-      },
-      {
-        "assetImport": {
-          "assetId": "e3f97c4d3e34fd76ece0b1b74968afb0",
-          "audio": {
-            "usage": "SoundEffect"
-          },
-          "type": "Audio",
-          "version": 3
-        },
-        "content": {
-          "sha256": "57e72f888ab6767337ec52f2bd9473a158eec016b4e4dda8270f2ce9e75ed8c7",
-          "size": 21959,
-          "stamp": "mac:1776328703:185626307"
-        },
-        "path": "Assets/Sprites/SpaceQuestAssets/locustDestroy.mp3"
-      },
-      {
-        "assetImport": {
-          "assetId": "98319a2e06f20184c30af62a250c99e8",
-          "audio": {
-            "usage": "SoundEffect"
-          },
-          "type": "Audio",
-          "version": 3
-        },
-        "content": {
-          "sha256": "edc54e5d8f800af4e7454794790598be855a655d731182696cc57b05b0effc88",
-          "size": 14430,
-          "stamp": "mac:1776328703:198063255"
-        },
-        "path": "Assets/Sprites/SpaceQuestAssets/locustHit.mp3"
-      },
-      {
-        "assetImport": {
-          "assetId": "c040133f7de559b337ca3bcdfd22d1db",
+          "assetId": "296e254bb593e74972735a8f6bfebe62",
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
@@ -2290,15 +1965,15 @@
           "version": 3
         },
         "content": {
-          "sha256": "a7a9d7f13c6aa2c5a0364145ddb15fac6f6c13ae46d670a756c9a3d256f63f13",
-          "size": 48676,
-          "stamp": "mac:1776328703:192566419"
+          "sha256": "60687a118235c3fd4b4caf8d318dbf30943420663f6ddef9e8643fb3b98bd746",
+          "size": 3231094,
+          "stamp": "mac:1774838868:987982799"
         },
-        "path": "Assets/Sprites/SpaceQuestAssets/locust_pop.png"
+        "path": "Assets/Images/Space BG.png"
       },
       {
         "assetImport": {
-          "assetId": "d0847c9cd5a37ff7968cb5313bf3f43a",
+          "assetId": "2dd3d2810d4aecb095b33530059dfa67",
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
@@ -2309,11 +1984,87 @@
           "version": 3
         },
         "content": {
-          "sha256": "61a43c39ad5155a48bd88d708e54d0b8fa57609452afcfaff6fa1b097528e5d6",
-          "size": 41300,
-          "stamp": "mac:1776328703:183672666"
+          "sha256": "f491fc82c02bfae2916fbb83c26f59a447bee45bbf9582352686e30cd776da78",
+          "size": 22384,
+          "stamp": "mac:1776328703:192781398"
         },
-        "path": "Assets/Sprites/SpaceQuestAssets/locustmorph.png"
+        "path": "Assets/Sprites/SpaceQuestAssets/critter1_burn.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "2f89f912b77b0100288b4480becc23b5",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false,
+            "wrap": "Repeat"
+          },
+          "type": "Texture2D",
+          "version": 3
+        },
+        "content": {
+          "sha256": "84e4bb2ded8f0a5b9f0dedbc9e0087f3bce7a630f20f3421b153fd5ea7a0ec26",
+          "size": 252135,
+          "stamp": "mac:1774839067:859107559"
+        },
+        "path": "Assets/Sprites/ship.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "31de967bda6b1b066bfe0a3b2a134ab6",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false,
+            "wrap": "Repeat"
+          },
+          "type": "Texture2D",
+          "version": 3
+        },
+        "content": {
+          "sha256": "b3a6e81a436cbaecdc8c0e3f6c573dcd74dd511366119cd0a22d191a8831a729",
+          "size": 239547,
+          "stamp": "mac:1776328703:175084299"
+        },
+        "path": "Assets/Sprites/SpaceQuestAssets/boom1.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "36577f8b236765261ab436803641e265",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Point",
+            "generateMipmaps": false,
+            "wrap": "Repeat"
+          },
+          "type": "Texture2D",
+          "version": 3
+        },
+        "content": {
+          "sha256": "df9280c87970881d734fd6ddffce1a3201e374938d3718fe70d8c7aa95f7b62a",
+          "size": 7100,
+          "stamp": "mac:1776328703:177415862"
+        },
+        "path": "Assets/Sprites/SpaceQuestAssets/layer3.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "3980c6f2ae85f3fe0ed6ab245ea282e1",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false,
+            "wrap": "Repeat"
+          },
+          "type": "Texture2D",
+          "version": 3
+        },
+        "content": {
+          "sha256": "71e1b84fd377c9bf0174e0cc75f53ba7d5c33f069fdd6d79fec61e252ab0190b",
+          "size": 23050,
+          "stamp": "mac:1776328703:188401202"
+        },
+        "path": "Assets/Sprites/SpaceQuestAssets/beetlemorph.png"
       },
       {
         "assetImport": {
@@ -2352,7 +2103,7 @@
       },
       {
         "assetImport": {
-          "assetId": "ece4b7f9a192b6c351144d7520fd2908",
+          "assetId": "4558e837506e89cd32ce19f8e430e2c1",
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
@@ -2363,15 +2114,15 @@
           "version": 3
         },
         "content": {
-          "sha256": "bb62212b038c3280750abc6d9f8d33bf387e47db42e8702a4dfdeb2e4fe868a7",
-          "size": 20273,
-          "stamp": "mac:1776328703:190984990"
+          "sha256": "b39bbf4f0de6062172777ddf66b83fd1881960da40f563d42072535f540cc5d5",
+          "size": 2132982,
+          "stamp": "mac:1776328703:174060191"
         },
-        "path": "Assets/Sprites/SpaceQuestAssets/player_large.png"
+        "path": "Assets/Sprites/SpaceQuestAssets/boss1.png"
       },
       {
         "assetImport": {
-          "assetId": "0a554ac0db0891e14b15bf1bbaaadf8b",
+          "assetId": "45ee845e5b9bc02f1662a5c687e66f9b",
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
@@ -2382,15 +2133,15 @@
           "version": 3
         },
         "content": {
-          "sha256": "e4557c1e39d4ef64450225bd87fe1f191dd06987924d45a8d3d7da69ef737a88",
-          "size": 13514,
-          "stamp": "mac:1776328703:186941095"
+          "sha256": "818546577b6c60845eb57a8e1deccd3f351a6cc3e4fa5c607c58c33dfed998e9",
+          "size": 47772,
+          "stamp": "mac:1776328703:191906067"
         },
-        "path": "Assets/Sprites/SpaceQuestAssets/player_sprite.png"
+        "path": "Assets/Sprites/SpaceQuestAssets/critter1_zapped.png"
       },
       {
         "assetImport": {
-          "assetId": "ba0506f4efe9bf60dbd2c23fbe7fff8f",
+          "assetId": "4bc589fc7fc6bbd2b6ace8d1b287242d",
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
@@ -2401,15 +2152,15 @@
           "version": 3
         },
         "content": {
-          "sha256": "edce16037782945f0b0466c02c5131b194a1fa3336b0907749a08a298cbc2e96",
-          "size": 2743684,
-          "stamp": "mac:1776328703:196883370"
+          "sha256": "4a1bd77adfaff0cdec680ad73a93eacebc994cee3d0e4b7a0c5da4714fa197d1",
+          "size": 748626,
+          "stamp": "mac:1776328703:176063536"
         },
-        "path": "Assets/Sprites/SpaceQuestAssets/space_whales.png"
+        "path": "Assets/Sprites/SpaceQuestAssets/boom3.png"
       },
       {
         "assetImport": {
-          "assetId": "e5ad70891bf1c4748d223b5281a0aa00",
+          "assetId": "5da6402be7b81cf02bad9490a8a18967",
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
@@ -2420,11 +2171,58 @@
           "version": 3
         },
         "content": {
-          "sha256": "7521d66422f3765f5f1fbf8c2129d531bceced476cea3c8e2c4f2a2bd23a0047",
-          "size": 711965,
-          "stamp": "mac:1774839103:635140786"
+          "sha256": "dea6814a4de34d710159fff75387f19b3cd643276ec135feabe8d43b2e1b946f",
+          "size": 1038602,
+          "stamp": "mac:1776328703:183266997"
         },
-        "path": "Assets/Sprites/asteroid-big.png"
+        "path": "Assets/Sprites/SpaceQuestAssets/boom2.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "62357ebd434d761299a2cf66ab50e97d",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false,
+            "wrap": "Repeat"
+          },
+          "type": "Texture2D",
+          "version": 3
+        },
+        "content": {
+          "sha256": "52aa26dff1144557d477b3ac42bd045c6b0feed5c8be45d5518f7073eae01028",
+          "size": 1552,
+          "stamp": "mac:1776328703:190163904"
+        },
+        "path": "Assets/Sprites/SpaceQuestAssets/bullet1.png"
+      },
+      {
+        "content": {
+          "sha256": "69e6729a6c8d8e9044371ab892b1d3acc957d209c6cde6e9e8ffa7f311443128",
+          "size": 9108,
+          "stamp": "mac:1796941486:268964405"
+        },
+        "identity": {
+          "assetId": "641650f7fb58c226ab3182a249edc3d3",
+          "type": "Prefab"
+        },
+        "path": "Assets/Prefabs/AsteroidLarge.prefab.json"
+      },
+      {
+        "assetImport": {
+          "assetId": "6fc57b08b414e16e29c67d9e2f2a7ace",
+          "audio": {
+            "usage": "SoundEffect"
+          },
+          "type": "Audio",
+          "version": 3
+        },
+        "content": {
+          "sha256": "9496f50923ed6af94d6a175a3f2450ae6c5c971a5fbb2af37d6e29e4675b2a6b",
+          "size": 60150,
+          "stamp": "mac:1776328703:184452547"
+        },
+        "path": "Assets/Sprites/SpaceQuestAssets/Boss_Spawn.mp3"
       },
       {
         "assetImport": {
@@ -2447,7 +2245,7 @@
       },
       {
         "assetImport": {
-          "assetId": "0a0f194ae0424741af159a35d8b13ddd",
+          "assetId": "97b5e231ae642dcb011ed1c2bd3d819b",
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
@@ -2458,34 +2256,50 @@
           "version": 3
         },
         "content": {
-          "sha256": "34123be9da95c87c6e257160f69f9727b6269cc56d8473dcceefce8788ed2a70",
-          "size": 563755,
-          "stamp": "mac:1774839087:289719009"
+          "sha256": "a019081704466e52b1fc66f9503bcacb4ddf8dee42455421dc5f50749ac32af2",
+          "size": 46256,
+          "stamp": "mac:1776328703:178140500"
         },
-        "path": "Assets/Sprites/enemy-ship-1.png"
+        "path": "Assets/Sprites/SpaceQuestAssets/asteroid_sprite.png"
       },
       {
         "assetImport": {
-          "assetId": "1a0dc37ca24cbda3b78b1172b3281fed",
-          "texture": {
-            "alphaIsTransparency": false,
-            "filter": "Bilinear",
-            "generateMipmaps": false,
-            "wrap": "Repeat"
+          "assetId": "98319a2e06f20184c30af62a250c99e8",
+          "audio": {
+            "usage": "SoundEffect"
           },
-          "type": "Texture2D",
+          "type": "Audio",
           "version": 3
         },
         "content": {
-          "sha256": "301113bc266001cfce4f33b53b0f51f372ef78a1ec0979ac904637148c1e11b4",
-          "size": 245058,
-          "stamp": "mac:1776349431:395879949"
+          "sha256": "edc54e5d8f800af4e7454794790598be855a655d731182696cc57b05b0effc88",
+          "size": 14430,
+          "stamp": "mac:1776328703:198063255"
         },
-        "path": "Assets/Sprites/particle-material-01.png"
+        "path": "Assets/Sprites/SpaceQuestAssets/locustHit.mp3"
       },
       {
         "assetImport": {
-          "assetId": "2f89f912b77b0100288b4480becc23b5",
+          "assetId": "9a673fb1676fb0e22d045ba3249c7657",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Point",
+            "generateMipmaps": false,
+            "wrap": "Repeat"
+          },
+          "type": "Texture2D",
+          "version": 3
+        },
+        "content": {
+          "sha256": "05c550d804d8196a9b691b4fe82a0b16f7711b9ec1e68cb0f370d676ff6fd647",
+          "size": 28327,
+          "stamp": "mac:1776328703:180098308"
+        },
+        "path": "Assets/Sprites/SpaceQuestAssets/layer2.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "9bb74a3997d2fb8afb6639986c85d4e2",
           "texture": {
             "alphaIsTransparency": false,
             "filter": "Bilinear",
@@ -2496,25 +2310,211 @@
           "version": 3
         },
         "content": {
-          "sha256": "84e4bb2ded8f0a5b9f0dedbc9e0087f3bce7a630f20f3421b153fd5ea7a0ec26",
-          "size": 252135,
-          "stamp": "mac:1774839067:859107559"
+          "sha256": "14fbaf7e3b17ce6a5d372f6352c614b3f22e4a1ba5361f376374d5335b310b1b",
+          "size": 40020,
+          "stamp": "mac:1776328703:189546631"
         },
-        "path": "Assets/Sprites/ship.png"
-      }
-    ],
-    "missing": [
+        "path": "Assets/Sprites/SpaceQuestAssets/beetle_pop.png"
+      },
       {
+        "assetImport": {
+          "assetId": "a48746a9545d9172a35ae19078fec12c",
+          "audio": {
+            "usage": "SoundEffect"
+          },
+          "type": "Audio",
+          "version": 3
+        },
         "content": {
-          "sha256": "69e6729a6c8d8e9044371ab892b1d3acc957d209c6cde6e9e8ffa7f311443128",
-          "size": 9108,
-          "stamp": "mac:1796941486:268964405"
+          "sha256": "244b96090b9d44a6d7e70c5e9568e097b88578032edf36f0a4b473f65cac160f",
+          "size": 19105,
+          "stamp": "mac:1776328703:192219786"
         },
-        "identity": {
-          "assetId": "641650f7fb58c226ab3182a249edc3d3",
-          "type": "Prefab"
+        "path": "Assets/Sprites/SpaceQuestAssets/Swipe.mp3"
+      },
+      {
+        "assetImport": {
+          "assetId": "b4cbdb11a965d881ed0e1dd490e8fc25",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false,
+            "wrap": "Repeat"
+          },
+          "type": "Texture2D",
+          "version": 3
         },
-        "path": "Assets/Prefabs/AsteroidLarge.prefab.json"
+        "content": {
+          "sha256": "9f6e1899c4b2682b4d0c31f3597cd86673551ce1a3381fd2b6486d10f4d66c51",
+          "size": 11960,
+          "stamp": "mac:1776328703:188071734"
+        },
+        "path": "Assets/Sprites/SpaceQuestAssets/critter1_sprite.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "ba0506f4efe9bf60dbd2c23fbe7fff8f",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false,
+            "wrap": "Repeat"
+          },
+          "type": "Texture2D",
+          "version": 3
+        },
+        "content": {
+          "sha256": "edce16037782945f0b0466c02c5131b194a1fa3336b0907749a08a298cbc2e96",
+          "size": 2743684,
+          "stamp": "mac:1776328703:196883370"
+        },
+        "path": "Assets/Sprites/SpaceQuestAssets/space_whales.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "c040133f7de559b337ca3bcdfd22d1db",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false,
+            "wrap": "Repeat"
+          },
+          "type": "Texture2D",
+          "version": 3
+        },
+        "content": {
+          "sha256": "a7a9d7f13c6aa2c5a0364145ddb15fac6f6c13ae46d670a756c9a3d256f63f13",
+          "size": 48676,
+          "stamp": "mac:1776328703:192566419"
+        },
+        "path": "Assets/Sprites/SpaceQuestAssets/locust_pop.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "cbb8177184fc9049cd32ee14a2f3a48b",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Point",
+            "generateMipmaps": false,
+            "wrap": "Repeat"
+          },
+          "type": "Texture2D",
+          "version": 3
+        },
+        "content": {
+          "sha256": "7c6ca7bff4eaef1004fb8acccc8c7a2f7bf1ddfcd0a87bd1a10f8e52f75993ee",
+          "size": 3852,
+          "stamp": "mac:1776328703:169704035"
+        },
+        "path": "Assets/Sprites/SpaceQuestAssets/layer1.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "d0847c9cd5a37ff7968cb5313bf3f43a",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false,
+            "wrap": "Repeat"
+          },
+          "type": "Texture2D",
+          "version": 3
+        },
+        "content": {
+          "sha256": "61a43c39ad5155a48bd88d708e54d0b8fa57609452afcfaff6fa1b097528e5d6",
+          "size": 41300,
+          "stamp": "mac:1776328703:183672666"
+        },
+        "path": "Assets/Sprites/SpaceQuestAssets/locustmorph.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "d23e500c37623ffc5d5c490523bde8bd",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false,
+            "wrap": "Repeat"
+          },
+          "type": "Texture2D",
+          "version": 3
+        },
+        "content": {
+          "sha256": "43456a7cdbe66b1c3fd4331306a2fbde6dd1c21c9cfbea6f1e022aba79c521d8",
+          "size": 1540100,
+          "stamp": "mac:1776328703:181925629"
+        },
+        "path": "Assets/Sprites/SpaceQuestAssets/boss2.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "dc3555c16ee301180d064f44b9d0bbd8",
+          "audio": {
+            "usage": "SoundEffect"
+          },
+          "type": "Audio",
+          "version": 3
+        },
+        "content": {
+          "sha256": "282a1f060007a851f35454b84e55259fea0c8ff925f17f0bd43ea1d16d7e7431",
+          "size": 20415,
+          "stamp": "mac:1776328703:191537603"
+        },
+        "path": "Assets/Sprites/SpaceQuestAssets/beetleDestroy.mp3"
+      },
+      {
+        "assetImport": {
+          "assetId": "e3f97c4d3e34fd76ece0b1b74968afb0",
+          "audio": {
+            "usage": "SoundEffect"
+          },
+          "type": "Audio",
+          "version": 3
+        },
+        "content": {
+          "sha256": "57e72f888ab6767337ec52f2bd9473a158eec016b4e4dda8270f2ce9e75ed8c7",
+          "size": 21959,
+          "stamp": "mac:1776328703:185626307"
+        },
+        "path": "Assets/Sprites/SpaceQuestAssets/locustDestroy.mp3"
+      },
+      {
+        "assetImport": {
+          "assetId": "e5ad70891bf1c4748d223b5281a0aa00",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false,
+            "wrap": "Repeat"
+          },
+          "type": "Texture2D",
+          "version": 3
+        },
+        "content": {
+          "sha256": "7521d66422f3765f5f1fbf8c2129d531bceced476cea3c8e2c4f2a2bd23a0047",
+          "size": 711965,
+          "stamp": "mac:1774839103:635140786"
+        },
+        "path": "Assets/Sprites/asteroid-big.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "ece4b7f9a192b6c351144d7520fd2908",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false,
+            "wrap": "Repeat"
+          },
+          "type": "Texture2D",
+          "version": 3
+        },
+        "content": {
+          "sha256": "bb62212b038c3280750abc6d9f8d33bf387e47db42e8702a4dfdeb2e4fe868a7",
+          "size": 20273,
+          "stamp": "mac:1776328703:190984990"
+        },
+        "path": "Assets/Sprites/SpaceQuestAssets/player_large.png"
       },
       {
         "content": {
