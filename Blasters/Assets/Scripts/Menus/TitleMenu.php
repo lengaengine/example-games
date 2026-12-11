@@ -22,6 +22,7 @@ use Lenga\Engine\UI\UIElement;
  *
  * Each screen is a panel on the menu canvas. Only one panel shows at a time,
  * and its first button is selected so the keyboard and gamepad work at once.
+ * A {@see MenuSounds} on the same object plays the menu sounds.
  */
 final class TitleMenu extends Behaviour
 {
@@ -59,9 +60,11 @@ final class TitleMenu extends Behaviour
     private ?Button $modeBackButton = null;
     private ?Button $difficultyButton = null;
     private ?Button $optionsBackButton = null;
+    private ?MenuSounds $sounds = null;
 
     public function start(): void
     {
+        $this->sounds = $this->gameObject->getComponent(MenuSounds::class);
         $this->canvas = Scene::getActive()?->findCanvas($this->canvasName);
         $canvas = $this->canvas;
         $this->mainPanel = $canvas?->findElementByName($this->mainPanelName);
@@ -87,19 +90,25 @@ final class TitleMenu extends Behaviour
     public function update(): void
     {
         if ($this->playButton?->clicked) {
+            $this->sounds?->confirm();
             $this->showPanel($this->modePanel, $this->arcadeButton);
         } elseif ($this->optionsButton?->clicked) {
+            $this->sounds?->confirm();
             $this->showPanel($this->optionsPanel, $this->difficultyButton);
         } elseif ($this->quitButton?->clicked) {
             Application::quit();
         } elseif ($this->arcadeButton?->clicked) {
+            $this->sounds?->confirm();
             SceneManager::loadScene($this->arcadeScene);
         } elseif ($this->modeBackButton?->clicked) {
+            $this->sounds?->cancel();
             $this->showPanel($this->mainPanel, $this->playButton);
         } elseif ($this->difficultyButton?->clicked) {
+            $this->sounds?->confirm();
             GameSettings::setDifficulty(GameSettings::getDifficulty()->next());
             $this->showDifficulty();
         } elseif ($this->optionsBackButton?->clicked) {
+            $this->sounds?->cancel();
             GameSettings::save();
             $this->showPanel($this->mainPanel, $this->optionsButton);
         }

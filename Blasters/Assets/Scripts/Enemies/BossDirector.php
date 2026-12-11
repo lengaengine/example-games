@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Blasters\Game\Scripts\Enemies;
 
+use Blasters\Game\Scripts\Arcade\BossApproaching;
 use Blasters\Game\Scripts\Arcade\BossDefeated;
 use Blasters\Game\Scripts\Arcade\BossHealthChanged;
 use Blasters\Game\Scripts\Arcade\EnemyFireCleared;
@@ -41,6 +42,8 @@ final class BossDirector extends Behaviour
     #[ListOf(Volley::class)]
     public array $volleys = [];
     public string $playerTag = 'Player';
+    #[Tooltip("Sounds the boss warning and plays the boss music as it enters. Turn it off for a boss that arrives unannounced.")]
+    public bool $announced = true;
 
     #[Header("Destruction")]
     #[Tooltip("Seconds from the final hit until the boss is gone.")]
@@ -66,6 +69,9 @@ final class BossDirector extends Behaviour
     public function start(): void
     {
         $this->enemy = $this->gameObject->getComponent(Enemy::class);
+        if ($this->announced) {
+            $this->emitEvent(BossApproaching::EVENT, new BossApproaching());
+        }
         $this->player = GameObject::findWithTag($this->playerTag);
         usort($this->phases, static fn (BossPhase $a, BossPhase $b): int => $b->healthShare <=> $a->healthShare);
 

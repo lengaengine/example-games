@@ -1191,6 +1191,274 @@
       },
       {
         "content": {
+          "sha256": "57b60a5abd6faaebb92828805c182b14b990037170534046cdcea18dd572d936",
+          "size": 2731,
+          "stamp": "mac:1796986708:987677887"
+        },
+        "identity": {
+          "assetId": "0324de6816aafabf37e1b6317e787c11",
+          "type": "AudioMixer"
+        },
+        "path": "Assets/Audio/MainAudioMixer.lenga-audiomixer.json"
+      },
+      {
+        "assetImport": {
+          "assetId": "06252c2e8cced4e70c2e74d51cfbbf72",
+          "audio": {
+            "usage": "SoundEffect"
+          },
+          "type": "Audio",
+          "version": 4
+        },
+        "content": {
+          "sha256": "daf25d9c1eb0e78812f7852392116589036ca052ceb3d95a5c9e7b037071c6a9",
+          "size": 2935344,
+          "stamp": "mac:1796986436:117964674"
+        },
+        "path": "Assets/Audio/Music/boss.mp3"
+      },
+      {
+        "assetImport": {
+          "assetId": "5996ea2055a90df22c89129a03c82cb7",
+          "audio": {
+            "usage": "SoundEffect"
+          },
+          "type": "Audio",
+          "version": 4
+        },
+        "content": {
+          "sha256": "1725a386bb8c998eb6a50bbaffd18fd0fd7b6efb0466f7c48ff0f01c51a5ea97",
+          "size": 2830560,
+          "stamp": "mac:1796986436:127041711"
+        },
+        "path": "Assets/Audio/Music/stage-1.mp3"
+      },
+      {
+        "assetImport": {
+          "assetId": "21de1052e0c4a430a5e20546ac25aa5d",
+          "audio": {
+            "usage": "SoundEffect"
+          },
+          "type": "Audio",
+          "version": 4
+        },
+        "content": {
+          "sha256": "341688ff205a0f38b161e1f4db6f70391404ee1a7cb456d8ce88db237f4cf98f",
+          "size": 1693344,
+          "stamp": "mac:1796986436:135872706"
+        },
+        "path": "Assets/Audio/Music/title.mp3"
+      },
+      {
+        "assetImport": {
+          "assetId": "6edc22e66f04d5fe749f3bd579251c6d",
+          "audio": {
+            "usage": "SoundEffect"
+          },
+          "type": "Audio",
+          "version": 4
+        },
+        "content": {
+          "sha256": "05f179e15e2e4afe243aec8127823e9694f72476009d7b883ddc16884bf7a8ef",
+          "size": 7724,
+          "stamp": "mac:1796986436:143177577"
+        },
+        "path": "Assets/Audio/SFX/blaster-shot.wav"
+      },
+      {
+        "assetImport": {
+          "assetId": "83a49531eeef6d311477cd993df02bec",
+          "audio": {
+            "usage": "SoundEffect"
+          },
+          "type": "Audio",
+          "version": 4
+        },
+        "content": {
+          "sha256": "d704014ee2612b5b64ae876b7ed8af3c07730521161338c1d835a9262ba913a4",
+          "size": 297644,
+          "stamp": "mac:1796986436:144218035"
+        },
+        "path": "Assets/Audio/SFX/boss-warning.wav"
+      },
+      {
+        "assetImport": {
+          "assetId": "55c3bf6269d9cb3ec7f9441e38e7e7ff",
+          "audio": {
+            "usage": "SoundEffect"
+          },
+          "type": "Audio",
+          "version": 4
+        },
+        "content": {
+          "sha256": "d87a44e7aa6319aa5189969b08d2067cfbedf84284c36b6a1ef35a6f39d92755",
+          "size": 76844,
+          "stamp": "mac:1796986436:145434160"
+        },
+        "path": "Assets/Audio/SFX/charge-release.wav"
+      },
+      {
+        "assetImport": {
+          "assetId": "057700502732becc4d190f688031ff05",
+          "audio": {
+            "usage": "SoundEffect"
+          },
+          "type": "Audio",
+          "version": 4
+        },
+        "content": {
+          "sha256": "a0e3e30bc0f446003621d5702478b3312ca26f552d0cbeca8e762462cdd92825",
+          "size": 134444,
+          "stamp": "mac:1796986436:146226492"
+        },
+        "path": "Assets/Audio/SFX/charge.wav"
+      },
+      {
+        "assetImport": {
+          "assetId": "9b0cdeb7f0d34065d5a2bb76712439d1",
+          "audio": {
+            "usage": "SoundEffect"
+          },
+          "type": "Audio",
+          "version": 4
+        },
+        "content": {
+          "sha256": "3272dc5a7f454d887fd7bce652f8463a1152fc22cf964fbb307690bb92e0829d",
+          "size": 6764,
+          "stamp": "mac:1796986436:146745451"
+        },
+        "path": "Assets/Audio/SFX/enemy-hit.wav"
+      },
+      {
+        "assetImport": {
+          "assetId": "a0d8b8e5602cce3f790d109b380e420d",
+          "audio": {
+            "usage": "SoundEffect"
+          },
+          "type": "Audio",
+          "version": 4
+        },
+        "content": {
+          "sha256": "d7ce21a12b736c8d539af038c212051679a417257859f35a37d497639d9188ac",
+          "size": 288044,
+          "stamp": "mac:1796986436:147979116"
+        },
+        "path": "Assets/Audio/SFX/explosion-large.wav"
+      },
+      {
+        "assetImport": {
+          "assetId": "dc034302c0f062fd288f2c495b453a37",
+          "audio": {
+            "usage": "SoundEffect"
+          },
+          "type": "Audio",
+          "version": 4
+        },
+        "content": {
+          "sha256": "08567ad039eda5f4ccef866ccff03736d0885bca7cb350a684caa40564d1ed5b",
+          "size": 86444,
+          "stamp": "mac:1796986436:152440406"
+        },
+        "path": "Assets/Audio/SFX/explosion-small.wav"
+      },
+      {
+        "assetImport": {
+          "assetId": "d56bd39d8f6caefb1909c9e2e50f274f",
+          "audio": {
+            "usage": "SoundEffect"
+          },
+          "type": "Audio",
+          "version": 4
+        },
+        "content": {
+          "sha256": "67f5ebc138fc022c2cf836b08a895f49e908ab0f1a229880e45c4dfff936eabf",
+          "size": 230444,
+          "stamp": "mac:1796986436:153873155"
+        },
+        "path": "Assets/Audio/SFX/extra-life.wav"
+      },
+      {
+        "assetImport": {
+          "assetId": "da1c65f9147b1b58b57a44c24cf69905",
+          "audio": {
+            "usage": "SoundEffect"
+          },
+          "type": "Audio",
+          "version": 4
+        },
+        "content": {
+          "sha256": "d8fbfaecb1561eff48e62093eadfec543abaf568ca431c6ead33455ada014eb0",
+          "size": 23084,
+          "stamp": "mac:1796986436:154411280"
+        },
+        "path": "Assets/Audio/SFX/menu-cancel.wav"
+      },
+      {
+        "assetImport": {
+          "assetId": "2add9579e6cce65bf849b702af0c476e",
+          "audio": {
+            "usage": "SoundEffect"
+          },
+          "type": "Audio",
+          "version": 4
+        },
+        "content": {
+          "sha256": "ce0671b1e1f8b678e579338fc047e65eafb95294d40da8a99db2f798d588b569",
+          "size": 45164,
+          "stamp": "mac:1796986436:154994613"
+        },
+        "path": "Assets/Audio/SFX/menu-confirm.wav"
+      },
+      {
+        "assetImport": {
+          "assetId": "086ca24d831c9132cf10b6ee43f60539",
+          "audio": {
+            "usage": "SoundEffect"
+          },
+          "type": "Audio",
+          "version": 4
+        },
+        "content": {
+          "sha256": "9f78ec22206b49159e7baa58ab15ad129e6027cca74d7bceb8ace9edd27124f0",
+          "size": 8684,
+          "stamp": "mac:1796986436:155686029"
+        },
+        "path": "Assets/Audio/SFX/menu-focus.wav"
+      },
+      {
+        "assetImport": {
+          "assetId": "cff6f871bbc4ca785e39e6126c3b9b5c",
+          "audio": {
+            "usage": "SoundEffect"
+          },
+          "type": "Audio",
+          "version": 4
+        },
+        "content": {
+          "sha256": "e3c72ffa9790f055d2fc26af7b7347fe959c0d0bd16dee811e76973c8bd3672f",
+          "size": 20204,
+          "stamp": "mac:1796986436:156294279"
+        },
+        "path": "Assets/Audio/SFX/pickup.wav"
+      },
+      {
+        "assetImport": {
+          "assetId": "51cd0a0621b2ba8db363b63215ecda02",
+          "audio": {
+            "usage": "SoundEffect"
+          },
+          "type": "Audio",
+          "version": 4
+        },
+        "content": {
+          "sha256": "446ee81a499704f3be4918f48b3047a7a9fb5890a3d9a33553de65cf2808dcd7",
+          "size": 192044,
+          "stamp": "mac:1796986436:157393987"
+        },
+        "path": "Assets/Audio/SFX/player-explosion.wav"
+      },
+      {
+        "content": {
           "sha256": "c4a51b9e333c8541fd7a47c7095269a8256f5bb44998a79db57cc18bfc12bbc6",
           "size": 8723,
           "stamp": "mac:1796947910:274733175"
@@ -1263,9 +1531,9 @@
       },
       {
         "content": {
-          "sha256": "c7f3f942bfac6c3ac77a82f16f0b1b8a99966d8e17fb75624119b1c91b7989db",
-          "size": 25989,
-          "stamp": "mac:1796948341:245466436"
+          "sha256": "68a76934ec505893a48f2c4a6604af0c9667366144573910674ecf263e5a639e",
+          "size": 26588,
+          "stamp": "mac:1796988136:953058193"
         },
         "identity": {
           "assetId": "0af4da1b9365dcede182a3d431bc6679",
@@ -1359,9 +1627,9 @@
       },
       {
         "content": {
-          "sha256": "a01dac913115efdfcf9291046daae21759f8a782f576ceac4a60a35f03f3f4e0",
-          "size": 120773,
-          "stamp": "mac:1796984614:406921485"
+          "sha256": "64744145e8691d11b45ace6882a37d7c3d6b32543884aafc29d03907c0d6a548",
+          "size": 142469,
+          "stamp": "mac:1796988676:859314095"
         },
         "identity": {
           "assetId": "13baba8b90316941f4cccce80d19419d",
@@ -1392,6 +1660,30 @@
           "type": "Script"
         },
         "path": "Assets/Scripts/Arcade/ArcadeHud.php"
+      },
+      {
+        "content": {
+          "sha256": "e553abdd09bb686a183a076335ccbbf016dec4d7cac5e9f03e8408a642c35aa8",
+          "size": 2156,
+          "stamp": "mac:1796987938:598477404"
+        },
+        "identity": {
+          "assetId": "c4d53d57d838e96844e932566c3578c7",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Arcade/ArcadeSounds.php"
+      },
+      {
+        "content": {
+          "sha256": "dd08afc3dde3ed50c03a4ccfa2cf342ea7e8ac034fd0ca158683443e7fa7e45e",
+          "size": 322,
+          "stamp": "mac:1796986521:751213083"
+        },
+        "identity": {
+          "assetId": "9f355457841b704388d5d0147a896c42",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Arcade/BossApproaching.php"
       },
       {
         "content": {
@@ -1479,6 +1771,18 @@
       },
       {
         "content": {
+          "sha256": "fa05014e1c13f595bc7c235e7bda200072c67fe84826170e0c985b580dc1a779",
+          "size": 272,
+          "stamp": "mac:1796986521:744750544"
+        },
+        "identity": {
+          "assetId": "3555dd7e08bb2ede9c894443387bb419",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Arcade/EnemyHit.php"
+      },
+      {
+        "content": {
           "sha256": "375e02643b0354b78316250ca040696ad87d032d6b94218cde2b55c2b4cf0e2f",
           "size": 277,
           "stamp": "mac:1796983844:147046507"
@@ -1551,6 +1855,18 @@
       },
       {
         "content": {
+          "sha256": "da7582f591e02a45332f8be24fbb0db2dc63d4c708d4cf0eec1d77151c6bf468",
+          "size": 274,
+          "stamp": "mac:1796986521:748191918"
+        },
+        "identity": {
+          "assetId": "fa0e98bdab08a860905bdd60edd7f81c",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Arcade/PowerUpCollected.php"
+      },
+      {
+        "content": {
           "sha256": "379822bea7e9ecfc9507ebb04fc03b760fe78ecb3c0364a3d16b4d96f498554f",
           "size": 300,
           "stamp": "mac:1796982107:137347054"
@@ -1611,9 +1927,9 @@
       },
       {
         "content": {
-          "sha256": "4568270f89c12f098945e8e3d46aa895adc32b7e24b92fee89cb3edc298afa98",
-          "size": 8607,
-          "stamp": "mac:1796984009:717402183"
+          "sha256": "f415e73f271b11c796f50ebdf20366c3ac4a30c6a282bef138418c8bbff09dc7",
+          "size": 8920,
+          "stamp": "mac:1796987938:599325125"
         },
         "identity": {
           "assetId": "3df3cef3c3889900891d5ac8f5d66d34",
@@ -1647,9 +1963,9 @@
       },
       {
         "content": {
-          "sha256": "1a7386176db288be8c2a8dfb31583b4fc4db40ed6fb5508c99b0a9b98ca167d2",
-          "size": 5183,
-          "stamp": "mac:1796983516:370273139"
+          "sha256": "0bbd163de0123016b636d0ef7ee218f4be27e12112686908b5d2ceeb23f96bdb",
+          "size": 5270,
+          "stamp": "mac:1796986526:777539551"
         },
         "identity": {
           "assetId": "3567bcef34aa54971e8b6a399dbce6c5",
@@ -1767,6 +2083,18 @@
       },
       {
         "content": {
+          "sha256": "09d187c11647e0ac2968f72a146f2295e2600136304b8b71e9c88b59df24f954",
+          "size": 1418,
+          "stamp": "mac:1796986559:626171254"
+        },
+        "identity": {
+          "assetId": "c8bdaf779e5e99610db266468ea64b73",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Level/StageMusic.php"
+      },
+      {
+        "content": {
           "sha256": "909179ac911a193762671271f2312013ebe8f426b956d3b2b9375c4e97478084",
           "size": 1298,
           "stamp": "mac:1796939693:578058376"
@@ -1779,9 +2107,9 @@
       },
       {
         "content": {
-          "sha256": "69aa811225947bdf2c3f9432cff8879b0738f540ed5793da314548c38bfe4073",
-          "size": 9998,
-          "stamp": "mac:1796983323:799071127"
+          "sha256": "c776c4762454181ffd97c17153a464fb0f4c32138557ae31311bfdfe72169c55",
+          "size": 10391,
+          "stamp": "mac:1796986605:529809499"
         },
         "identity": {
           "assetId": "3504a27c6dd0f2190109a3cfb941fd05",
@@ -1791,9 +2119,21 @@
       },
       {
         "content": {
-          "sha256": "02ca2ef21a664bc105d57de2c69db376b834be8ea799150c7ecd7d56ba6f2a19",
-          "size": 4793,
-          "stamp": "mac:1796980657:335730283"
+          "sha256": "af4069ace95b02e445392068a11ceffa47747a5812e3f0e7e23962b04a596d4e",
+          "size": 2205,
+          "stamp": "mac:1796986579:131671273"
+        },
+        "identity": {
+          "assetId": "b52b2af9bd773b1e06badb448f1c4496",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Menus/MenuSounds.php"
+      },
+      {
+        "content": {
+          "sha256": "282401afbde5fc6181cd8321ef0210a4908ec47630f6e2018fd121bde6b058c6",
+          "size": 5250,
+          "stamp": "mac:1796986594:862029215"
         },
         "identity": {
           "assetId": "eb3757b8117bde55b75ea6a97b9d7a75",
@@ -1803,9 +2143,9 @@
       },
       {
         "content": {
-          "sha256": "56002f759e78861f2f1bed79aa27a0c715166cddd9968b873cb23cb6d5be5a12",
-          "size": 5024,
-          "stamp": "mac:1796980631:755645771"
+          "sha256": "40506a5aa1aa78f2369f352891d5efd20d82aaecdcaba3358b4ff620dfe049a3",
+          "size": 5437,
+          "stamp": "mac:1796986588:425969355"
         },
         "identity": {
           "assetId": "3b486e7dbe5d039cc75049f0110f0adc",
@@ -1851,9 +2191,9 @@
       },
       {
         "content": {
-          "sha256": "6044d0a0b52fe577897f9fc41c6d7d148677643c87ac80efd8f1a3a0f3a37af3",
-          "size": 1472,
-          "stamp": "mac:1796935748:607424821"
+          "sha256": "ec67e63f7efdc0469586a558c9e795a7d7458d341a3797eaf04a0f603e015f53",
+          "size": 1598,
+          "stamp": "mac:1796986535:407896561"
         },
         "identity": {
           "assetId": "2a184eff2f6ff80c42bf1af783b92bfa",
@@ -1959,9 +2299,9 @@
       },
       {
         "content": {
-          "sha256": "6e8be0e441be913f277b2fa8f79f5353ee92a1c94270eb0227e68ad473257d01",
-          "size": 1204,
-          "stamp": "mac:1796948447:631112549"
+          "sha256": "87355923359b73e156138da0b37fdaaf524a51c73f22369bdd5f095a3bc8befc",
+          "size": 1310,
+          "stamp": "mac:1796986720:84460156"
         },
         "identity": {
           "assetId": "80f75156cf20fa49a5387717afabd559",
@@ -1995,9 +2335,9 @@
       },
       {
         "content": {
-          "sha256": "72eea53841d504502609636fb214b75424401cb42828da3125e7d9d99c36c04f",
-          "size": 4407,
-          "stamp": "mac:1796980613:971561511"
+          "sha256": "cc61bb78d6f87ea2091c749b2612e8955bf3665c38bd151b44885c8c504f234c",
+          "size": 4965,
+          "stamp": "mac:1796986514:162409072"
         },
         "identity": {
           "assetId": "19371dccb6be9799ca19e97f1ea5e9fc",
@@ -2031,9 +2371,9 @@
       },
       {
         "content": {
-          "sha256": "ae33d09c09988478aa0bec5d1a3f8f64756be4296763884c21898dac376a2b84",
-          "size": 4359,
-          "stamp": "mac:1796939514:207689411"
+          "sha256": "5213247d3f2d63b45adfd1362bdffc89393599c21f336b1ec8a27fec3a625d1a",
+          "size": 4543,
+          "stamp": "mac:1796986501:27039739"
         },
         "identity": {
           "assetId": "10fb978621bfbe1d2718a2c1fa6fda2a",

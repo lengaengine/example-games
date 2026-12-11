@@ -18,10 +18,10 @@ final class VolumeSettings extends Behaviour
 {
     #[Tooltip("The mixer that music and sound effects are routed through.")]
     public ?AudioMixer $mixer = null;
-    #[Tooltip("Channel ID of the music channel on the mixer.")]
-    public string $musicChannel = 'Music';
-    #[Tooltip("Channel ID of the sound effect channel on the mixer.")]
-    public string $sfxChannel = 'SFX';
+    #[Tooltip("Channel Id of the music channel, as the channel's Inspector shows it in the Audio Mixer view.")]
+    public string $musicChannel = 'channel-1';
+    #[Tooltip("Channel Id of the sound effect channel, as the channel's Inspector shows it in the Audio Mixer view.")]
+    public string $sfxChannel = 'channel-2';
 
     public function start(): void
     {

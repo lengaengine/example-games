@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace Blasters\Game\Scripts\Enemies;
 
 use Blasters\Game\Scripts\Arcade\EnemyDestroyed;
+use Blasters\Game\Scripts\Arcade\EnemyHit;
 use Blasters\Game\Scripts\Weapons\Damageable;
 use Blasters\Game\Scripts\Weapons\DamageKind;
 use Lenga\Engine\Attributes\Header;
@@ -105,17 +106,21 @@ final class Enemy extends Behaviour implements Damageable
         }
 
         $this->health -= $amount;
-        if ($this->health <= 0) {
-            $this->defeated = true;
-            $position = $this->transform->position;
-            $this->emitEvent(EnemyDestroyed::EVENT, new EnemyDestroyed($this->scoreValue, $position, $kind, $this->firesRevenge));
-            if ($this->drop !== null) {
-                GameObject::instantiate($this->drop, $position);
-            }
-            $this->onDefeated->dispatch($position);
-            if ($this->removeOnDefeat) {
-                $this->gameObject->destroy();
-            }
+        if ($this->health > 0) {
+            $this->emitEvent(EnemyHit::EVENT, new EnemyHit());
+
+            return;
+        }
+
+        $this->defeated = true;
+        $position = $this->transform->position;
+        $this->emitEvent(EnemyDestroyed::EVENT, new EnemyDestroyed($this->scoreValue, $position, $kind, $this->firesRevenge));
+        if ($this->drop !== null) {
+            GameObject::instantiate($this->drop, $position);
+        }
+        $this->onDefeated->dispatch($position);
+        if ($this->removeOnDefeat) {
+            $this->gameObject->destroy();
         }
     }
 

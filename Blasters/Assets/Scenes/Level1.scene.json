@@ -2569,6 +2569,33 @@
             "spreadDegrees": 24.0
           },
           "type": "Behaviour"
+        },
+        {
+          "class": "Blasters\\Game\\Scripts\\Menus\\MenuSounds",
+          "enabled": true,
+          "id": "behaviour-10",
+          "properties": {
+            "cancelSound": {
+              "__lengaRefKind": "Component",
+              "componentSceneId": "audiosource",
+              "componentType": "AudioSource",
+              "sceneObjectId": "menu-confirm-1"
+            },
+            "canvasName": "HUD",
+            "confirmSound": {
+              "__lengaRefKind": "Component",
+              "componentSceneId": "audiosource",
+              "componentType": "AudioSource",
+              "sceneObjectId": "menu-focus-1"
+            },
+            "focusSound": {
+              "__lengaRefKind": "Component",
+              "componentSceneId": "audiosource",
+              "componentType": "AudioSource",
+              "sceneObjectId": "extra-life-1"
+            }
+          },
+          "type": "Behaviour"
         }
       ],
       "id": "gameobject",
@@ -2715,6 +2742,12 @@
               "assetPath": "Assets/Prefabs/PlayerShot.prefab.json",
               "name": "PlayerShot"
             },
+            "shotSound": {
+              "__lengaRefKind": "Component",
+              "componentSceneId": "audiosource",
+              "componentType": "AudioSource",
+              "sceneObjectId": "enemy-hit-1-1"
+            },
             "shotsPerSecond": 12.0,
             "startingLevel": 1
           },
@@ -2746,6 +2779,12 @@
               "name": "PlayerChargeBolt"
             },
             "chargeDelay": 0.4,
+            "chargeSound": {
+              "__lengaRefKind": "Component",
+              "componentSceneId": "audiosource",
+              "componentType": "AudioSource",
+              "sceneObjectId": "shot-sound-1"
+            },
             "fullChargeDamage": 8,
             "fullChargeRing": {
               "__lengaRefKind": "Component",
@@ -2766,6 +2805,12 @@
             "muzzle": {
               "__lengaRefKind": "Transform",
               "sceneObjectId": "gameobject-1"
+            },
+            "releaseSound": {
+              "__lengaRefKind": "Component",
+              "componentSceneId": "audiosource",
+              "componentType": "AudioSource",
+              "sceneObjectId": "charge-sound-1"
             },
             "ringSpinSpeed": 240.0
           },
@@ -4185,6 +4230,786 @@
       "layer": 0,
       "name": "Hitbox Dot",
       "parentId": "sprite",
+      "prefabSource": "",
+      "tag": "Untagged"
+    },
+    {
+      "active": true,
+      "components": [
+        {
+          "id": "transform",
+          "localEulerAngles": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localPosition": {
+            "x": 0.38999987,
+            "y": 0.39,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "type": "Transform"
+        },
+        {
+          "clip": {
+            "__lengaAssetKind": "AudioClip",
+            "assetPath": "Assets/Audio/SFX/blaster-shot.wav"
+          },
+          "enabled": true,
+          "id": "audiosource",
+          "loop": false,
+          "outputAudioMixer": {
+            "__lengaAssetKind": "AudioMixer",
+            "assetPath": "Assets/Audio/MainAudioMixer.lenga-audiomixer.json"
+          },
+          "outputChannelId": "channel-2",
+          "pitch": 1.0,
+          "playOnAwake": false,
+          "type": "AudioSource",
+          "volume": 0.35
+        }
+      ],
+      "id": "enemy-hit-1-1",
+      "layer": 0,
+      "name": "Shot Sound",
+      "parentId": "sprite",
+      "prefabSource": "",
+      "tag": "Untagged"
+    },
+    {
+      "active": true,
+      "components": [
+        {
+          "id": "transform",
+          "localEulerAngles": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "type": "Transform"
+        },
+        {
+          "class": "Blasters\\Game\\Scripts\\Settings\\VolumeSettings",
+          "enabled": true,
+          "id": "behaviour",
+          "properties": {
+            "mixer": {
+              "__lengaAssetKind": "AudioMixer",
+              "assetPath": "Assets/Audio/MainAudioMixer.lenga-audiomixer.json"
+            },
+            "musicChannel": "channel-1",
+            "sfxChannel": "channel-2"
+          },
+          "type": "Behaviour"
+        },
+        {
+          "class": "Blasters\\Game\\Scripts\\Level\\StageMusic",
+          "enabled": true,
+          "id": "behaviour-1",
+          "properties": {
+            "bossTheme": {
+              "__lengaRefKind": "Component",
+              "componentSceneId": "audiosource",
+              "componentType": "AudioSource",
+              "sceneObjectId": "stage-theme-1"
+            },
+            "stageTheme": {
+              "__lengaRefKind": "Component",
+              "componentSceneId": "audiosource",
+              "componentType": "AudioSource",
+              "sceneObjectId": "audio-source"
+            }
+          },
+          "type": "Behaviour"
+        },
+        {
+          "class": "Blasters\\Game\\Scripts\\Arcade\\ArcadeSounds",
+          "enabled": true,
+          "id": "behaviour-2",
+          "properties": {
+            "bossExplosion": {
+              "__lengaRefKind": "Component",
+              "componentSceneId": "audiosource",
+              "componentType": "AudioSource",
+              "sceneObjectId": "boss-warning-1"
+            },
+            "bossWarning": {
+              "__lengaRefKind": "Component",
+              "componentSceneId": "audiosource",
+              "componentType": "AudioSource",
+              "sceneObjectId": "enemy-explosion-1"
+            },
+            "enemyHit": {
+              "__lengaRefKind": "Component",
+              "componentSceneId": "audiosource",
+              "componentType": "AudioSource",
+              "sceneObjectId": "boss-theme-1"
+            },
+            "extraLife": {
+              "__lengaRefKind": "Component",
+              "componentSceneId": "audiosource",
+              "componentType": "AudioSource",
+              "sceneObjectId": "pickup-1"
+            },
+            "pickup": {
+              "__lengaRefKind": "Component",
+              "componentSceneId": "audiosource",
+              "componentType": "AudioSource",
+              "sceneObjectId": "player-explosion-1"
+            },
+            "playerExplosion": {
+              "__lengaRefKind": "Component",
+              "componentSceneId": "audiosource",
+              "componentType": "AudioSource",
+              "sceneObjectId": "boss-explosion-1"
+            }
+          },
+          "type": "Behaviour"
+        }
+      ],
+      "id": "gameobject-3",
+      "layer": 0,
+      "name": "Audio",
+      "parentId": null,
+      "prefabSource": "",
+      "tag": "Untagged"
+    },
+    {
+      "active": true,
+      "components": [
+        {
+          "id": "transform",
+          "localEulerAngles": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localPosition": {
+            "x": -5.61,
+            "y": 0.39,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "type": "Transform"
+        },
+        {
+          "clip": {
+            "__lengaAssetKind": "AudioClip",
+            "assetPath": "Assets/Audio/Music/stage-1.mp3"
+          },
+          "enabled": true,
+          "id": "audiosource",
+          "loop": true,
+          "outputAudioMixer": {
+            "__lengaAssetKind": "AudioMixer",
+            "assetPath": "Assets/Audio/MainAudioMixer.lenga-audiomixer.json"
+          },
+          "outputChannelId": "channel-1",
+          "pitch": 1.0,
+          "playOnAwake": true,
+          "type": "AudioSource",
+          "volume": 1.0
+        }
+      ],
+      "id": "audio-source",
+      "layer": 0,
+      "name": "Stage Theme",
+      "parentId": "gameobject-3",
+      "prefabSource": "",
+      "tag": "Untagged"
+    },
+    {
+      "active": true,
+      "components": [
+        {
+          "id": "transform",
+          "localEulerAngles": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localPosition": {
+            "x": -5.61,
+            "y": 0.39,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "type": "Transform"
+        },
+        {
+          "clip": {
+            "__lengaAssetKind": "AudioClip",
+            "assetPath": "Assets/Audio/Music/boss.mp3"
+          },
+          "enabled": true,
+          "id": "audiosource",
+          "loop": true,
+          "outputAudioMixer": {
+            "__lengaAssetKind": "AudioMixer",
+            "assetPath": "Assets/Audio/MainAudioMixer.lenga-audiomixer.json"
+          },
+          "outputChannelId": "channel-1",
+          "pitch": 1.0,
+          "playOnAwake": false,
+          "type": "AudioSource",
+          "volume": 1.0
+        }
+      ],
+      "id": "stage-theme-1",
+      "layer": 0,
+      "name": "Boss Theme",
+      "parentId": "gameobject-3",
+      "prefabSource": "",
+      "tag": "Untagged"
+    },
+    {
+      "active": true,
+      "components": [
+        {
+          "id": "transform",
+          "localEulerAngles": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localPosition": {
+            "x": -5.61,
+            "y": 0.39,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "type": "Transform"
+        },
+        {
+          "clip": {
+            "__lengaAssetKind": "AudioClip",
+            "assetPath": "Assets/Audio/SFX/enemy-hit.wav"
+          },
+          "enabled": true,
+          "id": "audiosource",
+          "loop": false,
+          "outputAudioMixer": {
+            "__lengaAssetKind": "AudioMixer",
+            "assetPath": "Assets/Audio/MainAudioMixer.lenga-audiomixer.json"
+          },
+          "outputChannelId": "channel-2",
+          "pitch": 1.0,
+          "playOnAwake": false,
+          "type": "AudioSource",
+          "volume": 0.478
+        }
+      ],
+      "id": "boss-theme-1",
+      "layer": 0,
+      "name": "Enemy Hit",
+      "parentId": "gameobject-3",
+      "prefabSource": "",
+      "tag": "Untagged"
+    },
+    {
+      "active": true,
+      "components": [
+        {
+          "id": "transform",
+          "localEulerAngles": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localPosition": {
+            "x": -5.61,
+            "y": 0.39,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "type": "Transform"
+        },
+        {
+          "clip": {
+            "__lengaAssetKind": "AudioClip",
+            "assetPath": "Assets/Audio/SFX/boss-warning.wav"
+          },
+          "enabled": true,
+          "id": "audiosource",
+          "loop": false,
+          "outputAudioMixer": {
+            "__lengaAssetKind": "AudioMixer",
+            "assetPath": "Assets/Audio/MainAudioMixer.lenga-audiomixer.json"
+          },
+          "outputChannelId": "channel-2",
+          "pitch": 1.0,
+          "playOnAwake": false,
+          "type": "AudioSource",
+          "volume": 0.9
+        }
+      ],
+      "id": "enemy-explosion-1",
+      "layer": 0,
+      "name": "Boss Warning",
+      "parentId": "gameobject-3",
+      "prefabSource": "",
+      "tag": "Untagged"
+    },
+    {
+      "active": true,
+      "components": [
+        {
+          "id": "transform",
+          "localEulerAngles": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localPosition": {
+            "x": -5.61,
+            "y": 0.39,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "type": "Transform"
+        },
+        {
+          "clip": {
+            "__lengaAssetKind": "AudioClip",
+            "assetPath": "Assets/Audio/SFX/explosion-large.wav"
+          },
+          "enabled": true,
+          "id": "audiosource",
+          "loop": false,
+          "outputAudioMixer": {
+            "__lengaAssetKind": "AudioMixer",
+            "assetPath": "Assets/Audio/MainAudioMixer.lenga-audiomixer.json"
+          },
+          "outputChannelId": "channel-2",
+          "pitch": 1.0,
+          "playOnAwake": false,
+          "type": "AudioSource",
+          "volume": 1.0
+        }
+      ],
+      "id": "boss-warning-1",
+      "layer": 0,
+      "name": "Boss Explosion",
+      "parentId": "gameobject-3",
+      "prefabSource": "",
+      "tag": "Untagged"
+    },
+    {
+      "active": true,
+      "components": [
+        {
+          "id": "transform",
+          "localEulerAngles": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localPosition": {
+            "x": -5.61,
+            "y": 0.39,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "type": "Transform"
+        },
+        {
+          "clip": {
+            "__lengaAssetKind": "AudioClip",
+            "assetPath": "Assets/Audio/SFX/player-explosion.wav"
+          },
+          "enabled": true,
+          "id": "audiosource",
+          "loop": false,
+          "outputAudioMixer": {
+            "__lengaAssetKind": "AudioMixer",
+            "assetPath": "Assets/Audio/MainAudioMixer.lenga-audiomixer.json"
+          },
+          "outputChannelId": "channel-2",
+          "pitch": 1.0,
+          "playOnAwake": false,
+          "type": "AudioSource",
+          "volume": 1.0
+        }
+      ],
+      "id": "boss-explosion-1",
+      "layer": 0,
+      "name": "Player Explosion",
+      "parentId": "gameobject-3",
+      "prefabSource": "",
+      "tag": "Untagged"
+    },
+    {
+      "active": true,
+      "components": [
+        {
+          "id": "transform",
+          "localEulerAngles": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localPosition": {
+            "x": -5.61,
+            "y": 0.39,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "type": "Transform"
+        },
+        {
+          "clip": {
+            "__lengaAssetKind": "AudioClip",
+            "assetPath": "Assets/Audio/SFX/pickup.wav"
+          },
+          "enabled": true,
+          "id": "audiosource",
+          "loop": false,
+          "outputAudioMixer": {
+            "__lengaAssetKind": "AudioMixer",
+            "assetPath": "Assets/Audio/MainAudioMixer.lenga-audiomixer.json"
+          },
+          "outputChannelId": "channel-2",
+          "pitch": 1.0,
+          "playOnAwake": false,
+          "type": "AudioSource",
+          "volume": 0.6
+        }
+      ],
+      "id": "player-explosion-1",
+      "layer": 0,
+      "name": "Pickup",
+      "parentId": "gameobject-3",
+      "prefabSource": "",
+      "tag": "Untagged"
+    },
+    {
+      "active": true,
+      "components": [
+        {
+          "id": "transform",
+          "localEulerAngles": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localPosition": {
+            "x": -5.61,
+            "y": 0.39,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "type": "Transform"
+        },
+        {
+          "clip": {
+            "__lengaAssetKind": "AudioClip",
+            "assetPath": "Assets/Audio/SFX/extra-life.wav"
+          },
+          "enabled": true,
+          "id": "audiosource",
+          "loop": false,
+          "outputAudioMixer": {
+            "__lengaAssetKind": "AudioMixer",
+            "assetPath": "Assets/Audio/MainAudioMixer.lenga-audiomixer.json"
+          },
+          "outputChannelId": "channel-2",
+          "pitch": 1.0,
+          "playOnAwake": false,
+          "type": "AudioSource",
+          "volume": 0.9
+        }
+      ],
+      "id": "pickup-1",
+      "layer": 0,
+      "name": "Extra Life",
+      "parentId": "gameobject-3",
+      "prefabSource": "",
+      "tag": "Untagged"
+    },
+    {
+      "active": true,
+      "components": [
+        {
+          "id": "transform",
+          "localEulerAngles": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localPosition": {
+            "x": 0.38999987,
+            "y": 0.39,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "type": "Transform"
+        },
+        {
+          "clip": {
+            "__lengaAssetKind": "AudioClip",
+            "assetPath": "Assets/Audio/SFX/charge.wav"
+          },
+          "enabled": true,
+          "id": "audiosource",
+          "loop": false,
+          "outputAudioMixer": {
+            "__lengaAssetKind": "AudioMixer",
+            "assetPath": "Assets/Audio/MainAudioMixer.lenga-audiomixer.json"
+          },
+          "outputChannelId": "channel-2",
+          "pitch": 1.0,
+          "playOnAwake": false,
+          "type": "AudioSource",
+          "volume": 0.7
+        }
+      ],
+      "id": "shot-sound-1",
+      "layer": 0,
+      "name": "Charge Sound",
+      "parentId": "sprite",
+      "prefabSource": "",
+      "tag": "Untagged"
+    },
+    {
+      "active": true,
+      "components": [
+        {
+          "id": "transform",
+          "localEulerAngles": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localPosition": {
+            "x": 0.38999987,
+            "y": 0.39,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "type": "Transform"
+        },
+        {
+          "clip": {
+            "__lengaAssetKind": "AudioClip",
+            "assetPath": "Assets/Audio/SFX/charge-release.wav"
+          },
+          "enabled": true,
+          "id": "audiosource",
+          "loop": false,
+          "outputAudioMixer": {
+            "__lengaAssetKind": "AudioMixer",
+            "assetPath": "Assets/Audio/MainAudioMixer.lenga-audiomixer.json"
+          },
+          "outputChannelId": "channel-2",
+          "pitch": 1.0,
+          "playOnAwake": false,
+          "type": "AudioSource",
+          "volume": 0.9
+        }
+      ],
+      "id": "charge-sound-1",
+      "layer": 0,
+      "name": "Charge Release Sound",
+      "parentId": "sprite",
+      "prefabSource": "",
+      "tag": "Untagged"
+    },
+    {
+      "active": true,
+      "components": [
+        {
+          "id": "transform",
+          "localEulerAngles": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localPosition": {
+            "x": -5.61,
+            "y": 0.39,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "type": "Transform"
+        },
+        {
+          "clip": {
+            "__lengaAssetKind": "AudioClip",
+            "assetPath": "Assets/Audio/SFX/menu-focus.wav"
+          },
+          "enabled": true,
+          "id": "audiosource",
+          "loop": false,
+          "outputAudioMixer": {
+            "__lengaAssetKind": "AudioMixer",
+            "assetPath": "Assets/Audio/MainAudioMixer.lenga-audiomixer.json"
+          },
+          "outputChannelId": "channel-2",
+          "pitch": 1.0,
+          "playOnAwake": false,
+          "type": "AudioSource",
+          "volume": 0.6
+        }
+      ],
+      "id": "extra-life-1",
+      "layer": 0,
+      "name": "Menu Focus",
+      "parentId": "gameobject-3",
+      "prefabSource": "",
+      "tag": "Untagged"
+    },
+    {
+      "active": true,
+      "components": [
+        {
+          "id": "transform",
+          "localEulerAngles": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localPosition": {
+            "x": -5.61,
+            "y": 0.39,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "type": "Transform"
+        },
+        {
+          "clip": {
+            "__lengaAssetKind": "AudioClip",
+            "assetPath": "Assets/Audio/SFX/menu-confirm.wav"
+          },
+          "enabled": true,
+          "id": "audiosource",
+          "loop": false,
+          "outputAudioMixer": {
+            "__lengaAssetKind": "AudioMixer",
+            "assetPath": "Assets/Audio/MainAudioMixer.lenga-audiomixer.json"
+          },
+          "outputChannelId": "channel-2",
+          "pitch": 1.0,
+          "playOnAwake": false,
+          "type": "AudioSource",
+          "volume": 0.7
+        }
+      ],
+      "id": "menu-focus-1",
+      "layer": 0,
+      "name": "Menu Confirm",
+      "parentId": "gameobject-3",
+      "prefabSource": "",
+      "tag": "Untagged"
+    },
+    {
+      "active": true,
+      "components": [
+        {
+          "id": "transform",
+          "localEulerAngles": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localPosition": {
+            "x": -5.61,
+            "y": 0.39,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "type": "Transform"
+        },
+        {
+          "clip": {
+            "__lengaAssetKind": "AudioClip",
+            "assetPath": "Assets/Audio/SFX/menu-cancel.wav"
+          },
+          "enabled": true,
+          "id": "audiosource",
+          "loop": false,
+          "outputAudioMixer": {
+            "__lengaAssetKind": "AudioMixer",
+            "assetPath": "Assets/Audio/MainAudioMixer.lenga-audiomixer.json"
+          },
+          "outputChannelId": "channel-2",
+          "pitch": 1.0,
+          "playOnAwake": false,
+          "type": "AudioSource",
+          "volume": 0.7
+        }
+      ],
+      "id": "menu-confirm-1",
+      "layer": 0,
+      "name": "Menu Cancel",
+      "parentId": "gameobject-3",
       "prefabSource": "",
       "tag": "Untagged"
     }

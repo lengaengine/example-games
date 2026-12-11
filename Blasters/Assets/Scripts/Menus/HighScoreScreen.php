@@ -28,6 +28,9 @@ use Lenga\Engine\UI\Text;
  * The table is four Text columns, each a heading line and then one line per
  * place. Place the row highlight over the first place; it moves to the new
  * score's line.
+ *
+ * A {@see MenuSounds} on the same object plays a tick for each letter change,
+ * the confirm sound for each initial taken and the cancel sound for going back.
  */
 final class HighScoreScreen extends Behaviour
 {
@@ -81,9 +84,11 @@ final class HighScoreScreen extends Behaviour
     private float $blinkTime = 0.0;
     /** Where the row highlight sits over the first place, read once from the scene. */
     private ?float $highlightTop = null;
+    private ?MenuSounds $sounds = null;
 
     public function start(): void
     {
+        $this->sounds = $this->gameObject->getComponent(MenuSounds::class);
         $canvas = Scene::getActive()?->findCanvas($this->canvasName);
         $this->rankColumn = $canvas?->findTextByName($this->rankColumnName);
         $this->nameColumn = $canvas?->findTextByName($this->nameColumnName);
@@ -129,18 +134,21 @@ final class HighScoreScreen extends Behaviour
         if ($step !== 0) {
             $count = strlen(self::LETTERS);
             $this->letter = ($this->letter + $step + $count) % $count;
+            $this->sounds?->focus();
             $this->blinkTime = 0.0;
         }
 
         $horizontal = Input::getButtonDown($this->horizontalInput) ? Input::getAxisRaw($this->horizontalInput) : 0.0;
         if (Input::getButtonDown($this->confirmInput) || Input::getButtonDown($this->submitInput) || $horizontal > 0.0) {
             $this->letters[] = $this->letter;
+            $this->sounds?->confirm();
             $this->blinkTime = 0.0;
             if (count($this->letters) === self::INITIALS) {
                 $this->finishEntry();
             }
         } elseif ((Input::getButtonDown($this->cancelInput) || $horizontal < 0.0) && $this->letters !== []) {
             $this->letter = array_pop($this->letters);
+            $this->sounds?->cancel();
             $this->blinkTime = 0.0;
         }
     }

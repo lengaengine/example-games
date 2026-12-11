@@ -9,6 +9,7 @@ use Lenga\Engine\Attributes\Header;
 use Lenga\Engine\Attributes\ListOf;
 use Lenga\Engine\Attributes\Range;
 use Lenga\Engine\Attributes\Tooltip;
+use Lenga\Engine\Audio\AudioSource;
 use Lenga\Engine\Core\Behaviour;
 use Lenga\Engine\Core\Debug;
 use Lenga\Engine\Core\GameObject;
@@ -42,6 +43,10 @@ final class Gun extends Behaviour
     #[Tooltip("The level the ship starts with, counted from 1.")]
     #[Range(1, 5)]
     public int $startingLevel = 1;
+
+    #[Header("Sound")]
+    #[Tooltip("Plays once for each volley.")]
+    public ?AudioSource $shotSound = null;
 
     /** The current power level, counted from 1. */
     public int $level {
@@ -115,6 +120,7 @@ final class Gun extends Behaviour
         }
 
         $this->cooldown = 1.0 / $this->shotsPerSecond;
+        $this->shotSound?->play();
 
         return true;
     }

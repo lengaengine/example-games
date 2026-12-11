@@ -23,7 +23,8 @@ use Lenga\Engine\UI\UIElement;
  *
  * Pause opens it and stops gameplay time. Pause or Cancel closes it again, or
  * goes back from Options. It does not open while something else, such as the
- * continue countdown, has already paused gameplay.
+ * continue countdown, has already paused gameplay. A {@see MenuSounds} on the
+ * same object plays the menu sounds.
  */
 final class PauseMenu extends Behaviour
 {
@@ -59,9 +60,11 @@ final class PauseMenu extends Behaviour
     private ?Button $backButton = null;
     private ?Slider $musicSlider = null;
     private ?UIElement $shownPanel = null;
+    private ?MenuSounds $sounds = null;
 
     public function start(): void
     {
+        $this->sounds = $this->gameObject->getComponent(MenuSounds::class);
         $this->canvas = Scene::getActive()?->findCanvas($this->canvasName);
         $canvas = $this->canvas;
         $this->pausePanel = $canvas?->findElementByName($this->pausePanelName);
@@ -85,6 +88,7 @@ final class PauseMenu extends Behaviour
         if ($this->shownPanel === null) {
             if ($this->pausePanel !== null && Input::getButtonDown($this->pauseInput) && !Time::isGameplayPaused()) {
                 Time::pauseGameplay();
+                $this->sounds?->confirm();
                 $this->showPanel($this->pausePanel, $this->resumeButton);
             }
 
@@ -95,12 +99,19 @@ final class PauseMenu extends Behaviour
 
         if ($this->shownPanel === $this->optionsPanel) {
             if ($backPressed || $this->backButton?->clicked) {
+                $this->sounds?->cancel();
                 GameSettings::save();
                 $this->showPanel($this->pausePanel, $this->optionsButton);
             }
         } elseif ($backPressed || $this->resumeButton?->clicked) {
+            if ($backPressed) {
+                $this->sounds?->cancel();
+            } else {
+                $this->sounds?->confirm();
+            }
             $this->resume();
         } elseif ($this->optionsButton?->clicked) {
+            $this->sounds?->confirm();
             $this->showPanel($this->optionsPanel, $this->musicSlider);
         } elseif ($this->quitButton?->clicked) {
             $this->resume();

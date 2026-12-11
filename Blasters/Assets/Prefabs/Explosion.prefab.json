@@ -882,12 +882,31 @@
           "startSize": 0.9,
           "startSpeed": 3.0,
           "type": "ParticleSystem"
+        },
+        {
+          "clip": {
+            "__lengaAssetKind": "AudioClip",
+            "assetPath": "Assets/Audio/SFX/explosion-small.wav"
+          },
+          "enabled": true,
+          "id": "audiosource",
+          "loop": false,
+          "outputAudioMixer": {
+            "__lengaAssetKind": "AudioMixer",
+            "assetPath": "Assets/Audio/MainAudioMixer.lenga-audiomixer.json"
+          },
+          "outputChannelId": "channel-2",
+          "pitch": 1.0,
+          "playOnAwake": true,
+          "type": "AudioSource",
+          "volume": 0.6
         }
       ],
+      "id": "prefab-object-1",
       "layer": 0,
       "name": "Explosion",
       "tag": "Untagged"
     },
-    "version": 3
+    "version": 5
   }
 }

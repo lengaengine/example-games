@@ -7,6 +7,7 @@ namespace Blasters\Game\Scripts\Weapons;
 use Lenga\Engine\Attributes\Header;
 use Lenga\Engine\Attributes\Range;
 use Lenga\Engine\Attributes\Tooltip;
+use Lenga\Engine\Audio\AudioSource;
 use Lenga\Engine\Core\Behaviour;
 use Lenga\Engine\Core\GameObject;
 use Lenga\Engine\Core\SpriteRenderer;
@@ -53,15 +54,21 @@ final class ChargeShot extends Behaviour
     #[Tooltip("Degrees per second the rings turn while shown.")]
     public float $ringSpinSpeed = 240.0;
 
+    #[Header("Sound")]
+    #[Tooltip("Starts when charging starts and stops when Fire is released.")]
+    public ?AudioSource $chargeSound = null;
+    #[Tooltip("Plays when a bolt is fired.")]
+    public ?AudioSource $releaseSound = null;
+
     /** Seconds Fire has been held in the current press. */
     private float $heldSeconds = 0.0;
 
-    /** 0 while not charged, 1 at half charge, 2 at full charge. */
     /** Whether Fire has been held since the last release. */
     public bool $holding {
         get => $this->heldSeconds > 0.0;
     }
 
+    /** 0 while not charged, 1 at half charge, 2 at full charge. */
     public int $chargeLevel {
         get {
             $charging = $this->heldSeconds - $this->chargeDelay;
@@ -82,7 +89,11 @@ final class ChargeShot extends Behaviour
     /** Call every frame Fire is held. */
     public function hold(): void
     {
+        $wasCharging = $this->holding && $this->heldSeconds >= $this->chargeDelay;
         $this->heldSeconds += Time::deltaTime();
+        if (!$wasCharging && $this->heldSeconds >= $this->chargeDelay) {
+            $this->chargeSound?->play();
+        }
         $this->showRings();
         $this->spinRings();
     }
@@ -93,6 +104,7 @@ final class ChargeShot extends Behaviour
         $level = $this->chargeLevel;
         $this->heldSeconds = 0.0;
         $this->showRings();
+        $this->chargeSound?->stop();
 
         if ($level === 0 || $this->bolt === null) {
             return;
@@ -100,6 +112,7 @@ final class ChargeShot extends Behaviour
 
         $origin = ($this->muzzle ?? $this->transform)->position;
         $bolt = GameObject::instantiate($this->bolt, $origin);
+        $this->releaseSound?->play();
         if (!$bolt instanceof GameObject) {
             return;
         }
