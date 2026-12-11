@@ -29,6 +29,16 @@
                     "assetKind": "Scene",
                     "assetPath": "Assets/Scenes/Level1.scene.json"
                 }
+            },
+            {
+                "enabled": true,
+                "name": "HighScores",
+                "path": {
+                    "__lengaAssetReference": 1,
+                    "assetId": "72fe8c20f9b8c042980295329b095307",
+                    "assetKind": "Scene",
+                    "assetPath": "Assets/Scenes/HighScores.scene.json"
+                }
             }
         ]
     },

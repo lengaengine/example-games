@@ -13,14 +13,13 @@ use Lenga\Engine\Core\GameObject;
 use Lenga\Engine\Core\Input;
 use Lenga\Engine\Core\Time;
 use Lenga\Engine\SceneManagement\Scene;
-use Lenga\Engine\SceneManagement\SceneManager;
 use Lenga\Engine\UI\Text;
 
 /**
  * When the last life goes, pauses play and counts down from ten. Pressing
  * Fire before it reaches zero continues with full lives and the score reset;
- * otherwise, or once every continue is used, GAME OVER shows and the game
- * returns to the title screen.
+ * otherwise, or once every continue is used, GAME OVER shows and
+ * {@see RunEnded} is sent.
  */
 final class ContinueCountdown extends Behaviour
 {
@@ -34,16 +33,13 @@ final class ContinueCountdown extends Behaviour
     #[Tooltip("The number the countdown starts from; it lasts this many seconds.")]
     #[Range(3, 20)]
     public int $countFrom = 10;
-    #[Tooltip("Seconds GAME OVER shows before the title screen.")]
+    #[Tooltip("Seconds GAME OVER shows before the play ends.")]
     public float $gameOverTime = 3.0;
 
     #[Header("Rules")]
     #[Tooltip("Continues allowed in one play.")]
     #[Range(0, 9)]
     public int $continues = 3;
-
-    #[Header("Scenes")]
-    public string $titleScene = 'Title';
 
     #[Header("Player")]
     public string $playerTag = 'Player';
@@ -85,7 +81,7 @@ final class ContinueCountdown extends Behaviour
         match ($this->phase) {
             ContinuePhase::Waiting => $this->waitForCountdown(),
             ContinuePhase::Counting => $this->countDown(),
-            ContinuePhase::GameOver => $this->waitForTitle(),
+            ContinuePhase::GameOver => $this->waitForEnd(),
         };
     }
 
@@ -126,7 +122,7 @@ final class ContinueCountdown extends Behaviour
         }
     }
 
-    private function waitForTitle(): void
+    private function waitForEnd(): void
     {
         if ($this->phaseTimeLeft > 0.0) {
             return;
@@ -134,7 +130,7 @@ final class ContinueCountdown extends Behaviour
 
         $this->phase = ContinuePhase::Playing;
         Time::resumeGameplay();
-        SceneManager::loadScene($this->titleScene);
+        $this->emitEvent(RunEnded::EVENT, new RunEnded());
     }
 
     private function showGameOver(): void

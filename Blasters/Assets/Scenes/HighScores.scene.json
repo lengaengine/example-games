@@ -1,0 +1,688 @@
+{
+  "canvases": [
+    {
+      "elements": [
+        {
+          "children": [],
+          "color": "#FFFFFF",
+          "enabled": true,
+          "group": {
+            "alpha": 1.0,
+            "blocksRaycasts": true,
+            "interactable": true
+          },
+          "id": "nebula-1",
+          "name": "Stars",
+          "rectTransform": {
+            "anchorMax": {
+              "x": 1.0,
+              "y": 1.0
+            },
+            "anchorMin": {
+              "x": 0.0,
+              "y": 0.0
+            },
+            "anchoredPosition": {
+              "x": 0.0,
+              "y": 0.0
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "rotation": 0.0,
+            "scale": {
+              "x": 1.0,
+              "y": 1.0
+            },
+            "sizeDelta": {
+              "x": 0.0,
+              "y": 0.0
+            }
+          },
+          "sortOrder": 0,
+          "spritePath": "Assets/Art/Backgrounds/far-stars.png",
+          "type": "Image",
+          "visible": true
+        },
+        {
+          "children": [],
+          "color": "#FFFFFF",
+          "enabled": true,
+          "group": {
+            "alpha": 1.0,
+            "blocksRaycasts": true,
+            "interactable": true
+          },
+          "id": "backdrop-1",
+          "name": "Nebula",
+          "rectTransform": {
+            "anchorMax": {
+              "x": 1.0,
+              "y": 1.0
+            },
+            "anchorMin": {
+              "x": 0.0,
+              "y": 0.0
+            },
+            "anchoredPosition": {
+              "x": 0.0,
+              "y": 0.0
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "rotation": 0.0,
+            "scale": {
+              "x": 1.0,
+              "y": 1.0
+            },
+            "sizeDelta": {
+              "x": 0.0,
+              "y": 0.0
+            }
+          },
+          "sortOrder": 0,
+          "spritePath": "Assets/Art/Backgrounds/nebula-clouds.png",
+          "type": "Image",
+          "visible": true
+        },
+        {
+          "children": [
+            {
+              "children": [],
+              "color": "#22C59B50",
+              "enabled": true,
+              "group": {
+                "alpha": 1.0,
+                "blocksRaycasts": true,
+                "interactable": true
+              },
+              "id": "image-1",
+              "name": "Row Highlight",
+              "rectTransform": {
+                "anchorMax": {
+                  "x": 0.5,
+                  "y": 0.5
+                },
+                "anchorMin": {
+                  "x": 0.5,
+                  "y": 0.5
+                },
+                "anchoredPosition": {
+                  "x": 0.0,
+                  "y": -153.0
+                },
+                "pivot": {
+                  "x": 0.5,
+                  "y": 0.5
+                },
+                "rotation": 0.0,
+                "scale": {
+                  "x": 1.0,
+                  "y": 1.0
+                },
+                "sizeDelta": {
+                  "x": 680.0,
+                  "y": 32.0
+                }
+              },
+              "sortOrder": 0,
+              "spritePath": "",
+              "type": "Image",
+              "visible": true
+            },
+            {
+              "alignment": "center",
+              "allCaps": false,
+              "allLower": false,
+              "bold": false,
+              "children": [],
+              "color": "#FFFFFF",
+              "enabled": true,
+              "fontPath": "",
+              "fontSize": 30.0,
+              "group": {
+                "alpha": 1.0,
+                "blocksRaycasts": true,
+                "interactable": true
+              },
+              "id": "text",
+              "italic": false,
+              "letterSpacing": 0.0,
+              "name": "Rank Column",
+              "outlineColor": "#000000",
+              "outlineDistance": {
+                "x": 1.0,
+                "y": 1.0
+              },
+              "outlineWidth": 0.0,
+              "overflow": "Overflow",
+              "rectTransform": {
+                "anchorMax": {
+                  "x": 0.5,
+                  "y": 0.5
+                },
+                "anchorMin": {
+                  "x": 0.5,
+                  "y": 0.5
+                },
+                "anchoredPosition": {
+                  "x": -250.0,
+                  "y": 10.0
+                },
+                "pivot": {
+                  "x": 0.5,
+                  "y": 0.5
+                },
+                "rotation": 0.0,
+                "scale": {
+                  "x": 1.0,
+                  "y": 1.0
+                },
+                "sizeDelta": {
+                  "x": 120.0,
+                  "y": 400.0
+                }
+              },
+              "sdfOutlineWidth": 0.0,
+              "sdfSoftness": 0.5,
+              "sortOrder": 0,
+              "text": "RANK",
+              "type": "Text",
+              "underline": false,
+              "useSdf": false,
+              "visible": true
+            },
+            {
+              "alignment": "center",
+              "allCaps": false,
+              "allLower": false,
+              "bold": false,
+              "children": [],
+              "color": "#FFFFFF",
+              "enabled": true,
+              "fontPath": "",
+              "fontSize": 30.0,
+              "group": {
+                "alpha": 1.0,
+                "blocksRaycasts": true,
+                "interactable": true
+              },
+              "id": "rank-column-1",
+              "italic": false,
+              "letterSpacing": 0.0,
+              "name": "Name Column",
+              "outlineColor": "#000000",
+              "outlineDistance": {
+                "x": 1.0,
+                "y": 1.0
+              },
+              "outlineWidth": 0.0,
+              "overflow": "Overflow",
+              "rectTransform": {
+                "anchorMax": {
+                  "x": 0.5,
+                  "y": 0.5
+                },
+                "anchorMin": {
+                  "x": 0.5,
+                  "y": 0.5
+                },
+                "anchoredPosition": {
+                  "x": -100.0,
+                  "y": 10.0
+                },
+                "pivot": {
+                  "x": 0.5,
+                  "y": 0.5
+                },
+                "rotation": 0.0,
+                "scale": {
+                  "x": 1.0,
+                  "y": 1.0
+                },
+                "sizeDelta": {
+                  "x": 140.0,
+                  "y": 400.0
+                }
+              },
+              "sdfOutlineWidth": 0.0,
+              "sdfSoftness": 0.5,
+              "sortOrder": 0,
+              "text": "NAME",
+              "type": "Text",
+              "underline": false,
+              "useSdf": false,
+              "visible": true
+            },
+            {
+              "alignment": "center",
+              "allCaps": false,
+              "allLower": false,
+              "bold": false,
+              "children": [],
+              "color": "#FFFFFF",
+              "enabled": true,
+              "fontPath": "",
+              "fontSize": 30.0,
+              "group": {
+                "alpha": 1.0,
+                "blocksRaycasts": true,
+                "interactable": true
+              },
+              "id": "name-column-1",
+              "italic": false,
+              "letterSpacing": 0.0,
+              "name": "Score Column",
+              "outlineColor": "#000000",
+              "outlineDistance": {
+                "x": 1.0,
+                "y": 1.0
+              },
+              "outlineWidth": 0.0,
+              "overflow": "Overflow",
+              "rectTransform": {
+                "anchorMax": {
+                  "x": 0.5,
+                  "y": 0.5
+                },
+                "anchorMin": {
+                  "x": 0.5,
+                  "y": 0.5
+                },
+                "anchoredPosition": {
+                  "x": 80.0,
+                  "y": 10.0
+                },
+                "pivot": {
+                  "x": 0.5,
+                  "y": 0.5
+                },
+                "rotation": 0.0,
+                "scale": {
+                  "x": 1.0,
+                  "y": 1.0
+                },
+                "sizeDelta": {
+                  "x": 220.0,
+                  "y": 400.0
+                }
+              },
+              "sdfOutlineWidth": 0.0,
+              "sdfSoftness": 0.5,
+              "sortOrder": 0,
+              "text": "SCORE",
+              "type": "Text",
+              "underline": false,
+              "useSdf": false,
+              "visible": true
+            },
+            {
+              "alignment": "center",
+              "allCaps": false,
+              "allLower": false,
+              "bold": false,
+              "children": [],
+              "color": "#FFFFFF",
+              "enabled": true,
+              "fontPath": "",
+              "fontSize": 30.0,
+              "group": {
+                "alpha": 1.0,
+                "blocksRaycasts": true,
+                "interactable": true
+              },
+              "id": "score-column-1",
+              "italic": false,
+              "letterSpacing": 0.0,
+              "name": "Credits Column",
+              "outlineColor": "#000000",
+              "outlineDistance": {
+                "x": 1.0,
+                "y": 1.0
+              },
+              "outlineWidth": 0.0,
+              "overflow": "Overflow",
+              "rectTransform": {
+                "anchorMax": {
+                  "x": 0.5,
+                  "y": 0.5
+                },
+                "anchorMin": {
+                  "x": 0.5,
+                  "y": 0.5
+                },
+                "anchoredPosition": {
+                  "x": 260.0,
+                  "y": 10.0
+                },
+                "pivot": {
+                  "x": 0.5,
+                  "y": 0.5
+                },
+                "rotation": 0.0,
+                "scale": {
+                  "x": 1.0,
+                  "y": 1.0
+                },
+                "sizeDelta": {
+                  "x": 130.0,
+                  "y": 400.0
+                }
+              },
+              "sdfOutlineWidth": 0.0,
+              "sdfSoftness": 0.5,
+              "sortOrder": 0,
+              "text": "CREDITS",
+              "type": "Text",
+              "underline": false,
+              "useSdf": false,
+              "visible": true
+            },
+            {
+              "alignment": "center",
+              "allCaps": false,
+              "allLower": false,
+              "bold": false,
+              "children": [],
+              "color": "#FFFFFF",
+              "enabled": true,
+              "fontPath": "",
+              "fontSize": 36.0,
+              "group": {
+                "alpha": 1.0,
+                "blocksRaycasts": true,
+                "interactable": true
+              },
+              "id": "credits-column-1",
+              "italic": false,
+              "letterSpacing": 0.0,
+              "name": "Heading Label",
+              "outlineColor": "#000000",
+              "outlineDistance": {
+                "x": 1.0,
+                "y": 1.0
+              },
+              "outlineWidth": 0.0,
+              "overflow": "Overflow",
+              "rectTransform": {
+                "anchorMax": {
+                  "x": 0.5,
+                  "y": 0.5
+                },
+                "anchorMin": {
+                  "x": 0.5,
+                  "y": 0.5
+                },
+                "anchoredPosition": {
+                  "x": 0.0,
+                  "y": -250.0
+                },
+                "pivot": {
+                  "x": 0.5,
+                  "y": 0.5
+                },
+                "rotation": 0.0,
+                "scale": {
+                  "x": 1.0,
+                  "y": 1.0
+                },
+                "sizeDelta": {
+                  "x": 700.0,
+                  "y": 48.0
+                }
+              },
+              "sdfOutlineWidth": 0.0,
+              "sdfSoftness": 0.5,
+              "sortOrder": 0,
+              "text": "HIGH SCORES",
+              "type": "Text",
+              "underline": false,
+              "useSdf": false,
+              "visible": true
+            },
+            {
+              "alignment": "center",
+              "allCaps": false,
+              "allLower": false,
+              "bold": false,
+              "children": [],
+              "color": "#FFFFFF",
+              "enabled": true,
+              "fontPath": "",
+              "fontSize": 24.0,
+              "group": {
+                "alpha": 1.0,
+                "blocksRaycasts": true,
+                "interactable": true
+              },
+              "id": "heading-label-1",
+              "italic": false,
+              "letterSpacing": 0.0,
+              "name": "Prompt Label",
+              "outlineColor": "#000000",
+              "outlineDistance": {
+                "x": 1.0,
+                "y": 1.0
+              },
+              "outlineWidth": 0.0,
+              "overflow": "Overflow",
+              "rectTransform": {
+                "anchorMax": {
+                  "x": 0.5,
+                  "y": 0.5
+                },
+                "anchorMin": {
+                  "x": 0.5,
+                  "y": 0.5
+                },
+                "anchoredPosition": {
+                  "x": 0.0,
+                  "y": 250.0
+                },
+                "pivot": {
+                  "x": 0.5,
+                  "y": 0.5
+                },
+                "rotation": 0.0,
+                "scale": {
+                  "x": 1.0,
+                  "y": 1.0
+                },
+                "sizeDelta": {
+                  "x": 700.0,
+                  "y": 40.0
+                }
+              },
+              "sdfOutlineWidth": 0.0,
+              "sdfSoftness": 0.5,
+              "sortOrder": 0,
+              "text": "PRESS FIRE",
+              "type": "Text",
+              "underline": false,
+              "useSdf": false,
+              "visible": true
+            }
+          ],
+          "color": "#FFFFFF",
+          "enabled": true,
+          "group": {
+            "alpha": 1.0,
+            "blocksRaycasts": true,
+            "interactable": true
+          },
+          "id": "image",
+          "name": "Table Frame",
+          "rectTransform": {
+            "anchorMax": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "anchorMin": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "anchoredPosition": {
+              "x": 0.0,
+              "y": 0.0
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "rotation": 0.0,
+            "scale": {
+              "x": 1.0,
+              "y": 1.0
+            },
+            "sizeDelta": {
+              "x": 760.0,
+              "y": 600.0
+            }
+          },
+          "sortOrder": 0,
+          "spritePath": "Assets/Art/UI/hud-panel.png",
+          "type": "Image",
+          "visible": true
+        }
+      ],
+      "enabled": true,
+      "firstSelectedElementId": "",
+      "id": "canvas",
+      "matchWidthOrHeight": 1.0,
+      "name": "High Scores",
+      "referenceResolution": {
+        "x": 1280.0,
+        "y": 720.0
+      },
+      "renderMode": "ScreenSpaceOverlay",
+      "scaleFactor": 1.0,
+      "scaleMode": "ScaleWithScreenSize",
+      "sortOrder": 0,
+      "visible": true
+    }
+  ],
+  "gameObjects": [
+    {
+      "active": true,
+      "components": [
+        {
+          "id": "transform",
+          "localEulerAngles": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 10.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "type": "Transform"
+        },
+        {
+          "enabled": true,
+          "fieldOfView": 45.0,
+          "id": "camera",
+          "orthographicSize": 10.0,
+          "pixelPerfect": {
+            "enabled": false,
+            "pixelsPerUnit": 16.0,
+            "referenceHeight": 180,
+            "referenceWidth": 320
+          },
+          "postProcessing": true,
+          "primary": true,
+          "projection": "Orthographic",
+          "type": "Camera"
+        }
+      ],
+      "id": "main-camera",
+      "layer": 0,
+      "name": "Main Camera",
+      "parentId": null,
+      "prefabSource": "",
+      "tag": "Untagged"
+    },
+    {
+      "active": true,
+      "components": [
+        {
+          "id": "transform",
+          "localEulerAngles": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "type": "Transform"
+        },
+        {
+          "class": "Blasters\\Game\\Scripts\\Menus\\HighScoreScreen",
+          "enabled": true,
+          "id": "behaviour",
+          "properties": {
+            "cancelInput": "Cancel",
+            "canvasName": "High Scores",
+            "confirmInput": "Fire",
+            "creditsColumnName": "Credits Column",
+            "headingLabelName": "Heading Label",
+            "horizontalInput": "Horizontal",
+            "nameColumnName": "Name Column",
+            "promptLabelName": "Prompt Label",
+            "rankColumnName": "Rank Column",
+            "repeatDelay": 0.35,
+            "repeatInterval": 0.09,
+            "rowHeight": 32.4,
+            "rowHighlightName": "Row Highlight",
+            "scoreColumnName": "Score Column",
+            "showTime": 12.0,
+            "submitInput": "Submit",
+            "titleScene": "Title",
+            "verticalInput": "Vertical"
+          },
+          "type": "Behaviour"
+        }
+      ],
+      "id": "gameobject",
+      "layer": 0,
+      "name": "High Score Screen",
+      "parentId": null,
+      "prefabSource": "",
+      "tag": "Untagged"
+    }
+  ],
+  "scene": {
+    "ambientLightColor": "#FFFFFF",
+    "ambientLightIntensity": 0.22,
+    "backgroundColor": "#434343",
+    "dimension": "2D",
+    "lighting2DEnabled": false,
+    "name": "HighScores",
+    "postProcessingProfilePath": "",
+    "skyboxEnabled": true,
+    "skyboxPath": "",
+    "skyboxSettings": {
+      "coverage": "",
+      "groundColor": "",
+      "horizonColor": ""
+    },
+    "version": 7
+  }
+}

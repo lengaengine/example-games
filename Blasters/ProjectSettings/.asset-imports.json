@@ -1305,9 +1305,21 @@
       },
       {
         "content": {
-          "sha256": "d268ac8e941a6a2d6bb03c4a2ab10db446ee7f1557981171562b62c1d6b89681",
-          "size": 93022,
-          "stamp": "mac:1796981032:932593910"
+          "sha256": "2285ce7cd78332f3a79053a6f1be1c35f5301f9ea69c9443112984a47db04c3f",
+          "size": 18618,
+          "stamp": "mac:1796982952:916905756"
+        },
+        "identity": {
+          "assetId": "72fe8c20f9b8c042980295329b095307",
+          "type": "Scene"
+        },
+        "path": "Assets/Scenes/HighScores.scene.json"
+      },
+      {
+        "content": {
+          "sha256": "b5bee4e1ff2420b589f6cd7bcaeb496868ccc9fb022804d69f5c430ce1874308",
+          "size": 118521,
+          "stamp": "mac:1796982983:989254610"
         },
         "identity": {
           "assetId": "13baba8b90316941f4cccce80d19419d",
@@ -1377,9 +1389,9 @@
       },
       {
         "content": {
-          "sha256": "0c890bda593fbb829b8957f9d469952f34e29fd4d92d54d2507cf078d7100c3a",
-          "size": 4956,
-          "stamp": "mac:1796972281:4864369"
+          "sha256": "ec53892b40f042c6476b00e9389af2a390f0673ec4dc1198a26cfe30515a10ed",
+          "size": 4830,
+          "stamp": "mac:1796982116:693976171"
         },
         "identity": {
           "assetId": "04a7dd440e1bee494221c0e624b22f69",
@@ -1425,6 +1437,42 @@
       },
       {
         "content": {
+          "sha256": "a136598a1e155cf8bd74fe5b7e2a73911d379110bfe1e186c0cb6bfd0a6355ba",
+          "size": 827,
+          "stamp": "mac:1796982107:148413178"
+        },
+        "identity": {
+          "assetId": "99841bcd8810df8d5a9e041e6dc4f178",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Arcade/FinishedRun.php"
+      },
+      {
+        "content": {
+          "sha256": "bf8e8b045e72ac778f103ef6d67c72a412022023fa665002a70bd08fb8d961d7",
+          "size": 418,
+          "stamp": "mac:1796982107:141895203"
+        },
+        "identity": {
+          "assetId": "8e45ca21d111919e669be56670d16e33",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Arcade/HighScore.php"
+      },
+      {
+        "content": {
+          "sha256": "d4a89966a862fcdab523ccf093952e0b1e37661aa51351009515c588ac7514aa",
+          "size": 2640,
+          "stamp": "mac:1796982107:145293606"
+        },
+        "identity": {
+          "assetId": "7faa00dcbc007b977bd56d40b562daad",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Arcade/HighScoreTable.php"
+      },
+      {
+        "content": {
           "sha256": "b0fed2ab8c8f91b96d353024282aa103cec7bbc10974600b7a203e1f28cf600f",
           "size": 443,
           "stamp": "mac:1796948503:519146998"
@@ -1449,6 +1497,30 @@
       },
       {
         "content": {
+          "sha256": "379822bea7e9ecfc9507ebb04fc03b760fe78ecb3c0364a3d16b4d96f498554f",
+          "size": 300,
+          "stamp": "mac:1796982107:137347054"
+        },
+        "identity": {
+          "assetId": "120c412d8632cec280a901a07d22caa3",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Arcade/RunEnded.php"
+      },
+      {
+        "content": {
+          "sha256": "11b6b6bcd2d08c3da23771b80ca5d6d58381b72ac8caaed54b6dd99a72431ec4",
+          "size": 1003,
+          "stamp": "mac:1796982199:664473370"
+        },
+        "identity": {
+          "assetId": "ce4cb9651445b15b7bc06304355d4f9b",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Arcade/RunResults.php"
+      },
+      {
+        "content": {
           "sha256": "2abdf3360e453499fba02f34519580057439db08e22ffaf99b4993f7686b1983",
           "size": 3667,
           "stamp": "mac:1796972070:160822586"
@@ -1461,9 +1533,9 @@
       },
       {
         "content": {
-          "sha256": "66f53bde8805637dafb900007414e63052b1c4d54c9297aaae9db58d2f468f1d",
-          "size": 3858,
-          "stamp": "mac:1796972079:742135354"
+          "sha256": "144ec133f3664d7ba4b8d9a79e5c8e9c670317a18e726f45e122b7f042b15f35",
+          "size": 3836,
+          "stamp": "mac:1796982116:693551631"
         },
         "identity": {
           "assetId": "b19228fb6449012c7976b4f886de3d15",
@@ -1614,6 +1686,18 @@
           "type": "Script"
         },
         "path": "Assets/Scripts/Level/Wave.php"
+      },
+      {
+        "content": {
+          "sha256": "69aa811225947bdf2c3f9432cff8879b0738f540ed5793da314548c38bfe4073",
+          "size": 9998,
+          "stamp": "mac:1796983323:799071127"
+        },
+        "identity": {
+          "assetId": "3504a27c6dd0f2190109a3cfb941fd05",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Menus/HighScoreScreen.php"
       },
       {
         "content": {

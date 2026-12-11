@@ -2501,8 +2501,7 @@
             "noMissBonus": 20000,
             "returnDelay": 4.0,
             "tallyLabelName": "Tally Label",
-            "titleLabelName": "Stage Clear Label",
-            "titleScene": "Title"
+            "titleLabelName": "Stage Clear Label"
           },
           "type": "Behaviour"
         },
@@ -2518,8 +2517,7 @@
             "delay": 1.0,
             "fireButton": "Fire",
             "gameOverTime": 3.0,
-            "playerTag": "Player",
-            "titleScene": "Title"
+            "playerTag": "Player"
           },
           "type": "Behaviour"
         },
@@ -2540,6 +2538,15 @@
             "resumeButtonName": "Resume Button",
             "sfxSliderName": "Pause SFX Slider",
             "titleScene": "Title"
+          },
+          "type": "Behaviour"
+        },
+        {
+          "class": "Blasters\\Game\\Scripts\\Arcade\\RunResults",
+          "enabled": true,
+          "id": "behaviour-8",
+          "properties": {
+            "resultsScene": "HighScores"
           },
           "type": "Behaviour"
         }

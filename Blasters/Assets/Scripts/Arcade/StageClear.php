@@ -10,7 +10,6 @@ use Lenga\Engine\Attributes\Tooltip;
 use Lenga\Engine\Core\Behaviour;
 use Lenga\Engine\Core\WaitForSeconds;
 use Lenga\Engine\SceneManagement\Scene;
-use Lenga\Engine\SceneManagement\SceneManager;
 use Lenga\Engine\UI\Text;
 
 /**
@@ -20,6 +19,7 @@ use Lenga\Engine\UI\Text;
  *
  * Put it on the object that holds the {@see ScoreKeeper}. Add two Text
  * elements to the HUD canvas, named below; they stay hidden until the tally.
+ * Once the total has shown it sends {@see RunEnded}.
  */
 final class StageClear extends Behaviour
 {
@@ -37,9 +37,8 @@ final class StageClear extends Behaviour
     public int $noMissBonus = 20000;
 
     #[Header("Afterwards")]
-    #[Tooltip("Seconds the total shows before the title screen.")]
+    #[Tooltip("Seconds the total shows before the high score screen.")]
     public float $returnDelay = 4.0;
-    public string $titleScene = 'Title';
 
     private ?ScoreKeeper $scoreKeeper = null;
     private ?Text $titleLabel = null;
@@ -95,7 +94,7 @@ final class StageClear extends Behaviour
         $this->showLines($lines);
 
         yield new WaitForSeconds($this->returnDelay);
-        SceneManager::loadScene($this->titleScene);
+        $this->emitEvent(RunEnded::EVENT, new RunEnded());
     }
 
     /** @param list<string> $lines */
