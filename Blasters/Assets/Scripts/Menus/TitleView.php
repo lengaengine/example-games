@@ -20,4 +20,13 @@ enum TitleView
     case Mode;
     /** The volume sliders, Difficulty and Back. */
     case Options;
+
+    /** Whether the screen is one of the menus, with the Focus Cursor and the smaller Wordmark. */
+    public function hasMenuControls(): bool
+    {
+        return match ($this) {
+            self::Main, self::Mode, self::Options => true,
+            self::Start, self::Attract => false,
+        };
+    }
 }
