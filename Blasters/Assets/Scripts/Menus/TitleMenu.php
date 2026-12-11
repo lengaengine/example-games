@@ -13,11 +13,9 @@ use Lenga\Engine\Core\Application;
 use Lenga\Engine\Core\Behaviour;
 use Lenga\Engine\Core\Input;
 use Lenga\Engine\Core\Time;
-use Lenga\Engine\Core\Vector2;
 use Lenga\Engine\Enumerations\MouseButton;
 use Lenga\Engine\SceneManagement\Scene;
 use Lenga\Engine\SceneManagement\SceneManager;
-use Lenga\Engine\Tweening\Tween;
 use Lenga\Engine\UI\Button;
 use Lenga\Engine\UI\Canvas;
 use Lenga\Engine\UI\UIElement;
@@ -42,9 +40,8 @@ use Lenga\Engine\UI\UIElement;
  * and one without an Attract Scores Panel never shows the scores. A
  * {@see MenuSounds} on the same object plays the menu sounds.
  *
- * The Wordmark keeps the place the scene gives it on Press Start and the high
- * score display, and glides to the menu placement on the other screens. The
- * Focus Cursor moves under whichever control has focus on the menu screens,
+ * A {@see TitleMotion} on the same object animates the Wordmark, Press Start
+ * and the Background. The Focus Cursor moves under whichever control has focus on the menu screens,
  * so author it as a child of a row, placed relative to that row: for example
  * anchored to its left middle. It hides on Press Start and the scores.
  */
@@ -64,14 +61,7 @@ final class TitleMenu extends Behaviour
     public string $verticalInput = 'Vertical';
     public string $horizontalInput = 'Horizontal';
 
-    #[Header("Wordmark and cursor")]
-    public string $wordmarkName = 'Wordmark';
-    #[Tooltip("Where the Wordmark sits on the menu screens. Leave empty to keep the scene's placement.")]
-    public ?Vector2 $menuWordmarkPosition = null;
-    #[Tooltip("The Wordmark's size on the menu screens. Leave empty to keep the scene's size.")]
-    public ?Vector2 $menuWordmarkSize = null;
-    #[Tooltip("Seconds the Wordmark takes to move between placements.")]
-    public float $wordmarkMoveSeconds = 0.25;
+    #[Header("Focus cursor")]
     public string $focusCursorName = 'Focus Cursor';
 
     #[Header("Start panel")]
@@ -129,9 +119,7 @@ final class TitleMenu extends Behaviour
     private ?Button $difficultyButton = null;
     private ?Button $optionsBackButton = null;
     private ?HighScoreColumns $attractScores = null;
-    private ?UIElement $wordmark = null;
-    private ?Vector2 $startWordmarkPosition = null;
-    private ?Vector2 $startWordmarkSize = null;
+    private ?TitleMotion $motion = null;
     private ?UIElement $focusCursor = null;
     private ?int $cursorRowId = null;
     private ?MenuSounds $sounds = null;
@@ -142,6 +130,7 @@ final class TitleMenu extends Behaviour
     public function start(): void
     {
         $this->sounds = $this->gameObject->getComponent(MenuSounds::class);
+        $this->motion = $this->gameObject->getComponent(TitleMotion::class);
         $this->canvas = Scene::getActive()?->findCanvas($this->canvasName);
         $canvas = $this->canvas;
         $this->startPanel = $canvas?->findElementByName($this->startPanelName);
@@ -159,9 +148,6 @@ final class TitleMenu extends Behaviour
         $this->modeBackButton = $canvas?->findButtonByName($this->modeBackButtonName);
         $this->difficultyButton = $canvas?->findButtonByName($this->difficultyButtonName);
         $this->optionsBackButton = $canvas?->findButtonByName($this->optionsBackButtonName);
-        $this->wordmark = $canvas?->findElementByName($this->wordmarkName);
-        $this->startWordmarkPosition = $this->wordmark?->rectTransform->anchoredPosition;
-        $this->startWordmarkSize = $this->wordmark?->rectTransform->sizeDelta;
         $this->focusCursor = $canvas?->findElementByName($this->focusCursorName);
         $this->attractScores = HighScoreColumns::find(
             $canvas,
@@ -276,7 +262,7 @@ final class TitleMenu extends Behaviour
             }
         }
 
-        $this->placeWordmark($view);
+        $this->motion?->showView($view);
 
         if ($view === TitleView::Attract) {
             $difficulty = GameSettings::getDifficulty();
@@ -304,23 +290,6 @@ final class TitleMenu extends Behaviour
             $this->focusCursor->setParent($focused);
         }
         $this->cursorRowId = $focused?->getId();
-    }
-
-    private function placeWordmark(TitleView $view): void
-    {
-        if ($this->wordmark === null) {
-            return;
-        }
-
-        $menu = $view->hasMenuControls();
-        $position = $menu ? $this->menuWordmarkPosition : $this->startWordmarkPosition;
-        $size = $menu ? $this->menuWordmarkSize : $this->startWordmarkSize;
-        if ($position !== null) {
-            Tween::anchoredPositionTo($this->wordmark, $position, $this->wordmarkMoveSeconds);
-        }
-        if ($size !== null) {
-            Tween::uiSizeTo($this->wordmark, $size, $this->wordmarkMoveSeconds);
-        }
     }
 
     private function panelFor(TitleView $view): ?UIElement
