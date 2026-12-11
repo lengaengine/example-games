@@ -208,6 +208,82 @@
       },
       {
         "assetImport": {
+          "assetId": "38bbd21781d8a7418ab8cdf7c5e7e581",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false,
+            "wrap": "Repeat"
+          },
+          "type": "Texture2D",
+          "version": 3
+        },
+        "content": {
+          "sha256": "cf07a33f3377c0a03de1106377849418e3f8b0f8fe621a873b3926cd30db9b50",
+          "size": 10794,
+          "stamp": "mac:1796970197:236164382"
+        },
+        "path": "Assets/Art/Backgrounds/backdrop-layer1.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "61bd73fcfb03e89416813afb262c5ea0",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false,
+            "wrap": "Repeat"
+          },
+          "type": "Texture2D",
+          "version": 3
+        },
+        "content": {
+          "sha256": "7973efa71e53ffd644802a508eed64c6460a0503867f01190a5b880acfac3e7c",
+          "size": 74526,
+          "stamp": "mac:1796970199:949681870"
+        },
+        "path": "Assets/Art/Backgrounds/backdrop-layer2.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "cd3edf9328057e6521a327ef3c27404a",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false,
+            "wrap": "Repeat"
+          },
+          "type": "Texture2D",
+          "version": 3
+        },
+        "content": {
+          "sha256": "0935aaec2f0a68191dfab633250d095a653188e49c9d1f81093763a27615aedd",
+          "size": 18564,
+          "stamp": "mac:1796970202:506953529"
+        },
+        "path": "Assets/Art/Backgrounds/backdrop-layer3.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "e5c431fe07182d208a51078a0a43f701",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false,
+            "wrap": "Repeat"
+          },
+          "type": "Texture2D",
+          "version": 3
+        },
+        "content": {
+          "sha256": "cea770a20dcb39d6fdbceca9baec5edcaa2e750aace2f4d5339e6a6fbe7b8645",
+          "size": 30924,
+          "stamp": "mac:1796970205:74151018"
+        },
+        "path": "Assets/Art/Backgrounds/backdrop-layer4.png"
+      },
+      {
+        "assetImport": {
           "assetId": "df2aff2a40d831c4ca253ed5b00fde40",
           "texture": {
             "alphaIsTransparency": false,
@@ -409,9 +485,9 @@
           "version": 3
         },
         "content": {
-          "sha256": "51bf6faeace6a5464a612d5d3ca7631e760ca37b0e87bb2b599f336c751ccdc4",
-          "size": 1523873,
-          "stamp": "mac:1796916839:662428393"
+          "sha256": "19eb65af460290e61daf03152e982d3cef5ab71b82ac4e6f2305201111790232",
+          "size": 1547431,
+          "stamp": "mac:1796970194:675953804"
         },
         "path": "Assets/Art/Branding/blasters-title-art.png"
       },
@@ -1264,9 +1340,9 @@
       },
       {
         "content": {
-          "sha256": "c7c8e8dd28c583f760e079bdf68165ab8df5da7694963281f38dbf0e6a3e9980",
-          "size": 1509,
-          "stamp": "mac:1796948711:494789020"
+          "sha256": "bb0f2ee1b6f2f8002b60aaba86653015dea4e065e953e498c68265fb856536cc",
+          "size": 37094,
+          "stamp": "mac:1796950283:192519353"
         },
         "identity": {
           "assetId": "0c5b3b01d0a0876ceda74044be09c02e",

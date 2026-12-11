@@ -1037,47 +1037,6 @@
             "z": 0.0
           },
           "localPosition": {
-            "x": 0.0,
-            "y": 0.0,
-            "z": 0.0
-          },
-          "localScale": {
-            "x": 1.0,
-            "y": 1.0,
-            "z": 1.0
-          },
-          "type": "Transform"
-        },
-        {
-          "color": "#FFFFFF",
-          "id": "spriterenderer",
-          "orderInLayer": 0,
-          "size": {
-            "x": 1.0,
-            "y": 1.0
-          },
-          "sortingLayer": "Default",
-          "texturePath": "Assets/Sprites/asteroid-big.png",
-          "type": "SpriteRenderer"
-        }
-      ],
-      "id": "sprite-1",
-      "layer": 0,
-      "name": "Asteroid",
-      "parentId": null,
-      "tag": "Untagged"
-    },
-    {
-      "active": true,
-      "components": [
-        {
-          "id": "transform",
-          "localEulerAngles": {
-            "x": 0.0,
-            "y": 0.0,
-            "z": 0.0
-          },
-          "localPosition": {
             "x": 0.85,
             "y": 0.0,
             "z": 0.0
@@ -1978,7 +1937,7 @@
             "y": 10.0
           },
           "sortingLayer": "Background",
-          "texturePath": "Assets/Sprites/SpaceQuestAssets/layer1.png",
+          "texturePath": "Assets/Art/Backgrounds/backdrop-layer1.png",
           "tileSize": {
             "x": 17.777779,
             "y": 10.0
@@ -2064,7 +2023,7 @@
             "y": 66.666664
           },
           "sortingLayer": "Background",
-          "texturePath": "Assets/Sprites/SpaceQuestAssets/layer2.png",
+          "texturePath": "Assets/Art/Backgrounds/backdrop-layer2.png",
           "tileSize": {
             "x": 118.51852,
             "y": 66.666664
@@ -2121,7 +2080,7 @@
             "y": 33.333332
           },
           "sortingLayer": "Background",
-          "texturePath": "Assets/Sprites/SpaceQuestAssets/layer3.png",
+          "texturePath": "Assets/Art/Backgrounds/backdrop-layer3.png",
           "tileSize": {
             "x": 59.25926,
             "y": 33.333332
@@ -2178,7 +2137,7 @@
             "y": 18.181818
           },
           "sortingLayer": "Background",
-          "texturePath": "Assets/Sprites/SpaceQuestAssets/layer4.png",
+          "texturePath": "Assets/Art/Backgrounds/backdrop-layer4.png",
           "tileSize": {
             "x": 32.323235,
             "y": 18.181818
