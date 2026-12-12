@@ -4503,7 +4503,7 @@
         {
           "color": "#FFFFFF",
           "drawMode": "Simple",
-          "enabled": true,
+          "enabled": false,
           "flipX": false,
           "flipY": false,
           "id": "spriterenderer",
@@ -4569,7 +4569,7 @@
         {
           "color": "#5CE6FF",
           "drawMode": "Simple",
-          "enabled": true,
+          "enabled": false,
           "flipX": false,
           "flipY": false,
           "id": "spriterenderer",
@@ -4697,7 +4697,7 @@
       "tag": "Untagged"
     },
     {
-      "active": true,
+      "active": false,
       "components": [
         {
           "id": "transform",
