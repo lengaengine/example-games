@@ -2769,10 +2769,10 @@
                 "enemy": {
                   "__lengaAssetReference": 1,
                   "__lengaRefKind": "PrefabAsset",
-                  "assetId": "d206b87201629a1a770dde00d4cfc49d",
+                  "assetId": "d11fde1115959fdb567aba0e7a074b51",
                   "assetKind": "Prefab",
-                  "assetPath": "Assets/Prefabs/PopcornFighter.prefab.json",
-                  "name": "PopcornFighter"
+                  "assetPath": "Assets/Prefabs/SineDrone.prefab.json",
+                  "name": "SineDrone"
                 },
                 "entryY": -1.5,
                 "pattern": "sine",
@@ -2934,10 +2934,10 @@
                 "enemy": {
                   "__lengaAssetReference": 1,
                   "__lengaRefKind": "PrefabAsset",
-                  "assetId": "d206b87201629a1a770dde00d4cfc49d",
+                  "assetId": "d11fde1115959fdb567aba0e7a074b51",
                   "assetKind": "Prefab",
-                  "assetPath": "Assets/Prefabs/PopcornFighter.prefab.json",
-                  "name": "PopcornFighter"
+                  "assetPath": "Assets/Prefabs/SineDrone.prefab.json",
+                  "name": "SineDrone"
                 },
                 "entryY": -1.5,
                 "pattern": "sine",
@@ -2949,10 +2949,10 @@
                 "enemy": {
                   "__lengaAssetReference": 1,
                   "__lengaRefKind": "PrefabAsset",
-                  "assetId": "d206b87201629a1a770dde00d4cfc49d",
+                  "assetId": "f71c1dbda699954b7e92a088e944e1d7",
                   "assetKind": "Prefab",
-                  "assetPath": "Assets/Prefabs/PopcornFighter.prefab.json",
-                  "name": "PopcornFighter"
+                  "assetPath": "Assets/Prefabs/PopcornFighterOlive.prefab.json",
+                  "name": "PopcornFighterOlive"
                 },
                 "entryY": 1.5,
                 "formation": "v",
