@@ -2559,6 +2559,7 @@
           "fieldOfView": 45.0,
           "id": "camera",
           "orthographicSize": 5.0,
+          "postProcessing": true,
           "primary": true,
           "projection": "Perspective",
           "type": "Camera"
@@ -7436,6 +7437,7 @@
     "dimension": "2D",
     "lighting2DEnabled": false,
     "name": "Level1",
+    "postProcessingProfilePath": "Assets/Level1PostProcessing.postprocessing.json",
     "skyboxPath": "",
     "version": 7
   }
