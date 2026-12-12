@@ -113,6 +113,24 @@
             "targetTag": "Enemy"
           },
           "type": "Behaviour"
+        },
+        {
+          "alignment": "View",
+          "autodestruct": false,
+          "emitting": true,
+          "enabled": true,
+          "endColor": "#3FA0FF00",
+          "endWidth": 0.0,
+          "id": "trailrenderer",
+          "maxPoints": 16,
+          "minVertexDistance": 0.2,
+          "orderInLayer": -1,
+          "sortingLayer": "Default",
+          "startColor": "#6FD8FFB0",
+          "startWidth": 0.26,
+          "time": 0.1,
+          "type": "TrailRenderer",
+          "widthMultiplier": 1.0
         }
       ],
       "id": "prefab-object-1",
