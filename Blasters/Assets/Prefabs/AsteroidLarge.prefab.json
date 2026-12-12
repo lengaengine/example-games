@@ -302,6 +302,19 @@
             }
           },
           "type": "Behaviour"
+        },
+        {
+          "class": "Blasters\\Game\\Scripts\\Enemies\\DefeatEffect",
+          "enabled": true,
+          "id": "behaviour-3",
+          "properties": {
+            "effect": {
+              "__lengaRefKind": "PrefabAsset",
+              "assetPath": "Assets/Prefabs/AsteroidDebris.prefab.json",
+              "name": "AsteroidDebris"
+            }
+          },
+          "type": "Behaviour"
         }
       ],
       "id": "prefab-object-1",
