@@ -2433,7 +2433,7 @@
               "id": "text-8",
               "italic": false,
               "letterSpacing": 0.0,
-              "name": "Blastar Label",
+              "name": "Charge Label",
               "outlineColor": "#000000",
               "outlineDistance": {
                 "x": 1.0,
@@ -2471,7 +2471,7 @@
               "sdfOutlineWidth": 0.0,
               "sdfSoftness": 0.5,
               "sortOrder": 0,
-              "text": "BLASTAR",
+              "text": "CHARGE",
               "type": "Text",
               "underline": false,
               "useSdf": false,
@@ -2486,7 +2486,7 @@
             "interactable": true
           },
           "id": "image-8",
-          "name": "Blastar Gauge",
+          "name": "Charge Gauge",
           "rectTransform": {
             "anchorMax": {
               "x": 0.0,
@@ -3115,7 +3115,7 @@
           "id": "behaviour-13",
           "properties": {
             "canvasName": "HUD",
-            "gaugeName": "Blastar Gauge",
+            "gaugeName": "Charge Gauge",
             "playerTag": "Player"
           },
           "type": "Behaviour"

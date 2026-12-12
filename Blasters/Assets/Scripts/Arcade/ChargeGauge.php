@@ -13,7 +13,7 @@ use Lenga\Engine\UI\Image;
 use Lenga\Engine\UI\UIElement;
 
 /**
- * Lights the Blastar gauge on the HUD as the player charges a shot.
+ * Lights the charge gauge on the HUD as the player charges a shot.
  *
  * Build the gauge on the HUD canvas as a panel image whose child images are
  * the cells, half charge first. Each cell shows its unlit picture and holds one
@@ -25,7 +25,7 @@ final class ChargeGauge extends Behaviour
 {
     public string $canvasName = 'HUD';
     #[Tooltip("Panel whose child images are the gauge cells, half charge first.")]
-    public string $gaugeName = 'Blastar Gauge';
+    public string $gaugeName = 'Charge Gauge';
     #[Tooltip("Tag of the object that holds the ChargeShot.")]
     public string $playerTag = 'Player';
 

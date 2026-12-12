@@ -1987,9 +1987,9 @@
       },
       {
         "content": {
-          "sha256": "7fa826cc88f9c595d5196551e780d473d19e3f81b4e7f5162ae642aa6462693e",
-          "size": 2219,
-          "stamp": "mac:1797069146:789778986"
+          "sha256": "f2db4cc657c34cf1e7f3f07eac784c87bdeaaac0eea771fe80776a0137fe52a5",
+          "size": 2217,
+          "stamp": "mac:1797077535:533129459"
         },
         "identity": {
           "assetId": "8fe1f4e04e3240d791b191407b7371b2",
