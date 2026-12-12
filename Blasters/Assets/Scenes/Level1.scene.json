@@ -2361,6 +2361,55 @@
           "id": "behaviour",
           "properties": {
             "boostScrollMultiplier": 2.6,
+            "parallaxLayers": [
+              {
+                "__className": "Blasters\\Game\\Scripts\\Level\\ParallaxLayer",
+                "layer": {
+                  "__lengaRefKind": "GameObject",
+                  "sceneObjectId": "backdrop-1"
+                },
+                "speed": 0.2
+              },
+              {
+                "__className": "Blasters\\Game\\Scripts\\Level\\ParallaxLayer",
+                "layer": {
+                  "__lengaRefKind": "GameObject",
+                  "sceneObjectId": "backdrop-2"
+                },
+                "speed": 0.45
+              },
+              {
+                "__className": "Blasters\\Game\\Scripts\\Level\\ParallaxLayer",
+                "layer": {
+                  "__lengaRefKind": "GameObject",
+                  "sceneObjectId": "backdrop-3"
+                },
+                "speed": 0.75
+              },
+              {
+                "__className": "Blasters\\Game\\Scripts\\Level\\ParallaxLayer",
+                "layer": {
+                  "__lengaRefKind": "GameObject",
+                  "sceneObjectId": "backdrop-4"
+                }
+              },
+              {
+                "__className": "Blasters\\Game\\Scripts\\Level\\ParallaxLayer",
+                "layer": {
+                  "__lengaRefKind": "GameObject",
+                  "sceneObjectId": "sprite-3"
+                },
+                "speed": 1.25
+              },
+              {
+                "__className": "Blasters\\Game\\Scripts\\Level\\ParallaxLayer",
+                "layer": {
+                  "__lengaRefKind": "GameObject",
+                  "sceneObjectId": "near-dust-1"
+                },
+                "speed": 1.5
+              }
+            ],
             "reverseScrollMultiplier": 0.35,
             "scrollSpeed": 1.6667
           },
@@ -6951,6 +7000,140 @@
       "layer": 0,
       "name": "Boost Trail",
       "parentId": "sprite",
+      "prefabSource": "",
+      "tag": "Untagged"
+    },
+    {
+      "active": true,
+      "components": [
+        {
+          "id": "transform",
+          "localEulerAngles": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localPosition": {
+            "x": -8.888889,
+            "y": -5.0,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "type": "Transform"
+        },
+        {
+          "color": "#FFFFFF",
+          "drawMode": "Tiled",
+          "enabled": true,
+          "flipX": false,
+          "flipY": false,
+          "id": "spriterenderer",
+          "materialPaths": [],
+          "orderInLayer": 0,
+          "pivot": {
+            "x": 0.0,
+            "y": 1.0
+          },
+          "receive2DShadows": false,
+          "repeatForever": {
+            "x": true,
+            "y": true
+          },
+          "size": {
+            "x": 17.777779,
+            "y": 10.0
+          },
+          "sortingLayer": "Foreground",
+          "sourceRect": {
+            "height": 0.0,
+            "width": 0.0,
+            "x": 0.0,
+            "y": 0.0
+          },
+          "texturePath": "Assets/Art/Backgrounds/near-dust.png",
+          "tileSize": {
+            "x": 17.777779,
+            "y": 10.0
+          },
+          "type": "SpriteRenderer",
+          "wrap": "By Draw Mode"
+        }
+      ],
+      "id": "sprite-3",
+      "layer": 0,
+      "name": "Near Dust",
+      "parentId": "backdrops",
+      "prefabSource": "",
+      "tag": "Untagged"
+    },
+    {
+      "active": true,
+      "components": [
+        {
+          "id": "transform",
+          "localEulerAngles": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localPosition": {
+            "x": -8.888889,
+            "y": -5.0,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "type": "Transform"
+        },
+        {
+          "color": "#FFFFFF",
+          "drawMode": "Tiled",
+          "enabled": true,
+          "flipX": false,
+          "flipY": false,
+          "id": "spriterenderer",
+          "materialPaths": [],
+          "orderInLayer": 1,
+          "pivot": {
+            "x": 0.0,
+            "y": 1.0
+          },
+          "receive2DShadows": false,
+          "repeatForever": {
+            "x": true,
+            "y": true
+          },
+          "size": {
+            "x": 17.777779,
+            "y": 10.0
+          },
+          "sortingLayer": "Foreground",
+          "sourceRect": {
+            "height": 0.0,
+            "width": 0.0,
+            "x": 0.0,
+            "y": 0.0
+          },
+          "texturePath": "Assets/Art/Backgrounds/foreground-silhouettes.png",
+          "tileSize": {
+            "x": 17.777779,
+            "y": 10.0
+          },
+          "type": "SpriteRenderer",
+          "wrap": "By Draw Mode"
+        }
+      ],
+      "id": "near-dust-1",
+      "layer": 0,
+      "name": "Foreground Silhouettes",
+      "parentId": "backdrops",
       "prefabSource": "",
       "tag": "Untagged"
     }

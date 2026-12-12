@@ -5,7 +5,9 @@ declare(strict_types=1);
 namespace Blasters\Game\Scripts\Level;
 
 use Lenga\Engine\Attributes\Header;
+use Lenga\Engine\Attributes\ListOf;
 use Lenga\Engine\Attributes\Range;
+use Lenga\Engine\Attributes\Tooltip;
 use Lenga\Engine\Core\Behaviour;
 use Lenga\Engine\Core\Camera;
 use Lenga\Engine\Core\GameObject;
@@ -16,21 +18,6 @@ use Lenga\Engine\Core\Vector3;
 
 final class LevelController extends Behaviour
 {
-    /**
-     * The starfield layers by their scene IDs, and how fast each scrolls as
-     * a share of the starfield's speed. Lenga turned the level's backdrop
-     * layers into these sprites: the first is a child of the camera, the
-     * others sit at the depths that give their parallax.
-     */
-    private const array STARFIELD_LAYER_SPEEDS = [
-        'backdrop-1' => 0.20,
-        'backdrop-2' => 0.45,
-        'backdrop-3' => 0.75,
-        'backdrop-4' => 1.00,
-    ];
-
-    private const string CAMERA_SCENE_ID = 'main-camera';
-
     /** World units per second, as seen on the play plane. */
     #[Header("Starfield")]
     #[Range(0.25, 4)]
@@ -42,6 +29,11 @@ final class LevelController extends Behaviour
     #[Range(1, 5)]
     public float $boostScrollMultiplier = 2.6;
 
+    #[Header("Layers")]
+    #[Tooltip("The scenery layers that scroll with the starfield, each at its own speed.")]
+    #[ListOf(ParallaxLayer::class)]
+    public array $parallaxLayers = [];
+
     /**
      * Each layer's transform, and how far it moves in the world for every
      * unit the starfield scrolls.
@@ -52,16 +44,15 @@ final class LevelController extends Behaviour
 
     public function start(): void
     {
-        $camera = GameObject::findBySceneId(self::CAMERA_SCENE_ID);
-        foreach (self::STARFIELD_LAYER_SPEEDS as $sceneId => $layerSpeed) {
-            $layer = GameObject::findBySceneId($sceneId);
-            if ($layer === null) {
+        $camera = Camera::getMain();
+        foreach ($this->parallaxLayers as $parallaxLayer) {
+            if (!$parallaxLayer instanceof ParallaxLayer || $parallaxLayer->layer === null) {
                 continue;
             }
 
             $this->layers[] = [
-                'transform' => $layer->transform,
-                'worldUnitsPerUnit' => $layerSpeed * self::worldUnitsPerPlaneUnit($layer, $camera),
+                "transform" => $parallaxLayer->layer->transform,
+                "worldUnitsPerUnit" => $parallaxLayer->speed * self::worldUnitsPerPlaneUnit($parallaxLayer->layer, $camera),
             ];
         }
     }
@@ -100,12 +91,12 @@ final class LevelController extends Behaviour
      * distance to the play plane, so it moves that much farther. A child of
      * the camera, and any layer under an orthographic camera, moves one unit.
      */
-    private static function worldUnitsPerPlaneUnit(GameObject $layer, ?GameObject $cameraObject): float
+    private static function worldUnitsPerPlaneUnit(GameObject $layer, ?Camera $camera): float
     {
-        $camera = $cameraObject?->getComponent(Camera::class);
-        if (!$camera instanceof Camera || $camera->projection !== 'Perspective') {
+        if ($camera === null || $camera->projection !== 'Perspective') {
             return 1.0;
         }
+        $cameraObject = $camera->gameObject;
         $parent = $layer->transform->parent;
         if ($parent !== null && $parent->gameObject->getInstanceId() === $cameraObject->getInstanceId()) {
             return 1.0;
