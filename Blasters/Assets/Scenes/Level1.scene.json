@@ -2692,7 +2692,8 @@
               }
             ],
             "reverseScrollMultiplier": 0.35,
-            "scrollSpeed": 1.6667
+            "scrollSpeed": 1.6667,
+            "stageScrollChangeSeconds": 1.5
           },
           "type": "Behaviour"
         },
@@ -2915,6 +2916,7 @@
               },
               {
                 "__className": "Blasters\\Game\\Scripts\\Level\\Wave",
+                "changesScroll": true,
                 "count": 1,
                 "enemy": {
                   "__lengaAssetReference": 1,
@@ -2930,6 +2932,7 @@
               },
               {
                 "__className": "Blasters\\Game\\Scripts\\Level\\Wave",
+                "changesScroll": true,
                 "count": 6,
                 "enemy": {
                   "__lengaAssetReference": 1,
@@ -2941,6 +2944,7 @@
                 },
                 "entryY": -1.5,
                 "pattern": "sine",
+                "scrollMultiplier": 2.6,
                 "startTime": 46.0,
                 "waitUntilClear": true
               },

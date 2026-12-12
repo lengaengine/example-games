@@ -22,7 +22,8 @@ use Lenga\Engine\Core\WaitUntil;
  * Each {@see Wave} starts at its start time; a wave marked "wait until clear"
  * also waits until no enemies are left. The clock runs on gameplay time and
  * is independent of the scroll speed, so Boost does not change when waves
- * arrive.
+ * arrive. A wave can also change the starfield speed as it starts, through
+ * the {@see LevelController} on the same object.
  */
 final class StageDirector extends Behaviour
 {
@@ -44,9 +45,11 @@ final class StageDirector extends Behaviour
 
     private float $clock = 0.0;
     private int $membersStillToSpawn = 0;
+    private ?LevelController $levelController = null;
 
     public function start(): void
     {
+        $this->levelController = $this->gameObject->getComponent(LevelController::class);
         $this->startCoroutine($this->runStage());
     }
 
@@ -66,6 +69,9 @@ final class StageDirector extends Behaviour
                 yield new WaitUntil($this->isClear(...));
             }
 
+            if ($wave->changesScroll) {
+                $this->levelController?->changeStageScroll($wave->scrollMultiplier);
+            }
             $this->startCoroutine($this->sendWave($wave));
         }
     }

@@ -33,4 +33,9 @@ final class Wave
 
     #[Tooltip("A pickup the last member to enter leaves when the player destroys it.")]
     public ?GameObject $drop = null;
+
+    #[Tooltip("Change how fast the starfield scrolls when this wave starts.")]
+    public bool $changesScroll = false;
+    #[Tooltip("With Changes Scroll: the starfield speed from this wave on, as a multiple of the normal speed.")]
+    public float $scrollMultiplier = 1.0;
 }

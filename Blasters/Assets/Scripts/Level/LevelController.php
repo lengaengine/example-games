@@ -29,6 +29,10 @@ final class LevelController extends Behaviour
     #[Range(1, 5)]
     public float $boostScrollMultiplier = 2.6;
 
+    #[Tooltip("Seconds the starfield takes to reach a new speed the stage sets.")]
+    #[Range(0, 5)]
+    public float $stageScrollChangeSeconds = 1.5;
+
     #[Header("Layers")]
     #[Tooltip("The scenery layers that scroll with the starfield, each at its own speed.")]
     #[ListOf(ParallaxLayer::class)]
@@ -41,6 +45,12 @@ final class LevelController extends Behaviour
      * @var list<array{transform: Transform, worldUnitsPerUnit: float}>
      */
     private array $layers = [];
+
+    /** The stage's scroll multiplier now, and the change it is easing through. */
+    private float $stageScrollMultiplier = 1.0;
+    private float $stageScrollFrom = 1.0;
+    private float $stageScrollTarget = 1.0;
+    private float $stageScrollElapsed = 0.0;
 
     public function start(): void
     {
@@ -57,16 +67,30 @@ final class LevelController extends Behaviour
         }
     }
 
+    /**
+     * Sets how fast the stage scrolls, as a multiple of the normal speed. The
+     * starfield eases to it over the stage scroll change time. Boost never
+     * scrolls slower than the stage.
+     */
+    public function changeStageScroll(float $multiplier): void
+    {
+        $this->stageScrollFrom = $this->stageScrollMultiplier;
+        $this->stageScrollTarget = max(0.0, $multiplier);
+        $this->stageScrollElapsed = 0.0;
+    }
+
     public function update(): void
     {
+        $this->easeStageScroll();
+
         $horizontal = Input::getAxisRaw("Horizontal");
         $isBoosting = Input::getAxisRaw("Boost") > 0.0;
 
-        $scrollMultiplier = 1.0;
+        $scrollMultiplier = $this->stageScrollMultiplier;
         if ($isBoosting) {
-            $scrollMultiplier = $this->boostScrollMultiplier;
+            $scrollMultiplier = max($scrollMultiplier, $this->boostScrollMultiplier);
         } elseif ($horizontal < 0.0) {
-            $scrollMultiplier = $this->reverseScrollMultiplier;
+            $scrollMultiplier *= $this->reverseScrollMultiplier;
         }
 
         $scrollDistance = $this->scrollSpeed * $scrollMultiplier * Time::deltaTime();
@@ -82,6 +106,22 @@ final class LevelController extends Behaviour
                 $position->z,
             );
         }
+    }
+
+    private function easeStageScroll(): void
+    {
+        if ($this->stageScrollMultiplier === $this->stageScrollTarget) {
+            return;
+        }
+
+        $this->stageScrollElapsed += Time::deltaTime();
+        $progress = $this->stageScrollChangeSeconds > 0.0
+            ? min(1.0, $this->stageScrollElapsed / $this->stageScrollChangeSeconds)
+            : 1.0;
+        $eased = $progress * $progress * (3.0 - 2.0 * $progress);
+        $this->stageScrollMultiplier = $progress >= 1.0
+            ? $this->stageScrollTarget
+            : $this->stageScrollFrom + ($this->stageScrollTarget - $this->stageScrollFrom) * $eased;
     }
 
     /**
