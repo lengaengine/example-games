@@ -936,7 +936,7 @@
               "backgroundColor": "#244E82",
               "children": [
                 {
-                  "alignment": "center",
+                  "alignment": "right",
                   "allCaps": false,
                   "allLower": false,
                   "bold": false,
@@ -1202,7 +1202,7 @@
               "color": "#FFFFFF",
               "enabled": true,
               "fontPath": "",
-              "fontSize": 26.0,
+              "fontSize": 22.0,
               "group": {
                 "alpha": 1.0,
                 "blocksRaycasts": false,
@@ -1404,7 +1404,7 @@
               "color": "#FFFFFF",
               "enabled": true,
               "fontPath": "",
-              "fontSize": 26.0,
+              "fontSize": 22.0,
               "group": {
                 "alpha": 1.0,
                 "blocksRaycasts": false,
@@ -1458,7 +1458,7 @@
               "visible": true
             },
             {
-              "alignment": "center",
+              "alignment": "right",
               "allCaps": false,
               "allLower": false,
               "bold": false,
@@ -1466,7 +1466,7 @@
               "color": "#94E4FF",
               "enabled": true,
               "fontPath": "",
-              "fontSize": 26.0,
+              "fontSize": 22.0,
               "group": {
                 "alpha": 1.0,
                 "blocksRaycasts": false,
@@ -1520,7 +1520,7 @@
               "visible": true
             },
             {
-              "alignment": "center",
+              "alignment": "right",
               "allCaps": false,
               "allLower": false,
               "bold": false,
@@ -1528,7 +1528,7 @@
               "color": "#94E4FF",
               "enabled": true,
               "fontPath": "",
-              "fontSize": 26.0,
+              "fontSize": 22.0,
               "group": {
                 "alpha": 1.0,
                 "blocksRaycasts": false,
