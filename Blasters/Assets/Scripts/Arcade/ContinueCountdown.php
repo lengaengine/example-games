@@ -12,18 +12,27 @@ use Lenga\Engine\Core\Behaviour;
 use Lenga\Engine\Core\Input;
 use Lenga\Engine\Core\Time;
 use Lenga\Engine\UI\Text;
+use Lenga\Engine\UI\UIElement;
 
 /**
  * When the last life goes, pauses play and counts down from ten. Pressing
  * Fire before it reaches zero continues with full lives and the score reset;
- * otherwise, or once every continue is used, GAME OVER shows and
- * {@see RunEnded} is sent.
+ * otherwise, or once every continue is used, GAME OVER shows with the final
+ * score and {@see RunEnded} is sent.
+ *
+ * Put it on the object that holds the {@see ScoreKeeper}.
  */
 final class ContinueCountdown extends Behaviour
 {
-    #[Header("Label")]
-    #[Tooltip("Shows the countdown and GAME OVER.")]
-    public ?Text $label = null;
+    #[Header("Panel")]
+    #[Tooltip("The panel that holds the countdown and GAME OVER. Hidden during play.")]
+    public ?UIElement $panel = null;
+    #[Tooltip("Shows CONTINUE? or GAME OVER.")]
+    public ?Text $headingLabel = null;
+    #[Tooltip("Shows the countdown number, or the final score at GAME OVER.")]
+    public ?Text $countLabel = null;
+    #[Tooltip("The line under the number: PRESS FIRE, or FINAL SCORE at GAME OVER.")]
+    public ?Text $promptLabel = null;
 
     #[Header("Timing")]
     #[Tooltip("Seconds after the ship is lost before the countdown appears.")]
@@ -48,10 +57,12 @@ final class ContinueCountdown extends Behaviour
     private float $phaseTimeLeft = 0.0;
     private int $shownCount = -1;
     private int $continuesUsed = 0;
+    private ?ScoreKeeper $scoreKeeper = null;
 
     public function start(): void
     {
-        $this->showText(null);
+        $this->scoreKeeper = $this->gameObject->getComponent(ScoreKeeper::class);
+        $this->hidePanel();
     }
 
     public function onEnable(): void
@@ -113,7 +124,7 @@ final class ContinueCountdown extends Behaviour
         $count = (int) ceil($this->phaseTimeLeft);
         if ($count !== $this->shownCount) {
             $this->shownCount = $count;
-            $this->showText("CONTINUE?\n" . $count . "\nPRESS FIRE");
+            $this->showPanel('CONTINUE?', (string) $count, 'PRESS FIRE');
         }
     }
 
@@ -132,27 +143,39 @@ final class ContinueCountdown extends Behaviour
     {
         $this->phase = ContinuePhase::GameOver;
         $this->phaseTimeLeft = $this->gameOverTime;
-        $this->showText('GAME OVER');
+        $this->showPanel('GAME OVER', number_format($this->scoreKeeper?->score ?? 0), 'FINAL SCORE');
     }
 
     private function continuePlay(): void
     {
         $this->continuesUsed++;
         $this->phase = ContinuePhase::Playing;
-        $this->showText(null);
+        $this->hidePanel();
         Time::resumeGameplay();
         $this->playerLives?->continuePlay();
     }
 
-    private function showText(?string $text): void
+    private function showPanel(string $heading, string $count, string $prompt): void
     {
-        if ($this->label === null) {
-            return;
+        self::write($this->headingLabel, $heading);
+        self::write($this->countLabel, $count);
+        self::write($this->promptLabel, $prompt);
+        if ($this->panel !== null) {
+            $this->panel->visible = true;
         }
+    }
 
-        $this->label->visible = $text !== null;
-        if ($text !== null) {
-            $this->label->text = $text;
+    private function hidePanel(): void
+    {
+        if ($this->panel !== null) {
+            $this->panel->visible = false;
+        }
+    }
+
+    private static function write(?Text $label, string $text): void
+    {
+        if ($label !== null) {
+            $label->text = $text;
         }
     }
 }
