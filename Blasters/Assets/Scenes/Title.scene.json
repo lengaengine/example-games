@@ -243,7 +243,7 @@
                   "y": 51.0
                 }
               },
-              "showFocusRing": true,
+              "showFocusRing": false,
               "sortOrder": 0,
               "text": "PLAY",
               "textColor": "#F3F8FF",
@@ -311,7 +311,7 @@
                   "y": 51.0
                 }
               },
-              "showFocusRing": true,
+              "showFocusRing": false,
               "sortOrder": 0,
               "text": "OPTIONS",
               "textColor": "#F3F8FF",
@@ -379,7 +379,7 @@
                   "y": 51.0
                 }
               },
-              "showFocusRing": true,
+              "showFocusRing": false,
               "sortOrder": 0,
               "text": "QUIT",
               "textColor": "#F3F8FF",
@@ -510,7 +510,7 @@
                   "y": 51.0
                 }
               },
-              "showFocusRing": true,
+              "showFocusRing": false,
               "sortOrder": 0,
               "text": "ARCADE",
               "textColor": "#F3F8FF",
@@ -578,7 +578,7 @@
                   "y": 51.0
                 }
               },
-              "showFocusRing": true,
+              "showFocusRing": false,
               "sortOrder": 0,
               "text": "BACK",
               "textColor": "#F3F8FF",
@@ -586,15 +586,15 @@
               "visible": true
             },
             {
-              "alignment": "center",
+              "alignment": "left",
               "allCaps": false,
               "allLower": false,
               "bold": false,
               "children": [],
-              "color": "#FFFFFF",
+              "color": "#B1BAC6",
               "enabled": true,
               "fontPath": "",
-              "fontSize": 32.0,
+              "fontSize": 24.0,
               "group": {
                 "alpha": 1.0,
                 "blocksRaycasts": false,
@@ -708,7 +708,7 @@
                   "y": 51.0
                 }
               },
-              "showFocusRing": true,
+              "showFocusRing": false,
               "sortOrder": 0,
               "text": "STORY",
               "textColor": "#B1BAC6",
@@ -776,7 +776,7 @@
                   "y": 51.0
                 }
               },
-              "showFocusRing": true,
+              "showFocusRing": false,
               "sortOrder": 0,
               "text": "TIME ATTACK",
               "textColor": "#B1BAC6",
@@ -944,7 +944,7 @@
                   "color": "#94E4FF",
                   "enabled": true,
                   "fontPath": "",
-                  "fontSize": 22.0,
+                  "fontSize": 16.0,
                   "group": {
                     "alpha": 1.0,
                     "blocksRaycasts": false,
@@ -971,8 +971,8 @@
                       "y": 0.0
                     },
                     "anchoredPosition": {
-                      "x": 184.0,
-                      "y": 10.0
+                      "x": 170.0,
+                      "y": 18.0
                     },
                     "pivot": {
                       "x": 0.0,
@@ -984,8 +984,8 @@
                       "y": 1.0
                     },
                     "sizeDelta": {
-                      "x": 93.0,
-                      "y": 31.0
+                      "x": 110.0,
+                      "y": 19.0
                     }
                   },
                   "sdfOutlineWidth": 0.0,
@@ -1056,7 +1056,7 @@
                   "y": 51.0
                 }
               },
-              "showFocusRing": true,
+              "showFocusRing": false,
               "sortOrder": 0,
               "text": "DIFFICULTY",
               "textColor": "#F3F8FF",
@@ -1124,7 +1124,7 @@
                   "y": 51.0
                 }
               },
-              "showFocusRing": true,
+              "showFocusRing": false,
               "sortOrder": 0,
               "text": "BACK",
               "textColor": "#F3F8FF",
@@ -1132,15 +1132,15 @@
               "visible": true
             },
             {
-              "alignment": "center",
+              "alignment": "left",
               "allCaps": false,
               "allLower": false,
               "bold": false,
               "children": [],
-              "color": "#FFFFFF",
+              "color": "#B1BAC6",
               "enabled": true,
               "fontPath": "",
-              "fontSize": 32.0,
+              "fontSize": 24.0,
               "group": {
                 "alpha": 1.0,
                 "blocksRaycasts": false,
@@ -1202,7 +1202,7 @@
               "color": "#FFFFFF",
               "enabled": true,
               "fontPath": "",
-              "fontSize": 22.0,
+              "fontSize": 18.0,
               "group": {
                 "alpha": 1.0,
                 "blocksRaycasts": false,
@@ -1404,7 +1404,7 @@
               "color": "#FFFFFF",
               "enabled": true,
               "fontPath": "",
-              "fontSize": 22.0,
+              "fontSize": 18.0,
               "group": {
                 "alpha": 1.0,
                 "blocksRaycasts": false,
@@ -1466,7 +1466,7 @@
               "color": "#94E4FF",
               "enabled": true,
               "fontPath": "",
-              "fontSize": 22.0,
+              "fontSize": 18.0,
               "group": {
                 "alpha": 1.0,
                 "blocksRaycasts": false,
@@ -1528,7 +1528,7 @@
               "color": "#94E4FF",
               "enabled": true,
               "fontPath": "",
-              "fontSize": 22.0,
+              "fontSize": 18.0,
               "group": {
                 "alpha": 1.0,
                 "blocksRaycasts": false,
