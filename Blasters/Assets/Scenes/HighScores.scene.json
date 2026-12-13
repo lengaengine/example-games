@@ -169,7 +169,7 @@
                   "y": 0.5
                 },
                 "anchoredPosition": {
-                  "x": -250.0,
+                  "x": -305.0,
                   "y": 10.0
                 },
                 "pivot": {
@@ -182,7 +182,7 @@
                   "y": 1.0
                 },
                 "sizeDelta": {
-                  "x": 120.0,
+                  "x": 90.0,
                   "y": 400.0
                 }
               },
@@ -231,7 +231,7 @@
                   "y": 0.5
                 },
                 "anchoredPosition": {
-                  "x": -100.0,
+                  "x": -190.0,
                   "y": 10.0
                 },
                 "pivot": {
@@ -244,7 +244,7 @@
                   "y": 1.0
                 },
                 "sizeDelta": {
-                  "x": 140.0,
+                  "x": 110.0,
                   "y": 400.0
                 }
               },
@@ -293,7 +293,7 @@
                   "y": 0.5
                 },
                 "anchoredPosition": {
-                  "x": 80.0,
+                  "x": -25.0,
                   "y": 10.0
                 },
                 "pivot": {
@@ -306,7 +306,7 @@
                   "y": 1.0
                 },
                 "sizeDelta": {
-                  "x": 220.0,
+                  "x": 190.0,
                   "y": 400.0
                 }
               },
@@ -355,7 +355,7 @@
                   "y": 0.5
                 },
                 "anchoredPosition": {
-                  "x": 260.0,
+                  "x": 280.0,
                   "y": 10.0
                 },
                 "pivot": {
@@ -368,7 +368,7 @@
                   "y": 1.0
                 },
                 "sizeDelta": {
-                  "x": 130.0,
+                  "x": 140.0,
                   "y": 400.0
                 }
               },
@@ -500,6 +500,68 @@
               "sdfSoftness": 0.5,
               "sortOrder": 0,
               "text": "PRESS FIRE",
+              "type": "Text",
+              "underline": false,
+              "useSdf": false,
+              "visible": true
+            },
+            {
+              "alignment": "center",
+              "allCaps": false,
+              "allLower": false,
+              "bold": false,
+              "children": [],
+              "color": "#FFFFFF",
+              "enabled": true,
+              "fontPath": "",
+              "fontSize": 30.0,
+              "group": {
+                "alpha": 1.0,
+                "blocksRaycasts": true,
+                "interactable": true
+              },
+              "id": "credits-column-1-1",
+              "italic": false,
+              "letterSpacing": 0.0,
+              "name": "Stage Column",
+              "outlineColor": "#000000",
+              "outlineDistance": {
+                "x": 1.0,
+                "y": 1.0
+              },
+              "outlineWidth": 0.0,
+              "overflow": "Overflow",
+              "rectTransform": {
+                "anchorMax": {
+                  "x": 0.5,
+                  "y": 0.5
+                },
+                "anchorMin": {
+                  "x": 0.5,
+                  "y": 0.5
+                },
+                "anchoredPosition": {
+                  "x": 140.0,
+                  "y": 10.0
+                },
+                "pivot": {
+                  "x": 0.5,
+                  "y": 0.5
+                },
+                "rotation": 0.0,
+                "scale": {
+                  "x": 1.0,
+                  "y": 1.0
+                },
+                "sizeDelta": {
+                  "x": 110.0,
+                  "y": 400.0
+                }
+              },
+              "sdfOutlineWidth": 0.0,
+              "sdfSoftness": 0.5,
+              "sortOrder": 0,
+              "text": "STAGE",
               "type": "Text",
               "underline": false,
               "useSdf": false,
@@ -673,6 +735,10 @@
               "elementId": "name-column-1"
             },
             "showTime": 12.0,
+            "stageColumn": {
+              "__lengaRefKind": "UIElement",
+              "elementId": "credits-column-1-1"
+            },
             "submitInput": "Submit",
             "titleScene": "Title",
             "verticalInput": "Vertical"

@@ -1850,7 +1850,7 @@
                   "y": 0.5
                 },
                 "anchoredPosition": {
-                  "x": -180.0,
+                  "x": -223.0,
                   "y": 7.0
                 },
                 "pivot": {
@@ -1863,7 +1863,7 @@
                   "y": 1.0
                 },
                 "sizeDelta": {
-                  "x": 87.0,
+                  "x": 64.0,
                   "y": 289.0
                 }
               },
@@ -1912,7 +1912,7 @@
                   "y": 0.5
                 },
                 "anchoredPosition": {
-                  "x": -72.0,
+                  "x": -140.0,
                   "y": 7.0
                 },
                 "pivot": {
@@ -1925,7 +1925,7 @@
                   "y": 1.0
                 },
                 "sizeDelta": {
-                  "x": 101.0,
+                  "x": 76.0,
                   "y": 289.0
                 }
               },
@@ -1974,7 +1974,7 @@
                   "y": 0.5
                 },
                 "anchoredPosition": {
-                  "x": 58.0,
+                  "x": -20.0,
                   "y": 7.0
                 },
                 "pivot": {
@@ -1987,7 +1987,7 @@
                   "y": 1.0
                 },
                 "sizeDelta": {
-                  "x": 159.0,
+                  "x": 140.0,
                   "y": 289.0
                 }
               },
@@ -2036,7 +2036,7 @@
                   "y": 0.5
                 },
                 "anchoredPosition": {
-                  "x": 188.0,
+                  "x": 203.0,
                   "y": 7.0
                 },
                 "pivot": {
@@ -2049,7 +2049,7 @@
                   "y": 1.0
                 },
                 "sizeDelta": {
-                  "x": 94.0,
+                  "x": 104.0,
                   "y": 289.0
                 }
               },
@@ -2119,6 +2119,68 @@
               "sdfSoftness": 0.5,
               "sortOrder": 0,
               "text": "HIGH SCORES",
+              "type": "Text",
+              "underline": false,
+              "useSdf": false,
+              "visible": true
+            },
+            {
+              "alignment": "center",
+              "allCaps": false,
+              "allLower": false,
+              "bold": false,
+              "children": [],
+              "color": "#FFFFFF",
+              "enabled": true,
+              "fontPath": "",
+              "fontSize": 22.0,
+              "group": {
+                "alpha": 1.0,
+                "blocksRaycasts": false,
+                "interactable": true
+              },
+              "id": "attract-credits-column-1",
+              "italic": false,
+              "letterSpacing": 0.0,
+              "name": "Attract Stage Column",
+              "outlineColor": "#000000",
+              "outlineDistance": {
+                "x": 1.0,
+                "y": 1.0
+              },
+              "outlineWidth": 0.0,
+              "overflow": "Overflow",
+              "rectTransform": {
+                "anchorMax": {
+                  "x": 0.5,
+                  "y": 0.5
+                },
+                "anchorMin": {
+                  "x": 0.5,
+                  "y": 0.5
+                },
+                "anchoredPosition": {
+                  "x": 100.0,
+                  "y": 7.0
+                },
+                "pivot": {
+                  "x": 0.5,
+                  "y": 0.5
+                },
+                "rotation": 0.0,
+                "scale": {
+                  "x": 1.0,
+                  "y": 1.0
+                },
+                "sizeDelta": {
+                  "x": 76.0,
+                  "y": 289.0
+                }
+              },
+              "sdfOutlineWidth": 0.0,
+              "sdfSoftness": 0.5,
+              "sortOrder": 0,
+              "text": "STAGE",
               "type": "Text",
               "underline": false,
               "useSdf": false,
@@ -2287,6 +2349,10 @@
               "elementId": "score-column"
             },
             "attractSeconds": 10.0,
+            "attractStageColumn": {
+              "__lengaRefKind": "UIElement",
+              "elementId": "attract-credits-column-1"
+            },
             "cancelInput": "Cancel",
             "canvas": {
               "__lengaRefKind": "Canvas",
