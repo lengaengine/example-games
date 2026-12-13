@@ -1915,9 +1915,9 @@
       },
       {
         "content": {
-          "sha256": "cef9de989db86eb5e725516bb898f6ffc9608daaeebba4f7ab78a8cd00e23bc8",
-          "size": 45894,
-          "stamp": "mac:1797152649:610063364"
+          "sha256": "0feead1b646c74631f724b58284bba7f417b1a0154a1d26a62f144fee3938a10",
+          "size": 66305,
+          "stamp": "mac:1797156825:790173551"
         },
         "identity": {
           "assetId": "0c5b3b01d0a0876ceda74044be09c02e",
