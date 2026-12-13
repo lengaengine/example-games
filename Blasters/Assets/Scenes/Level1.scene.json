@@ -1301,7 +1301,7 @@
                       "y": 64.0
                     }
                   },
-                  "showFocusRing": true,
+                  "showFocusRing": false,
                   "sortOrder": 0,
                   "text": "RESUME",
                   "textColor": "#FFFFFF",
@@ -1369,7 +1369,7 @@
                       "y": 64.0
                     }
                   },
-                  "showFocusRing": true,
+                  "showFocusRing": false,
                   "sortOrder": 0,
                   "text": "OPTIONS",
                   "textColor": "#FFFFFF",
@@ -1437,7 +1437,7 @@
                       "y": 64.0
                     }
                   },
-                  "showFocusRing": true,
+                  "showFocusRing": false,
                   "sortOrder": 0,
                   "text": "QUIT TO TITLE",
                   "textColor": "#FFFFFF",
@@ -1655,7 +1655,7 @@
                       "y": 64.0
                     }
                   },
-                  "showFocusRing": true,
+                  "showFocusRing": false,
                   "sortOrder": 0,
                   "text": "BACK",
                   "textColor": "#FFFFFF",
@@ -1712,7 +1712,7 @@
                     },
                     "sizeDelta": {
                       "x": 120.0,
-                      "y": 40.0
+                      "y": 28.0
                     }
                   },
                   "sdfOutlineWidth": 0.0,
@@ -1914,7 +1914,7 @@
                     },
                     "sizeDelta": {
                       "x": 120.0,
-                      "y": 40.0
+                      "y": 28.0
                     }
                   },
                   "sdfOutlineWidth": 0.0,
