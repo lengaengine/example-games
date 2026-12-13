@@ -95,7 +95,7 @@ final class StageClear extends Behaviour
         $this->showLines($lines);
 
         yield new WaitForSeconds($this->returnDelay);
-        $this->emitEvent(RunEnded::EVENT, new RunEnded());
+        $this->emitEvent(RunEnded::EVENT, new RunEnded(stageCleared: true));
     }
 
     /** @param array<string, string> $lines line names and their values, in order */

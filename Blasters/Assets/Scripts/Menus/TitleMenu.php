@@ -83,6 +83,7 @@ final class TitleMenu extends Behaviour
     public ?Text $attractRankColumn = null;
     public ?Text $attractNameColumn = null;
     public ?Text $attractScoreColumn = null;
+    public ?Text $attractStageColumn = null;
     public ?Text $attractCreditsColumn = null;
     #[Tooltip("Seconds Press Start stays up with no input before the scores show.")]
     public float $idleSeconds = 18.0;
@@ -131,6 +132,7 @@ final class TitleMenu extends Behaviour
             $this->attractRankColumn,
             $this->attractNameColumn,
             $this->attractScoreColumn,
+            $this->attractStageColumn,
             $this->attractCreditsColumn,
         );
 

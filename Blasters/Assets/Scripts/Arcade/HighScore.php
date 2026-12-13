@@ -15,6 +15,8 @@ final readonly class HighScore
         public int $score,
         /** Credits used to reach the score: 1, plus one for each continue. */
         public int $credits,
+        /** How far the play got. */
+        public StageReached $stageReached,
     ) {
     }
 }

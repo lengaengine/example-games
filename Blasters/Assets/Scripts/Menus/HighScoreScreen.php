@@ -24,7 +24,7 @@ use Lenga\Engine\UI\Text;
  * score makes the table, the player enters three initials first: Up and Down
  * change the letter, Fire or Right takes it, Cancel or Left goes back one.
  *
- * The table is four Text columns, written by {@see HighScoreColumns}. Place
+ * The table is five Text columns, written by {@see HighScoreColumns}. Place
  * the row highlight over the first place; it moves to the new score's line.
  *
  * A {@see MenuSounds} on the same object plays a tick for each letter change,
@@ -40,6 +40,7 @@ final class HighScoreScreen extends Behaviour
     public ?Text $rankColumn = null;
     public ?Text $nameColumn = null;
     public ?Text $scoreColumn = null;
+    public ?Text $stageColumn = null;
     public ?Text $creditsColumn = null;
     public ?Text $promptLabel = null;
     public ?Image $rowHighlight = null;
@@ -86,6 +87,7 @@ final class HighScoreScreen extends Behaviour
             $this->rankColumn,
             $this->nameColumn,
             $this->scoreColumn,
+            $this->stageColumn,
             $this->creditsColumn,
         );
 
@@ -170,7 +172,7 @@ final class HighScoreScreen extends Behaviour
         if ($this->run !== null) {
             $this->newPlace = HighScoreTable::add(
                 $this->difficulty,
-                new HighScore($this->initials(), $this->run->score, $this->run->credits),
+                new HighScore($this->initials(), $this->run->score, $this->run->credits, $this->run->stageReached),
             );
         }
         $this->placeHighlight();
@@ -181,7 +183,7 @@ final class HighScoreScreen extends Behaviour
     {
         $scores = HighScoreTable::load($this->difficulty);
         if ($this->entering && $this->newPlace !== null && $this->run !== null) {
-            array_splice($scores, $this->newPlace, 0, [new HighScore($this->initialsBeingEntered(), $this->run->score, $this->run->credits)]);
+            array_splice($scores, $this->newPlace, 0, [new HighScore($this->initialsBeingEntered(), $this->run->score, $this->run->credits, $this->run->stageReached)]);
         }
 
         $this->columns?->show($this->difficulty, $scores);

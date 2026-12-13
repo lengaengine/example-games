@@ -10,8 +10,8 @@ use Blasters\Game\Scripts\Settings\Difficulty;
 use Lenga\Engine\UI\Text;
 
 /**
- * Writes a high score table into four Text columns: rank, name,
- * score and credits. Each column is a heading line and then one line per
+ * Writes a high score table into five Text columns: rank, name,
+ * score, stage reached and credits. Each column is a heading line and then one line per
  * place, with dashes for empty places.
  *
  * The high score screen and the title screen's idle display both use it, so
@@ -24,6 +24,7 @@ final class HighScoreColumns
         private readonly ?Text $rank,
         private readonly ?Text $name,
         private readonly ?Text $score,
+        private readonly ?Text $stage,
         private readonly ?Text $credits,
     ) {
     }
@@ -40,18 +41,21 @@ final class HighScoreColumns
         $ranks = ['RANK'];
         $names = ['NAME'];
         $points = ['SCORE'];
+        $stages = ['STAGE'];
         $credits = ['CREDITS'];
         for ($place = 0; $place < HighScoreTable::SIZE; $place++) {
             $entry = $scores[$place] ?? null;
             $ranks[] = self::ordinal($place + 1);
             $names[] = $entry?->initials ?? '---';
             $points[] = $entry === null ? '-' : number_format($entry->score);
+            $stages[] = $entry?->stageReached->label() ?? '-';
             $credits[] = $entry === null ? '-' : (string) $entry->credits;
         }
 
         self::write($this->rank, implode("\n", $ranks));
         self::write($this->name, implode("\n", $names));
         self::write($this->score, implode("\n", $points));
+        self::write($this->stage, implode("\n", $stages));
         self::write($this->credits, implode("\n", $credits));
     }
 

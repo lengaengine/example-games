@@ -31,8 +31,9 @@ final class HighScoreTable
 
         $scores = [];
         foreach ($rows as $row) {
-            if (is_array($row) && is_string($row[0] ?? null) && is_int($row[1] ?? null) && is_int($row[2] ?? null)) {
-                $scores[] = new HighScore($row[0], $row[1], $row[2]);
+            $score = is_array($row) ? self::fromRow($row) : null;
+            if ($score !== null) {
+                $scores[] = $score;
             }
         }
 
@@ -74,7 +75,7 @@ final class HighScoreTable
         $scores = self::load($difficulty);
         array_splice($scores, $place, 0, [$entry]);
         $rows = array_map(
-            static fn (HighScore $score): array => [$score->initials, $score->score, $score->credits],
+            self::toRow(...),
             array_slice($scores, 0, self::SIZE),
         );
 
@@ -82,6 +83,54 @@ final class HighScoreTable
         Preferences::save();
 
         return $place;
+    }
+
+    /**
+     * One saved line: initials, score, credits, stage and whether the game was
+     * cleared.
+     *
+     * @return array{string, int, int, int, bool}
+     */
+    private static function toRow(HighScore $score): array
+    {
+        return [
+            $score->initials,
+            $score->score,
+            $score->credits,
+            $score->stageReached->stage,
+            $score->stageReached->allClear,
+        ];
+    }
+
+    /**
+     * Reads one saved line, or null when it is not a high score line.
+     *
+     * Lines saved before the stage was recorded have three fields. The game
+     * had only Stage 1 then and no play could clear the game, so they read as
+     * Stage 1.
+     *
+     * @param array<mixed> $row
+     */
+    private static function fromRow(array $row): ?HighScore
+    {
+        $initials = $row[0] ?? null;
+        $score = $row[1] ?? null;
+        $credits = $row[2] ?? null;
+        if (!is_string($initials) || !is_int($score) || !is_int($credits)) {
+            return null;
+        }
+
+        if (count($row) === 3) {
+            return new HighScore($initials, $score, $credits, new StageReached(1, false));
+        }
+
+        $stage = $row[3] ?? null;
+        $allClear = $row[4] ?? null;
+        if (!is_int($stage) || !is_bool($allClear)) {
+            return null;
+        }
+
+        return new HighScore($initials, $score, $credits, new StageReached($stage, $allClear));
     }
 
     private static function key(Difficulty $difficulty): string

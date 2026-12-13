@@ -17,6 +17,7 @@ final class FinishedRun
         public readonly int $score,
         public readonly int $credits,
         public readonly Difficulty $difficulty,
+        public readonly StageReached $stageReached,
     ) {
     }
 

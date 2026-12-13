@@ -27,6 +27,12 @@ use Lenga\Engine\Core\WaitUntil;
  */
 final class StageDirector extends Behaviour
 {
+    #[Header("Stage")]
+    #[Tooltip("This stage's number, counting from 1.")]
+    public int $stageNumber = 1;
+    #[Tooltip("On for the last stage: clearing it clears the game.")]
+    public bool $finalStage = false;
+
     #[Header("Waves")]
     /** @var array<int, Wave> */
     #[ListOf(Wave::class)]

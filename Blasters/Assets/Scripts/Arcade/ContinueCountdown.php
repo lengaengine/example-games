@@ -136,7 +136,7 @@ final class ContinueCountdown extends Behaviour
 
         $this->phase = ContinuePhase::Playing;
         Time::resumeGameplay();
-        $this->emitEvent(RunEnded::EVENT, new RunEnded());
+        $this->emitEvent(RunEnded::EVENT, new RunEnded(stageCleared: false));
     }
 
     private function showGameOver(): void
