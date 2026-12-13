@@ -8,7 +8,7 @@
           "enabled": true,
           "group": {
             "alpha": 1.0,
-            "blocksRaycasts": true,
+            "blocksRaycasts": false,
             "interactable": true
           },
           "id": "image",
@@ -36,12 +36,12 @@
               "y": 1.0
             },
             "sizeDelta": {
-              "x": 0.0,
-              "y": 0.0
+              "x": 32.0,
+              "y": 16.0
             }
           },
           "sortOrder": 0,
-          "spritePath": "Assets/Art/Branding/blasters-title-art.png",
+          "spritePath": "Assets/Art/Branding/blasters-title-orbital-dawn.png",
           "type": "Image",
           "visible": true
         },
@@ -51,27 +51,27 @@
           "enabled": true,
           "group": {
             "alpha": 1.0,
-            "blocksRaycasts": true,
+            "blocksRaycasts": false,
             "interactable": true
           },
           "id": "image-1",
           "name": "Wordmark",
           "rectTransform": {
             "anchorMax": {
-              "x": 0.5,
-              "y": 0.5
+              "x": 0.0,
+              "y": 0.0
             },
             "anchorMin": {
-              "x": 0.5,
-              "y": 0.5
+              "x": 0.0,
+              "y": 0.0
             },
             "anchoredPosition": {
-              "x": 0.0,
-              "y": -250.0
+              "x": 86.0,
+              "y": 235.0
             },
             "pivot": {
-              "x": 0.5,
-              "y": 0.5
+              "x": 0.0,
+              "y": 0.0
             },
             "rotation": 0.0,
             "scale": {
@@ -79,12 +79,12 @@
               "y": 1.0
             },
             "sizeDelta": {
-              "x": 640.0,
-              "y": 150.0
+              "x": 535.0,
+              "y": 104.0
             }
           },
           "sortOrder": 0,
-          "spritePath": "Assets/Art/Branding/blasters-wordmark-glow.png",
+          "spritePath": "Assets/Art/Branding/blasters-wordmark.png",
           "type": "Image",
           "visible": true
         },
@@ -96,14 +96,102 @@
           "children": [
             {
               "backgroundColor": "#244E82",
-              "children": [],
+              "children": [
+                {
+                  "children": [
+                    {
+                      "children": [],
+                      "color": "#94E4FF",
+                      "enabled": true,
+                      "group": {
+                        "alpha": 1.0,
+                        "blocksRaycasts": false,
+                        "interactable": true
+                      },
+                      "id": "image-5",
+                      "name": "Focus Rail",
+                      "rectTransform": {
+                        "anchorMax": {
+                          "x": 0.0,
+                          "y": 0.0
+                        },
+                        "anchorMin": {
+                          "x": 0.0,
+                          "y": 0.0
+                        },
+                        "anchoredPosition": {
+                          "x": 25.0,
+                          "y": -2.0
+                        },
+                        "pivot": {
+                          "x": 0.0,
+                          "y": 0.0
+                        },
+                        "rotation": 0.0,
+                        "scale": {
+                          "x": 1.0,
+                          "y": 1.0
+                        },
+                        "sizeDelta": {
+                          "x": 3.0,
+                          "y": 22.0
+                        }
+                      },
+                      "sortOrder": 0,
+                      "spritePath": "",
+                      "type": "Image",
+                      "visible": true
+                    }
+                  ],
+                  "color": "#94E4FF",
+                  "enabled": true,
+                  "group": {
+                    "alpha": 1.0,
+                    "blocksRaycasts": false,
+                    "interactable": true
+                  },
+                  "id": "image-4",
+                  "name": "Focus Cursor",
+                  "rectTransform": {
+                    "anchorMax": {
+                      "x": 0.0,
+                      "y": 0.5
+                    },
+                    "anchorMin": {
+                      "x": 0.0,
+                      "y": 0.5
+                    },
+                    "anchoredPosition": {
+                      "x": -10.0,
+                      "y": 0.0
+                    },
+                    "pivot": {
+                      "x": 1.0,
+                      "y": 0.5
+                    },
+                    "rotation": 0.0,
+                    "scale": {
+                      "x": 1.0,
+                      "y": 1.0
+                    },
+                    "sizeDelta": {
+                      "x": 12.0,
+                      "y": 18.0
+                    }
+                  },
+                  "sortOrder": 0,
+                  "spritePath": "Assets/Art/Branding/title-focus-cursor.png",
+                  "type": "Image",
+                  "visible": true
+                }
+              ],
               "disabledColor": "#384252B4",
               "disabledImagePath": "Assets/Art/UI/button-disabled.png",
               "disabledOutlineColor": "#767676",
               "disabledTextColor": "#767676",
               "enabled": true,
               "fontPath": "",
-              "fontSize": 30.0,
+              "fontSize": 22.0,
               "group": {
                 "alpha": 1.0,
                 "blocksRaycasts": true,
@@ -130,20 +218,20 @@
               "pressedImagePath": "Assets/Art/UI/button-focused.png",
               "rectTransform": {
                 "anchorMax": {
-                  "x": 0.5,
-                  "y": 0.5
+                  "x": 0.0,
+                  "y": 0.0
                 },
                 "anchorMin": {
-                  "x": 0.5,
-                  "y": 0.5
+                  "x": 0.0,
+                  "y": 0.0
                 },
                 "anchoredPosition": {
-                  "x": 0.0,
-                  "y": -70.0
+                  "x": 92.0,
+                  "y": 267.0
                 },
                 "pivot": {
-                  "x": 0.5,
-                  "y": 0.5
+                  "x": 0.0,
+                  "y": 0.0
                 },
                 "rotation": 0.0,
                 "scale": {
@@ -151,14 +239,14 @@
                   "y": 1.0
                 },
                 "sizeDelta": {
-                  "x": 320.0,
-                  "y": 64.0
+                  "x": 294.0,
+                  "y": 51.0
                 }
               },
               "showFocusRing": true,
               "sortOrder": 0,
               "text": "PLAY",
-              "textColor": "#FFFFFF",
+              "textColor": "#F3F8FF",
               "type": "Button",
               "visible": true
             },
@@ -171,7 +259,7 @@
               "disabledTextColor": "#767676",
               "enabled": true,
               "fontPath": "",
-              "fontSize": 30.0,
+              "fontSize": 22.0,
               "group": {
                 "alpha": 1.0,
                 "blocksRaycasts": true,
@@ -198,20 +286,20 @@
               "pressedImagePath": "Assets/Art/UI/button-focused.png",
               "rectTransform": {
                 "anchorMax": {
-                  "x": 0.5,
-                  "y": 0.5
-                },
-                "anchorMin": {
-                  "x": 0.5,
-                  "y": 0.5
-                },
-                "anchoredPosition": {
                   "x": 0.0,
                   "y": 0.0
                 },
+                "anchorMin": {
+                  "x": 0.0,
+                  "y": 0.0
+                },
+                "anchoredPosition": {
+                  "x": 92.0,
+                  "y": 332.0
+                },
                 "pivot": {
-                  "x": 0.5,
-                  "y": 0.5
+                  "x": 0.0,
+                  "y": 0.0
                 },
                 "rotation": 0.0,
                 "scale": {
@@ -219,14 +307,14 @@
                   "y": 1.0
                 },
                 "sizeDelta": {
-                  "x": 320.0,
-                  "y": 64.0
+                  "x": 294.0,
+                  "y": 51.0
                 }
               },
               "showFocusRing": true,
               "sortOrder": 0,
               "text": "OPTIONS",
-              "textColor": "#FFFFFF",
+              "textColor": "#F3F8FF",
               "type": "Button",
               "visible": true
             },
@@ -239,7 +327,7 @@
               "disabledTextColor": "#767676",
               "enabled": true,
               "fontPath": "",
-              "fontSize": 30.0,
+              "fontSize": 22.0,
               "group": {
                 "alpha": 1.0,
                 "blocksRaycasts": true,
@@ -266,20 +354,20 @@
               "pressedImagePath": "Assets/Art/UI/button-focused.png",
               "rectTransform": {
                 "anchorMax": {
-                  "x": 0.5,
-                  "y": 0.5
+                  "x": 0.0,
+                  "y": 0.0
                 },
                 "anchorMin": {
-                  "x": 0.5,
-                  "y": 0.5
+                  "x": 0.0,
+                  "y": 0.0
                 },
                 "anchoredPosition": {
-                  "x": 0.0,
-                  "y": 70.0
+                  "x": 92.0,
+                  "y": 397.0
                 },
                 "pivot": {
-                  "x": 0.5,
-                  "y": 0.5
+                  "x": 0.0,
+                  "y": 0.0
                 },
                 "rotation": 0.0,
                 "scale": {
@@ -287,14 +375,14 @@
                   "y": 1.0
                 },
                 "sizeDelta": {
-                  "x": 320.0,
-                  "y": 64.0
+                  "x": 294.0,
+                  "y": 51.0
                 }
               },
               "showFocusRing": true,
               "sortOrder": 0,
               "text": "QUIT",
-              "textColor": "#FFFFFF",
+              "textColor": "#F3F8FF",
               "type": "Button",
               "visible": true
             }
@@ -321,16 +409,16 @@
           "overflow": "Overflow",
           "rectTransform": {
             "anchorMax": {
-              "x": 0.5,
-              "y": 0.5
+              "x": 1.0,
+              "y": 1.0
             },
             "anchorMin": {
-              "x": 0.5,
-              "y": 0.5
+              "x": 0.0,
+              "y": 0.0
             },
             "anchoredPosition": {
               "x": 0.0,
-              "y": 190.0
+              "y": 0.0
             },
             "pivot": {
               "x": 0.5,
@@ -342,8 +430,8 @@
               "y": 1.0
             },
             "sizeDelta": {
-              "x": 560.0,
-              "y": 300.0
+              "x": 0.0,
+              "y": 0.0
             }
           },
           "sdfOutlineWidth": 0.0,
@@ -370,7 +458,7 @@
               "disabledTextColor": "#767676",
               "enabled": true,
               "fontPath": "",
-              "fontSize": 30.0,
+              "fontSize": 22.0,
               "group": {
                 "alpha": 1.0,
                 "blocksRaycasts": true,
@@ -397,20 +485,20 @@
               "pressedImagePath": "Assets/Art/UI/button-focused.png",
               "rectTransform": {
                 "anchorMax": {
-                  "x": 0.5,
-                  "y": 0.5
+                  "x": 0.0,
+                  "y": 0.0
                 },
                 "anchorMin": {
-                  "x": 0.5,
-                  "y": 0.5
+                  "x": 0.0,
+                  "y": 0.0
                 },
                 "anchoredPosition": {
-                  "x": 0.0,
-                  "y": -35.0
+                  "x": 92.0,
+                  "y": 267.0
                 },
                 "pivot": {
-                  "x": 0.5,
-                  "y": 0.5
+                  "x": 0.0,
+                  "y": 0.0
                 },
                 "rotation": 0.0,
                 "scale": {
@@ -418,14 +506,14 @@
                   "y": 1.0
                 },
                 "sizeDelta": {
-                  "x": 320.0,
-                  "y": 64.0
+                  "x": 294.0,
+                  "y": 51.0
                 }
               },
               "showFocusRing": true,
               "sortOrder": 0,
               "text": "ARCADE",
-              "textColor": "#FFFFFF",
+              "textColor": "#F3F8FF",
               "type": "Button",
               "visible": true
             },
@@ -438,7 +526,7 @@
               "disabledTextColor": "#767676",
               "enabled": true,
               "fontPath": "",
-              "fontSize": 30.0,
+              "fontSize": 22.0,
               "group": {
                 "alpha": 1.0,
                 "blocksRaycasts": true,
@@ -465,20 +553,20 @@
               "pressedImagePath": "Assets/Art/UI/button-focused.png",
               "rectTransform": {
                 "anchorMax": {
-                  "x": 0.5,
-                  "y": 0.5
+                  "x": 0.0,
+                  "y": 0.0
                 },
                 "anchorMin": {
-                  "x": 0.5,
-                  "y": 0.5
+                  "x": 0.0,
+                  "y": 0.0
                 },
                 "anchoredPosition": {
-                  "x": 0.0,
-                  "y": 35.0
+                  "x": 92.0,
+                  "y": 453.0
                 },
                 "pivot": {
-                  "x": 0.5,
-                  "y": 0.5
+                  "x": 0.0,
+                  "y": 0.0
                 },
                 "rotation": 0.0,
                 "scale": {
@@ -486,14 +574,14 @@
                   "y": 1.0
                 },
                 "sizeDelta": {
-                  "x": 320.0,
-                  "y": 64.0
+                  "x": 294.0,
+                  "y": 51.0
                 }
               },
               "showFocusRing": true,
               "sortOrder": 0,
               "text": "BACK",
-              "textColor": "#FFFFFF",
+              "textColor": "#F3F8FF",
               "type": "Button",
               "visible": true
             },
@@ -509,7 +597,7 @@
               "fontSize": 32.0,
               "group": {
                 "alpha": 1.0,
-                "blocksRaycasts": true,
+                "blocksRaycasts": false,
                 "interactable": true
               },
               "id": "text-1",
@@ -525,20 +613,20 @@
               "overflow": "Overflow",
               "rectTransform": {
                 "anchorMax": {
-                  "x": 0.5,
-                  "y": 0.5
+                  "x": 0.0,
+                  "y": 0.0
                 },
                 "anchorMin": {
-                  "x": 0.5,
-                  "y": 0.5
+                  "x": 0.0,
+                  "y": 0.0
                 },
                 "anchoredPosition": {
-                  "x": 0.0,
-                  "y": -105.0
+                  "x": 94.0,
+                  "y": 213.0
                 },
                 "pivot": {
-                  "x": 0.5,
-                  "y": 0.5
+                  "x": 0.0,
+                  "y": 0.0
                 },
                 "rotation": 0.0,
                 "scale": {
@@ -546,8 +634,8 @@
                   "y": 1.0
                 },
                 "sizeDelta": {
-                  "x": 400.0,
-                  "y": 48.0
+                  "x": 294.0,
+                  "y": 37.0
                 }
               },
               "sdfOutlineWidth": 0.0,
@@ -557,6 +645,228 @@
               "type": "Text",
               "underline": false,
               "useSdf": false,
+              "visible": true
+            },
+            {
+              "backgroundColor": "#1C1E2D",
+              "children": [],
+              "disabledColor": "#384252B4",
+              "disabledImagePath": "Assets/Art/UI/button-disabled.png",
+              "disabledOutlineColor": "#767676",
+              "disabledTextColor": "#767676",
+              "enabled": true,
+              "fontPath": "",
+              "fontSize": 22.0,
+              "group": {
+                "alpha": 1.0,
+                "blocksRaycasts": true,
+                "interactable": true
+              },
+              "hoverColor": "#1C1E2D",
+              "hoverImagePath": "Assets/Art/UI/button-disabled.png",
+              "id": "arcade-button-1-1",
+              "imagePath": "Assets/Art/UI/button-disabled.png",
+              "interactable": true,
+              "letterSpacing": 0.0,
+              "name": "Story Button",
+              "navigation": {
+                "down": "",
+                "left": "",
+                "right": "",
+                "up": ""
+              },
+              "navigationMode": "Automatic",
+              "onClick": [],
+              "outlineColor": "#FFFFFF",
+              "outlineWidth": 0.0,
+              "pressedColor": "#1C1E2D",
+              "pressedImagePath": "Assets/Art/UI/button-disabled.png",
+              "rectTransform": {
+                "anchorMax": {
+                  "x": 0.0,
+                  "y": 0.0
+                },
+                "anchorMin": {
+                  "x": 0.0,
+                  "y": 0.0
+                },
+                "anchoredPosition": {
+                  "x": 92.0,
+                  "y": 329.0
+                },
+                "pivot": {
+                  "x": 0.0,
+                  "y": 0.0
+                },
+                "rotation": 0.0,
+                "scale": {
+                  "x": 1.0,
+                  "y": 1.0
+                },
+                "sizeDelta": {
+                  "x": 294.0,
+                  "y": 51.0
+                }
+              },
+              "showFocusRing": true,
+              "sortOrder": 0,
+              "text": "STORY",
+              "textColor": "#B1BAC6",
+              "type": "Button",
+              "visible": true
+            },
+            {
+              "backgroundColor": "#1C1E2D",
+              "children": [],
+              "disabledColor": "#384252B4",
+              "disabledImagePath": "Assets/Art/UI/button-disabled.png",
+              "disabledOutlineColor": "#767676",
+              "disabledTextColor": "#767676",
+              "enabled": true,
+              "fontPath": "",
+              "fontSize": 22.0,
+              "group": {
+                "alpha": 1.0,
+                "blocksRaycasts": true,
+                "interactable": true
+              },
+              "hoverColor": "#1C1E2D",
+              "hoverImagePath": "Assets/Art/UI/button-disabled.png",
+              "id": "story-button-1",
+              "imagePath": "Assets/Art/UI/button-disabled.png",
+              "interactable": true,
+              "letterSpacing": 0.0,
+              "name": "Time Attack Button",
+              "navigation": {
+                "down": "",
+                "left": "",
+                "right": "",
+                "up": ""
+              },
+              "navigationMode": "Automatic",
+              "onClick": [],
+              "outlineColor": "#FFFFFF",
+              "outlineWidth": 0.0,
+              "pressedColor": "#1C1E2D",
+              "pressedImagePath": "Assets/Art/UI/button-disabled.png",
+              "rectTransform": {
+                "anchorMax": {
+                  "x": 0.0,
+                  "y": 0.0
+                },
+                "anchorMin": {
+                  "x": 0.0,
+                  "y": 0.0
+                },
+                "anchoredPosition": {
+                  "x": 92.0,
+                  "y": 391.0
+                },
+                "pivot": {
+                  "x": 0.0,
+                  "y": 0.0
+                },
+                "rotation": 0.0,
+                "scale": {
+                  "x": 1.0,
+                  "y": 1.0
+                },
+                "sizeDelta": {
+                  "x": 294.0,
+                  "y": 51.0
+                }
+              },
+              "showFocusRing": true,
+              "sortOrder": 0,
+              "text": "TIME ATTACK",
+              "textColor": "#B1BAC6",
+              "type": "Button",
+              "visible": true
+            },
+            {
+              "children": [],
+              "color": "#AFBBC9",
+              "enabled": true,
+              "group": {
+                "alpha": 1.0,
+                "blocksRaycasts": false,
+                "interactable": true
+              },
+              "id": "image-2",
+              "name": "Story Lock",
+              "rectTransform": {
+                "anchorMax": {
+                  "x": 0.0,
+                  "y": 0.0
+                },
+                "anchorMin": {
+                  "x": 0.0,
+                  "y": 0.0
+                },
+                "anchoredPosition": {
+                  "x": 352.0,
+                  "y": 346.0
+                },
+                "pivot": {
+                  "x": 0.0,
+                  "y": 0.0
+                },
+                "rotation": 0.0,
+                "scale": {
+                  "x": 1.0,
+                  "y": 1.0
+                },
+                "sizeDelta": {
+                  "x": 16.0,
+                  "y": 18.0
+                }
+              },
+              "sortOrder": 0,
+              "spritePath": "Assets/Art/Branding/title-mode-lock.png",
+              "type": "Image",
+              "visible": true
+            },
+            {
+              "children": [],
+              "color": "#AFBBC9",
+              "enabled": true,
+              "group": {
+                "alpha": 1.0,
+                "blocksRaycasts": false,
+                "interactable": true
+              },
+              "id": "story-lock-1",
+              "name": "Time Attack Lock",
+              "rectTransform": {
+                "anchorMax": {
+                  "x": 0.0,
+                  "y": 0.0
+                },
+                "anchorMin": {
+                  "x": 0.0,
+                  "y": 0.0
+                },
+                "anchoredPosition": {
+                  "x": 352.0,
+                  "y": 408.0
+                },
+                "pivot": {
+                  "x": 0.0,
+                  "y": 0.0
+                },
+                "rotation": 0.0,
+                "scale": {
+                  "x": 1.0,
+                  "y": 1.0
+                },
+                "sizeDelta": {
+                  "x": 16.0,
+                  "y": 18.0
+                }
+              },
+              "sortOrder": 0,
+              "spritePath": "Assets/Art/Branding/title-mode-lock.png",
+              "type": "Image",
               "visible": true
             }
           ],
@@ -582,16 +892,16 @@
           "overflow": "Overflow",
           "rectTransform": {
             "anchorMax": {
-              "x": 0.5,
-              "y": 0.5
+              "x": 1.0,
+              "y": 1.0
             },
             "anchorMin": {
-              "x": 0.5,
-              "y": 0.5
+              "x": 0.0,
+              "y": 0.0
             },
             "anchoredPosition": {
               "x": 0.0,
-              "y": 190.0
+              "y": 0.0
             },
             "pivot": {
               "x": 0.5,
@@ -603,8 +913,8 @@
               "y": 1.0
             },
             "sizeDelta": {
-              "x": 560.0,
-              "y": 300.0
+              "x": 0.0,
+              "y": 0.0
             }
           },
           "sdfOutlineWidth": 0.0,
@@ -624,14 +934,77 @@
           "children": [
             {
               "backgroundColor": "#244E82",
-              "children": [],
+              "children": [
+                {
+                  "alignment": "center",
+                  "allCaps": false,
+                  "allLower": false,
+                  "bold": false,
+                  "children": [],
+                  "color": "#94E4FF",
+                  "enabled": true,
+                  "fontPath": "",
+                  "fontSize": 22.0,
+                  "group": {
+                    "alpha": 1.0,
+                    "blocksRaycasts": false,
+                    "interactable": true
+                  },
+                  "id": "text-3",
+                  "italic": false,
+                  "letterSpacing": 0.0,
+                  "name": "Difficulty Value",
+                  "outlineColor": "#000000",
+                  "outlineDistance": {
+                    "x": 1.0,
+                    "y": 1.0
+                  },
+                  "outlineWidth": 0.0,
+                  "overflow": "Overflow",
+                  "rectTransform": {
+                    "anchorMax": {
+                      "x": 0.0,
+                      "y": 0.0
+                    },
+                    "anchorMin": {
+                      "x": 0.0,
+                      "y": 0.0
+                    },
+                    "anchoredPosition": {
+                      "x": 184.0,
+                      "y": 10.0
+                    },
+                    "pivot": {
+                      "x": 0.0,
+                      "y": 0.0
+                    },
+                    "rotation": 0.0,
+                    "scale": {
+                      "x": 1.0,
+                      "y": 1.0
+                    },
+                    "sizeDelta": {
+                      "x": 93.0,
+                      "y": 31.0
+                    }
+                  },
+                  "sdfOutlineWidth": 0.0,
+                  "sdfSoftness": 0.5,
+                  "sortOrder": 0,
+                  "text": "NORMAL",
+                  "type": "Text",
+                  "underline": false,
+                  "useSdf": false,
+                  "visible": true
+                }
+              ],
               "disabledColor": "#384252B4",
               "disabledImagePath": "Assets/Art/UI/button-disabled.png",
               "disabledOutlineColor": "#767676",
               "disabledTextColor": "#767676",
               "enabled": true,
               "fontPath": "",
-              "fontSize": 26.0,
+              "fontSize": 22.0,
               "group": {
                 "alpha": 1.0,
                 "blocksRaycasts": true,
@@ -658,20 +1031,20 @@
               "pressedImagePath": "Assets/Art/UI/button-focused.png",
               "rectTransform": {
                 "anchorMax": {
-                  "x": 0.5,
-                  "y": 0.5
+                  "x": 0.0,
+                  "y": 0.0
                 },
                 "anchorMin": {
-                  "x": 0.5,
-                  "y": 0.5
+                  "x": 0.0,
+                  "y": 0.0
                 },
                 "anchoredPosition": {
-                  "x": 0.0,
-                  "y": 70.0
+                  "x": 92.0,
+                  "y": 390.0
                 },
                 "pivot": {
-                  "x": 0.5,
-                  "y": 0.5
+                  "x": 0.0,
+                  "y": 0.0
                 },
                 "rotation": 0.0,
                 "scale": {
@@ -679,14 +1052,14 @@
                   "y": 1.0
                 },
                 "sizeDelta": {
-                  "x": 420.0,
-                  "y": 64.0
+                  "x": 294.0,
+                  "y": 51.0
                 }
               },
               "showFocusRing": true,
               "sortOrder": 0,
-              "text": "DIFFICULTY  NORMAL",
-              "textColor": "#FFFFFF",
+              "text": "DIFFICULTY",
+              "textColor": "#F3F8FF",
               "type": "Button",
               "visible": true
             },
@@ -699,7 +1072,7 @@
               "disabledTextColor": "#767676",
               "enabled": true,
               "fontPath": "",
-              "fontSize": 30.0,
+              "fontSize": 22.0,
               "group": {
                 "alpha": 1.0,
                 "blocksRaycasts": true,
@@ -726,20 +1099,20 @@
               "pressedImagePath": "Assets/Art/UI/button-focused.png",
               "rectTransform": {
                 "anchorMax": {
-                  "x": 0.5,
-                  "y": 0.5
+                  "x": 0.0,
+                  "y": 0.0
                 },
                 "anchorMin": {
-                  "x": 0.5,
-                  "y": 0.5
+                  "x": 0.0,
+                  "y": 0.0
                 },
                 "anchoredPosition": {
-                  "x": 0.0,
-                  "y": 140.0
+                  "x": 92.0,
+                  "y": 452.0
                 },
                 "pivot": {
-                  "x": 0.5,
-                  "y": 0.5
+                  "x": 0.0,
+                  "y": 0.0
                 },
                 "rotation": 0.0,
                 "scale": {
@@ -747,14 +1120,14 @@
                   "y": 1.0
                 },
                 "sizeDelta": {
-                  "x": 320.0,
-                  "y": 64.0
+                  "x": 294.0,
+                  "y": 51.0
                 }
               },
               "showFocusRing": true,
               "sortOrder": 0,
               "text": "BACK",
-              "textColor": "#FFFFFF",
+              "textColor": "#F3F8FF",
               "type": "Button",
               "visible": true
             },
@@ -770,7 +1143,7 @@
               "fontSize": 32.0,
               "group": {
                 "alpha": 1.0,
-                "blocksRaycasts": true,
+                "blocksRaycasts": false,
                 "interactable": true
               },
               "id": "mode-heading-1",
@@ -786,20 +1159,20 @@
               "overflow": "Overflow",
               "rectTransform": {
                 "anchorMax": {
-                  "x": 0.5,
-                  "y": 0.5
+                  "x": 0.0,
+                  "y": 0.0
                 },
                 "anchorMin": {
-                  "x": 0.5,
-                  "y": 0.5
+                  "x": 0.0,
+                  "y": 0.0
                 },
                 "anchoredPosition": {
-                  "x": 0.0,
-                  "y": -125.0
+                  "x": 94.0,
+                  "y": 213.0
                 },
                 "pivot": {
-                  "x": 0.5,
-                  "y": 0.5
+                  "x": 0.0,
+                  "y": 0.0
                 },
                 "rotation": 0.0,
                 "scale": {
@@ -807,8 +1180,8 @@
                   "y": 1.0
                 },
                 "sizeDelta": {
-                  "x": 400.0,
-                  "y": 48.0
+                  "x": 294.0,
+                  "y": 37.0
                 }
               },
               "sdfOutlineWidth": 0.0,
@@ -832,7 +1205,7 @@
               "fontSize": 26.0,
               "group": {
                 "alpha": 1.0,
-                "blocksRaycasts": true,
+                "blocksRaycasts": false,
                 "interactable": true
               },
               "id": "text-2",
@@ -848,20 +1221,20 @@
               "overflow": "Overflow",
               "rectTransform": {
                 "anchorMax": {
-                  "x": 0.5,
-                  "y": 0.5
+                  "x": 0.0,
+                  "y": 0.0
                 },
                 "anchorMin": {
-                  "x": 0.5,
-                  "y": 0.5
+                  "x": 0.0,
+                  "y": 0.0
                 },
                 "anchoredPosition": {
-                  "x": -170.0,
-                  "y": -60.0
+                  "x": 95.0,
+                  "y": 273.0
                 },
                 "pivot": {
-                  "x": 0.5,
-                  "y": 0.5
+                  "x": 0.0,
+                  "y": 0.0
                 },
                 "rotation": 0.0,
                 "scale": {
@@ -870,7 +1243,7 @@
                 },
                 "sizeDelta": {
                   "x": 160.0,
-                  "y": 40.0
+                  "y": 22.0
                 }
               },
               "sdfOutlineWidth": 0.0,
@@ -919,20 +1292,20 @@
               "onValueChanged": [],
               "rectTransform": {
                 "anchorMax": {
-                  "x": 0.5,
-                  "y": 0.5
+                  "x": 0.0,
+                  "y": 0.0
                 },
                 "anchorMin": {
-                  "x": 0.5,
-                  "y": 0.5
+                  "x": 0.0,
+                  "y": 0.0
                 },
                 "anchoredPosition": {
-                  "x": 70.0,
-                  "y": -60.0
+                  "x": 92.0,
+                  "y": 291.0
                 },
                 "pivot": {
-                  "x": 0.5,
-                  "y": 0.5
+                  "x": 0.0,
+                  "y": 0.0
                 },
                 "rotation": 0.0,
                 "scale": {
@@ -940,11 +1313,11 @@
                   "y": 1.0
                 },
                 "sizeDelta": {
-                  "x": 300.0,
-                  "y": 28.0
+                  "x": 294.0,
+                  "y": 20.0
                 }
               },
-              "showFocusRing": true,
+              "showFocusRing": false,
               "showHandle": true,
               "sortOrder": 0,
               "type": "Slider",
@@ -989,20 +1362,20 @@
               "onValueChanged": [],
               "rectTransform": {
                 "anchorMax": {
-                  "x": 0.5,
-                  "y": 0.5
+                  "x": 0.0,
+                  "y": 0.0
                 },
                 "anchorMin": {
-                  "x": 0.5,
-                  "y": 0.5
+                  "x": 0.0,
+                  "y": 0.0
                 },
                 "anchoredPosition": {
-                  "x": 70.0,
-                  "y": -5.0
+                  "x": 92.0,
+                  "y": 352.0
                 },
                 "pivot": {
-                  "x": 0.5,
-                  "y": 0.5
+                  "x": 0.0,
+                  "y": 0.0
                 },
                 "rotation": 0.0,
                 "scale": {
@@ -1010,11 +1383,11 @@
                   "y": 1.0
                 },
                 "sizeDelta": {
-                  "x": 300.0,
-                  "y": 28.0
+                  "x": 294.0,
+                  "y": 20.0
                 }
               },
-              "showFocusRing": true,
+              "showFocusRing": false,
               "showHandle": true,
               "sortOrder": 0,
               "type": "Slider",
@@ -1034,7 +1407,7 @@
               "fontSize": 26.0,
               "group": {
                 "alpha": 1.0,
-                "blocksRaycasts": true,
+                "blocksRaycasts": false,
                 "interactable": true
               },
               "id": "music-label-1",
@@ -1050,20 +1423,20 @@
               "overflow": "Overflow",
               "rectTransform": {
                 "anchorMax": {
-                  "x": 0.5,
-                  "y": 0.5
+                  "x": 0.0,
+                  "y": 0.0
                 },
                 "anchorMin": {
-                  "x": 0.5,
-                  "y": 0.5
+                  "x": 0.0,
+                  "y": 0.0
                 },
                 "anchoredPosition": {
-                  "x": -170.0,
-                  "y": -5.0
+                  "x": 95.0,
+                  "y": 334.0
                 },
                 "pivot": {
-                  "x": 0.5,
-                  "y": 0.5
+                  "x": 0.0,
+                  "y": 0.0
                 },
                 "rotation": 0.0,
                 "scale": {
@@ -1072,13 +1445,137 @@
                 },
                 "sizeDelta": {
                   "x": 160.0,
-                  "y": 40.0
+                  "y": 22.0
                 }
               },
               "sdfOutlineWidth": 0.0,
               "sdfSoftness": 0.5,
               "sortOrder": 0,
               "text": "SFX",
+              "type": "Text",
+              "underline": false,
+              "useSdf": false,
+              "visible": true
+            },
+            {
+              "alignment": "center",
+              "allCaps": false,
+              "allLower": false,
+              "bold": false,
+              "children": [],
+              "color": "#94E4FF",
+              "enabled": true,
+              "fontPath": "",
+              "fontSize": 26.0,
+              "group": {
+                "alpha": 1.0,
+                "blocksRaycasts": false,
+                "interactable": true
+              },
+              "id": "sfx-label-1",
+              "italic": false,
+              "letterSpacing": 0.0,
+              "name": "SFX Value",
+              "outlineColor": "#000000",
+              "outlineDistance": {
+                "x": 1.0,
+                "y": 1.0
+              },
+              "outlineWidth": 0.0,
+              "overflow": "Overflow",
+              "rectTransform": {
+                "anchorMax": {
+                  "x": 0.0,
+                  "y": 0.0
+                },
+                "anchorMin": {
+                  "x": 0.0,
+                  "y": 0.0
+                },
+                "anchoredPosition": {
+                  "x": 278.0,
+                  "y": 334.0
+                },
+                "pivot": {
+                  "x": 0.0,
+                  "y": 0.0
+                },
+                "rotation": 0.0,
+                "scale": {
+                  "x": 1.0,
+                  "y": 1.0
+                },
+                "sizeDelta": {
+                  "x": 105.0,
+                  "y": 22.0
+                }
+              },
+              "sdfOutlineWidth": 0.0,
+              "sdfSoftness": 0.5,
+              "sortOrder": 0,
+              "text": "100%",
+              "type": "Text",
+              "underline": false,
+              "useSdf": false,
+              "visible": true
+            },
+            {
+              "alignment": "center",
+              "allCaps": false,
+              "allLower": false,
+              "bold": false,
+              "children": [],
+              "color": "#94E4FF",
+              "enabled": true,
+              "fontPath": "",
+              "fontSize": 26.0,
+              "group": {
+                "alpha": 1.0,
+                "blocksRaycasts": false,
+                "interactable": true
+              },
+              "id": "sfx-value-1",
+              "italic": false,
+              "letterSpacing": 0.0,
+              "name": "Music Value",
+              "outlineColor": "#000000",
+              "outlineDistance": {
+                "x": 1.0,
+                "y": 1.0
+              },
+              "outlineWidth": 0.0,
+              "overflow": "Overflow",
+              "rectTransform": {
+                "anchorMax": {
+                  "x": 0.0,
+                  "y": 0.0
+                },
+                "anchorMin": {
+                  "x": 0.0,
+                  "y": 0.0
+                },
+                "anchoredPosition": {
+                  "x": 278.0,
+                  "y": 273.0
+                },
+                "pivot": {
+                  "x": 0.0,
+                  "y": 0.0
+                },
+                "rotation": 0.0,
+                "scale": {
+                  "x": 1.0,
+                  "y": 1.0
+                },
+                "sizeDelta": {
+                  "x": 105.0,
+                  "y": 22.0
+                }
+              },
+              "sdfOutlineWidth": 0.0,
+              "sdfSoftness": 0.5,
+              "sortOrder": 0,
+              "text": "100%",
               "type": "Text",
               "underline": false,
               "useSdf": false,
@@ -1107,16 +1604,16 @@
           "overflow": "Overflow",
           "rectTransform": {
             "anchorMax": {
-              "x": 0.5,
-              "y": 0.5
+              "x": 1.0,
+              "y": 1.0
             },
             "anchorMin": {
-              "x": 0.5,
-              "y": 0.5
+              "x": 0.0,
+              "y": 0.0
             },
             "anchoredPosition": {
               "x": 0.0,
-              "y": 150.0
+              "y": 0.0
             },
             "pivot": {
               "x": 0.5,
@@ -1128,8 +1625,182 @@
               "y": 1.0
             },
             "sizeDelta": {
-              "x": 560.0,
-              "y": 300.0
+              "x": 0.0,
+              "y": 0.0
+            }
+          },
+          "sdfOutlineWidth": 0.0,
+          "sdfSoftness": 0.5,
+          "sortOrder": 0,
+          "text": "",
+          "type": "Text",
+          "underline": false,
+          "useSdf": false,
+          "visible": true
+        },
+        {
+          "alignment": "left",
+          "allCaps": false,
+          "allLower": false,
+          "bold": false,
+          "children": [
+            {
+              "backgroundColor": "#00000000",
+              "children": [],
+              "disabledColor": "#384252B4",
+              "disabledImagePath": "",
+              "disabledOutlineColor": "#767676",
+              "disabledTextColor": "#767676",
+              "enabled": true,
+              "fontPath": "",
+              "fontSize": 28.0,
+              "group": {
+                "alpha": 1.0,
+                "blocksRaycasts": true,
+                "interactable": true
+              },
+              "hoverColor": "#00000000",
+              "hoverImagePath": "",
+              "id": "button-1",
+              "imagePath": "",
+              "interactable": true,
+              "letterSpacing": 0.0,
+              "name": "Start Button",
+              "navigation": {
+                "down": "",
+                "left": "",
+                "right": "",
+                "up": ""
+              },
+              "navigationMode": "Automatic",
+              "onClick": [],
+              "outlineColor": "#FFFFFF",
+              "outlineWidth": 0.0,
+              "pressedColor": "#00000000",
+              "pressedImagePath": "",
+              "rectTransform": {
+                "anchorMax": {
+                  "x": 0.0,
+                  "y": 0.0
+                },
+                "anchorMin": {
+                  "x": 0.0,
+                  "y": 0.0
+                },
+                "anchoredPosition": {
+                  "x": 92.0,
+                  "y": 401.0
+                },
+                "pivot": {
+                  "x": 0.0,
+                  "y": 0.0
+                },
+                "rotation": 0.0,
+                "scale": {
+                  "x": 1.0,
+                  "y": 1.0
+                },
+                "sizeDelta": {
+                  "x": 294.0,
+                  "y": 45.0
+                }
+              },
+              "showFocusRing": false,
+              "sortOrder": 0,
+              "text": "PRESS START",
+              "textColor": "#FFFFFF",
+              "type": "Button",
+              "visible": true
+            },
+            {
+              "children": [],
+              "color": "#94E4FF",
+              "enabled": true,
+              "group": {
+                "alpha": 1.0,
+                "blocksRaycasts": false,
+                "interactable": true
+              },
+              "id": "image-3",
+              "name": "Start Accent",
+              "rectTransform": {
+                "anchorMax": {
+                  "x": 0.0,
+                  "y": 0.0
+                },
+                "anchorMin": {
+                  "x": 0.0,
+                  "y": 0.0
+                },
+                "anchoredPosition": {
+                  "x": 93.0,
+                  "y": 394.0
+                },
+                "pivot": {
+                  "x": 0.0,
+                  "y": 0.0
+                },
+                "rotation": 0.0,
+                "scale": {
+                  "x": 1.0,
+                  "y": 1.0
+                },
+                "sizeDelta": {
+                  "x": 26.0,
+                  "y": 3.0
+                }
+              },
+              "sortOrder": 0,
+              "spritePath": "",
+              "type": "Image",
+              "visible": true
+            }
+          ],
+          "color": "#FFFFFF",
+          "enabled": true,
+          "fontPath": "",
+          "fontSize": 24.0,
+          "group": {
+            "alpha": 1.0,
+            "blocksRaycasts": true,
+            "interactable": true
+          },
+          "id": "text-4",
+          "italic": false,
+          "letterSpacing": 0.0,
+          "name": "Start Panel",
+          "outlineColor": "#000000",
+          "outlineDistance": {
+            "x": 1.0,
+            "y": 1.0
+          },
+          "outlineWidth": 0.0,
+          "overflow": "Overflow",
+          "rectTransform": {
+            "anchorMax": {
+              "x": 1.0,
+              "y": 1.0
+            },
+            "anchorMin": {
+              "x": 0.0,
+              "y": 0.0
+            },
+            "anchoredPosition": {
+              "x": 0.0,
+              "y": 0.0
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "rotation": 0.0,
+            "scale": {
+              "x": 1.0,
+              "y": 1.0
+            },
+            "sizeDelta": {
+              "x": 0.0,
+              "y": 0.0
             }
           },
           "sdfOutlineWidth": 0.0,
@@ -1253,10 +1924,19 @@
               "__lengaRefKind": "UIElement",
               "elementId": "arcade-button-1"
             },
-            "difficultyValue": null,
+            "difficultyValue": {
+              "__lengaRefKind": "UIElement",
+              "elementId": "text-3"
+            },
             "fireInput": "Fire",
-            "focusCursor": null,
-            "focusRail": null,
+            "focusCursor": {
+              "__lengaRefKind": "UIElement",
+              "elementId": "image-4"
+            },
+            "focusRail": {
+              "__lengaRefKind": "UIElement",
+              "elementId": "image-5"
+            },
             "horizontalInput": "Horizontal",
             "idleSeconds": 18.0,
             "mainPanel": {
@@ -1275,7 +1955,10 @@
               "__lengaRefKind": "UIElement",
               "elementId": "slider"
             },
-            "musicValue": null,
+            "musicValue": {
+              "__lengaRefKind": "UIElement",
+              "elementId": "sfx-value-1"
+            },
             "optionsBackButton": {
               "__lengaRefKind": "UIElement",
               "elementId": "mode-back-button-1"
@@ -1300,21 +1983,263 @@
               "__lengaRefKind": "UIElement",
               "elementId": "music-slider-1"
             },
-            "sfxValue": null,
-            "startButton": null,
+            "sfxValue": {
+              "__lengaRefKind": "UIElement",
+              "elementId": "sfx-label-1"
+            },
+            "startButton": {
+              "__lengaRefKind": "UIElement",
+              "elementId": "button-1"
+            },
             "startInput": "Pause",
-            "startPanel": null,
-            "storyButton": null,
+            "startPanel": {
+              "__lengaRefKind": "UIElement",
+              "elementId": "text-4"
+            },
+            "storyButton": {
+              "__lengaRefKind": "UIElement",
+              "elementId": "arcade-button-1-1"
+            },
             "submitInput": "Submit",
-            "timeAttackButton": null,
+            "timeAttackButton": {
+              "__lengaRefKind": "UIElement",
+              "elementId": "story-button-1"
+            },
             "verticalInput": "Vertical"
           },
           "type": "Behaviour"
+        },
+        {
+          "class": "Blasters\\Game\\Scripts\\Menus\\TitleMotion",
+          "enabled": true,
+          "id": "behaviour-1",
+          "properties": {
+            "background": {
+              "__lengaRefKind": "UIElement",
+              "elementId": "image"
+            },
+            "driftSeconds": 22.0,
+            "driftX": 14.0,
+            "driftY": 6.0,
+            "menuWordmarkPosition": {
+              "x": 86.0,
+              "y": 101.0
+            },
+            "menuWordmarkSize": {
+              "x": 465.0,
+              "y": 91.0
+            },
+            "pulseLowAlpha": 0.45,
+            "pulseSeconds": 1.2,
+            "startButton": {
+              "__lengaRefKind": "UIElement",
+              "elementId": "button-1"
+            },
+            "wordmark": {
+              "__lengaRefKind": "UIElement",
+              "elementId": "image-1"
+            },
+            "wordmarkFadeSeconds": 0.8,
+            "wordmarkMoveSeconds": 0.25
+          },
+          "type": "Behaviour"
+        },
+        {
+          "class": "Blasters\\Game\\Scripts\\Menus\\MenuSounds",
+          "enabled": true,
+          "id": "behaviour-2",
+          "properties": {
+            "cancelSound": {
+              "__lengaRefKind": "Component",
+              "componentSceneId": "audiosource",
+              "componentType": "AudioSource",
+              "sceneObjectId": "menu-confirm-1"
+            },
+            "canvas": {
+              "__lengaRefKind": "Canvas",
+              "canvasId": "canvas"
+            },
+            "confirmSound": {
+              "__lengaRefKind": "Component",
+              "componentSceneId": "audiosource",
+              "componentType": "AudioSource",
+              "sceneObjectId": "menu-focus-1"
+            },
+            "focusSound": {
+              "__lengaRefKind": "Component",
+              "componentSceneId": "audiosource",
+              "componentType": "AudioSource",
+              "sceneObjectId": "audio-source"
+            }
+          },
+          "type": "Behaviour"
+        },
+        {
+          "clip": {
+            "__lengaAssetKind": "AudioClip",
+            "assetPath": "Assets/Audio/Music/title.mp3"
+          },
+          "enabled": true,
+          "id": "audiosource",
+          "loop": true,
+          "outputAudioMixer": {
+            "__lengaAssetKind": "AudioMixer",
+            "assetPath": "Assets/Audio/MainAudioMixer.lenga-audiomixer.json"
+          },
+          "outputChannelId": "channel-1",
+          "pitch": 1.0,
+          "playOnAwake": true,
+          "type": "AudioSource",
+          "volume": 1.0
         }
       ],
       "id": "gameobject",
       "layer": 0,
       "name": "Title Menu",
+      "parentId": null,
+      "prefabSource": "",
+      "tag": "Untagged"
+    },
+    {
+      "active": true,
+      "components": [
+        {
+          "id": "transform",
+          "localEulerAngles": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "type": "Transform"
+        },
+        {
+          "clip": {
+            "__lengaAssetKind": "AudioClip",
+            "assetPath": "Assets/Audio/SFX/menu-focus.wav"
+          },
+          "enabled": true,
+          "id": "audiosource",
+          "loop": false,
+          "outputAudioMixer": {
+            "__lengaAssetKind": "AudioMixer",
+            "assetPath": "Assets/Audio/MainAudioMixer.lenga-audiomixer.json"
+          },
+          "outputChannelId": "channel-2",
+          "pitch": 1.0,
+          "playOnAwake": false,
+          "type": "AudioSource",
+          "volume": 0.6
+        }
+      ],
+      "id": "audio-source",
+      "layer": 0,
+      "name": "Menu Focus",
+      "parentId": null,
+      "prefabSource": "",
+      "tag": "Untagged"
+    },
+    {
+      "active": true,
+      "components": [
+        {
+          "id": "transform",
+          "localEulerAngles": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "type": "Transform"
+        },
+        {
+          "clip": {
+            "__lengaAssetKind": "AudioClip",
+            "assetPath": "Assets/Audio/SFX/menu-confirm.wav"
+          },
+          "enabled": true,
+          "id": "audiosource",
+          "loop": false,
+          "outputAudioMixer": {
+            "__lengaAssetKind": "AudioMixer",
+            "assetPath": "Assets/Audio/MainAudioMixer.lenga-audiomixer.json"
+          },
+          "outputChannelId": "channel-2",
+          "pitch": 1.0,
+          "playOnAwake": false,
+          "type": "AudioSource",
+          "volume": 0.7
+        }
+      ],
+      "id": "menu-focus-1",
+      "layer": 0,
+      "name": "Menu Confirm",
+      "parentId": null,
+      "prefabSource": "",
+      "tag": "Untagged"
+    },
+    {
+      "active": true,
+      "components": [
+        {
+          "id": "transform",
+          "localEulerAngles": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "type": "Transform"
+        },
+        {
+          "clip": {
+            "__lengaAssetKind": "AudioClip",
+            "assetPath": "Assets/Audio/SFX/menu-cancel.wav"
+          },
+          "enabled": true,
+          "id": "audiosource",
+          "loop": false,
+          "outputAudioMixer": {
+            "__lengaAssetKind": "AudioMixer",
+            "assetPath": "Assets/Audio/MainAudioMixer.lenga-audiomixer.json"
+          },
+          "outputChannelId": "channel-2",
+          "pitch": 1.0,
+          "playOnAwake": false,
+          "type": "AudioSource",
+          "volume": 0.7
+        }
+      ],
+      "id": "menu-confirm-1",
+      "layer": 0,
+      "name": "Menu Cancel",
       "parentId": null,
       "prefabSource": "",
       "tag": "Untagged"
