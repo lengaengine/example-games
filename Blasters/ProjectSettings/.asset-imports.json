@@ -1352,60 +1352,6 @@
         "path": "Assets/Art/UI/pause-volume-track.png"
       },
       {
-        "assetImport": {
-          "assetId": "32485986338a957010dae718cdad85f7",
-          "texture": {
-            "alphaIsTransparency": false,
-            "filter": "Bilinear",
-            "generateMipmaps": false
-          },
-          "type": "Texture2D",
-          "version": 4
-        },
-        "content": {
-          "sha256": "b51d575180c143c2692d0baa9c23389656775bac102c28b9fcc6b2c7885da251",
-          "size": 601,
-          "stamp": "mac:1796916839:745460841"
-        },
-        "path": "Assets/Art/UI/slider-fill.png"
-      },
-      {
-        "assetImport": {
-          "assetId": "5b76afda4476ace34a91ba2c64c1291a",
-          "texture": {
-            "alphaIsTransparency": false,
-            "filter": "Bilinear",
-            "generateMipmaps": false
-          },
-          "type": "Texture2D",
-          "version": 4
-        },
-        "content": {
-          "sha256": "3cbc85cf27a6353ccc687da243f0d09a627dc15e19363d3b161ab2cf25dfefec",
-          "size": 465,
-          "stamp": "mac:1796916839:750849222"
-        },
-        "path": "Assets/Art/UI/slider-handle.png"
-      },
-      {
-        "assetImport": {
-          "assetId": "65ea4a71bba2ded4c212f35ed9b84c59",
-          "texture": {
-            "alphaIsTransparency": false,
-            "filter": "Bilinear",
-            "generateMipmaps": false
-          },
-          "type": "Texture2D",
-          "version": 4
-        },
-        "content": {
-          "sha256": "ade54cb48a3a6be77563509be0d27dc98674c5dde434b8560ec2f1f2035f1b07",
-          "size": 592,
-          "stamp": "mac:1796916839:755513264"
-        },
-        "path": "Assets/Art/UI/slider-track.png"
-      },
-      {
         "content": {
           "sha256": "57b60a5abd6faaebb92828805c182b14b990037170534046cdcea18dd572d936",
           "size": 2731,
@@ -1915,9 +1861,9 @@
       },
       {
         "content": {
-          "sha256": "03b8c041127a5374723d7c0c5f26e195e9829779ee7dc168006fb05a4de2bf3c",
-          "size": 76997,
-          "stamp": "mac:1797163963:107967541"
+          "sha256": "0374d82a52f9492bea94c765f7f2018d438eeb5249fb7ab4296acfca987ff7bd",
+          "size": 77053,
+          "stamp": "mac:1797166420:445585292"
         },
         "identity": {
           "assetId": "0c5b3b01d0a0876ceda74044be09c02e",
@@ -3005,6 +2951,24 @@
       },
       {
         "assetImport": {
+          "assetId": "32485986338a957010dae718cdad85f7",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "b51d575180c143c2692d0baa9c23389656775bac102c28b9fcc6b2c7885da251",
+          "size": 601,
+          "stamp": "mac:1796916839:745460841"
+        },
+        "path": "Assets/Art/UI/slider-fill.png"
+      },
+      {
+        "assetImport": {
           "assetId": "36577f8b236765261ab436803641e265",
           "texture": {
             "alphaIsTransparency": false,
@@ -3129,6 +3093,24 @@
       },
       {
         "assetImport": {
+          "assetId": "5b76afda4476ace34a91ba2c64c1291a",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "3cbc85cf27a6353ccc687da243f0d09a627dc15e19363d3b161ab2cf25dfefec",
+          "size": 465,
+          "stamp": "mac:1796916839:750849222"
+        },
+        "path": "Assets/Art/UI/slider-handle.png"
+      },
+      {
+        "assetImport": {
           "assetId": "5da6402be7b81cf02bad9490a8a18967",
           "texture": {
             "alphaIsTransparency": false,
@@ -3174,6 +3156,24 @@
           "type": "Prefab"
         },
         "path": "Assets/Prefabs/AsteroidLarge.prefab.json"
+      },
+      {
+        "assetImport": {
+          "assetId": "65ea4a71bba2ded4c212f35ed9b84c59",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "ade54cb48a3a6be77563509be0d27dc98674c5dde434b8560ec2f1f2035f1b07",
+          "size": 592,
+          "stamp": "mac:1796916839:755513264"
+        },
+        "path": "Assets/Art/UI/slider-track.png"
       },
       {
         "assetImport": {

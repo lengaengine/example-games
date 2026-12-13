@@ -1257,10 +1257,10 @@
             },
             {
               "backgroundColor": "#384252",
-              "backgroundImagePath": "Assets/Art/UI/slider-track.png",
+              "backgroundImagePath": "Assets/Art/UI/pause-volume-track.png",
               "backgroundSize": {
-                "x": 0.0,
-                "y": 0.0
+                "x": 294.0,
+                "y": 16.0
               },
               "children": [],
               "disabledColor": "#384252B4",
@@ -1268,10 +1268,10 @@
               "disabledHandleColor": "#767676",
               "enabled": true,
               "fillColor": "#22C59B",
-              "fillImagePath": "Assets/Art/UI/slider-fill.png",
+              "fillImagePath": "Assets/Art/UI/pause-volume-fill.png",
               "fillSize": {
-                "x": 0.0,
-                "y": 0.0
+                "x": 294.0,
+                "y": 6.0
               },
               "group": {
                 "alpha": 1.0,
@@ -1279,10 +1279,10 @@
                 "interactable": true
               },
               "handleColor": "#FFFFFF",
-              "handleImagePath": "Assets/Art/UI/slider-handle.png",
+              "handleImagePath": "Assets/Art/UI/pause-volume-handle.png",
               "handleSize": {
-                "x": 0.0,
-                "y": 0.0
+                "x": 22.0,
+                "y": 24.0
               },
               "id": "slider",
               "interactable": true,
@@ -1301,7 +1301,7 @@
                 },
                 "anchoredPosition": {
                   "x": 92.0,
-                  "y": 291.0
+                  "y": 287.0
                 },
                 "pivot": {
                   "x": 0.0,
@@ -1314,7 +1314,7 @@
                 },
                 "sizeDelta": {
                   "x": 294.0,
-                  "y": 20.0
+                  "y": 28.0
                 }
               },
               "showFocusRing": false,
@@ -1327,10 +1327,10 @@
             },
             {
               "backgroundColor": "#384252",
-              "backgroundImagePath": "Assets/Art/UI/slider-track.png",
+              "backgroundImagePath": "Assets/Art/UI/pause-volume-track.png",
               "backgroundSize": {
-                "x": 0.0,
-                "y": 0.0
+                "x": 294.0,
+                "y": 16.0
               },
               "children": [],
               "disabledColor": "#384252B4",
@@ -1338,10 +1338,10 @@
               "disabledHandleColor": "#767676",
               "enabled": true,
               "fillColor": "#22C59B",
-              "fillImagePath": "Assets/Art/UI/slider-fill.png",
+              "fillImagePath": "Assets/Art/UI/pause-volume-fill.png",
               "fillSize": {
-                "x": 0.0,
-                "y": 0.0
+                "x": 294.0,
+                "y": 6.0
               },
               "group": {
                 "alpha": 1.0,
@@ -1349,10 +1349,10 @@
                 "interactable": true
               },
               "handleColor": "#FFFFFF",
-              "handleImagePath": "Assets/Art/UI/slider-handle.png",
+              "handleImagePath": "Assets/Art/UI/pause-volume-handle.png",
               "handleSize": {
-                "x": 0.0,
-                "y": 0.0
+                "x": 22.0,
+                "y": 24.0
               },
               "id": "music-slider-1",
               "interactable": true,
@@ -1371,7 +1371,7 @@
                 },
                 "anchoredPosition": {
                   "x": 92.0,
-                  "y": 352.0
+                  "y": 348.0
                 },
                 "pivot": {
                   "x": 0.0,
@@ -1384,7 +1384,7 @@
                 },
                 "sizeDelta": {
                   "x": 294.0,
-                  "y": 20.0
+                  "y": 28.0
                 }
               },
               "showFocusRing": false,
