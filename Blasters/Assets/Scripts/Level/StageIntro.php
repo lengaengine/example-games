@@ -14,7 +14,6 @@ use Lenga\Engine\Core\GameObject;
 use Lenga\Engine\Core\Rigidbody2D;
 use Lenga\Engine\Core\Vector3;
 use Lenga\Engine\Core\WaitForSeconds;
-use Lenga\Engine\SceneManagement\Scene;
 use Lenga\Engine\Tweening\Tween;
 use Lenga\Engine\UI\UIElement;
 
@@ -22,12 +21,13 @@ use Lenga\Engine\UI\UIElement;
  * Opens a stage: the ship flies in from the left while the stage's name
  * shows, then the player takes the controls.
  *
- * Needs a Text on the canvas that holds the stage's name.
+ * Assign the ship and the Text that holds the stage's name in the Inspector.
  */
 final class StageIntro extends Behaviour
 {
     #[Header("Ship")]
-    public string $playerTag = 'Player';
+    #[Tooltip("The player's ship, which flies in.")]
+    public ?GameObject $ship = null;
     #[Tooltip("World units left of its place in the scene where the ship starts.")]
     public float $entryDistance = 5.0;
     #[Tooltip("Seconds the ship takes to fly in.")]
@@ -35,8 +35,8 @@ final class StageIntro extends Behaviour
     public float $flightSeconds = 1.2;
 
     #[Header("Stage name")]
-    public string $canvasName = 'HUD';
-    public string $labelName = 'Stage Label';
+    #[Tooltip("Text that holds the stage's name.")]
+    public ?UIElement $label = null;
     #[Tooltip("Seconds the name shows before it fades.")]
     #[Range(0.5, 5)]
     public float $labelSeconds = 2.0;
@@ -46,15 +46,13 @@ final class StageIntro extends Behaviour
 
     public function start(): void
     {
-        $label = Scene::getActive()?->findCanvas($this->canvasName)?->findElementByName($this->labelName);
-        if ($label !== null) {
-            $this->startCoroutine($this->showLabel($label));
+        if ($this->label !== null) {
+            $this->startCoroutine($this->showLabel($this->label));
         }
 
-        $ship = GameObject::findWithTag($this->playerTag);
-        $body = $ship?->getComponent(Rigidbody2D::class);
-        if ($ship !== null && $body !== null) {
-            $this->startCoroutine($this->flyIn($ship, $body));
+        $body = $this->ship?->getComponent(Rigidbody2D::class);
+        if ($this->ship !== null && $body !== null) {
+            $this->startCoroutine($this->flyIn($this->ship, $body));
         }
     }
 

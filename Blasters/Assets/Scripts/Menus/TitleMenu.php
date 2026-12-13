@@ -14,7 +14,6 @@ use Lenga\Engine\Core\Behaviour;
 use Lenga\Engine\Core\Input;
 use Lenga\Engine\Core\Time;
 use Lenga\Engine\Enumerations\MouseButton;
-use Lenga\Engine\SceneManagement\Scene;
 use Lenga\Engine\SceneManagement\SceneManager;
 use Lenga\Engine\UI\Button;
 use Lenga\Engine\UI\Canvas;
@@ -54,7 +53,8 @@ use Lenga\Engine\UI\UIElement;
 final class TitleMenu extends Behaviour
 {
     #[Header("Canvas")]
-    public string $canvasName = 'Menu';
+    #[Tooltip("The menu canvas, whose selection the menu drives.")]
+    public ?Canvas $canvas = null;
 
     #[Header("Input")]
     #[Tooltip("Opens the main menu from Press Start. Cancel never does, even where the two share a key.")]
@@ -69,73 +69,53 @@ final class TitleMenu extends Behaviour
     public string $horizontalInput = 'Horizontal';
 
     #[Header("Focus cursor")]
-    public string $focusCursorName = 'Focus Cursor';
+    public ?UIElement $focusCursor = null;
     #[Tooltip("A child of the Focus Cursor that shows beside buttons only.")]
-    public string $focusRailName = 'Focus Rail';
+    public ?UIElement $focusRail = null;
 
     #[Header("Start panel")]
-    public string $startPanelName = 'Start Panel';
-    public string $startButtonName = 'Start Button';
+    public ?UIElement $startPanel = null;
+    public ?Button $startButton = null;
 
     #[Header("Attract scores panel")]
-    public string $attractPanelName = 'Attract Scores Panel';
-    public string $attractHeadingName = 'Attract Heading';
-    public string $attractRankColumnName = 'Attract Rank Column';
-    public string $attractNameColumnName = 'Attract Name Column';
-    public string $attractScoreColumnName = 'Attract Score Column';
-    public string $attractCreditsColumnName = 'Attract Credits Column';
+    public ?UIElement $attractPanel = null;
+    public ?Text $attractHeading = null;
+    public ?Text $attractRankColumn = null;
+    public ?Text $attractNameColumn = null;
+    public ?Text $attractScoreColumn = null;
+    public ?Text $attractCreditsColumn = null;
     #[Tooltip("Seconds Press Start stays up with no input before the scores show.")]
     public float $idleSeconds = 18.0;
     #[Tooltip("Seconds the scores show before Press Start returns.")]
     public float $attractSeconds = 10.0;
 
     #[Header("Main panel")]
-    public string $mainPanelName = 'Main Panel';
-    public string $playButtonName = 'Play Button';
-    public string $optionsButtonName = 'Options Button';
-    public string $quitButtonName = 'Quit Button';
+    public ?UIElement $mainPanel = null;
+    public ?Button $playButton = null;
+    public ?Button $optionsButton = null;
+    public ?Button $quitButton = null;
 
     #[Header("Mode panel")]
-    public string $modePanelName = 'Mode Panel';
-    public string $arcadeButtonName = 'Arcade Button';
-    public string $storyButtonName = 'Story Button';
-    public string $timeAttackButtonName = 'Time Attack Button';
-    public string $modeBackButtonName = 'Mode Back Button';
+    public ?UIElement $modePanel = null;
+    public ?Button $arcadeButton = null;
+    public ?Button $storyButton = null;
+    public ?Button $timeAttackButton = null;
+    public ?Button $modeBackButton = null;
     #[Tooltip("The scene Arcade mode starts in.")]
     public string $arcadeScene = 'Level1';
 
     #[Header("Options panel")]
-    public string $optionsPanelName = 'Options Panel';
-    public string $musicSliderName = 'Music Slider';
-    public string $sfxSliderName = 'SFX Slider';
-    public string $musicValueName = 'Music Value';
-    public string $sfxValueName = 'SFX Value';
-    public string $difficultyButtonName = 'Difficulty Button';
-    public string $difficultyValueName = 'Difficulty Value';
-    public string $optionsBackButtonName = 'Options Back Button';
+    public ?UIElement $optionsPanel = null;
+    public ?Slider $musicSlider = null;
+    public ?Slider $sfxSlider = null;
+    public ?Text $musicValue = null;
+    public ?Text $sfxValue = null;
+    public ?Button $difficultyButton = null;
+    public ?Text $difficultyValue = null;
+    public ?Button $optionsBackButton = null;
 
-    private ?Canvas $canvas = null;
-    private ?UIElement $startPanel = null;
-    private ?UIElement $attractPanel = null;
-    private ?UIElement $mainPanel = null;
-    private ?UIElement $modePanel = null;
-    private ?UIElement $optionsPanel = null;
-    private ?Button $startButton = null;
-    private ?Button $playButton = null;
-    private ?Button $optionsButton = null;
-    private ?Button $quitButton = null;
-    private ?Button $arcadeButton = null;
-    private ?Button $storyButton = null;
-    private ?Button $timeAttackButton = null;
-    private ?Button $modeBackButton = null;
-    private ?Slider $musicSlider = null;
-    private ?Button $difficultyButton = null;
-    private ?Text $difficultyValue = null;
-    private ?Button $optionsBackButton = null;
     private ?HighScoreColumns $attractScores = null;
     private ?TitleMotion $motion = null;
-    private ?UIElement $focusCursor = null;
-    private ?UIElement $focusRail = null;
     private ?int $cursorRowId = null;
     private ?MenuSounds $sounds = null;
     private TitleView $view = TitleView::Start;
@@ -146,42 +126,15 @@ final class TitleMenu extends Behaviour
     {
         $this->sounds = $this->gameObject->getComponent(MenuSounds::class);
         $this->motion = $this->gameObject->getComponent(TitleMotion::class);
-        $this->canvas = Scene::getActive()?->findCanvas($this->canvasName);
-        $canvas = $this->canvas;
-        $this->startPanel = $canvas?->findElementByName($this->startPanelName);
-        $this->attractPanel = $canvas?->findElementByName($this->attractPanelName);
-        $this->mainPanel = $canvas?->findElementByName($this->mainPanelName);
-        $this->modePanel = $canvas?->findElementByName($this->modePanelName);
-        $this->optionsPanel = $canvas?->findElementByName($this->optionsPanelName);
-        $this->startButton = $canvas?->findButtonByName($this->startButtonName);
-        $this->playButton = $canvas?->findButtonByName($this->playButtonName);
-        $this->optionsButton = $canvas?->findButtonByName($this->optionsButtonName);
-        $this->quitButton = $canvas?->findButtonByName($this->quitButtonName);
-        $this->arcadeButton = $canvas?->findButtonByName($this->arcadeButtonName);
-        $this->storyButton = $canvas?->findButtonByName($this->storyButtonName);
-        $this->timeAttackButton = $canvas?->findButtonByName($this->timeAttackButtonName);
-        $this->modeBackButton = $canvas?->findButtonByName($this->modeBackButtonName);
-        $this->difficultyButton = $canvas?->findButtonByName($this->difficultyButtonName);
-        $this->optionsBackButton = $canvas?->findButtonByName($this->optionsBackButtonName);
-        $this->focusCursor = $canvas?->findElementByName($this->focusCursorName);
-        $this->focusRail = $canvas?->findElementByName($this->focusRailName);
-        $this->difficultyValue = $canvas?->findTextByName($this->difficultyValueName);
-        $this->attractScores = HighScoreColumns::find(
-            $canvas,
-            $this->attractHeadingName,
-            $this->attractRankColumnName,
-            $this->attractNameColumnName,
-            $this->attractScoreColumnName,
-            $this->attractCreditsColumnName,
+        $this->attractScores = new HighScoreColumns(
+            $this->attractHeading,
+            $this->attractRankColumn,
+            $this->attractNameColumn,
+            $this->attractScoreColumn,
+            $this->attractCreditsColumn,
         );
 
-        $this->musicSlider = $canvas?->findSliderByName($this->musicSliderName);
-        VolumeSliders::bind(
-            $this->musicSlider,
-            $canvas?->findSliderByName($this->sfxSliderName),
-            $canvas?->findTextByName($this->musicValueName),
-            $canvas?->findTextByName($this->sfxValueName),
-        );
+        VolumeSliders::bind($this->musicSlider, $this->sfxSlider, $this->musicValue, $this->sfxValue);
 
         $this->showDifficulty();
         $this->show($this->startPanel !== null ? TitleView::Start : TitleView::Main);

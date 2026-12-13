@@ -15,7 +15,6 @@ use Lenga\Engine\Core\Behaviour;
 use Lenga\Engine\Core\Input;
 use Lenga\Engine\Core\Time;
 use Lenga\Engine\Core\Vector2;
-use Lenga\Engine\SceneManagement\Scene;
 use Lenga\Engine\SceneManagement\SceneManager;
 use Lenga\Engine\UI\Image;
 use Lenga\Engine\UI\Text;
@@ -37,14 +36,13 @@ final class HighScoreScreen extends Behaviour
     private const int INITIALS = 3;
 
     #[Header("Labels")]
-    public string $canvasName = 'High Scores';
-    public string $headingLabelName = 'Heading Label';
-    public string $rankColumnName = 'Rank Column';
-    public string $nameColumnName = 'Name Column';
-    public string $scoreColumnName = 'Score Column';
-    public string $creditsColumnName = 'Credits Column';
-    public string $promptLabelName = 'Prompt Label';
-    public string $rowHighlightName = 'Row Highlight';
+    public ?Text $headingLabel = null;
+    public ?Text $rankColumn = null;
+    public ?Text $nameColumn = null;
+    public ?Text $scoreColumn = null;
+    public ?Text $creditsColumn = null;
+    public ?Text $promptLabel = null;
+    public ?Image $rowHighlight = null;
     #[Tooltip("Distance between the table's lines, in canvas units.")]
     public float $rowHeight = 34.0;
 
@@ -65,8 +63,6 @@ final class HighScoreScreen extends Behaviour
     public string $titleScene = 'Title';
 
     private ?HighScoreColumns $columns = null;
-    private ?Text $promptLabel = null;
-    private ?Image $rowHighlight = null;
     private ?FinishedRun $run = null;
     private Difficulty $difficulty = Difficulty::Normal;
     private ?int $newPlace = null;
@@ -85,18 +81,13 @@ final class HighScoreScreen extends Behaviour
     public function start(): void
     {
         $this->sounds = $this->gameObject->getComponent(MenuSounds::class);
-        $canvas = Scene::getActive()?->findCanvas($this->canvasName);
-        $this->columns = HighScoreColumns::find(
-            $canvas,
-            $this->headingLabelName,
-            $this->rankColumnName,
-            $this->nameColumnName,
-            $this->scoreColumnName,
-            $this->creditsColumnName,
+        $this->columns = new HighScoreColumns(
+            $this->headingLabel,
+            $this->rankColumn,
+            $this->nameColumn,
+            $this->scoreColumn,
+            $this->creditsColumn,
         );
-        $this->promptLabel = $canvas?->findTextByName($this->promptLabelName);
-        $element = $canvas?->findElementByName($this->rowHighlightName);
-        $this->rowHighlight = $element instanceof Image ? $element : null;
 
         $this->run = FinishedRun::take();
         $this->difficulty = $this->run?->difficulty ?? GameSettings::getDifficulty();

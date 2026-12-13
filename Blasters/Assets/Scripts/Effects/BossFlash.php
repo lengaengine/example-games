@@ -8,19 +8,18 @@ use Blasters\Game\Scripts\Arcade\BossDefeated;
 use Lenga\Engine\Attributes\Range;
 use Lenga\Engine\Attributes\Tooltip;
 use Lenga\Engine\Core\Behaviour;
-use Lenga\Engine\SceneManagement\Scene;
 use Lenga\Engine\Tweening\Tween;
 use Lenga\Engine\UI\UIElement;
 
 /**
  * Flashes the screen once as a boss's final blast goes off.
  *
- * Needs a white Image that fills the canvas. It stays hidden until then.
+ * Assign a white Image that fills the canvas. It stays hidden until then.
  */
 final class BossFlash extends Behaviour
 {
-    public string $canvasName = 'HUD';
-    public string $imageName = 'Boss Flash';
+    #[Tooltip("White Image that fills the canvas.")]
+    public ?UIElement $image = null;
     #[Tooltip("How solid the flash is at its brightest.")]
     #[Range(0, 1)]
     public float $strength = 0.85;
@@ -28,11 +27,8 @@ final class BossFlash extends Behaviour
     #[Range(0.1, 2)]
     public float $fadeSeconds = 0.6;
 
-    private ?UIElement $image = null;
-
     public function start(): void
     {
-        $this->image = Scene::getActive()?->findCanvas($this->canvasName)?->findElementByName($this->imageName);
         if ($this->image !== null) {
             $this->image->group->blocksRaycasts = false;
             $this->image->visible = false;

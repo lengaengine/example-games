@@ -9,24 +9,30 @@ use Lenga\Engine\Attributes\Header;
 use Lenga\Engine\Attributes\Tooltip;
 use Lenga\Engine\Core\Behaviour;
 use Lenga\Engine\Core\WaitForSeconds;
-use Lenga\Engine\SceneManagement\Scene;
 use Lenga\Engine\UI\Text;
+use Lenga\Engine\UI\UIElement;
 
 /**
  * Shows the Stage Clear tally once the stage's boss is destroyed: enemies
  * destroyed, the best chain and the no-miss bonus, which is added to the
  * score only when no life was lost.
  *
- * Put it on the object that holds the {@see ScoreKeeper}. Add two Text
- * elements to the HUD canvas, named below; they stay hidden until the tally.
+ * Put it on the object that holds the {@see ScoreKeeper}. On the HUD canvas,
+ * add a panel holding a heading Text and two tally Texts: one for the line
+ * names and one, right-aligned, for their values. Assign them in the
+ * Inspector. The panel stays hidden until the tally.
  * Once the total has shown it sends {@see RunEnded}.
  */
 final class StageClear extends Behaviour
 {
-    #[Header("Labels")]
-    public string $canvasName = 'HUD';
-    public string $titleLabelName = 'Stage Clear Label';
-    public string $tallyLabelName = 'Tally Label';
+    #[Header("Panel")]
+    #[Tooltip("Holds the heading and the tally; shown when the tally starts.")]
+    public ?UIElement $panel = null;
+    public ?Text $titleLabel = null;
+    #[Tooltip("Text for the names of the tally lines.")]
+    public ?Text $tallyLabel = null;
+    #[Tooltip("Text for the values of the tally lines, one per name.")]
+    public ?Text $tallyValuesLabel = null;
 
     #[Header("Tally")]
     #[Tooltip("Seconds after the boss is destroyed before the tally appears.")]
@@ -41,17 +47,12 @@ final class StageClear extends Behaviour
     public float $returnDelay = 4.0;
 
     private ?ScoreKeeper $scoreKeeper = null;
-    private ?Text $titleLabel = null;
-    private ?Text $tallyLabel = null;
     private bool $shown = false;
 
     public function start(): void
     {
         $this->scoreKeeper = $this->gameObject->getComponent(ScoreKeeper::class);
-        $canvas = Scene::getActive()?->findCanvas($this->canvasName);
-        $this->titleLabel = $canvas?->findTextByName($this->titleLabelName);
-        $this->tallyLabel = $canvas?->findTextByName($this->tallyLabelName);
-        $this->setLabelsVisible(false);
+        $this->setPanelVisible(false);
     }
 
     public function onEnable(): void
@@ -74,44 +75,44 @@ final class StageClear extends Behaviour
         if ($this->titleLabel !== null) {
             $this->titleLabel->text = 'STAGE CLEAR';
         }
-        $this->setLabelsVisible(true);
+        $this->setPanelVisible(true);
         $this->showLines($lines);
 
         foreach ([
-            'ENEMIES DESTROYED   ' . number_format($this->scoreKeeper?->kills ?? 0),
-            'BEST CHAIN   x' . ($this->scoreKeeper?->bestMultiplier ?? 1),
-            'NO-MISS BONUS   ' . number_format($bonus),
-        ] as $line) {
+            'ENEMIES DESTROYED' => number_format($this->scoreKeeper?->kills ?? 0),
+            'BEST CHAIN' => 'x' . ($this->scoreKeeper?->bestMultiplier ?? 1),
+            'NO-MISS BONUS' => number_format($bonus),
+        ] as $name => $value) {
             yield new WaitForSeconds($this->lineInterval);
-            $lines[] = $line;
+            $lines[$name] = $value;
             $this->showLines($lines);
         }
 
         $this->scoreKeeper?->addBonus($bonus);
         yield new WaitForSeconds($this->lineInterval);
-        $lines[] = '';
-        $lines[] = 'TOTAL   ' . number_format($this->scoreKeeper?->score ?? 0);
+        $lines[''] = '';
+        $lines['TOTAL'] = number_format($this->scoreKeeper?->score ?? 0);
         $this->showLines($lines);
 
         yield new WaitForSeconds($this->returnDelay);
         $this->emitEvent(RunEnded::EVENT, new RunEnded());
     }
 
-    /** @param list<string> $lines */
+    /** @param array<string, string> $lines line names and their values, in order */
     private function showLines(array $lines): void
     {
         if ($this->tallyLabel !== null) {
-            $this->tallyLabel->text = implode("\n", $lines);
+            $this->tallyLabel->text = implode("\n", array_map(strval(...), array_keys($lines)));
+        }
+        if ($this->tallyValuesLabel !== null) {
+            $this->tallyValuesLabel->text = implode("\n", $lines);
         }
     }
 
-    private function setLabelsVisible(bool $visible): void
+    private function setPanelVisible(bool $visible): void
     {
-        if ($this->titleLabel !== null) {
-            $this->titleLabel->visible = $visible;
-        }
-        if ($this->tallyLabel !== null) {
-            $this->tallyLabel->visible = $visible;
+        if ($this->panel !== null) {
+            $this->panel->visible = $visible;
         }
     }
 }

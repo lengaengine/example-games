@@ -141,130 +141,6 @@
             "blocksRaycasts": true,
             "interactable": true
           },
-          "id": "text-1",
-          "italic": false,
-          "letterSpacing": 0.0,
-          "name": "Stage Clear Label",
-          "outlineColor": "#000000",
-          "outlineDistance": {
-            "x": 1.0,
-            "y": 1.0
-          },
-          "outlineWidth": 0.0,
-          "overflow": "Overflow",
-          "rectTransform": {
-            "anchorMax": {
-              "x": 0.5,
-              "y": 0.5
-            },
-            "anchorMin": {
-              "x": 0.5,
-              "y": 0.5
-            },
-            "anchoredPosition": {
-              "x": 0.0,
-              "y": -130.0
-            },
-            "pivot": {
-              "x": 0.5,
-              "y": 0.5
-            },
-            "rotation": 0.0,
-            "scale": {
-              "x": 1.0,
-              "y": 1.0
-            },
-            "sizeDelta": {
-              "x": 800.0,
-              "y": 80.0
-            }
-          },
-          "sdfOutlineWidth": 0.0,
-          "sdfSoftness": 0.5,
-          "sortOrder": 0,
-          "text": "STAGE CLEAR",
-          "type": "Text",
-          "underline": false,
-          "useSdf": false,
-          "visible": true
-        },
-        {
-          "alignment": "center",
-          "allCaps": false,
-          "allLower": false,
-          "bold": false,
-          "children": [],
-          "color": "#FFFFFF",
-          "enabled": true,
-          "fontPath": "",
-          "fontSize": 32.0,
-          "group": {
-            "alpha": 1.0,
-            "blocksRaycasts": true,
-            "interactable": true
-          },
-          "id": "text-2",
-          "italic": false,
-          "letterSpacing": 0.0,
-          "name": "Tally Label",
-          "outlineColor": "#000000",
-          "outlineDistance": {
-            "x": 1.0,
-            "y": 1.0
-          },
-          "outlineWidth": 0.0,
-          "overflow": "Overflow",
-          "rectTransform": {
-            "anchorMax": {
-              "x": 0.5,
-              "y": 0.5
-            },
-            "anchorMin": {
-              "x": 0.5,
-              "y": 0.5
-            },
-            "anchoredPosition": {
-              "x": 0.0,
-              "y": 20.0
-            },
-            "pivot": {
-              "x": 0.5,
-              "y": 0.5
-            },
-            "rotation": 0.0,
-            "scale": {
-              "x": 1.0,
-              "y": 1.0
-            },
-            "sizeDelta": {
-              "x": 900.0,
-              "y": 260.0
-            }
-          },
-          "sdfOutlineWidth": 0.0,
-          "sdfSoftness": 0.5,
-          "sortOrder": 0,
-          "text": "ENEMIES DESTROYED   0",
-          "type": "Text",
-          "underline": false,
-          "useSdf": false,
-          "visible": true
-        },
-        {
-          "alignment": "center",
-          "allCaps": false,
-          "allLower": false,
-          "bold": true,
-          "children": [],
-          "color": "#FFFFFF",
-          "enabled": true,
-          "fontPath": "",
-          "fontSize": 64.0,
-          "group": {
-            "alpha": 1.0,
-            "blocksRaycasts": true,
-            "interactable": true
-          },
           "id": "stage-clear-label-1",
           "italic": false,
           "letterSpacing": 0.0,
@@ -2518,6 +2394,236 @@
           "spritePath": "Assets/Art/UI/blastar-gauge-panel.png",
           "type": "Image",
           "visible": true
+        },
+        {
+          "children": [
+            {
+              "alignment": "center",
+              "allCaps": false,
+              "allLower": false,
+              "bold": false,
+              "children": [],
+              "color": "#FFFFFF",
+              "enabled": true,
+              "fontPath": "",
+              "fontSize": 36.0,
+              "group": {
+                "alpha": 1.0,
+                "blocksRaycasts": false,
+                "interactable": true
+              },
+              "id": "text-1",
+              "italic": false,
+              "letterSpacing": 0.0,
+              "name": "Stage Clear Label",
+              "outlineColor": "#000000",
+              "outlineDistance": {
+                "x": 1.0,
+                "y": 1.0
+              },
+              "outlineWidth": 0.0,
+              "overflow": "Overflow",
+              "rectTransform": {
+                "anchorMax": {
+                  "x": 0.5,
+                  "y": 0.5
+                },
+                "anchorMin": {
+                  "x": 0.5,
+                  "y": 0.5
+                },
+                "anchoredPosition": {
+                  "x": 0.0,
+                  "y": -152.0
+                },
+                "pivot": {
+                  "x": 0.5,
+                  "y": 0.5
+                },
+                "rotation": 0.0,
+                "scale": {
+                  "x": 1.0,
+                  "y": 1.0
+                },
+                "sizeDelta": {
+                  "x": 500.0,
+                  "y": 48.0
+                }
+              },
+              "sdfOutlineWidth": 0.0,
+              "sdfSoftness": 0.5,
+              "sortOrder": 0,
+              "text": "STAGE CLEAR",
+              "type": "Text",
+              "underline": false,
+              "useSdf": false,
+              "visible": true
+            },
+            {
+              "alignment": "left",
+              "allCaps": false,
+              "allLower": false,
+              "bold": false,
+              "children": [],
+              "color": "#FFFFFF",
+              "enabled": true,
+              "fontPath": "",
+              "fontSize": 28.0,
+              "group": {
+                "alpha": 1.0,
+                "blocksRaycasts": false,
+                "interactable": true
+              },
+              "id": "text-2",
+              "italic": false,
+              "letterSpacing": 0.0,
+              "name": "Tally Label",
+              "outlineColor": "#000000",
+              "outlineDistance": {
+                "x": 1.0,
+                "y": 1.0
+              },
+              "outlineWidth": 0.0,
+              "overflow": "Overflow",
+              "rectTransform": {
+                "anchorMax": {
+                  "x": 0.5,
+                  "y": 0.5
+                },
+                "anchorMin": {
+                  "x": 0.5,
+                  "y": 0.5
+                },
+                "anchoredPosition": {
+                  "x": -95.0,
+                  "y": 25.0
+                },
+                "pivot": {
+                  "x": 0.5,
+                  "y": 0.5
+                },
+                "rotation": 0.0,
+                "scale": {
+                  "x": 1.0,
+                  "y": 1.0
+                },
+                "sizeDelta": {
+                  "x": 300.0,
+                  "y": 180.0
+                }
+              },
+              "sdfOutlineWidth": 0.0,
+              "sdfSoftness": 0.5,
+              "sortOrder": 0,
+              "text": "ENEMIES DESTROYED",
+              "type": "Text",
+              "underline": false,
+              "useSdf": false,
+              "visible": true
+            },
+            {
+              "alignment": "right",
+              "allCaps": false,
+              "allLower": false,
+              "bold": false,
+              "children": [],
+              "color": "#7CD4FC",
+              "enabled": true,
+              "fontPath": "",
+              "fontSize": 28.0,
+              "group": {
+                "alpha": 1.0,
+                "blocksRaycasts": false,
+                "interactable": true
+              },
+              "id": "tally-label-1",
+              "italic": false,
+              "letterSpacing": 0.0,
+              "name": "Tally Values",
+              "outlineColor": "#000000",
+              "outlineDistance": {
+                "x": 1.0,
+                "y": 1.0
+              },
+              "outlineWidth": 0.0,
+              "overflow": "Overflow",
+              "rectTransform": {
+                "anchorMax": {
+                  "x": 0.5,
+                  "y": 0.5
+                },
+                "anchorMin": {
+                  "x": 0.5,
+                  "y": 0.5
+                },
+                "anchoredPosition": {
+                  "x": 145.0,
+                  "y": 25.0
+                },
+                "pivot": {
+                  "x": 0.5,
+                  "y": 0.5
+                },
+                "rotation": 0.0,
+                "scale": {
+                  "x": 1.0,
+                  "y": 1.0
+                },
+                "sizeDelta": {
+                  "x": 200.0,
+                  "y": 180.0
+                }
+              },
+              "sdfOutlineWidth": 0.0,
+              "sdfSoftness": 0.5,
+              "sortOrder": 0,
+              "text": "0",
+              "type": "Text",
+              "underline": false,
+              "useSdf": false,
+              "visible": true
+            }
+          ],
+          "color": "#FFFFFF",
+          "enabled": true,
+          "group": {
+            "alpha": 1.0,
+            "blocksRaycasts": false,
+            "interactable": true
+          },
+          "id": "image-11",
+          "name": "Stage Clear Panel",
+          "rectTransform": {
+            "anchorMax": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "anchorMin": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "anchoredPosition": {
+              "x": 0.0,
+              "y": 0.0
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "rotation": 0.0,
+            "scale": {
+              "x": 1.0,
+              "y": 1.0
+            },
+            "sizeDelta": {
+              "x": 560.0,
+              "y": 433.0
+            }
+          },
+          "sortOrder": 0,
+          "spritePath": "Assets/Art/UI/pause-menu-panel.png",
+          "type": "Image",
+          "visible": true
         }
       ],
       "enabled": true,
@@ -2715,18 +2821,40 @@
           "enabled": true,
           "id": "behaviour-2",
           "properties": {
-            "blasterPanelName": "Blaster Panel",
-            "canvasName": "HUD",
+            "blasterPanel": {
+              "__lengaRefKind": "UIElement",
+              "elementId": "score-panel-1-1"
+            },
+            "gun": {
+              "__lengaRefKind": "Behaviour",
+              "className": "Blasters\\Game\\Scripts\\Weapons\\Gun",
+              "componentSceneId": "behaviour-1",
+              "sceneObjectId": "sprite"
+            },
             "litPipColor": {
               "a": 255,
               "b": 255,
               "g": 212,
               "r": 119
             },
-            "livesPanelName": "Lives Panel",
-            "multiplierLabelName": "Multiplier Label",
-            "playerTag": "Player",
-            "scoreLabelName": "Score Label",
+            "livesPanel": {
+              "__lengaRefKind": "UIElement",
+              "elementId": "score-panel-1"
+            },
+            "multiplierLabel": {
+              "__lengaRefKind": "UIElement",
+              "elementId": "score-label-1"
+            },
+            "playerLives": {
+              "__lengaRefKind": "Behaviour",
+              "className": "Blasters\\Game\\Scripts\\Player\\PlayerLives",
+              "componentSceneId": "behaviour-2",
+              "sceneObjectId": "sprite"
+            },
+            "scoreLabel": {
+              "__lengaRefKind": "UIElement",
+              "elementId": "text"
+            },
             "unlitPipColor": {
               "a": 255,
               "b": 91,
@@ -2971,9 +3099,14 @@
           "enabled": true,
           "id": "behaviour-4",
           "properties": {
-            "blockName": "Boss Health Block",
-            "canvasName": "HUD",
-            "sliderName": "Boss Health"
+            "block": {
+              "__lengaRefKind": "UIElement",
+              "elementId": "image-3"
+            },
+            "slider": {
+              "__lengaRefKind": "UIElement",
+              "elementId": "slider"
+            }
           },
           "type": "Behaviour"
         },
@@ -2982,13 +3115,26 @@
           "enabled": true,
           "id": "behaviour-5",
           "properties": {
-            "canvasName": "HUD",
             "delay": 1.5,
             "lineInterval": 0.6,
             "noMissBonus": 20000,
+            "panel": {
+              "__lengaRefKind": "UIElement",
+              "elementId": "image-11"
+            },
             "returnDelay": 4.0,
-            "tallyLabelName": "Tally Label",
-            "titleLabelName": "Stage Clear Label"
+            "tallyLabel": {
+              "__lengaRefKind": "UIElement",
+              "elementId": "text-2"
+            },
+            "tallyValuesLabel": {
+              "__lengaRefKind": "UIElement",
+              "elementId": "tally-label-1"
+            },
+            "titleLabel": {
+              "__lengaRefKind": "UIElement",
+              "elementId": "text-1"
+            }
           },
           "type": "Behaviour"
         },
@@ -2997,14 +3143,21 @@
           "enabled": true,
           "id": "behaviour-6",
           "properties": {
-            "canvasName": "HUD",
-            "continueLabelName": "Continue Label",
             "continues": 3,
             "countFrom": 10,
             "delay": 1.0,
             "fireButton": "Fire",
             "gameOverTime": 3.0,
-            "playerTag": "Player"
+            "label": {
+              "__lengaRefKind": "UIElement",
+              "elementId": "stage-clear-label-1"
+            },
+            "playerLives": {
+              "__lengaRefKind": "Behaviour",
+              "className": "Blasters\\Game\\Scripts\\Player\\PlayerLives",
+              "componentSceneId": "behaviour-2",
+              "sceneObjectId": "sprite"
+            }
           },
           "type": "Behaviour"
         },
@@ -3013,17 +3166,44 @@
           "enabled": true,
           "id": "behaviour-7",
           "properties": {
-            "backButtonName": "Pause Back Button",
+            "backButton": {
+              "__lengaRefKind": "UIElement",
+              "elementId": "quit-button-1"
+            },
             "cancelInput": "Cancel",
-            "canvasName": "HUD",
-            "musicSliderName": "Pause Music Slider",
-            "optionsButtonName": "Pause Options Button",
-            "optionsPanelName": "Pause Options Panel",
+            "canvas": {
+              "__lengaRefKind": "Canvas",
+              "canvasId": "canvas"
+            },
+            "musicSlider": {
+              "__lengaRefKind": "UIElement",
+              "elementId": "slider-1"
+            },
+            "optionsButton": {
+              "__lengaRefKind": "UIElement",
+              "elementId": "resume-button-1"
+            },
+            "optionsPanel": {
+              "__lengaRefKind": "UIElement",
+              "elementId": "pause-panel-1"
+            },
             "pauseInput": "Pause",
-            "pausePanelName": "Pause Panel",
-            "quitButtonName": "Quit Button",
-            "resumeButtonName": "Resume Button",
-            "sfxSliderName": "Pause SFX Slider",
+            "pausePanel": {
+              "__lengaRefKind": "UIElement",
+              "elementId": "image-5"
+            },
+            "quitButton": {
+              "__lengaRefKind": "UIElement",
+              "elementId": "pause-options-button-1"
+            },
+            "resumeButton": {
+              "__lengaRefKind": "UIElement",
+              "elementId": "button"
+            },
+            "sfxSlider": {
+              "__lengaRefKind": "UIElement",
+              "elementId": "pause-music-slider-1"
+            },
             "titleScene": "Title"
           },
           "type": "Behaviour"
@@ -3066,7 +3246,10 @@
               "componentType": "AudioSource",
               "sceneObjectId": "menu-confirm-1"
             },
-            "canvasName": "HUD",
+            "canvas": {
+              "__lengaRefKind": "Canvas",
+              "canvasId": "canvas"
+            },
             "confirmSound": {
               "__lengaRefKind": "Component",
               "componentSceneId": "audiosource",
@@ -3087,13 +3270,18 @@
           "enabled": true,
           "id": "behaviour-11",
           "properties": {
-            "canvasName": "HUD",
             "entryDistance": 5.0,
             "fadeSeconds": 0.35,
             "flightSeconds": 1.2,
-            "labelName": "Stage Label",
+            "label": {
+              "__lengaRefKind": "UIElement",
+              "elementId": "text-7"
+            },
             "labelSeconds": 2.0,
-            "playerTag": "Player"
+            "ship": {
+              "__lengaRefKind": "GameObject",
+              "sceneObjectId": "sprite"
+            }
           },
           "type": "Behaviour"
         },
@@ -3102,9 +3290,11 @@
           "enabled": true,
           "id": "behaviour-12",
           "properties": {
-            "canvasName": "HUD",
             "fadeSeconds": 0.6,
-            "imageName": "Boss Flash",
+            "image": {
+              "__lengaRefKind": "UIElement",
+              "elementId": "image-7"
+            },
             "strength": 0.85
           },
           "type": "Behaviour"
@@ -3114,9 +3304,16 @@
           "enabled": true,
           "id": "behaviour-13",
           "properties": {
-            "canvasName": "HUD",
-            "gaugeName": "Charge Gauge",
-            "playerTag": "Player"
+            "chargeShot": {
+              "__lengaRefKind": "Behaviour",
+              "className": "Blasters\\Game\\Scripts\\Weapons\\ChargeShot",
+              "componentSceneId": "behaviour-3",
+              "sceneObjectId": "sprite"
+            },
+            "gauge": {
+              "__lengaRefKind": "UIElement",
+              "elementId": "image-8"
+            }
           },
           "type": "Behaviour"
         }

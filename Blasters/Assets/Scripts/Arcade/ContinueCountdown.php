@@ -9,10 +9,8 @@ use Lenga\Engine\Attributes\Header;
 use Lenga\Engine\Attributes\Range;
 use Lenga\Engine\Attributes\Tooltip;
 use Lenga\Engine\Core\Behaviour;
-use Lenga\Engine\Core\GameObject;
 use Lenga\Engine\Core\Input;
 use Lenga\Engine\Core\Time;
-use Lenga\Engine\SceneManagement\Scene;
 use Lenga\Engine\UI\Text;
 
 /**
@@ -23,9 +21,9 @@ use Lenga\Engine\UI\Text;
  */
 final class ContinueCountdown extends Behaviour
 {
-    #[Header("Labels")]
-    public string $canvasName = 'HUD';
-    public string $continueLabelName = 'Continue Label';
+    #[Header("Label")]
+    #[Tooltip("Shows the countdown and GAME OVER.")]
+    public ?Text $label = null;
 
     #[Header("Timing")]
     #[Tooltip("Seconds after the ship is lost before the countdown appears.")]
@@ -42,11 +40,10 @@ final class ContinueCountdown extends Behaviour
     public int $continues = 3;
 
     #[Header("Player")]
-    public string $playerTag = 'Player';
+    #[Tooltip("The player's lives, which a continue refills.")]
+    public ?PlayerLives $playerLives = null;
     public string $fireButton = 'Fire';
 
-    private ?Text $label = null;
-    private ?PlayerLives $playerLives = null;
     private ContinuePhase $phase = ContinuePhase::Playing;
     private float $phaseTimeLeft = 0.0;
     private int $shownCount = -1;
@@ -54,8 +51,6 @@ final class ContinueCountdown extends Behaviour
 
     public function start(): void
     {
-        $this->label = Scene::getActive()?->findCanvas($this->canvasName)?->findTextByName($this->continueLabelName);
-        $this->playerLives = GameObject::findWithTag($this->playerTag)?->getComponent(PlayerLives::class);
         $this->showText(null);
     }
 

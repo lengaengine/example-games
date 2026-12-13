@@ -11,7 +11,6 @@ use Lenga\Engine\Attributes\Tooltip;
 use Lenga\Engine\Core\Behaviour;
 use Lenga\Engine\Core\Input;
 use Lenga\Engine\Core\Time;
-use Lenga\Engine\SceneManagement\Scene;
 use Lenga\Engine\SceneManagement\SceneManager;
 use Lenga\Engine\UI\Button;
 use Lenga\Engine\UI\Canvas;
@@ -29,7 +28,8 @@ use Lenga\Engine\UI\UIElement;
 final class PauseMenu extends Behaviour
 {
     #[Header("Canvas")]
-    public string $canvasName = 'HUD';
+    #[Tooltip("The canvas holding the pause and options panels.")]
+    public ?Canvas $canvas = null;
 
     #[Header("Input")]
     #[Tooltip("Input that opens and closes the pause menu.")]
@@ -38,47 +38,26 @@ final class PauseMenu extends Behaviour
     public string $cancelInput = 'Cancel';
 
     #[Header("Pause panel")]
-    public string $pausePanelName = 'Pause Panel';
-    public string $resumeButtonName = 'Resume Button';
-    public string $optionsButtonName = 'Pause Options Button';
-    public string $quitButtonName = 'Quit Button';
+    public ?UIElement $pausePanel = null;
+    public ?Button $resumeButton = null;
+    public ?Button $optionsButton = null;
+    public ?Button $quitButton = null;
     #[Tooltip("The scene Quit to Title loads.")]
     public string $titleScene = 'Title';
 
     #[Header("Options panel")]
-    public string $optionsPanelName = 'Pause Options Panel';
-    public string $musicSliderName = 'Pause Music Slider';
-    public string $sfxSliderName = 'Pause SFX Slider';
-    public string $backButtonName = 'Pause Back Button';
+    public ?UIElement $optionsPanel = null;
+    public ?Slider $musicSlider = null;
+    public ?Slider $sfxSlider = null;
+    public ?Button $backButton = null;
 
-    private ?Canvas $canvas = null;
-    private ?UIElement $pausePanel = null;
-    private ?UIElement $optionsPanel = null;
-    private ?Button $resumeButton = null;
-    private ?Button $optionsButton = null;
-    private ?Button $quitButton = null;
-    private ?Button $backButton = null;
-    private ?Slider $musicSlider = null;
     private ?UIElement $shownPanel = null;
     private ?MenuSounds $sounds = null;
 
     public function start(): void
     {
         $this->sounds = $this->gameObject->getComponent(MenuSounds::class);
-        $this->canvas = Scene::getActive()?->findCanvas($this->canvasName);
-        $canvas = $this->canvas;
-        $this->pausePanel = $canvas?->findElementByName($this->pausePanelName);
-        $this->optionsPanel = $canvas?->findElementByName($this->optionsPanelName);
-        $this->resumeButton = $canvas?->findButtonByName($this->resumeButtonName);
-        $this->optionsButton = $canvas?->findButtonByName($this->optionsButtonName);
-        $this->quitButton = $canvas?->findButtonByName($this->quitButtonName);
-        $this->backButton = $canvas?->findButtonByName($this->backButtonName);
-
-        $this->musicSlider = $canvas?->findSliderByName($this->musicSliderName);
-        VolumeSliders::bind(
-            $this->musicSlider,
-            $canvas?->findSliderByName($this->sfxSliderName),
-        );
+        VolumeSliders::bind($this->musicSlider, $this->sfxSlider);
 
         $this->showPanel(null, null);
     }

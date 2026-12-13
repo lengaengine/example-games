@@ -7,7 +7,6 @@ namespace Blasters\Game\Scripts\Arcade;
 use Lenga\Engine\Attributes\Tooltip;
 use Lenga\Engine\Core\Behaviour;
 use Lenga\Engine\Core\Vector2;
-use Lenga\Engine\SceneManagement\Scene;
 use Lenga\Engine\UI\Slider;
 use Lenga\Engine\UI\UIElement;
 
@@ -23,14 +22,11 @@ use Lenga\Engine\UI\UIElement;
  */
 final class BossHealthBar extends Behaviour
 {
-    public string $canvasName = 'HUD';
     #[Tooltip("Element holding the whole boss health display, shown only during a boss fight.")]
-    public string $blockName = 'Boss Health Block';
-    #[Tooltip("Name of the Slider on the canvas that shows the boss's health.")]
-    public string $sliderName = 'Boss Health';
+    public ?UIElement $block = null;
+    #[Tooltip("Slider that shows the boss's health.")]
+    public ?Slider $slider = null;
 
-    private ?UIElement $block = null;
-    private ?Slider $slider = null;
     /** @var list<UIElement> */
     private array $phaseMarkers = [];
     /** @var list<float>|null */
@@ -38,9 +34,6 @@ final class BossHealthBar extends Behaviour
 
     public function start(): void
     {
-        $canvas = Scene::getActive()?->findCanvas($this->canvasName);
-        $this->block = $canvas?->findElementByName($this->blockName);
-        $this->slider = $canvas?->findSliderByName($this->sliderName);
         $this->phaseMarkers = $this->slider?->getChildren() ?? [];
         $this->setShown(false);
     }

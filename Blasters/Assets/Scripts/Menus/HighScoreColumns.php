@@ -7,11 +7,10 @@ namespace Blasters\Game\Scripts\Menus;
 use Blasters\Game\Scripts\Arcade\HighScore;
 use Blasters\Game\Scripts\Arcade\HighScoreTable;
 use Blasters\Game\Scripts\Settings\Difficulty;
-use Lenga\Engine\UI\Canvas;
 use Lenga\Engine\UI\Text;
 
 /**
- * Writes a high score table into four Text columns on a canvas: rank, name,
+ * Writes a high score table into four Text columns: rank, name,
  * score and credits. Each column is a heading line and then one line per
  * place, with dashes for empty places.
  *
@@ -20,31 +19,13 @@ use Lenga\Engine\UI\Text;
  */
 final class HighScoreColumns
 {
-    private function __construct(
+    public function __construct(
         private readonly ?Text $heading,
         private readonly ?Text $rank,
         private readonly ?Text $name,
         private readonly ?Text $score,
         private readonly ?Text $credits,
     ) {
-    }
-
-    /** Finds the heading and the four columns on the canvas by name. Any that are missing stay blank. */
-    public static function find(
-        ?Canvas $canvas,
-        string $headingName,
-        string $rankName,
-        string $nameName,
-        string $scoreName,
-        string $creditsName,
-    ): self {
-        return new self(
-            $canvas?->findTextByName($headingName),
-            $canvas?->findTextByName($rankName),
-            $canvas?->findTextByName($nameName),
-            $canvas?->findTextByName($scoreName),
-            $canvas?->findTextByName($creditsName),
-        );
     }
 
     /**

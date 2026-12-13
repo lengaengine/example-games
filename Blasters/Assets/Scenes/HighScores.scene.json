@@ -92,11 +92,11 @@
           "children": [
             {
               "children": [],
-              "color": "#22C59B50",
+              "color": "#41789D80",
               "enabled": true,
               "group": {
                 "alpha": 1.0,
-                "blocksRaycasts": true,
+                "blocksRaycasts": false,
                 "interactable": true
               },
               "id": "image-1",
@@ -510,7 +510,7 @@
           "enabled": true,
           "group": {
             "alpha": 1.0,
-            "blocksRaycasts": true,
+            "blocksRaycasts": false,
             "interactable": true
           },
           "id": "image",
@@ -538,12 +538,12 @@
               "y": 1.0
             },
             "sizeDelta": {
-              "x": 760.0,
+              "x": 776.0,
               "y": 600.0
             }
           },
           "sortOrder": 0,
-          "spritePath": "Assets/Art/UI/hud-panel.png",
+          "spritePath": "Assets/Art/UI/pause-menu-panel.png",
           "type": "Image",
           "visible": true
         }
@@ -639,19 +639,39 @@
           "id": "behaviour",
           "properties": {
             "cancelInput": "Cancel",
-            "canvasName": "High Scores",
             "confirmInput": "Fire",
-            "creditsColumnName": "Credits Column",
-            "headingLabelName": "Heading Label",
+            "creditsColumn": {
+              "__lengaRefKind": "UIElement",
+              "elementId": "score-column-1"
+            },
+            "headingLabel": {
+              "__lengaRefKind": "UIElement",
+              "elementId": "credits-column-1"
+            },
             "horizontalInput": "Horizontal",
-            "nameColumnName": "Name Column",
-            "promptLabelName": "Prompt Label",
-            "rankColumnName": "Rank Column",
+            "nameColumn": {
+              "__lengaRefKind": "UIElement",
+              "elementId": "rank-column-1"
+            },
+            "promptLabel": {
+              "__lengaRefKind": "UIElement",
+              "elementId": "heading-label-1"
+            },
+            "rankColumn": {
+              "__lengaRefKind": "UIElement",
+              "elementId": "text"
+            },
             "repeatDelay": 0.35,
             "repeatInterval": 0.09,
             "rowHeight": 32.4,
-            "rowHighlightName": "Row Highlight",
-            "scoreColumnName": "Score Column",
+            "rowHighlight": {
+              "__lengaRefKind": "UIElement",
+              "elementId": "image-1"
+            },
+            "scoreColumn": {
+              "__lengaRefKind": "UIElement",
+              "elementId": "name-column-1"
+            },
             "showTime": 12.0,
             "submitInput": "Submit",
             "titleScene": "Title",
@@ -670,7 +690,7 @@
               "componentType": "AudioSource",
               "sceneObjectId": "menu-confirm-1"
             },
-            "canvasName": "",
+            "canvas": null,
             "confirmSound": {
               "__lengaRefKind": "Component",
               "componentSceneId": "audiosource",

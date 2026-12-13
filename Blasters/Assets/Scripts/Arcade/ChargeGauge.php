@@ -7,8 +7,6 @@ namespace Blasters\Game\Scripts\Arcade;
 use Blasters\Game\Scripts\Weapons\ChargeShot;
 use Lenga\Engine\Attributes\Tooltip;
 use Lenga\Engine\Core\Behaviour;
-use Lenga\Engine\Core\GameObject;
-use Lenga\Engine\SceneManagement\Scene;
 use Lenga\Engine\UI\Image;
 use Lenga\Engine\UI\UIElement;
 
@@ -23,23 +21,18 @@ use Lenga\Engine\UI\UIElement;
  */
 final class ChargeGauge extends Behaviour
 {
-    public string $canvasName = 'HUD';
     #[Tooltip("Panel whose child images are the gauge cells, half charge first.")]
-    public string $gaugeName = 'Charge Gauge';
-    #[Tooltip("Tag of the object that holds the ChargeShot.")]
-    public string $playerTag = 'Player';
+    public ?UIElement $gauge = null;
+    #[Tooltip("The player's ChargeShot, whose charge the gauge shows.")]
+    public ?ChargeShot $chargeShot = null;
 
-    private ?ChargeShot $chargeShot = null;
     /** @var list<UIElement> */
     private array $litCells = [];
     private ?int $shownLevel = null;
 
     public function start(): void
     {
-        $this->chargeShot = GameObject::findWithTag($this->playerTag)?->getComponent(ChargeShot::class);
-
-        $gauge = Scene::getActive()?->findCanvas($this->canvasName)?->findElementByName($this->gaugeName);
-        foreach ($gauge?->getChildren() ?? [] as $cell) {
+        foreach ($this->gauge?->getChildren() ?? [] as $cell) {
             if (!$cell instanceof Image) {
                 continue;
             }

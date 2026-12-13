@@ -8,7 +8,6 @@ use Lenga\Engine\Attributes\Header;
 use Lenga\Engine\Attributes\Tooltip;
 use Lenga\Engine\Audio\AudioSource;
 use Lenga\Engine\Core\Behaviour;
-use Lenga\Engine\SceneManagement\Scene;
 use Lenga\Engine\UI\Canvas;
 
 /**
@@ -22,7 +21,7 @@ use Lenga\Engine\UI\Canvas;
 final class MenuSounds extends Behaviour
 {
     #[Tooltip("The canvas whose selection plays the focus sound. Leave it empty for menus that call focus() themselves.")]
-    public string $canvasName = '';
+    public ?Canvas $canvas = null;
 
     #[Header("Sounds")]
     #[Tooltip("The selection moves to another control.")]
@@ -32,16 +31,8 @@ final class MenuSounds extends Behaviour
     #[Tooltip("The menu goes back or refuses a choice.")]
     public ?AudioSource $cancelSound = null;
 
-    private ?Canvas $canvas = null;
     private ?int $selectedId = null;
     private bool $quiet = true;
-
-    public function start(): void
-    {
-        if ($this->canvasName !== '') {
-            $this->canvas = Scene::getActive()?->findCanvas($this->canvasName);
-        }
-    }
 
     public function update(): void
     {

@@ -8,7 +8,6 @@ use Lenga\Engine\Attributes\Header;
 use Lenga\Engine\Attributes\Tooltip;
 use Lenga\Engine\Core\Behaviour;
 use Lenga\Engine\Core\Vector2;
-use Lenga\Engine\SceneManagement\Scene;
 use Lenga\Engine\Tweening\EasingFunction;
 use Lenga\Engine\Tweening\LoopMode;
 use Lenga\Engine\Tweening\Tween;
@@ -31,10 +30,9 @@ final class TitleMotion extends Behaviour
     private const string PULSE_GROUP = 'title-motion-pulse';
 
     #[Header("Elements")]
-    public string $canvasName = 'Menu';
-    public string $wordmarkName = 'Wordmark';
-    public string $startButtonName = 'Start Button';
-    public string $backgroundName = 'Background';
+    public ?UIElement $wordmark = null;
+    public ?UIElement $startButton = null;
+    public ?UIElement $background = null;
 
     #[Header("Wordmark")]
     #[Tooltip("Seconds the Wordmark takes to fade in when the title opens.")]
@@ -59,17 +57,12 @@ final class TitleMotion extends Behaviour
     #[Tooltip("Seconds for one drift from one side to the other.")]
     public float $driftSeconds = 22.0;
 
-    private ?UIElement $wordmark = null;
-    private ?UIElement $startButton = null;
     private ?Vector2 $startWordmarkPosition = null;
     private ?Vector2 $startWordmarkSize = null;
     private ?TitleView $view = null;
 
     public function awake(): void
     {
-        $canvas = Scene::getActive()?->findCanvas($this->canvasName);
-        $this->wordmark = $canvas?->findElementByName($this->wordmarkName);
-        $this->startButton = $canvas?->findElementByName($this->startButtonName);
         $this->startWordmarkPosition = $this->wordmark?->rectTransform->anchoredPosition;
         $this->startWordmarkSize = $this->wordmark?->rectTransform->sizeDelta;
 
@@ -77,7 +70,7 @@ final class TitleMotion extends Behaviour
             Tween::uiGroupAlphaTo($this->wordmark, 1.0, $this->wordmarkFadeSeconds, $this->options(), 0.0);
         }
 
-        $background = $canvas?->findElementByName($this->backgroundName);
+        $background = $this->background;
         if ($background !== null && $this->driftSeconds > 0.0) {
             $centre = $background->rectTransform->anchoredPosition;
             Tween::uiMoveTo(

@@ -10,8 +10,6 @@ use Lenga\Engine\Attributes\Header;
 use Lenga\Engine\Attributes\Tooltip;
 use Lenga\Engine\Core\Behaviour;
 use Lenga\Engine\Core\Color;
-use Lenga\Engine\Core\GameObject;
-use Lenga\Engine\SceneManagement\Scene;
 use Lenga\Engine\UI\Image;
 use Lenga\Engine\UI\Text;
 use Lenga\Engine\UI\UIElement;
@@ -29,31 +27,26 @@ use Lenga\Engine\UI\UIElement;
 final class ArcadeHud extends Behaviour
 {
     #[Header("Labels")]
-    public string $canvasName = 'HUD';
-    public string $scoreLabelName = 'Score Label';
-    public string $multiplierLabelName = 'Multiplier Label';
+    public ?Text $scoreLabel = null;
+    public ?Text $multiplierLabel = null;
 
     #[Header("Lives")]
     #[Tooltip("Panel whose child images are the life icons, one per life.")]
-    public string $livesPanelName = 'Lives Panel';
+    public ?UIElement $livesPanel = null;
 
     #[Header("Blaster gauge")]
     #[Tooltip("Panel whose child images are the power pips, weakest first.")]
-    public string $blasterPanelName = 'Blaster Panel';
+    public ?UIElement $blasterPanel = null;
     #[Tooltip("Colour of a pip at or below the current power level.")]
     public Color $litPipColor;
     #[Tooltip("Colour of a pip above the current power level.")]
     public Color $unlitPipColor;
 
     #[Header("Player")]
-    #[Tooltip("Tag of the object that holds PlayerLives and the Gun.")]
-    public string $playerTag = 'Player';
+    public ?PlayerLives $playerLives = null;
+    public ?Gun $gun = null;
 
     private ?ScoreKeeper $scoreKeeper = null;
-    private ?PlayerLives $playerLives = null;
-    private ?Gun $gun = null;
-    private ?Text $scoreLabel = null;
-    private ?Text $multiplierLabel = null;
     /** @var list<UIElement> */
     private array $lifeIcons = [];
     /** @var list<Image> */
@@ -66,16 +59,9 @@ final class ArcadeHud extends Behaviour
     public function start(): void
     {
         $this->scoreKeeper = $this->gameObject->getComponent(ScoreKeeper::class);
-        $player = GameObject::findWithTag($this->playerTag);
-        $this->playerLives = $player?->getComponent(PlayerLives::class);
-        $this->gun = $player?->getComponent(Gun::class);
-
-        $canvas = Scene::getActive()?->findCanvas($this->canvasName);
-        $this->scoreLabel = $canvas?->findTextByName($this->scoreLabelName);
-        $this->multiplierLabel = $canvas?->findTextByName($this->multiplierLabelName);
-        $this->lifeIcons = $canvas?->findElementByName($this->livesPanelName)?->getChildren() ?? [];
+        $this->lifeIcons = $this->livesPanel?->getChildren() ?? [];
         $this->blasterPips = array_values(array_filter(
-            $canvas?->findElementByName($this->blasterPanelName)?->getChildren() ?? [],
+            $this->blasterPanel?->getChildren() ?? [],
             static fn (UIElement $element): bool => $element instanceof Image,
         ));
 

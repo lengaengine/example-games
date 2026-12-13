@@ -1232,20 +1232,82 @@
           "enabled": true,
           "id": "behaviour",
           "properties": {
-            "arcadeButtonName": "Arcade Button",
+            "arcadeButton": {
+              "__lengaRefKind": "UIElement",
+              "elementId": "play-button-1-1"
+            },
             "arcadeScene": "Level1",
-            "canvasName": "Menu",
-            "difficultyButtonName": "Difficulty Button",
-            "mainPanelName": "Main Panel",
-            "modeBackButtonName": "Mode Back Button",
-            "modePanelName": "Mode Panel",
-            "musicSliderName": "Music Slider",
-            "optionsBackButtonName": "Options Back Button",
-            "optionsButtonName": "Options Button",
-            "optionsPanelName": "Options Panel",
-            "playButtonName": "Play Button",
-            "quitButtonName": "Quit Button",
-            "sfxSliderName": "SFX Slider"
+            "attractCreditsColumn": null,
+            "attractHeading": null,
+            "attractNameColumn": null,
+            "attractPanel": null,
+            "attractRankColumn": null,
+            "attractScoreColumn": null,
+            "attractSeconds": 10.0,
+            "cancelInput": "Cancel",
+            "canvas": {
+              "__lengaRefKind": "Canvas",
+              "canvasId": "canvas"
+            },
+            "difficultyButton": {
+              "__lengaRefKind": "UIElement",
+              "elementId": "arcade-button-1"
+            },
+            "difficultyValue": null,
+            "fireInput": "Fire",
+            "focusCursor": null,
+            "focusRail": null,
+            "horizontalInput": "Horizontal",
+            "idleSeconds": 18.0,
+            "mainPanel": {
+              "__lengaRefKind": "UIElement",
+              "elementId": "text"
+            },
+            "modeBackButton": {
+              "__lengaRefKind": "UIElement",
+              "elementId": "options-button-1-1"
+            },
+            "modePanel": {
+              "__lengaRefKind": "UIElement",
+              "elementId": "main-panel-1"
+            },
+            "musicSlider": {
+              "__lengaRefKind": "UIElement",
+              "elementId": "slider"
+            },
+            "musicValue": null,
+            "optionsBackButton": {
+              "__lengaRefKind": "UIElement",
+              "elementId": "mode-back-button-1"
+            },
+            "optionsButton": {
+              "__lengaRefKind": "UIElement",
+              "elementId": "play-button-1"
+            },
+            "optionsPanel": {
+              "__lengaRefKind": "UIElement",
+              "elementId": "mode-panel-1"
+            },
+            "playButton": {
+              "__lengaRefKind": "UIElement",
+              "elementId": "button"
+            },
+            "quitButton": {
+              "__lengaRefKind": "UIElement",
+              "elementId": "options-button-1"
+            },
+            "sfxSlider": {
+              "__lengaRefKind": "UIElement",
+              "elementId": "music-slider-1"
+            },
+            "sfxValue": null,
+            "startButton": null,
+            "startInput": "Pause",
+            "startPanel": null,
+            "storyButton": null,
+            "submitInput": "Submit",
+            "timeAttackButton": null,
+            "verticalInput": "Vertical"
           },
           "type": "Behaviour"
         }
@@ -1273,6 +1335,6 @@
       "groundColor": "",
       "horizonColor": ""
     },
-    "version": 5
+    "version": 7
   }
 }
