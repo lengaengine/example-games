@@ -14,18 +14,17 @@ use Lenga\Engine\Attributes\Tooltip;
 use Lenga\Engine\Core\Behaviour;
 use Lenga\Engine\Core\Input;
 use Lenga\Engine\Core\Time;
-use Lenga\Engine\Core\Vector2;
 use Lenga\Engine\SceneManagement\SceneManager;
-use Lenga\Engine\UI\Image;
 use Lenga\Engine\UI\Text;
+use Lenga\Engine\UI\UIElement;
 
 /**
  * Shows the high score table for the difficulty just played. When the play's
  * score makes the table, the player enters three initials first: Up and Down
  * change the letter, Fire or Right takes it, Cancel or Left goes back one.
  *
- * The table is five Text columns, written by {@see HighScoreColumns}. Place
- * the row highlight over the first place; it moves to the new score's line.
+ * The table is one row per place, written by {@see HighScoreRows}. The new
+ * score's row shows its Highlight.
  *
  * A {@see MenuSounds} on the same object plays a tick for each letter change,
  * the confirm sound for each initial taken and the cancel sound for going back.
@@ -37,15 +36,9 @@ final class HighScoreScreen extends Behaviour
 
     #[Header("Labels")]
     public ?Text $headingLabel = null;
-    public ?Text $rankColumn = null;
-    public ?Text $nameColumn = null;
-    public ?Text $scoreColumn = null;
-    public ?Text $stageColumn = null;
-    public ?Text $creditsColumn = null;
+    #[Tooltip("The table: a heading row, then one row per place. Each place row holds texts named Rank, Name, Score, Stage and Credits, and an element named Highlight that shows on a new score's row.")]
+    public ?UIElement $scoreTable = null;
     public ?Text $promptLabel = null;
-    public ?Image $rowHighlight = null;
-    #[Tooltip("Distance between the table's lines, in canvas units.")]
-    public float $rowHeight = 34.0;
 
     #[Header("Controls")]
     public string $verticalInput = 'Vertical';
@@ -63,7 +56,7 @@ final class HighScoreScreen extends Behaviour
     public float $showTime = 12.0;
     public string $titleScene = 'Title';
 
-    private ?HighScoreColumns $columns = null;
+    private ?HighScoreRows $table = null;
     private ?FinishedRun $run = null;
     private Difficulty $difficulty = Difficulty::Normal;
     private ?int $newPlace = null;
@@ -75,21 +68,12 @@ final class HighScoreScreen extends Behaviour
     private float $repeatTimeLeft = 0.0;
     private float $timeLeft = 0.0;
     private float $blinkTime = 0.0;
-    /** Where the row highlight sits over the first place, read once from the scene. */
-    private ?float $highlightTop = null;
     private ?MenuSounds $sounds = null;
 
     public function start(): void
     {
         $this->sounds = $this->gameObject->getComponent(MenuSounds::class);
-        $this->columns = new HighScoreColumns(
-            $this->headingLabel,
-            $this->rankColumn,
-            $this->nameColumn,
-            $this->scoreColumn,
-            $this->stageColumn,
-            $this->creditsColumn,
-        );
+        $this->table = new HighScoreRows($this->headingLabel, $this->scoreTable);
 
         $this->run = FinishedRun::take();
         $this->difficulty = $this->run?->difficulty ?? GameSettings::getDifficulty();
@@ -186,7 +170,7 @@ final class HighScoreScreen extends Behaviour
             array_splice($scores, $this->newPlace, 0, [new HighScore($this->initialsBeingEntered(), $this->run->score, $this->run->credits, $this->run->stageReached)]);
         }
 
-        $this->columns?->show($this->difficulty, $scores);
+        $this->table?->show($this->difficulty, $scores);
         $this->setText($this->promptLabel, match (true) {
             $this->entering => 'NEW HIGH SCORE!   ENTER YOUR INITIALS',
             $this->run !== null && $this->newPlace === null => 'YOUR SCORE   ' . number_format($this->run->score) . '   PRESS FIRE',
@@ -208,18 +192,7 @@ final class HighScoreScreen extends Behaviour
 
     private function placeHighlight(): void
     {
-        if ($this->rowHighlight === null) {
-            return;
-        }
-
-        $this->rowHighlight->visible = $this->newPlace !== null;
-        if ($this->newPlace === null) {
-            return;
-        }
-
-        $rect = $this->rowHighlight->rectTransform;
-        $this->highlightTop ??= $rect->anchoredPosition->y;
-        $rect->anchoredPosition = new Vector2($rect->anchoredPosition->x, $this->highlightTop + $this->newPlace * $this->rowHeight);
+        $this->table?->highlight($this->newPlace);
     }
 
     private function setText(?Text $label, string $text): void

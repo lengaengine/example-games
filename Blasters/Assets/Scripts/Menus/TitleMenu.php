@@ -80,11 +80,8 @@ final class TitleMenu extends Behaviour
     #[Header("Attract scores panel")]
     public ?UIElement $attractPanel = null;
     public ?Text $attractHeading = null;
-    public ?Text $attractRankColumn = null;
-    public ?Text $attractNameColumn = null;
-    public ?Text $attractScoreColumn = null;
-    public ?Text $attractStageColumn = null;
-    public ?Text $attractCreditsColumn = null;
+    #[Tooltip("The table: a heading row, then one row per place. Each place row holds texts named Rank, Name, Score, Stage and Credits.")]
+    public ?UIElement $attractTable = null;
     #[Tooltip("Seconds Press Start stays up with no input before the scores show.")]
     public float $idleSeconds = 18.0;
     #[Tooltip("Seconds the scores show before Press Start returns.")]
@@ -115,7 +112,7 @@ final class TitleMenu extends Behaviour
     public ?Text $difficultyValue = null;
     public ?Button $optionsBackButton = null;
 
-    private ?HighScoreColumns $attractScores = null;
+    private ?HighScoreRows $attractScores = null;
     private ?TitleMotion $motion = null;
     private ?int $cursorRowId = null;
     private ?MenuSounds $sounds = null;
@@ -127,14 +124,7 @@ final class TitleMenu extends Behaviour
     {
         $this->sounds = $this->gameObject->getComponent(MenuSounds::class);
         $this->motion = $this->gameObject->getComponent(TitleMotion::class);
-        $this->attractScores = new HighScoreColumns(
-            $this->attractHeading,
-            $this->attractRankColumn,
-            $this->attractNameColumn,
-            $this->attractScoreColumn,
-            $this->attractStageColumn,
-            $this->attractCreditsColumn,
-        );
+        $this->attractScores = new HighScoreRows($this->attractHeading, $this->attractTable);
 
         VolumeSliders::bind($this->musicSlider, $this->sfxSlider, $this->musicValue, $this->sfxValue);
 
