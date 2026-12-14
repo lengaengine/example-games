@@ -1,0 +1,1324 @@
+{
+  "prefab": {
+    "name": "MidBoss",
+    "rootGameObject": {
+      "active": true,
+      "children": [
+        {
+          "active": true,
+          "children": [],
+          "components": [
+            {
+              "id": "transform",
+              "localEulerAngles": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "localPosition": {
+                "x": 0.3,
+                "y": -0.72,
+                "z": 0.0
+              },
+              "localScale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+              },
+              "type": "Transform"
+            },
+            {
+              "color": "#FFFFFF",
+              "drawMode": "Simple",
+              "enabled": true,
+              "flipX": false,
+              "flipY": false,
+              "id": "spriterenderer",
+              "materialPaths": [],
+              "orderInLayer": 1,
+              "pivot": {
+                "x": 0.5,
+                "y": 0.5
+              },
+              "receive2DShadows": false,
+              "repeatForever": {
+                "x": false,
+                "y": false
+              },
+              "size": {
+                "x": 1.44,
+                "y": 0.56
+              },
+              "sortingLayer": "Default",
+              "sourceRect": {
+                "height": 0.0,
+                "width": 0.0,
+                "x": 0.0,
+                "y": 0.0
+              },
+              "texturePath": "Assets/Art/Enemies/midboss-upper-cannon.png",
+              "tileSize": {
+                "x": 1.0,
+                "y": 1.0
+              },
+              "type": "SpriteRenderer"
+            },
+            {
+              "bodyType": "Kinematic",
+              "collisionDetection": "Discrete",
+              "enabled": true,
+              "freezeRotation": false,
+              "gravityScale": 1.0,
+              "id": "rigidbody2d",
+              "interpolation": "None",
+              "linearDrag": 0.0,
+              "type": "Rigidbody2D",
+              "useGravity": false,
+              "velocity": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              }
+            },
+            {
+              "enabled": true,
+              "id": "boxcollider2d",
+              "isTrigger": false,
+              "materialPath": "",
+              "offset": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "size": {
+                "x": 1.44,
+                "y": 0.56,
+                "z": 0.0
+              },
+              "type": "BoxCollider2D"
+            },
+            {
+              "class": "Blasters\\Game\\Scripts\\Enemies\\Enemy",
+              "enabled": true,
+              "id": "behaviour",
+              "properties": {
+                "amplitude": 1.2,
+                "contactDamage": 1,
+                "despawnX": -11.0,
+                "drift": null,
+                "drop": null,
+                "firesRevenge": false,
+                "frequency": 0.5,
+                "health": 12,
+                "pattern": "none",
+                "playerTag": "Player",
+                "removeOnDefeat": true,
+                "scoreValue": 500,
+                "speed": 4.0,
+                "survivesContact": true
+              },
+              "type": "Behaviour"
+            },
+            {
+              "class": "Blasters\\Game\\Scripts\\Enemies\\Turret",
+              "enabled": true,
+              "id": "behaviour-1",
+              "properties": {
+                "barrel": null,
+                "bullet": {
+                  "__lengaAssetReference": 1,
+                  "__lengaRefKind": "PrefabAsset",
+                  "assetId": "03088e74b7fbde4d79c0795dfacd4ac7",
+                  "assetKind": "Prefab",
+                  "assetPath": "Assets/Prefabs/EnemyBullet.prefab.json",
+                  "name": "EnemyBullet"
+                },
+                "facingDegrees": 180.0,
+                "fireFromX": 8.5,
+                "fireInterval": 1.4,
+                "firstShotDelay": 0.8,
+                "muzzle": null,
+                "playerTag": "Player",
+                "spreadDegrees": 16.0,
+                "traverseDegrees": 30.0
+              },
+              "type": "Behaviour"
+            },
+            {
+              "class": "Blasters\\Game\\Scripts\\Enemies\\DefeatEffect",
+              "enabled": true,
+              "id": "behaviour-2",
+              "properties": {
+                "effect": {
+                  "__lengaAssetReference": 1,
+                  "__lengaRefKind": "PrefabAsset",
+                  "assetId": "0af4da1b9365dcede182a3d431bc6679",
+                  "assetKind": "Prefab",
+                  "assetPath": "Assets/Prefabs/Explosion.prefab.json",
+                  "name": "Explosion"
+                }
+              },
+              "type": "Behaviour"
+            }
+          ],
+          "id": "prefab-object-2",
+          "layer": 0,
+          "name": "Upper Cannon",
+          "tag": "Enemy"
+        },
+        {
+          "active": true,
+          "children": [],
+          "components": [
+            {
+              "id": "transform",
+              "localEulerAngles": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "localPosition": {
+                "x": 0.1,
+                "y": 0.62,
+                "z": 0.0
+              },
+              "localScale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+              },
+              "type": "Transform"
+            },
+            {
+              "color": "#FFFFFF",
+              "drawMode": "Simple",
+              "enabled": true,
+              "flipX": false,
+              "flipY": false,
+              "id": "spriterenderer",
+              "materialPaths": [],
+              "orderInLayer": 1,
+              "pivot": {
+                "x": 0.5,
+                "y": 0.5
+              },
+              "receive2DShadows": false,
+              "repeatForever": {
+                "x": false,
+                "y": false
+              },
+              "size": {
+                "x": 1.53,
+                "y": 0.63
+              },
+              "sortingLayer": "Default",
+              "sourceRect": {
+                "height": 0.0,
+                "width": 0.0,
+                "x": 0.0,
+                "y": 0.0
+              },
+              "texturePath": "Assets/Art/Enemies/midboss-lower-cannon.png",
+              "tileSize": {
+                "x": 1.0,
+                "y": 1.0
+              },
+              "type": "SpriteRenderer"
+            },
+            {
+              "bodyType": "Kinematic",
+              "collisionDetection": "Discrete",
+              "enabled": true,
+              "freezeRotation": false,
+              "gravityScale": 1.0,
+              "id": "rigidbody2d",
+              "interpolation": "None",
+              "linearDrag": 0.0,
+              "type": "Rigidbody2D",
+              "useGravity": false,
+              "velocity": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              }
+            },
+            {
+              "enabled": true,
+              "id": "boxcollider2d",
+              "isTrigger": false,
+              "materialPath": "",
+              "offset": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "size": {
+                "x": 1.53,
+                "y": 0.63,
+                "z": 0.0
+              },
+              "type": "BoxCollider2D"
+            },
+            {
+              "class": "Blasters\\Game\\Scripts\\Enemies\\Enemy",
+              "enabled": true,
+              "id": "behaviour",
+              "properties": {
+                "amplitude": 1.2,
+                "contactDamage": 1,
+                "despawnX": -11.0,
+                "drift": null,
+                "drop": null,
+                "firesRevenge": false,
+                "frequency": 0.5,
+                "health": 12,
+                "pattern": "none",
+                "playerTag": "Player",
+                "removeOnDefeat": true,
+                "scoreValue": 500,
+                "speed": 4.0,
+                "survivesContact": true
+              },
+              "type": "Behaviour"
+            },
+            {
+              "class": "Blasters\\Game\\Scripts\\Enemies\\Turret",
+              "enabled": true,
+              "id": "behaviour-1",
+              "properties": {
+                "barrel": null,
+                "bullet": {
+                  "__lengaAssetReference": 1,
+                  "__lengaRefKind": "PrefabAsset",
+                  "assetId": "03088e74b7fbde4d79c0795dfacd4ac7",
+                  "assetKind": "Prefab",
+                  "assetPath": "Assets/Prefabs/EnemyBullet.prefab.json",
+                  "name": "EnemyBullet"
+                },
+                "facingDegrees": 180.0,
+                "fireFromX": 8.5,
+                "fireInterval": 1.7,
+                "firstShotDelay": 0.8,
+                "muzzle": null,
+                "playerTag": "Player",
+                "spreadDegrees": 16.0,
+                "traverseDegrees": 30.0
+              },
+              "type": "Behaviour"
+            },
+            {
+              "class": "Blasters\\Game\\Scripts\\Enemies\\DefeatEffect",
+              "enabled": true,
+              "id": "behaviour-2",
+              "properties": {
+                "effect": {
+                  "__lengaAssetReference": 1,
+                  "__lengaRefKind": "PrefabAsset",
+                  "assetId": "0af4da1b9365dcede182a3d431bc6679",
+                  "assetKind": "Prefab",
+                  "assetPath": "Assets/Prefabs/Explosion.prefab.json",
+                  "name": "Explosion"
+                }
+              },
+              "type": "Behaviour"
+            }
+          ],
+          "id": "prefab-object-3",
+          "layer": 0,
+          "name": "Lower Cannon",
+          "tag": "Enemy"
+        },
+        {
+          "active": true,
+          "children": [],
+          "components": [
+            {
+              "id": "transform",
+              "localEulerAngles": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "localPosition": {
+                "x": 0.4,
+                "y": -0.2,
+                "z": 0.0
+              },
+              "localScale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+              },
+              "type": "Transform"
+            },
+            {
+              "dimension": "2D",
+              "emissionRate": 12.0,
+              "enabled": true,
+              "id": "particlesystem",
+              "lifetime": 1.2,
+              "modules": {
+                "collision": {
+                  "bounce": 0.0,
+                  "damping": 0.0,
+                  "enabled": false,
+                  "layerMask": 4294967295,
+                  "lifetimeLoss": 0.0,
+                  "maxKillSpeed": 1000000000.0,
+                  "minKillSpeed": 0.0,
+                  "mode": "None",
+                  "planeDistance": 0.0,
+                  "planeNormal": {
+                    "x": 0.0,
+                    "y": 1.0,
+                    "z": 0.0
+                  },
+                  "planeSceneObjectIds": [],
+                  "radiusScale": 1.0,
+                  "sendCollisionMessages": false
+                },
+                "colorBySpeed": {
+                  "color": {
+                    "constant": "#FFFFFFFF",
+                    "gradient": [
+                      {
+                        "color": "#FFFFFFFF",
+                        "time": 0.0
+                      },
+                      {
+                        "color": "#FFFFFFFF",
+                        "time": 1.0
+                      }
+                    ],
+                    "max": "#FFFFFFFF",
+                    "min": "#FFFFFFFF",
+                    "mode": "Gradient"
+                  },
+                  "enabled": false,
+                  "speedRangeMax": 1.0,
+                  "speedRangeMin": 0.0
+                },
+                "colorOverLifetime": {
+                  "color": {
+                    "constant": "#FFFFFFFF",
+                    "gradient": [
+                      {
+                        "color": "#FFFFFFFF",
+                        "time": 0.0
+                      },
+                      {
+                        "color": "#FFFFFF00",
+                        "time": 1.0
+                      }
+                    ],
+                    "max": "#FFFFFFFF",
+                    "min": "#FFFFFFFF",
+                    "mode": "Gradient"
+                  },
+                  "enabled": true
+                },
+                "customData": {
+                  "custom1": {
+                    "color": {
+                      "constant": "#FFFFFFFF",
+                      "max": "#FFFFFFFF",
+                      "min": "#FFFFFFFF",
+                      "mode": "Constant"
+                    },
+                    "componentCount": 4,
+                    "mode": "Disabled",
+                    "w": {
+                      "constant": 0.0,
+                      "max": 0.0,
+                      "min": 0.0,
+                      "mode": "Constant"
+                    },
+                    "x": {
+                      "constant": 0.0,
+                      "max": 0.0,
+                      "min": 0.0,
+                      "mode": "Constant"
+                    },
+                    "y": {
+                      "constant": 0.0,
+                      "max": 0.0,
+                      "min": 0.0,
+                      "mode": "Constant"
+                    },
+                    "z": {
+                      "constant": 0.0,
+                      "max": 0.0,
+                      "min": 0.0,
+                      "mode": "Constant"
+                    }
+                  },
+                  "custom2": {
+                    "color": {
+                      "constant": "#FFFFFFFF",
+                      "max": "#FFFFFFFF",
+                      "min": "#FFFFFFFF",
+                      "mode": "Constant"
+                    },
+                    "componentCount": 4,
+                    "mode": "Disabled",
+                    "w": {
+                      "constant": 0.0,
+                      "max": 0.0,
+                      "min": 0.0,
+                      "mode": "Constant"
+                    },
+                    "x": {
+                      "constant": 0.0,
+                      "max": 0.0,
+                      "min": 0.0,
+                      "mode": "Constant"
+                    },
+                    "y": {
+                      "constant": 0.0,
+                      "max": 0.0,
+                      "min": 0.0,
+                      "mode": "Constant"
+                    },
+                    "z": {
+                      "constant": 0.0,
+                      "max": 0.0,
+                      "min": 0.0,
+                      "mode": "Constant"
+                    }
+                  },
+                  "enabled": false
+                },
+                "emission": {
+                  "bursts": [],
+                  "enabled": true,
+                  "rateOverDistance": {
+                    "constant": 0.0,
+                    "max": 0.0,
+                    "min": 0.0,
+                    "mode": "Constant"
+                  },
+                  "rateOverTime": {
+                    "constant": 12.0,
+                    "max": 12.0,
+                    "min": 12.0,
+                    "mode": "Constant"
+                  }
+                },
+                "externalForces": {
+                  "enabled": false,
+                  "fieldSceneObjectIds": [],
+                  "filter": "LayerMask",
+                  "influenceMask": 4294967295,
+                  "multiplier": 1.0
+                },
+                "forceOverLifetime": {
+                  "enabled": false,
+                  "force": {
+                    "x": {
+                      "constant": 0.0,
+                      "max": 0.0,
+                      "min": 0.0,
+                      "mode": "Constant"
+                    },
+                    "y": {
+                      "constant": 0.0,
+                      "max": 0.0,
+                      "min": 0.0,
+                      "mode": "Constant"
+                    },
+                    "z": {
+                      "constant": 0.0,
+                      "max": 0.0,
+                      "min": 0.0,
+                      "mode": "Constant"
+                    }
+                  },
+                  "gravityModifier": {
+                    "constant": 0.0,
+                    "max": 0.0,
+                    "min": 0.0,
+                    "mode": "Constant"
+                  },
+                  "randomizePerFrame": false,
+                  "space": "Local"
+                },
+                "inheritVelocity": {
+                  "enabled": false,
+                  "mode": "Initial",
+                  "multiplier": {
+                    "constant": 1.0,
+                    "max": 1.0,
+                    "min": 1.0,
+                    "mode": "Constant"
+                  }
+                },
+                "lifetimeByEmitterSpeed": {
+                  "enabled": false,
+                  "multiplier": {
+                    "constant": 1.0,
+                    "curve": [
+                      {
+                        "time": 0.0,
+                        "value": 1.0
+                      },
+                      {
+                        "time": 1.0,
+                        "value": 0.5
+                      }
+                    ],
+                    "max": 1.0,
+                    "min": 1.0,
+                    "mode": "Curve"
+                  },
+                  "speedRangeMax": 1.0,
+                  "speedRangeMin": 0.0
+                },
+                "lights": {
+                  "alphaAffectsIntensity": false,
+                  "enabled": false,
+                  "intensityMultiplier": 1.0,
+                  "lightSceneObjectId": "",
+                  "maxLights": 20,
+                  "rangeMultiplier": 1.0,
+                  "ratio": 0.0,
+                  "sizeAffectsRange": false,
+                  "useParticleColor": true,
+                  "useRandomDistribution": true
+                },
+                "limitVelocity": {
+                  "axes": {
+                    "x": {
+                      "constant": 0.0,
+                      "max": 0.0,
+                      "min": 0.0,
+                      "mode": "Constant"
+                    },
+                    "y": {
+                      "constant": 0.0,
+                      "max": 0.0,
+                      "min": 0.0,
+                      "mode": "Constant"
+                    },
+                    "z": {
+                      "constant": 0.0,
+                      "max": 0.0,
+                      "min": 0.0,
+                      "mode": "Constant"
+                    }
+                  },
+                  "dampen": 0.0,
+                  "drag": {
+                    "constant": 0.0,
+                    "max": 0.0,
+                    "min": 0.0,
+                    "mode": "Constant"
+                  },
+                  "enabled": false,
+                  "multiplyDragBySize": true,
+                  "multiplyDragByVelocity": true,
+                  "separateAxes": false,
+                  "space": "Local",
+                  "speed": {
+                    "constant": 0.0,
+                    "max": 0.0,
+                    "min": 0.0,
+                    "mode": "Constant"
+                  }
+                },
+                "main": {
+                  "autoRandomSeed": true,
+                  "customSimulationSpaceId": "",
+                  "deltaTime": "Scaled",
+                  "duration": 5.0,
+                  "emitterVelocityMode": "Transform",
+                  "flipRotation": 0.0,
+                  "looping": true,
+                  "maxParticles": 128,
+                  "playOnAwake": false,
+                  "prewarm": false,
+                  "randomSeed": 0,
+                  "ringBufferLoopRange": {
+                    "x": 0.0,
+                    "y": 1.0
+                  },
+                  "ringBufferMode": "Disabled",
+                  "scalingMode": "Hierarchy",
+                  "simulationSpace": "World",
+                  "simulationSpeed": 1.0,
+                  "startColor": {
+                    "constant": "#6E6A68C0",
+                    "gradient": [
+                      {
+                        "color": "#FFD860FF",
+                        "time": 0.0
+                      },
+                      {
+                        "color": "#FFD860FF",
+                        "time": 1.0
+                      }
+                    ],
+                    "max": "#6E6A68C0",
+                    "min": "#6E6A68C0",
+                    "mode": "Constant"
+                  },
+                  "startDelay": {
+                    "constant": 0.0,
+                    "max": 0.0,
+                    "min": 0.0,
+                    "mode": "Constant"
+                  },
+                  "startLifetime": {
+                    "constant": 1.2,
+                    "max": 1.2,
+                    "min": 1.2,
+                    "mode": "Constant"
+                  },
+                  "startRotation": {
+                    "constant": 0.0,
+                    "max": 0.0,
+                    "min": 0.0,
+                    "mode": "Constant"
+                  },
+                  "startRotation3D": false,
+                  "startRotationAxes": {
+                    "x": {
+                      "constant": 0.0,
+                      "max": 0.0,
+                      "min": 0.0,
+                      "mode": "Constant"
+                    },
+                    "y": {
+                      "constant": 0.0,
+                      "max": 0.0,
+                      "min": 0.0,
+                      "mode": "Constant"
+                    },
+                    "z": {
+                      "constant": 0.0,
+                      "max": 0.0,
+                      "min": 0.0,
+                      "mode": "Constant"
+                    }
+                  },
+                  "startSize": {
+                    "constant": 0.7,
+                    "max": 0.7,
+                    "min": 0.7,
+                    "mode": "Constant"
+                  },
+                  "startSize3D": false,
+                  "startSizeAxes": {
+                    "x": {
+                      "constant": 0.0,
+                      "max": 0.0,
+                      "min": 0.0,
+                      "mode": "Constant"
+                    },
+                    "y": {
+                      "constant": 0.0,
+                      "max": 0.0,
+                      "min": 0.0,
+                      "mode": "Constant"
+                    },
+                    "z": {
+                      "constant": 0.0,
+                      "max": 0.0,
+                      "min": 0.0,
+                      "mode": "Constant"
+                    }
+                  },
+                  "startSpeed": {
+                    "constant": 1.2,
+                    "max": 1.2,
+                    "min": 1.2,
+                    "mode": "Constant"
+                  },
+                  "stopAction": "None"
+                },
+                "noise": {
+                  "axes": {
+                    "x": {
+                      "constant": 0.0,
+                      "max": 0.0,
+                      "min": 0.0,
+                      "mode": "Constant"
+                    },
+                    "y": {
+                      "constant": 0.0,
+                      "max": 0.0,
+                      "min": 0.0,
+                      "mode": "Constant"
+                    },
+                    "z": {
+                      "constant": 0.0,
+                      "max": 0.0,
+                      "min": 0.0,
+                      "mode": "Constant"
+                    }
+                  },
+                  "damping": false,
+                  "enabled": false,
+                  "frequency": 1.0,
+                  "octaveMultiplier": 0.5,
+                  "octaveScale": 2.02,
+                  "octaves": 1,
+                  "positionAmount": 1.0,
+                  "quality": "High",
+                  "remap": {
+                    "constant": 0.0,
+                    "max": 0.0,
+                    "min": 0.0,
+                    "mode": "Constant"
+                  },
+                  "remapEnabled": false,
+                  "rotationAmount": 0.0,
+                  "scrollSpeed": 0.0,
+                  "separateAxes": false,
+                  "sizeAmount": 0.0,
+                  "strength": {
+                    "constant": 0.0,
+                    "max": 0.0,
+                    "min": 0.0,
+                    "mode": "Constant"
+                  }
+                },
+                "renderer": {
+                  "allowRoll": true,
+                  "cameraFadeEnabled": false,
+                  "cameraFadeFar": 2.0,
+                  "cameraFadeNear": 1.0,
+                  "enabled": true,
+                  "flipX": false,
+                  "flipY": false,
+                  "freeformStretching": false,
+                  "lightingEnabled": true,
+                  "materialPath": "builtin://material/particle-default",
+                  "maxParticleSize": 0.0,
+                  "meshPath": "",
+                  "minParticleSize": 0.0,
+                  "orderInLayer": 2,
+                  "pivot": {
+                    "x": 0.5,
+                    "y": 0.5
+                  },
+                  "receiveShadows": false,
+                  "renderAlignment": "View",
+                  "renderMode": "Billboard",
+                  "sortMode": "None",
+                  "sortingLayer": "Default",
+                  "stretchCameraScale": 0.0,
+                  "stretchLengthScale": 2.0,
+                  "stretchSpeedScale": 0.0,
+                  "texturePath": "Assets/Art/Particles/smoke-puff.png",
+                  "visualShape": "Auto"
+                },
+                "rotationBySpeed": {
+                  "angularVelocity": {
+                    "constant": 45.0,
+                    "max": 45.0,
+                    "min": 45.0,
+                    "mode": "Constant"
+                  },
+                  "axes": {
+                    "x": {
+                      "constant": 0.0,
+                      "max": 0.0,
+                      "min": 0.0,
+                      "mode": "Constant"
+                    },
+                    "y": {
+                      "constant": 0.0,
+                      "max": 0.0,
+                      "min": 0.0,
+                      "mode": "Constant"
+                    },
+                    "z": {
+                      "constant": 0.0,
+                      "max": 0.0,
+                      "min": 0.0,
+                      "mode": "Constant"
+                    }
+                  },
+                  "enabled": false,
+                  "separateAxes": false,
+                  "speedRangeMax": 1.0,
+                  "speedRangeMin": 0.0
+                },
+                "rotationOverLifetime": {
+                  "angularVelocity": {
+                    "constant": 0.0,
+                    "max": 0.0,
+                    "min": 0.0,
+                    "mode": "Constant"
+                  },
+                  "axes": {
+                    "x": {
+                      "constant": 0.0,
+                      "max": 0.0,
+                      "min": 0.0,
+                      "mode": "Constant"
+                    },
+                    "y": {
+                      "constant": 0.0,
+                      "max": 0.0,
+                      "min": 0.0,
+                      "mode": "Constant"
+                    },
+                    "z": {
+                      "constant": 0.0,
+                      "max": 0.0,
+                      "min": 0.0,
+                      "mode": "Constant"
+                    }
+                  },
+                  "enabled": false,
+                  "separateAxes": false
+                },
+                "shape": {
+                  "alignToDirection": false,
+                  "angle": -90.0,
+                  "arc": 360.0,
+                  "arcMode": "Random",
+                  "arcSpeed": 1.0,
+                  "arcSpread": 0.0,
+                  "boxSize": {
+                    "x": 1.0,
+                    "y": 1.0,
+                    "z": 1.0
+                  },
+                  "donutRadius": 0.2,
+                  "emitFrom": "Base",
+                  "emitFromShell": false,
+                  "enabled": true,
+                  "length": 1.0,
+                  "meshNormalOffset": 0.0,
+                  "meshRendererSceneObjectId": "",
+                  "meshSpawnMode": "Vertices",
+                  "position": {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  },
+                  "radius": 0.0,
+                  "radiusThickness": 1.0,
+                  "randomizeDirection": 0.0,
+                  "randomizePosition": 0.0,
+                  "rotation": {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  },
+                  "scale": {
+                    "x": 1.0,
+                    "y": 1.0,
+                    "z": 1.0
+                  },
+                  "spherizeDirection": 0.0,
+                  "spread": 30.0,
+                  "spriteRendererSceneObjectId": "",
+                  "textureChannel": "Alpha",
+                  "textureColorAffectsParticles": false,
+                  "texturePath": "",
+                  "textureThreshold": 0.0,
+                  "type": "Cone2D",
+                  "useMeshColors": false
+                },
+                "sizeBySpeed": {
+                  "axes": {
+                    "x": {
+                      "constant": 0.0,
+                      "max": 0.0,
+                      "min": 0.0,
+                      "mode": "Constant"
+                    },
+                    "y": {
+                      "constant": 0.0,
+                      "max": 0.0,
+                      "min": 0.0,
+                      "mode": "Constant"
+                    },
+                    "z": {
+                      "constant": 0.0,
+                      "max": 0.0,
+                      "min": 0.0,
+                      "mode": "Constant"
+                    }
+                  },
+                  "enabled": false,
+                  "separateAxes": false,
+                  "sizeMultiplier": {
+                    "constant": 1.0,
+                    "curve": [
+                      {
+                        "time": 0.0,
+                        "value": 0.5
+                      },
+                      {
+                        "time": 1.0,
+                        "value": 1.5
+                      }
+                    ],
+                    "max": 1.0,
+                    "min": 1.0,
+                    "mode": "Curve"
+                  },
+                  "speedRangeMax": 1.0,
+                  "speedRangeMin": 0.0
+                },
+                "sizeOverLifetime": {
+                  "axes": {
+                    "x": {
+                      "constant": 0.0,
+                      "max": 0.0,
+                      "min": 0.0,
+                      "mode": "Constant"
+                    },
+                    "y": {
+                      "constant": 0.0,
+                      "max": 0.0,
+                      "min": 0.0,
+                      "mode": "Constant"
+                    },
+                    "z": {
+                      "constant": 0.0,
+                      "max": 0.0,
+                      "min": 0.0,
+                      "mode": "Constant"
+                    }
+                  },
+                  "enabled": true,
+                  "separateAxes": false,
+                  "sizeMultiplier": {
+                    "constant": 1.0,
+                    "curve": [
+                      {
+                        "time": 0.0,
+                        "value": 1.0
+                      },
+                      {
+                        "time": 1.0,
+                        "value": 1.0
+                      }
+                    ],
+                    "max": 1.0,
+                    "min": 1.0,
+                    "mode": "Curve"
+                  }
+                },
+                "subEmitters": {
+                  "emitters": [],
+                  "enabled": false
+                },
+                "textureSheetAnimation": {
+                  "animation": "WholeSheet",
+                  "cycles": 1,
+                  "enabled": false,
+                  "fps": 30.0,
+                  "frameBlending": false,
+                  "frameOverTime": {
+                    "constant": 0.0,
+                    "curve": [
+                      {
+                        "time": 0.0,
+                        "value": 0.0
+                      },
+                      {
+                        "time": 1.0,
+                        "value": 1.0
+                      }
+                    ],
+                    "max": 0.0,
+                    "min": 0.0,
+                    "mode": "Curve"
+                  },
+                  "mode": "Grid",
+                  "randomStartFrame": false,
+                  "rowIndex": 0,
+                  "rowMode": "Random",
+                  "speedRangeMax": 1.0,
+                  "speedRangeMin": 0.0,
+                  "sprites": [],
+                  "startFrame": {
+                    "constant": 0.0,
+                    "max": 0.0,
+                    "min": 0.0,
+                    "mode": "Constant"
+                  },
+                  "tilesX": 1,
+                  "tilesY": 1,
+                  "timeMode": "Lifetime"
+                },
+                "trails": {
+                  "color": "#FFFFFFFF",
+                  "colorOverTrail": {
+                    "constant": "#FFFFFFFF",
+                    "max": "#FFFFFFFF",
+                    "min": "#FFFFFFFF",
+                    "mode": "Constant"
+                  },
+                  "dieWithParticles": true,
+                  "enabled": false,
+                  "inheritParticleColor": true,
+                  "lifetime": 0.5,
+                  "minVertexDistance": 4.0,
+                  "mode": "Particles",
+                  "ratio": 1.0,
+                  "sizeAffectsLifetime": false,
+                  "sizeAffectsWidth": false,
+                  "width": 2.0,
+                  "widthOverTrail": {
+                    "constant": 1.0,
+                    "max": 1.0,
+                    "min": 1.0,
+                    "mode": "Constant"
+                  }
+                },
+                "triggers": {
+                  "colliderSceneObjectIds": [],
+                  "enabled": false,
+                  "enter": "Ignore",
+                  "exit": "Ignore",
+                  "inside": "Ignore",
+                  "outside": "Ignore",
+                  "radiusScale": 1.0
+                },
+                "velocityOverLifetime": {
+                  "enabled": false,
+                  "linear": {
+                    "x": {
+                      "constant": 0.0,
+                      "max": 0.0,
+                      "min": 0.0,
+                      "mode": "Constant"
+                    },
+                    "y": {
+                      "constant": 0.0,
+                      "max": 0.0,
+                      "min": 0.0,
+                      "mode": "Constant"
+                    },
+                    "z": {
+                      "constant": 0.0,
+                      "max": 0.0,
+                      "min": 0.0,
+                      "mode": "Constant"
+                    }
+                  },
+                  "orbital": {
+                    "x": {
+                      "constant": 0.0,
+                      "max": 0.0,
+                      "min": 0.0,
+                      "mode": "Constant"
+                    },
+                    "y": {
+                      "constant": 0.0,
+                      "max": 0.0,
+                      "min": 0.0,
+                      "mode": "Constant"
+                    },
+                    "z": {
+                      "constant": 0.0,
+                      "max": 0.0,
+                      "min": 0.0,
+                      "mode": "Constant"
+                    }
+                  },
+                  "orbitalOffset": {
+                    "x": {
+                      "constant": 0.0,
+                      "max": 0.0,
+                      "min": 0.0,
+                      "mode": "Constant"
+                    },
+                    "y": {
+                      "constant": 0.0,
+                      "max": 0.0,
+                      "min": 0.0,
+                      "mode": "Constant"
+                    },
+                    "z": {
+                      "constant": 0.0,
+                      "max": 0.0,
+                      "min": 0.0,
+                      "mode": "Constant"
+                    }
+                  },
+                  "radial": {
+                    "constant": 0.0,
+                    "max": 0.0,
+                    "min": 0.0,
+                    "mode": "Constant"
+                  },
+                  "space": "Local",
+                  "speedModifier": {
+                    "constant": 1.0,
+                    "max": 1.0,
+                    "min": 1.0,
+                    "mode": "Constant"
+                  }
+                }
+              },
+              "orderInLayer": 2,
+              "playOnAwake": false,
+              "profilePath": "",
+              "schemaVersion": 3,
+              "spreadAngle": 30.0,
+              "startColor": "#6E6A68C0",
+              "startSize": 0.7,
+              "startSpeed": 1.2,
+              "type": "ParticleSystem"
+            },
+            {
+              "class": "Blasters\\Game\\Scripts\\Effects\\DamageSmoke",
+              "enabled": true,
+              "id": "behaviour",
+              "properties": {
+                "healthShare": 0.4
+              },
+              "type": "Behaviour"
+            }
+          ],
+          "id": "prefab-object-4",
+          "layer": 0,
+          "name": "Damage Smoke",
+          "tag": "Untagged"
+        }
+      ],
+      "components": [
+        {
+          "id": "transform",
+          "localEulerAngles": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localPosition": {
+            "x": -2.418472,
+            "y": 1.0,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "type": "Transform"
+        },
+        {
+          "color": "#FFFFFF",
+          "drawMode": "Simple",
+          "enabled": true,
+          "flipX": false,
+          "flipY": false,
+          "id": "spriterenderer",
+          "materialPaths": [],
+          "orderInLayer": 0,
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "receive2DShadows": false,
+          "repeatForever": {
+            "x": false,
+            "y": false
+          },
+          "size": {
+            "x": 3.2,
+            "y": 1.6
+          },
+          "sortingLayer": "Default",
+          "sourceRect": {
+            "height": 0.0,
+            "width": 0.0,
+            "x": 0.0,
+            "y": 0.0
+          },
+          "texturePath": "Assets/Art/Enemies/midboss-hull.png",
+          "tileSize": {
+            "x": 1.0,
+            "y": 1.0
+          },
+          "type": "SpriteRenderer"
+        },
+        {
+          "bodyType": "Kinematic",
+          "collisionDetection": "Discrete",
+          "enabled": true,
+          "freezeRotation": false,
+          "gravityScale": 1.0,
+          "id": "rigidbody2d",
+          "interpolation": "None",
+          "linearDrag": 0.0,
+          "type": "Rigidbody2D",
+          "useGravity": false,
+          "velocity": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          }
+        },
+        {
+          "enabled": true,
+          "id": "boxcollider2d",
+          "isTrigger": false,
+          "materialPath": "",
+          "offset": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "size": {
+            "x": 3.0,
+            "y": 1.2,
+            "z": 0.0
+          },
+          "type": "BoxCollider2D"
+        },
+        {
+          "class": "Blasters\\Game\\Scripts\\Enemies\\Enemy",
+          "enabled": true,
+          "id": "behaviour",
+          "properties": {
+            "amplitude": 1.2,
+            "contactDamage": 1,
+            "despawnX": -11.0,
+            "drift": null,
+            "drop": null,
+            "firesRevenge": false,
+            "frequency": 0.5,
+            "health": 40,
+            "pattern": "none",
+            "playerTag": "Player",
+            "removeOnDefeat": true,
+            "scoreValue": 1500,
+            "speed": 1.2,
+            "survivesContact": true
+          },
+          "type": "Behaviour"
+        },
+        {
+          "class": "Blasters\\Game\\Scripts\\Enemies\\DefeatEffect",
+          "enabled": true,
+          "id": "behaviour-2",
+          "properties": {
+            "effect": {
+              "__lengaAssetReference": 1,
+              "__lengaRefKind": "PrefabAsset",
+              "assetId": "0af4da1b9365dcede182a3d431bc6679",
+              "assetKind": "Prefab",
+              "assetPath": "Assets/Prefabs/Explosion.prefab.json",
+              "name": "Explosion"
+            }
+          },
+          "type": "Behaviour"
+        }
+      ],
+      "id": "prefab-object-1",
+      "layer": 0,
+      "name": "DriftingHull",
+      "tag": "Enemy"
+    },
+    "version": 5
+  }
+}

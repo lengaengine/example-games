@@ -3145,19 +3145,213 @@
               },
               {
                 "__className": "Blasters\\Game\\Scripts\\Level\\Wave",
+                "count": 3,
+                "enemy": {
+                  "__lengaAssetReference": 1,
+                  "__lengaRefKind": "PrefabAsset",
+                  "assetId": "6fce1f975788dfc0f0ef591f31d1a25b",
+                  "assetKind": "Prefab",
+                  "assetPath": "Assets/Prefabs/Mine.prefab.json",
+                  "name": "Mine"
+                },
+                "formation": "scatter",
+                "gap": 2.5,
+                "spacing": 1.2,
+                "startTime": 16.0
+              },
+              {
+                "__className": "Blasters\\Game\\Scripts\\Level\\Wave",
+                "count": 1,
+                "enemy": {
+                  "__lengaAssetReference": 1,
+                  "__lengaRefKind": "PrefabAsset",
+                  "assetId": "dee2ce091513b993f85ae474e18335a3",
+                  "assetKind": "Prefab",
+                  "assetPath": "Assets/Prefabs/DriftingHull.prefab.json",
+                  "name": "DriftingHull"
+                },
+                "entryY": 2.0,
+                "startTime": 22.0,
+                "waitUntilClear": true
+              },
+              {
+                "__className": "Blasters\\Game\\Scripts\\Level\\Wave",
+                "enemy": {
+                  "__lengaAssetReference": 1,
+                  "__lengaRefKind": "PrefabAsset",
+                  "assetId": "f71c1dbda699954b7e92a088e944e1d7",
+                  "assetKind": "Prefab",
+                  "assetPath": "Assets/Prefabs/PopcornFighterOlive.prefab.json",
+                  "name": "PopcornFighterOlive"
+                },
+                "entryY": -2.0,
+                "pattern": "sine",
+                "startTime": 26.0
+              },
+              {
+                "__className": "Blasters\\Game\\Scripts\\Level\\Wave",
+                "count": 4,
+                "enemy": {
+                  "__lengaAssetReference": 1,
+                  "__lengaRefKind": "PrefabAsset",
+                  "assetId": "6fce1f975788dfc0f0ef591f31d1a25b",
+                  "assetKind": "Prefab",
+                  "assetPath": "Assets/Prefabs/Mine.prefab.json",
+                  "name": "Mine"
+                },
+                "formation": "scatter",
+                "gap": 3.0,
+                "spacing": 1.0,
+                "startTime": 32.0
+              },
+              {
+                "__className": "Blasters\\Game\\Scripts\\Level\\Wave",
+                "count": 1,
+                "enemy": {
+                  "__lengaAssetReference": 1,
+                  "__lengaRefKind": "PrefabAsset",
+                  "assetId": "dee2ce091513b993f85ae474e18335a3",
+                  "assetKind": "Prefab",
+                  "assetPath": "Assets/Prefabs/DriftingHull.prefab.json",
+                  "name": "DriftingHull"
+                },
+                "entryY": -2.0,
+                "startTime": 38.0,
+                "waitUntilClear": true
+              },
+              {
+                "__className": "Blasters\\Game\\Scripts\\Level\\Wave",
+                "drop": {
+                  "__lengaAssetReference": 1,
+                  "__lengaRefKind": "PrefabAsset",
+                  "assetId": "6e7a73d43ac4053858c7abe012ae8a29",
+                  "assetKind": "Prefab",
+                  "assetPath": "Assets/Prefabs/PowerCapsule.prefab.json",
+                  "name": "PowerCapsule"
+                },
+                "enemy": {
+                  "__lengaAssetReference": 1,
+                  "__lengaRefKind": "PrefabAsset",
+                  "assetId": "d11fde1115959fdb567aba0e7a074b51",
+                  "assetKind": "Prefab",
+                  "assetPath": "Assets/Prefabs/SineDrone.prefab.json",
+                  "name": "SineDrone"
+                },
+                "entryY": 1.5,
+                "pattern": "sine",
+                "startTime": 42.0
+              },
+              {
+                "__className": "Blasters\\Game\\Scripts\\Level\\Wave",
+                "count": 1,
+                "enemy": {
+                  "__lengaAssetReference": 1,
+                  "__lengaRefKind": "PrefabAsset",
+                  "assetId": "2f4820572f2852b719e89ec3a30ced9c",
+                  "assetKind": "Prefab",
+                  "assetPath": "Assets/Prefabs/SalvageCrawler.prefab.json",
+                  "name": "SalvageCrawler"
+                },
+                "pattern": "none",
+                "startTime": 50.0,
+                "waitUntilClear": true
+              },
+              {
+                "__className": "Blasters\\Game\\Scripts\\Level\\Wave",
+                "enemy": {
+                  "__lengaAssetReference": 1,
+                  "__lengaRefKind": "PrefabAsset",
+                  "assetId": "6fce1f975788dfc0f0ef591f31d1a25b",
+                  "assetKind": "Prefab",
+                  "assetPath": "Assets/Prefabs/Mine.prefab.json",
+                  "name": "Mine"
+                },
+                "formation": "scatter",
+                "gap": 3.0,
+                "spacing": 0.8,
+                "startTime": 56.0,
+                "waitUntilClear": true
+              },
+              {
+                "__className": "Blasters\\Game\\Scripts\\Level\\Wave",
+                "enemy": {
+                  "__lengaAssetReference": 1,
+                  "__lengaRefKind": "PrefabAsset",
+                  "assetId": "d206b87201629a1a770dde00d4cfc49d",
+                  "assetKind": "Prefab",
+                  "assetPath": "Assets/Prefabs/PopcornFighter.prefab.json",
+                  "name": "PopcornFighter"
+                },
+                "entryY": 1.5,
+                "formation": "v",
+                "startTime": 60.0
+              },
+              {
+                "__className": "Blasters\\Game\\Scripts\\Level\\Wave",
+                "count": 1,
+                "enemy": {
+                  "__lengaAssetReference": 1,
+                  "__lengaRefKind": "PrefabAsset",
+                  "assetId": "dee2ce091513b993f85ae474e18335a3",
+                  "assetKind": "Prefab",
+                  "assetPath": "Assets/Prefabs/DriftingHull.prefab.json",
+                  "name": "DriftingHull"
+                },
+                "entryY": 1.8,
+                "startTime": 64.0
+              },
+              {
+                "__className": "Blasters\\Game\\Scripts\\Level\\Wave",
+                "count": 3,
+                "enemy": {
+                  "__lengaAssetReference": 1,
+                  "__lengaRefKind": "PrefabAsset",
+                  "assetId": "6fce1f975788dfc0f0ef591f31d1a25b",
+                  "assetKind": "Prefab",
+                  "assetPath": "Assets/Prefabs/Mine.prefab.json",
+                  "name": "Mine"
+                },
+                "entryY": -2.0,
+                "formation": "scatter",
+                "gap": 1.5,
+                "spacing": 1.0,
+                "startTime": 66.0
+              },
+              {
+                "__className": "Blasters\\Game\\Scripts\\Level\\Wave",
+                "drop": {
+                  "__lengaAssetReference": 1,
+                  "__lengaRefKind": "PrefabAsset",
+                  "assetId": "6e7a73d43ac4053858c7abe012ae8a29",
+                  "assetKind": "Prefab",
+                  "assetPath": "Assets/Prefabs/PowerCapsule.prefab.json",
+                  "name": "PowerCapsule"
+                },
+                "enemy": {
+                  "__lengaAssetReference": 1,
+                  "__lengaRefKind": "PrefabAsset",
+                  "assetId": "f71c1dbda699954b7e92a088e944e1d7",
+                  "assetKind": "Prefab",
+                  "assetPath": "Assets/Prefabs/PopcornFighterOlive.prefab.json",
+                  "name": "PopcornFighterOlive"
+                },
+                "formation": "column",
+                "startTime": 72.0
+              },
+              {
+                "__className": "Blasters\\Game\\Scripts\\Level\\Wave",
                 "changesScroll": true,
                 "count": 1,
                 "enemy": {
                   "__lengaAssetReference": 1,
                   "__lengaRefKind": "PrefabAsset",
-                  "assetId": "d133d59b006e3ee4715b678182208b6e",
+                  "assetId": "cbc051a50e0f2593495b3191b88d0e23",
                   "assetKind": "Prefab",
-                  "assetPath": "Assets/Prefabs/Boss.prefab.json",
-                  "name": "Boss"
+                  "assetPath": "Assets/Prefabs/Carrier.prefab.json",
+                  "name": "Carrier"
                 },
-                "formation": "line",
                 "pattern": "none",
-                "startTime": 20.0,
+                "startTime": 80.0,
                 "waitUntilClear": true
               }
             ]

@@ -1705,6 +1705,30 @@
       },
       {
         "content": {
+          "sha256": "8fa385bcc3716cd67f9e9420b342eacf238821eda0375e157b91b3d0aa8d79a3",
+          "size": 54551,
+          "stamp": "mac:1797278072:108088000"
+        },
+        "identity": {
+          "assetId": "cbc051a50e0f2593495b3191b88d0e23",
+          "type": "Prefab"
+        },
+        "path": "Assets/Prefabs/Carrier.prefab.json"
+      },
+      {
+        "content": {
+          "sha256": "034319c05f92e6f83e7c0ad558f617668430cb25f581eb491343557d9d6f753c",
+          "size": 42033,
+          "stamp": "mac:1797277507:772841292"
+        },
+        "identity": {
+          "assetId": "dee2ce091513b993f85ae474e18335a3",
+          "type": "Prefab"
+        },
+        "path": "Assets/Prefabs/DriftingHull.prefab.json"
+      },
+      {
+        "content": {
           "sha256": "b351f0a2d9f95ac3e1a7c10a57def407065c3f7969dea27cc4dd1faf684b0996",
           "size": 3176,
           "stamp": "mac:1797181578:654175500"
@@ -1750,6 +1774,18 @@
           "type": "Prefab"
         },
         "path": "Assets/Prefabs/MidBoss.prefab.json"
+      },
+      {
+        "content": {
+          "sha256": "5348966c08a45aaf791f411cf2e3ad22779be31756304ddb7bcb0cba19de7ac3",
+          "size": 4356,
+          "stamp": "mac:1797277299:229664526"
+        },
+        "identity": {
+          "assetId": "6fce1f975788dfc0f0ef591f31d1a25b",
+          "type": "Prefab"
+        },
+        "path": "Assets/Prefabs/Mine.prefab.json"
       },
       {
         "content": {
@@ -1813,6 +1849,18 @@
       },
       {
         "content": {
+          "sha256": "21fb25e14d16faaf0df2f3887a9c58857b9d96dc6f53ab7f91df133f7a202444",
+          "size": 42706,
+          "stamp": "mac:1797277736:929984222"
+        },
+        "identity": {
+          "assetId": "2f4820572f2852b719e89ec3a30ced9c",
+          "type": "Prefab"
+        },
+        "path": "Assets/Prefabs/SalvageCrawler.prefab.json"
+      },
+      {
+        "content": {
           "sha256": "b9cbe39564f38655814139c5cd1a68ab9070d8ba0510c1e53a843505ac549e48",
           "size": 2783,
           "stamp": "mac:1797181578:657706545"
@@ -1861,9 +1909,9 @@
       },
       {
         "content": {
-          "sha256": "1c3c131081fa47355ab7d4006d2219a54c68dfd45678c3fe65405987a2b106e6",
-          "size": 220245,
-          "stamp": "mac:1797254401:857473958"
+          "sha256": "b3b9d460f3294c621bfbff898366a79942efd21bbebf730957566ace7981e13e",
+          "size": 228084,
+          "stamp": "mac:1797279399:987580297"
         },
         "identity": {
           "assetId": "6e2e317f8db3f4ce9bd73ff4c564ae3b",
@@ -2269,9 +2317,9 @@
       },
       {
         "content": {
-          "sha256": "4dcc31340ed0626e6edcf153f0f75ccbe4947f27c4a733fb1b7cc1601f0158d2",
-          "size": 8941,
-          "stamp": "mac:1797181578:666183570"
+          "sha256": "e07ab2c48b388d94e2e6a4040c9fb6818eb068637ca52480036af834a5bedc14",
+          "size": 9149,
+          "stamp": "mac:1797276481:307730254"
         },
         "identity": {
           "assetId": "3df3cef3c3889900891d5ac8f5d66d34",
@@ -2329,6 +2377,18 @@
       },
       {
         "content": {
+          "sha256": "41ea6233e8a7b540c38814fed5db27799862b41d4c7dc1aea999513faec340d7",
+          "size": 3284,
+          "stamp": "mac:1797276481:522572989"
+        },
+        "identity": {
+          "assetId": "69b0abaa6e587c0fb4874c796849d541",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Enemies/FighterBay.php"
+      },
+      {
+        "content": {
           "sha256": "f3df0ddc914f09e9ac222c1d0f1903f59ce609afa509a35b926a12d13e05c286",
           "size": 1272,
           "stamp": "mac:1796942039:368548384"
@@ -2338,6 +2398,30 @@
           "type": "Script"
         },
         "path": "Assets/Scripts/Enemies/FlightPattern.php"
+      },
+      {
+        "content": {
+          "sha256": "0bc73ba21487f29bc3492717e8dff3b70244d4120988df0558023e053ba78fda",
+          "size": 938,
+          "stamp": "mac:1797276481:426676287"
+        },
+        "identity": {
+          "assetId": "cee3f6f9ed8e0a429f06dbea9a286eaa",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Enemies/Launch.php"
+      },
+      {
+        "content": {
+          "sha256": "46a8e6551f75c16f36f46b67a60b6dfb501ffd0359858ca0d464b06eba8529dc",
+          "size": 4714,
+          "stamp": "mac:1797276452:21154274"
+        },
+        "identity": {
+          "assetId": "f54986bce8682771a38c807af5530150",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Enemies/Mine.php"
       },
       {
         "content": {
@@ -2566,6 +2650,18 @@
           "type": "Script"
         },
         "path": "Assets/Scripts/Menus/TitleView.php"
+      },
+      {
+        "content": {
+          "sha256": "b401eec0013444ddc747207367b8a2c68d41cd3f0c949de1e04aeafb00f2f5c0",
+          "size": 1875,
+          "stamp": "mac:1797276460:613334698"
+        },
+        "identity": {
+          "assetId": "7c1ae57d792f2d304a1165b8696efd80",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Motion/Crawler.php"
       },
       {
         "content": {
