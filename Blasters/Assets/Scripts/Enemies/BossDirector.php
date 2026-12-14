@@ -59,6 +59,11 @@ final class BossDirector extends Behaviour
     #[Tooltip("World units from the centre that explosions may appear.")]
     public ?Vector2 $explosionArea = null;
 
+    /** The phase being fought, counting from 1; 0 before the fight starts and after the boss is destroyed. */
+    public int $phaseNumber {
+        get => $this->fighting ? $this->phaseIndex + 1 : 0;
+    }
+
     private ?Enemy $enemy = null;
     private ?GameObject $player = null;
     private int $phaseIndex = -1;
