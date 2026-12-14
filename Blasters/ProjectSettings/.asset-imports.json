@@ -1717,9 +1717,9 @@
       },
       {
         "content": {
-          "sha256": "034319c05f92e6f83e7c0ad558f617668430cb25f581eb491343557d9d6f753c",
-          "size": 42033,
-          "stamp": "mac:1797277507:772841292"
+          "sha256": "d51c11663b80b4a1cd416e792365cb1940ba6dc07af663bee7f7e52ed22f550c",
+          "size": 42043,
+          "stamp": "mac:1797281248:724092100"
         },
         "identity": {
           "assetId": "dee2ce091513b993f85ae474e18335a3",
@@ -1765,9 +1765,21 @@
       },
       {
         "content": {
-          "sha256": "89102d39f2fd1844d757a5e6e8ab23a5a423224df855901d2cd90969ff71bd6e",
-          "size": 42289,
-          "stamp": "mac:1797181578:655874647"
+          "sha256": "be3d0075b9571faa9418b99e5b0e82981251137bbcbde8de3370c14b6f63aa40",
+          "size": 1332,
+          "stamp": "mac:1797281107:524754990"
+        },
+        "identity": {
+          "assetId": "a994132ebfbdec7f47ea1bf13280ee5b",
+          "type": "Prefab"
+        },
+        "path": "Assets/Prefabs/ExplosionChain.prefab.json"
+      },
+      {
+        "content": {
+          "sha256": "2ba5f50d0450677ea87075e03df63fa54cb2402a6b3a4812b03bea325de5d196",
+          "size": 42435,
+          "stamp": "mac:1797281226:960440305"
         },
         "identity": {
           "assetId": "a50c511dced43503ec36cfd0728f1ee3",
@@ -1849,9 +1861,9 @@
       },
       {
         "content": {
-          "sha256": "21fb25e14d16faaf0df2f3887a9c58857b9d96dc6f53ab7f91df133f7a202444",
-          "size": 42706,
-          "stamp": "mac:1797277736:929984222"
+          "sha256": "7771b32fbe2c2715df9ae5e6833e6b5723f965e2cf55bdf51855afef01211f17",
+          "size": 42852,
+          "stamp": "mac:1797281276:76349451"
         },
         "identity": {
           "assetId": "2f4820572f2852b719e89ec3a30ced9c",
@@ -2290,6 +2302,18 @@
           "type": "Script"
         },
         "path": "Assets/Scripts/Effects/DamageSmoke.php"
+      },
+      {
+        "content": {
+          "sha256": "4d3e33e8d3052f8171e56999687ff6c9e6f96523f598378342ba79465cb9f92d",
+          "size": 2123,
+          "stamp": "mac:1797280172:171073959"
+        },
+        "identity": {
+          "assetId": "d5e7c9cf54d273c882de588d497814af",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Effects/ExplosionChain.php"
       },
       {
         "content": {

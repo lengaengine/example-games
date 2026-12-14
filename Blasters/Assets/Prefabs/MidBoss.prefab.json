@@ -161,6 +161,7 @@
               "type": "Behaviour"
             }
           ],
+          "id": "prefab-object-2",
           "layer": 0,
           "name": "Upper Cannon",
           "tag": "Enemy"
@@ -322,6 +323,7 @@
               "type": "Behaviour"
             }
           ],
+          "id": "prefab-object-3",
           "layer": 0,
           "name": "Lower Cannon",
           "tag": "Enemy"
@@ -1177,6 +1179,7 @@
               "type": "Behaviour"
             }
           ],
+          "id": "prefab-object-4",
           "layer": 0,
           "name": "Damage Smoke",
           "tag": "Untagged"
@@ -1316,15 +1319,16 @@
             "effect": {
               "__lengaAssetReference": 1,
               "__lengaRefKind": "PrefabAsset",
-              "assetId": "0af4da1b9365dcede182a3d431bc6679",
+              "assetId": "a994132ebfbdec7f47ea1bf13280ee5b",
               "assetKind": "Prefab",
-              "assetPath": "Assets/Prefabs/Explosion.prefab.json",
-              "name": "Explosion"
+              "assetPath": "Assets/Prefabs/ExplosionChain.prefab.json",
+              "name": "ExplosionChain"
             }
           },
           "type": "Behaviour"
         }
       ],
+      "id": "prefab-object-1",
       "layer": 0,
       "name": "MidBoss",
       "tag": "Enemy"
