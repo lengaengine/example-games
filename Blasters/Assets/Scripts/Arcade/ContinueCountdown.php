@@ -7,6 +7,7 @@ namespace Blasters\Game\Scripts\Arcade;
 use Blasters\Game\Scripts\Player\PlayerLives;
 use Lenga\Engine\Attributes\Header;
 use Lenga\Engine\Attributes\Range;
+use Lenga\Engine\Attributes\RequireComponent;
 use Lenga\Engine\Attributes\Tooltip;
 use Lenga\Engine\Core\Behaviour;
 use Lenga\Engine\Core\Input;
@@ -18,10 +19,14 @@ use Lenga\Engine\UI\UIElement;
  * When the last life goes, pauses play and counts down from ten. Pressing
  * Fire before it reaches zero continues with full lives and the score reset;
  * otherwise, or once every continue is used, GAME OVER shows with the final
- * score and {@see RunEnded} is sent.
+ * score and {@see StageEnded} is sent.
+ *
+ * Continues are counted for the whole run, across stages: the
+ * {@see ScoreKeeper} holds the credits used, which carry from stage to stage.
  *
  * Put it on the object that holds the {@see ScoreKeeper}.
  */
+#[RequireComponent(ScoreKeeper::class)]
 final class ContinueCountdown extends Behaviour
 {
     #[Header("Panel")]
@@ -44,7 +49,7 @@ final class ContinueCountdown extends Behaviour
     public float $gameOverTime = 3.0;
 
     #[Header("Rules")]
-    #[Tooltip("Continues allowed in one play.")]
+    #[Tooltip("Continues allowed in one run, across all its stages.")]
     #[Range(0, 9)]
     public int $continues = 3;
 
@@ -56,7 +61,6 @@ final class ContinueCountdown extends Behaviour
     private ContinuePhase $phase = ContinuePhase::Playing;
     private float $phaseTimeLeft = 0.0;
     private int $shownCount = -1;
-    private int $continuesUsed = 0;
     private ?ScoreKeeper $scoreKeeper = null;
 
     public function start(): void
@@ -98,7 +102,7 @@ final class ContinueCountdown extends Behaviour
         }
 
         Time::pauseGameplay();
-        if ($this->continuesUsed >= $this->continues) {
+        if ($this->continuesUsed() >= $this->continues) {
             $this->showGameOver();
             return;
         }
@@ -136,7 +140,7 @@ final class ContinueCountdown extends Behaviour
 
         $this->phase = ContinuePhase::Playing;
         Time::resumeGameplay();
-        $this->emitEvent(RunEnded::EVENT, new RunEnded(stageCleared: false));
+        $this->emitEvent(StageEnded::EVENT, new StageEnded(cleared: false));
     }
 
     private function showGameOver(): void
@@ -146,9 +150,14 @@ final class ContinueCountdown extends Behaviour
         $this->showPanel('GAME OVER', number_format($this->scoreKeeper?->score ?? 0), 'FINAL SCORE');
     }
 
+    /** Continues taken so far in the run: every credit after the first. */
+    private function continuesUsed(): int
+    {
+        return ($this->scoreKeeper?->credits ?? 1) - 1;
+    }
+
     private function continuePlay(): void
     {
-        $this->continuesUsed++;
         $this->phase = ContinuePhase::Playing;
         $this->hidePanel();
         Time::resumeGameplay();

@@ -55,9 +55,15 @@ final class Gun extends Behaviour
     #[Tooltip("Plays once for each volley.")]
     public ?AudioSource $shotSound = null;
 
-    /** The current power level, counted from 1. */
+    /**
+     * The current power level, counted from 1. Setting it, as when a run
+     * carries into the next stage, keeps it within the levels the Gun has.
+     */
     public int $level {
         get => $this->levelIndex + 1;
+        set {
+            $this->levelIndex = max(0, min($value, count($this->levels)) - 1);
+        }
     }
 
     /** Whether the Blaster is at its strongest level. */
@@ -73,13 +79,16 @@ final class Gun extends Behaviour
         $this->onEvent(PlayerLifeLost::EVENT, $this->onLifeLost(...));
     }
 
+    public function awake(): void
+    {
+        $this->level = $this->startingLevel;
+    }
+
     public function start(): void
     {
         if ($this->levels === []) {
             Debug::warn("{$this->gameObject->name}: the Gun has no power levels, so it cannot fire. Add at least one level in the Inspector.");
         }
-
-        $this->levelIndex = max(0, min($this->startingLevel, count($this->levels)) - 1);
     }
 
     public function update(): void

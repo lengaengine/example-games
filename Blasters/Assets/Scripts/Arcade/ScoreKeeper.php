@@ -67,6 +67,11 @@ final class ScoreKeeper extends Behaviour
         get => $this->creditCount;
     }
 
+    /** The score that earns the next extra life. */
+    public int $nextExtraLifeAt {
+        get => $this->extraLifeThreshold;
+    }
+
     private int $points = 0;
     private int $chainMultiplier = 1;
     private int $bestChainMultiplier = 1;
@@ -75,14 +80,13 @@ final class ScoreKeeper extends Behaviour
     private int $creditCount = 1;
     private float $chainTimeLeft = 0.0;
     private float $difficultyMultiplier = 1.0;
-    private int $nextExtraLifeAt = 0;
+    private int $extraLifeThreshold = 0;
 
-    public function start(): void
+    public function awake(): void
     {
         $this->difficultyMultiplier = GameSettings::getDifficulty()->tier()->scoreMultiplier;
-        $this->nextExtraLifeAt = $this->firstExtraLifeAt;
+        $this->extraLifeThreshold = $this->firstExtraLifeAt;
     }
-
 
     public function onEnable(): void
     {
@@ -98,7 +102,7 @@ final class ScoreKeeper extends Behaviour
         // Continuing costs the score, as in an arcade; kills, misses and the best chain stay for the tally.
         $this->onEvent(PlayerContinued::EVENT, function (PlayerContinued $continue): void {
             $this->points = 0;
-            $this->nextExtraLifeAt = $this->firstExtraLifeAt;
+            $this->extraLifeThreshold = $this->firstExtraLifeAt;
             $this->creditCount++;
             $this->breakChain();
         });
@@ -123,6 +127,18 @@ final class ScoreKeeper extends Behaviour
         $this->chainTimeLeft = 0.0;
     }
 
+    /**
+     * Continues a run carried in from the previous stage: its score, the
+     * credits used and the score that earns the next extra life. The chain,
+     * kills and misses start again for this stage's tally.
+     */
+    public function resumeRun(int $score, int $credits, int $nextExtraLifeAt): void
+    {
+        $this->points = max(0, $score);
+        $this->creditCount = max(1, $credits);
+        $this->extraLifeThreshold = $nextExtraLifeAt;
+    }
+
     /** Adds points that the chain multiplier does not affect, such as a Stage Clear bonus. */
     public function addBonus(int $points): void
     {
@@ -144,8 +160,8 @@ final class ScoreKeeper extends Behaviour
     /** Sends one {@see ExtraLifeEarned} for each threshold the score has passed. */
     private function awardExtraLives(): void
     {
-        while ($this->nextExtraLifeAt > 0 && $this->points >= $this->nextExtraLifeAt) {
-            $this->nextExtraLifeAt += max(1, $this->extraLifeEvery);
+        while ($this->extraLifeThreshold > 0 && $this->points >= $this->extraLifeThreshold) {
+            $this->extraLifeThreshold += max(1, $this->extraLifeEvery);
             $this->emitEvent(ExtraLifeEarned::EVENT, new ExtraLifeEarned());
         }
     }

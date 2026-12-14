@@ -40,9 +40,15 @@ final class PlayerLives extends Behaviour implements Damageable
     #[Tooltip("Seconds between the ship showing and hiding while it blinks.")]
     public float $blinkInterval = 0.08;
 
-    /** Lives left, the one in play included. */
+    /**
+     * Lives left, the one in play included. Setting it, as when a run
+     * carries into the next stage, keeps it between 1 and the most lives.
+     */
     public int $lives {
         get => $this->livesLeft;
+        set {
+            $this->livesLeft = max(1, min($this->maxLives, $value));
+        }
     }
 
     /** Whether hits are ignored right now. */

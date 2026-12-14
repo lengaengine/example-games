@@ -32,6 +32,8 @@ final class StageDirector extends Behaviour
     public int $stageNumber = 1;
     #[Tooltip("On for the last stage: clearing it clears the game.")]
     public bool $finalStage = false;
+    #[Tooltip("Scene of the stage that follows this one. Leave it empty to end the run when this stage is cleared.")]
+    public string $nextStageScene = '';
 
     #[Header("Waves")]
     /** @var array<int, Wave> */

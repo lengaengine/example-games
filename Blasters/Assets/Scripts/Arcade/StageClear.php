@@ -21,7 +21,7 @@ use Lenga\Engine\UI\UIElement;
  * add a panel holding a heading Text and two tally Texts: one for the line
  * names and one, right-aligned, for their values. Assign them in the
  * Inspector. The panel stays hidden until the tally.
- * Once the total has shown it sends {@see RunEnded}.
+ * Once the total has shown it sends {@see StageEnded}.
  */
 final class StageClear extends Behaviour
 {
@@ -43,7 +43,7 @@ final class StageClear extends Behaviour
     public int $noMissBonus = 20000;
 
     #[Header("Afterwards")]
-    #[Tooltip("Seconds the total shows before the high score screen.")]
+    #[Tooltip("Seconds the total shows before the next stage or the high score screen.")]
     public float $returnDelay = 4.0;
 
     private ?ScoreKeeper $scoreKeeper = null;
@@ -95,7 +95,7 @@ final class StageClear extends Behaviour
         $this->showLines($lines);
 
         yield new WaitForSeconds($this->returnDelay);
-        $this->emitEvent(RunEnded::EVENT, new RunEnded(stageCleared: true));
+        $this->emitEvent(StageEnded::EVENT, new StageEnded(cleared: true));
     }
 
     /** @param array<string, string> $lines line names and their values, in order */

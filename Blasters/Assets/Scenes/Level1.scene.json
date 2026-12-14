@@ -3083,6 +3083,9 @@
           "properties": {
             "enemyTag": "Enemy",
             "entryX": 10.5,
+            "finalStage": false,
+            "nextStageScene": "Level2",
+            "stageNumber": 1,
             "waves": [
               {
                 "__className": "Blasters\\Game\\Scripts\\Level\\Wave",
@@ -3437,6 +3440,18 @@
           "enabled": true,
           "id": "behaviour-8",
           "properties": {
+            "gun": {
+              "__lengaRefKind": "Behaviour",
+              "className": "Blasters\\Game\\Scripts\\Weapons\\Gun",
+              "componentSceneId": "behaviour-1",
+              "sceneObjectId": "sprite"
+            },
+            "playerLives": {
+              "__lengaRefKind": "Behaviour",
+              "className": "Blasters\\Game\\Scripts\\Player\\PlayerLives",
+              "componentSceneId": "behaviour-2",
+              "sceneObjectId": "sprite"
+            },
             "resultsScene": "HighScores"
           },
           "type": "Behaviour"
