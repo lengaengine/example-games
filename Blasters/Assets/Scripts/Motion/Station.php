@@ -40,6 +40,10 @@ final class Station extends Behaviour
     public float $bobAmplitude = 0.6;
     #[Tooltip("Full bobs per second.")]
     public float $bobFrequency = 0.2;
+    #[Tooltip("World units it sways left and right of Hold X. With a bob at twice the sway frequency it traces a figure eight.")]
+    public float $swayAmplitude = 0.0;
+    #[Tooltip("Full sways per second.")]
+    public float $swayFrequency = 0.1;
     #[Tooltip("Seconds it holds before leaving. 0 holds until it is destroyed.")]
     public float $holdTime = 0.0;
 
@@ -110,9 +114,14 @@ final class Station extends Behaviour
             return $this->leave();
         }
 
-        $turn = 2.0 * M_PI * $this->bobFrequency;
+        $bobTurn = 2.0 * M_PI * $this->bobFrequency;
+        $swayTurn = 2.0 * M_PI * $this->swayFrequency;
 
-        return new Vector3(0.0, $this->bobAmplitude * $turn * cos($turn * $this->holdAge), 0.0);
+        return new Vector3(
+            $this->swayAmplitude * $swayTurn * cos($swayTurn * $this->holdAge),
+            $this->bobAmplitude * $bobTurn * cos($bobTurn * $this->holdAge),
+            0.0
+        );
     }
 
     private function leave(): Vector3
