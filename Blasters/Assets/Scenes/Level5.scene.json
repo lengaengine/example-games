@@ -1108,7 +1108,7 @@
             }
           },
           "sortOrder": 0,
-          "spritePath": "Assets/Art/UI/boss-health-track.png",
+          "spritePath": "Assets/Art/UI/boss-health-track-plain.png",
           "type": "Image",
           "visible": true
         },
@@ -12636,7 +12636,9 @@
             "carriedByScenery": true,
             "holdTime": 0.0,
             "holdX": 7.2,
-            "leaveSpeed": 3.5
+            "leaveSpeed": 3.5,
+            "swayAmplitude": 0.0,
+            "swayFrequency": 0.1
           },
           "type": "Behaviour"
         },
@@ -14330,7 +14332,9 @@
             "carriedByScenery": true,
             "holdTime": 22.0,
             "holdX": 3.0,
-            "leaveSpeed": 3.5
+            "leaveSpeed": 3.5,
+            "swayAmplitude": 0.0,
+            "swayFrequency": 0.1
           },
           "type": "Behaviour"
         },

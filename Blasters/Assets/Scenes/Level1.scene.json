@@ -1108,7 +1108,7 @@
             }
           },
           "sortOrder": 0,
-          "spritePath": "Assets/Art/UI/boss-health-track.png",
+          "spritePath": "Assets/Art/UI/boss-health-track-plain.png",
           "type": "Image",
           "visible": true
         },
@@ -3622,7 +3622,8 @@
               "x": -7.8,
               "y": -4.1
             },
-            "speed": 10.0
+            "speed": 10.0,
+            "terrainTag": "Terrain"
           },
           "type": "Behaviour"
         },
@@ -4700,7 +4701,7 @@
             "y": 10.0
           },
           "sortingLayer": "Background",
-          "texturePath": "Assets/Art/Backgrounds/backdrop-layer1.png",
+          "texturePath": "Assets/Art/Backgrounds/Stage1/stage1-01-far-stars.png",
           "tileSize": {
             "x": 17.777779,
             "y": 10.0
@@ -4786,7 +4787,7 @@
             "y": 66.666664
           },
           "sortingLayer": "Background",
-          "texturePath": "Assets/Art/Backgrounds/backdrop-layer2.png",
+          "texturePath": "Assets/Art/Backgrounds/Stage1/stage1-02-cosmic-dust.png",
           "tileSize": {
             "x": 118.51852,
             "y": 66.666664
@@ -4843,7 +4844,7 @@
             "y": 33.333332
           },
           "sortingLayer": "Background",
-          "texturePath": "Assets/Art/Backgrounds/backdrop-layer3.png",
+          "texturePath": "Assets/Art/Backgrounds/Stage1/stage1-03-distant-rocks.png",
           "tileSize": {
             "x": 59.25926,
             "y": 33.333332
@@ -4900,7 +4901,7 @@
             "y": 18.181818
           },
           "sortingLayer": "Background",
-          "texturePath": "Assets/Art/Backgrounds/backdrop-layer4.png",
+          "texturePath": "Assets/Art/Backgrounds/Stage1/stage1-04-asteroid-belt.png",
           "tileSize": {
             "x": 32.323235,
             "y": 18.181818
@@ -7786,7 +7787,7 @@
             "x": 0.0,
             "y": 0.0
           },
-          "texturePath": "Assets/Art/Backgrounds/near-dust.png",
+          "texturePath": "Assets/Art/Backgrounds/Stage1/stage1-05-near-dust.png",
           "tileSize": {
             "x": 17.777779,
             "y": 10.0
@@ -7853,7 +7854,7 @@
             "x": 0.0,
             "y": 0.0
           },
-          "texturePath": "Assets/Art/Backgrounds/foreground-silhouettes.png",
+          "texturePath": "Assets/Art/Backgrounds/Stage1/stage1-06-foreground.png",
           "tileSize": {
             "x": 17.777779,
             "y": 10.0

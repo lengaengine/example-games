@@ -237,6 +237,114 @@
       },
       {
         "assetImport": {
+          "assetId": "4493de4cc0afee70be6557dd539ab893",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "61141d50054c20c566c55269606731fd11099a2e3e9bc10af61082dbcbb670ac",
+          "size": 101639,
+          "stamp": "mac:1797365446:354419193"
+        },
+        "path": "Assets/Art/Backgrounds/Stage1/stage1-01-far-stars.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "2de891176c56bbd7ede961961d13fc44",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "1c4e615890495a04ea73d3ff1e10c60462314e6bb814b7ba63846333f29dacf7",
+          "size": 640025,
+          "stamp": "mac:1797365446:355441360"
+        },
+        "path": "Assets/Art/Backgrounds/Stage1/stage1-02-cosmic-dust.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "194c13e96487c3bc9f5cc2e22c4fa63a",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "6e5008cd3a87be889638f7c4a6e2e75d5e23b4d11ffbf28add00ad24c2a18f0f",
+          "size": 103219,
+          "stamp": "mac:1797365446:356107444"
+        },
+        "path": "Assets/Art/Backgrounds/Stage1/stage1-03-distant-rocks.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "7a886e557e7aa86488f2ac086abf6a26",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "f43fa6c74d06d08ec4edcd959eb68aaf5a416673789647b5e721c7b85f8b8f5b",
+          "size": 108102,
+          "stamp": "mac:1797365446:356791903"
+        },
+        "path": "Assets/Art/Backgrounds/Stage1/stage1-04-asteroid-belt.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "c09f5743854cb06692311b3b09069d22",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "84abf2fee1bf48cf616f71fdcc19743968654fefc723b3e4def41025d5fe8419",
+          "size": 7158,
+          "stamp": "mac:1797365446:357297821"
+        },
+        "path": "Assets/Art/Backgrounds/Stage1/stage1-05-near-dust.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "ad62ce9e9b164bb85fe0f97084f00214",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "eac76e482df22e910dabedf670b3e2b20c2648073fd2d299846bdbeac8269bd0",
+          "size": 37441,
+          "stamp": "mac:1797365446:357787279"
+        },
+        "path": "Assets/Art/Backgrounds/Stage1/stage1-06-foreground.png"
+      },
+      {
+        "assetImport": {
           "assetId": "38bbd21781d8a7418ab8cdf7c5e7e581",
           "texture": {
             "alphaIsTransparency": false,
@@ -1173,6 +1281,24 @@
       },
       {
         "assetImport": {
+          "assetId": "7f3b0f0c924cabc83674e98800aef974",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "decd433b1ddd3cc1476e1dfc30406ff8e33250f1ba161d5bce88d9e8ccc7cc2b",
+          "size": 823,
+          "stamp": "mac:1797365446:361067616"
+        },
+        "path": "Assets/Art/UI/boss-health-track-plain.png"
+      },
+      {
+        "assetImport": {
           "assetId": "e8417b0978d98ca377d64f671bbbc49a",
           "texture": {
             "alphaIsTransparency": false,
@@ -1707,7 +1833,7 @@
         "content": {
           "sha256": "eaec792ae577dd9797a006811b9583ddc7e1a60f2981f82a7853f091380b31eb",
           "size": 2428,
-          "stamp": "mac:1797360201:995758954"
+          "stamp": "mac:1797365405:505683755"
         },
         "identity": {
           "assetId": "c67ea4b15268b7e8c3ba42d5eb96c8fe",
@@ -1719,7 +1845,7 @@
         "content": {
           "sha256": "e26ed6e18835f265fd4fe927baeba99b4b9f6d88904fbee09b73f40415baf4a1",
           "size": 4484,
-          "stamp": "mac:1797362328:797856991"
+          "stamp": "mac:1797365405:505945672"
         },
         "identity": {
           "assetId": "d2fe7a1266781e9b4c40bda4dd95a51b",
@@ -1743,7 +1869,7 @@
         "content": {
           "sha256": "1fc9af203e3d121d6025e3a61835dc626defcb8e0f5674c724cf910a4771a794",
           "size": 52425,
-          "stamp": "mac:1797362151:401335283"
+          "stamp": "mac:1797365405:506295630"
         },
         "identity": {
           "assetId": "3f11812f089d33981552f91bcd398a7f",
@@ -1755,7 +1881,7 @@
         "content": {
           "sha256": "0e9a7b323bc4ba2051553e0f08650c41e0130ea18d8116623d51f1408014de05",
           "size": 43416,
-          "stamp": "mac:1797362359:164776741"
+          "stamp": "mac:1797365405:506660798"
         },
         "identity": {
           "assetId": "36d7db909948771bdbdac16e262fe452",
@@ -1863,7 +1989,7 @@
         "content": {
           "sha256": "2e27dc280224b0815c9a09438f8ac38c96feb90e7580fb146cecc7bd42c9e10f",
           "size": 2644,
-          "stamp": "mac:1797360114:767250115"
+          "stamp": "mac:1797365405:506936965"
         },
         "identity": {
           "assetId": "2153be47db0ce49a8468ae75d21817a9",
@@ -1875,7 +2001,7 @@
         "content": {
           "sha256": "b3d8897179a376b4f679f2495d63071c2b1f40641798db30f89f0d12740b8eb7",
           "size": 2620,
-          "stamp": "mac:1797359307:244234595"
+          "stamp": "mac:1797365405:507273090"
         },
         "identity": {
           "assetId": "906bcc101751fcc9987698732da40fca",
@@ -1971,7 +2097,7 @@
         "content": {
           "sha256": "acd17ce7ce9895c3c8cd66c1b63bf16693d9bf2f462370807a1ee0712e9dcb54",
           "size": 61497,
-          "stamp": "mac:1797359307:243660389"
+          "stamp": "mac:1797365405:507614798"
         },
         "identity": {
           "assetId": "916c2bd145ee434fa70465fafeadbeb1",
@@ -2041,9 +2167,9 @@
       },
       {
         "content": {
-          "sha256": "3ddb9b086d00219dd83d6253e256b7fe79ab7dcc4176f86e3c310b24543f501c",
-          "size": 226114,
-          "stamp": "mac:1797350963:62739076"
+          "sha256": "574e7a6a6bca15a3b30fcdd5f2e59832b367578cf2a91df4850a787c21d419ad",
+          "size": 226233,
+          "stamp": "mac:1797365722:606649073"
         },
         "identity": {
           "assetId": "13baba8b90316941f4cccce80d19419d",
@@ -2053,9 +2179,9 @@
       },
       {
         "content": {
-          "sha256": "26cf347266b89104c321ef6ddb75d4f6489e356c587e833bf1b67cb5103fafea",
-          "size": 228090,
-          "stamp": "mac:1797350963:62259536"
+          "sha256": "6931e1672b8cbebb1c1b9eb02e61aa9d9620e35bd5d74895fd8f3b2ede20f8aa",
+          "size": 228133,
+          "stamp": "mac:1797365827:136481236"
         },
         "identity": {
           "assetId": "6e2e317f8db3f4ce9bd73ff4c564ae3b",
@@ -2065,9 +2191,9 @@
       },
       {
         "content": {
-          "sha256": "3295ef6bca36cebbe7ab3ee17eea08b39aa240fdd5c4772919a20a0187758b4c",
-          "size": 370837,
-          "stamp": "mac:1797354438:956032795"
+          "sha256": "9eafe1c5353d909296a7bc99e4040df92d1748da1587e4304e0fadcad9e25cc7",
+          "size": 370911,
+          "stamp": "mac:1797365886:34329569"
         },
         "identity": {
           "assetId": "e821b84ce4855185aa5f6af6879d5d33",
@@ -2077,9 +2203,9 @@
       },
       {
         "content": {
-          "sha256": "ac73ebda190e23f82e594c398245e47d91aaf28efa4f6fac37cff379f69c22dd",
-          "size": 265206,
-          "stamp": "mac:1797359459:566709703"
+          "sha256": "2c9309bdbe9df7f4c7c2d6f2b0f6a06f1285ec9ea1075d892b7303caaad7f73c",
+          "size": 265212,
+          "stamp": "mac:1797365944:505474369"
         },
         "identity": {
           "assetId": "eca0224f4131d5ecd84837d096973d9c",
@@ -2091,7 +2217,7 @@
         "content": {
           "sha256": "a8a43d9a09f2a00ab27e6ab6207cf88c17bfc1adce2e9474f2cc09b681f2e90d",
           "size": 431361,
-          "stamp": "mac:1797363009:152684456"
+          "stamp": "mac:1797365405:509266592"
         },
         "identity": {
           "assetId": "bc5ea037b52003a6326b788e4390f58d",
@@ -2571,7 +2697,7 @@
         "content": {
           "sha256": "d5051fd7aef9d5f1887e98d2c2732b95118f7fb33e757967eb8ae0048631e864",
           "size": 4464,
-          "stamp": "mac:1797358916:374681719"
+          "stamp": "mac:1797365405:509799509"
         },
         "identity": {
           "assetId": "69b0abaa6e587c0fb4874c796849d541",
@@ -2595,7 +2721,7 @@
         "content": {
           "sha256": "311077bc94a9148a33d9646f000003fa996c6852fe4ac0b1b64c987df24d974d",
           "size": 992,
-          "stamp": "mac:1797358920:622731663"
+          "stamp": "mac:1797365405:510032217"
         },
         "identity": {
           "assetId": "cee3f6f9ed8e0a429f06dbea9a286eaa",
@@ -2607,7 +2733,7 @@
         "content": {
           "sha256": "0ae7e371422f995c759cf0b6fd338da451796c71f3b87c0827927ea9762cd2d7",
           "size": 5005,
-          "stamp": "mac:1797361106:338420322"
+          "stamp": "mac:1797365405:510313009"
         },
         "identity": {
           "assetId": "f54986bce8682771a38c807af5530150",
@@ -2667,7 +2793,7 @@
         "content": {
           "sha256": "ed45f19c64a2ab5b07b4f6a984185d6861e27127669927516bd8072cb4badf31",
           "size": 5234,
-          "stamp": "mac:1797358946:319473284"
+          "stamp": "mac:1797365405:510616510"
         },
         "identity": {
           "assetId": "afc59ee72dbe090aa72246b0e282639e",
@@ -2679,7 +2805,7 @@
         "content": {
           "sha256": "b8fb2622821eb2a0a7379d48639fa29ebb21d5029a2bd08da18432d33c8a99cf",
           "size": 440,
-          "stamp": "mac:1797358939:496838455"
+          "stamp": "mac:1797365405:510849593"
         },
         "identity": {
           "assetId": "229dd2d8d4103ce856c6eae744240731",
@@ -2691,7 +2817,7 @@
         "content": {
           "sha256": "0ed7a94a144bde57a2036779b43d59d09a22c2a6d7b4c1884da79a19d46f48c0",
           "size": 6083,
-          "stamp": "mac:1797359358:812832802"
+          "stamp": "mac:1797365405:511460135"
         },
         "identity": {
           "assetId": "483dcc136c22d371c6f570b4ed2934fb",
@@ -2703,7 +2829,7 @@
         "content": {
           "sha256": "a980a4489062f55c010cb8377d5f3824691b1a87a9ac36ec664d8404a3ca53ab",
           "size": 494,
-          "stamp": "mac:1797359358:813007134"
+          "stamp": "mac:1797365405:511629594"
         },
         "identity": {
           "assetId": "589afad5f1b4e3137a6f9855e54df2a6",
@@ -2715,7 +2841,7 @@
         "content": {
           "sha256": "5d7f61314850f8b28dc84ed030bcdbced76025f174296271e68b8842fb133fad",
           "size": 6516,
-          "stamp": "mac:1797363260:106315220"
+          "stamp": "mac:1797365405:511888053"
         },
         "identity": {
           "assetId": "b123e074d1a81495062cb2eacea92344",
@@ -2919,7 +3045,7 @@
         "content": {
           "sha256": "543ca1a054f083ebe3af2bdd52736de0952d67b22cdf0da29779583fb65a6667",
           "size": 1987,
-          "stamp": "mac:1797363234:600806955"
+          "stamp": "mac:1797365405:512118386"
         },
         "identity": {
           "assetId": "c119563cf1c3dc1d2bb3f3c6ac26ed0b",
@@ -2943,7 +3069,7 @@
         "content": {
           "sha256": "6d1423fe8543c39cbfc7ff531084cb034a5b07fa89810901b90eb18749750aa6",
           "size": 5667,
-          "stamp": "mac:1797364773:288563261"
+          "stamp": "mac:1797365405:512377886"
         },
         "identity": {
           "assetId": "cc1e3c4fe3915e6459bf3e6d3e8a3d38",
@@ -2965,9 +3091,9 @@
       },
       {
         "content": {
-          "sha256": "0badad3b557280d30fb57806f0ec5d9599a95b63ecdc11fedd7aa808add3269f",
-          "size": 4582,
-          "stamp": "mac:1797363225:510658179"
+          "sha256": "50641a66593bf02ea133276e65031c702b5d371b04ae9e6a7183f4ea5d7f6468",
+          "size": 5296,
+          "stamp": "mac:1797365470:807713076"
         },
         "identity": {
           "assetId": "0548904b649402de97df876e7978f9b8",
@@ -2991,7 +3117,7 @@
         "content": {
           "sha256": "6e464885449b9a71b4d08d97e082f5eae8a330fc41c75012d374668abc7bef13",
           "size": 5710,
-          "stamp": "mac:1797358968:108722148"
+          "stamp": "mac:1797365405:512881678"
         },
         "identity": {
           "assetId": "3c2dde78012e28e5ebc408c2770b57f7",
@@ -3003,7 +3129,7 @@
         "content": {
           "sha256": "086075a96f951fdc06a7b56cfb62bcc3e7fe01460fab3369a1b6440f66b64d92",
           "size": 514,
-          "stamp": "mac:1797358968:105060454"
+          "stamp": "mac:1797365405:513105220"
         },
         "identity": {
           "assetId": "322ee86a54f471b0b6b06a0ffbb0e602",

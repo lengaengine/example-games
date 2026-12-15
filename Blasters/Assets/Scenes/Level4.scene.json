@@ -1108,7 +1108,7 @@
             }
           },
           "sortOrder": 0,
-          "spritePath": "Assets/Art/UI/boss-health-track.png",
+          "spritePath": "Assets/Art/UI/boss-health-track-plain.png",
           "type": "Image",
           "visible": true
         },
