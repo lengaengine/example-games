@@ -3091,7 +3091,7 @@
             "enemyTag": "Enemy",
             "entryX": 10.5,
             "finalStage": false,
-            "nextStageScene": "",
+            "nextStageScene": "Level4",
             "stageNumber": 3,
             "waves": [
               {
@@ -3798,7 +3798,8 @@
               "x": -7.8,
               "y": -4.1
             },
-            "speed": 10.0
+            "speed": 10.0,
+            "terrainTag": "Terrain"
           },
           "type": "Behaviour"
         },

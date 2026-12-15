@@ -52,6 +52,16 @@
             },
             {
                 "enabled": true,
+                "name": "Level4",
+                "path": {
+                    "__lengaAssetReference": 1,
+                    "assetId": "eca0224f4131d5ecd84837d096973d9c",
+                    "assetKind": "Scene",
+                    "assetPath": "Assets/Scenes/Level4.scene.json"
+                }
+            },
+            {
+                "enabled": true,
                 "name": "HighScores",
                 "path": {
                     "__lengaAssetReference": 1,

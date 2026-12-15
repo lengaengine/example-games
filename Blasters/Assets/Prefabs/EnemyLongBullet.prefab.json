@@ -32,7 +32,7 @@
           "flipY": false,
           "id": "spriterenderer",
           "materialPaths": [],
-          "orderInLayer": 0,
+          "orderInLayer": 4,
           "pivot": {
             "x": 0.5,
             "y": 0.5
@@ -95,6 +95,7 @@
           "enabled": true,
           "id": "behaviour",
           "properties": {
+            "blockedByTag": "Terrain",
             "clearable": true,
             "damage": 1,
             "direction": {

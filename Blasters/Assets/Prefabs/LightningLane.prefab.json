@@ -1,0 +1,111 @@
+{
+  "prefab": {
+    "name": "LightningLane",
+    "rootGameObject": {
+      "active": true,
+      "children": [],
+      "components": [
+        {
+          "id": "transform",
+          "localEulerAngles": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localPosition": {
+            "x": 42.0,
+            "y": 2.2,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 10.0,
+            "y": 0.9,
+            "z": 1.0
+          },
+          "type": "Transform"
+        },
+        {
+          "bodyType": "Kinematic",
+          "collisionDetection": "Discrete",
+          "enabled": true,
+          "freezeRotation": false,
+          "gravityScale": 1.0,
+          "id": "rigidbody2d",
+          "interpolation": "None",
+          "linearDrag": 0.0,
+          "type": "Rigidbody2D",
+          "useGravity": false,
+          "velocity": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          }
+        },
+        {
+          "enabled": true,
+          "id": "boxcollider2d",
+          "isTrigger": true,
+          "materialPath": "",
+          "offset": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "size": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 0.0
+          },
+          "type": "BoxCollider2D"
+        },
+        {
+          "class": "Blasters\\Game\\Scripts\\Hazards\\LightningLane",
+          "enabled": true,
+          "id": "behaviour",
+          "properties": {
+            "activeFromX": 8.5,
+            "blinkInterval": 0.125,
+            "boltColor": {
+              "a": 240,
+              "b": 255,
+              "g": 244,
+              "r": 230
+            },
+            "despawnX": -14.0,
+            "firstDelay": 0.0,
+            "playerTag": "Player",
+            "quietSeconds": 2.4,
+            "repeats": true,
+            "strikeSeconds": 0.6,
+            "warningColor": {
+              "a": 160,
+              "b": 48,
+              "g": 48,
+              "r": 255
+            },
+            "warningSeconds": 1.0
+          },
+          "type": "Behaviour"
+        },
+        {
+          "color": "#FFFFFF",
+          "enabled": true,
+          "id": "rectanglerenderer",
+          "materialPaths": [],
+          "orderInLayer": 3,
+          "receive2DShadows": false,
+          "size": {
+            "x": 1.0,
+            "y": 1.0
+          },
+          "sortingLayer": "Default",
+          "type": "RectangleRenderer"
+        }
+      ],
+      "layer": 0,
+      "name": "Lightning Lane",
+      "tag": "Untagged"
+    },
+    "version": 5
+  }
+}
