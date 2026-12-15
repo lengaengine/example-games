@@ -1,0 +1,883 @@
+{
+  "prefab": {
+    "name": "PopcornFighter",
+    "rootGameObject": {
+      "active": true,
+      "children": [
+        {
+          "active": true,
+          "children": [],
+          "components": [
+            {
+              "id": "transform",
+              "localEulerAngles": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "localPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "localScale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+              },
+              "type": "Transform"
+            },
+            {
+              "color": "#C04A20",
+              "drawMode": "Simple",
+              "enabled": true,
+              "flipX": false,
+              "flipY": false,
+              "id": "spriterenderer",
+              "materialPaths": [],
+              "orderInLayer": 0,
+              "pivot": {
+                "x": 0.5,
+                "y": 0.5
+              },
+              "receive2DShadows": false,
+              "repeatForever": {
+                "x": false,
+                "y": false
+              },
+              "size": {
+                "x": 1.0,
+                "y": 0.89
+              },
+              "sortingLayer": "Default",
+              "sourceRect": {
+                "height": 0.0,
+                "width": 0.0,
+                "x": 0.0,
+                "y": 0.0
+              },
+              "texturePath": "Assets/Art/Asteroids/asteroid-small.png",
+              "tileSize": {
+                "x": 1.0,
+                "y": 1.0
+              },
+              "type": "SpriteRenderer"
+            },
+            {
+              "bodyType": "Kinematic",
+              "collisionDetection": "Discrete",
+              "enabled": true,
+              "freezeRotation": false,
+              "gravityScale": 1.0,
+              "id": "rigidbody2d",
+              "interpolation": "None",
+              "linearDrag": 0.0,
+              "type": "Rigidbody2D",
+              "useGravity": false,
+              "velocity": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              }
+            },
+            {
+              "enabled": true,
+              "id": "circlecollider2d",
+              "isTrigger": false,
+              "materialPath": "",
+              "offset": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.42,
+              "type": "CircleCollider2D"
+            },
+            {
+              "class": "Blasters\\Game\\Scripts\\Enemies\\Enemy",
+              "enabled": true,
+              "id": "behaviour",
+              "properties": {
+                "amplitude": 1.2,
+                "contactDamage": 1,
+                "despawnX": -11.0,
+                "drift": null,
+                "drop": null,
+                "firesRevenge": false,
+                "frequency": 0.5,
+                "guardedByParts": false,
+                "health": 2,
+                "pattern": "none",
+                "playerTag": "Player",
+                "removeOnDefeat": true,
+                "scoreValue": 100,
+                "speed": 0.0,
+                "survivesContact": false
+              },
+              "type": "Behaviour"
+            },
+            {
+              "class": "Blasters\\Game\\Scripts\\Motion\\Spin",
+              "enabled": true,
+              "id": "behaviour-1",
+              "properties": {
+                "maxDegreesPerSecond": 90.0,
+                "minDegreesPerSecond": 20.0
+              },
+              "type": "Behaviour"
+            },
+            {
+              "class": "Blasters\\Game\\Scripts\\Enemies\\DefeatEffect",
+              "enabled": true,
+              "id": "behaviour-2",
+              "properties": {
+                "effect": {
+                  "__lengaAssetReference": 1,
+                  "__lengaRefKind": "PrefabAsset",
+                  "assetId": "0af4da1b9365dcede182a3d431bc6679",
+                  "assetKind": "Prefab",
+                  "assetPath": "Assets/Prefabs/Explosion.prefab.json",
+                  "name": "Explosion"
+                }
+              },
+              "type": "Behaviour"
+            },
+            {
+              "class": "Blasters\\Game\\Scripts\\Enemies\\DefeatEffect",
+              "enabled": true,
+              "id": "behaviour-3",
+              "properties": {
+                "effect": {
+                  "__lengaRefKind": "PrefabAsset",
+                  "assetPath": "Assets/Prefabs/AsteroidDebris.prefab.json",
+                  "name": "AsteroidDebris"
+                }
+              },
+              "type": "Behaviour"
+            }
+          ],
+          "layer": 0,
+          "name": "Worm Segment",
+          "tag": "Enemy"
+        },
+        {
+          "active": true,
+          "children": [],
+          "components": [
+            {
+              "id": "transform",
+              "localEulerAngles": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "localPosition": {
+                "x": 0.7,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "localScale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+              },
+              "type": "Transform"
+            },
+            {
+              "color": "#C04A20",
+              "drawMode": "Simple",
+              "enabled": true,
+              "flipX": false,
+              "flipY": false,
+              "id": "spriterenderer",
+              "materialPaths": [],
+              "orderInLayer": 0,
+              "pivot": {
+                "x": 0.5,
+                "y": 0.5
+              },
+              "receive2DShadows": false,
+              "repeatForever": {
+                "x": false,
+                "y": false
+              },
+              "size": {
+                "x": 1.0,
+                "y": 0.89
+              },
+              "sortingLayer": "Default",
+              "sourceRect": {
+                "height": 0.0,
+                "width": 0.0,
+                "x": 0.0,
+                "y": 0.0
+              },
+              "texturePath": "Assets/Art/Asteroids/asteroid-small.png",
+              "tileSize": {
+                "x": 1.0,
+                "y": 1.0
+              },
+              "type": "SpriteRenderer"
+            },
+            {
+              "bodyType": "Kinematic",
+              "collisionDetection": "Discrete",
+              "enabled": true,
+              "freezeRotation": false,
+              "gravityScale": 1.0,
+              "id": "rigidbody2d",
+              "interpolation": "None",
+              "linearDrag": 0.0,
+              "type": "Rigidbody2D",
+              "useGravity": false,
+              "velocity": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              }
+            },
+            {
+              "enabled": true,
+              "id": "circlecollider2d",
+              "isTrigger": false,
+              "materialPath": "",
+              "offset": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.42,
+              "type": "CircleCollider2D"
+            },
+            {
+              "class": "Blasters\\Game\\Scripts\\Enemies\\Enemy",
+              "enabled": true,
+              "id": "behaviour",
+              "properties": {
+                "amplitude": 1.2,
+                "contactDamage": 1,
+                "despawnX": -11.0,
+                "drift": null,
+                "drop": null,
+                "firesRevenge": false,
+                "frequency": 0.5,
+                "guardedByParts": false,
+                "health": 2,
+                "pattern": "none",
+                "playerTag": "Player",
+                "removeOnDefeat": true,
+                "scoreValue": 100,
+                "speed": 0.0,
+                "survivesContact": false
+              },
+              "type": "Behaviour"
+            },
+            {
+              "class": "Blasters\\Game\\Scripts\\Motion\\Spin",
+              "enabled": true,
+              "id": "behaviour-1",
+              "properties": {
+                "maxDegreesPerSecond": 90.0,
+                "minDegreesPerSecond": 20.0
+              },
+              "type": "Behaviour"
+            },
+            {
+              "class": "Blasters\\Game\\Scripts\\Enemies\\DefeatEffect",
+              "enabled": true,
+              "id": "behaviour-2",
+              "properties": {
+                "effect": {
+                  "__lengaAssetReference": 1,
+                  "__lengaRefKind": "PrefabAsset",
+                  "assetId": "0af4da1b9365dcede182a3d431bc6679",
+                  "assetKind": "Prefab",
+                  "assetPath": "Assets/Prefabs/Explosion.prefab.json",
+                  "name": "Explosion"
+                }
+              },
+              "type": "Behaviour"
+            },
+            {
+              "class": "Blasters\\Game\\Scripts\\Enemies\\DefeatEffect",
+              "enabled": true,
+              "id": "behaviour-3",
+              "properties": {
+                "effect": {
+                  "__lengaRefKind": "PrefabAsset",
+                  "assetPath": "Assets/Prefabs/AsteroidDebris.prefab.json",
+                  "name": "AsteroidDebris"
+                }
+              },
+              "type": "Behaviour"
+            }
+          ],
+          "layer": 0,
+          "name": "Worm Segment #1",
+          "tag": "Enemy"
+        },
+        {
+          "active": true,
+          "children": [],
+          "components": [
+            {
+              "id": "transform",
+              "localEulerAngles": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "localPosition": {
+                "x": 1.4,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "localScale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+              },
+              "type": "Transform"
+            },
+            {
+              "color": "#C04A20",
+              "drawMode": "Simple",
+              "enabled": true,
+              "flipX": false,
+              "flipY": false,
+              "id": "spriterenderer",
+              "materialPaths": [],
+              "orderInLayer": 0,
+              "pivot": {
+                "x": 0.5,
+                "y": 0.5
+              },
+              "receive2DShadows": false,
+              "repeatForever": {
+                "x": false,
+                "y": false
+              },
+              "size": {
+                "x": 1.0,
+                "y": 0.89
+              },
+              "sortingLayer": "Default",
+              "sourceRect": {
+                "height": 0.0,
+                "width": 0.0,
+                "x": 0.0,
+                "y": 0.0
+              },
+              "texturePath": "Assets/Art/Asteroids/asteroid-small.png",
+              "tileSize": {
+                "x": 1.0,
+                "y": 1.0
+              },
+              "type": "SpriteRenderer"
+            },
+            {
+              "bodyType": "Kinematic",
+              "collisionDetection": "Discrete",
+              "enabled": true,
+              "freezeRotation": false,
+              "gravityScale": 1.0,
+              "id": "rigidbody2d",
+              "interpolation": "None",
+              "linearDrag": 0.0,
+              "type": "Rigidbody2D",
+              "useGravity": false,
+              "velocity": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              }
+            },
+            {
+              "enabled": true,
+              "id": "circlecollider2d",
+              "isTrigger": false,
+              "materialPath": "",
+              "offset": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.42,
+              "type": "CircleCollider2D"
+            },
+            {
+              "class": "Blasters\\Game\\Scripts\\Enemies\\Enemy",
+              "enabled": true,
+              "id": "behaviour",
+              "properties": {
+                "amplitude": 1.2,
+                "contactDamage": 1,
+                "despawnX": -11.0,
+                "drift": null,
+                "drop": null,
+                "firesRevenge": false,
+                "frequency": 0.5,
+                "guardedByParts": false,
+                "health": 2,
+                "pattern": "none",
+                "playerTag": "Player",
+                "removeOnDefeat": true,
+                "scoreValue": 100,
+                "speed": 0.0,
+                "survivesContact": false
+              },
+              "type": "Behaviour"
+            },
+            {
+              "class": "Blasters\\Game\\Scripts\\Motion\\Spin",
+              "enabled": true,
+              "id": "behaviour-1",
+              "properties": {
+                "maxDegreesPerSecond": 90.0,
+                "minDegreesPerSecond": 20.0
+              },
+              "type": "Behaviour"
+            },
+            {
+              "class": "Blasters\\Game\\Scripts\\Enemies\\DefeatEffect",
+              "enabled": true,
+              "id": "behaviour-2",
+              "properties": {
+                "effect": {
+                  "__lengaAssetReference": 1,
+                  "__lengaRefKind": "PrefabAsset",
+                  "assetId": "0af4da1b9365dcede182a3d431bc6679",
+                  "assetKind": "Prefab",
+                  "assetPath": "Assets/Prefabs/Explosion.prefab.json",
+                  "name": "Explosion"
+                }
+              },
+              "type": "Behaviour"
+            },
+            {
+              "class": "Blasters\\Game\\Scripts\\Enemies\\DefeatEffect",
+              "enabled": true,
+              "id": "behaviour-3",
+              "properties": {
+                "effect": {
+                  "__lengaRefKind": "PrefabAsset",
+                  "assetPath": "Assets/Prefabs/AsteroidDebris.prefab.json",
+                  "name": "AsteroidDebris"
+                }
+              },
+              "type": "Behaviour"
+            }
+          ],
+          "layer": 0,
+          "name": "Worm Segment #2",
+          "tag": "Enemy"
+        },
+        {
+          "active": true,
+          "children": [],
+          "components": [
+            {
+              "id": "transform",
+              "localEulerAngles": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "localPosition": {
+                "x": 2.1,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "localScale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+              },
+              "type": "Transform"
+            },
+            {
+              "color": "#C04A20",
+              "drawMode": "Simple",
+              "enabled": true,
+              "flipX": false,
+              "flipY": false,
+              "id": "spriterenderer",
+              "materialPaths": [],
+              "orderInLayer": 0,
+              "pivot": {
+                "x": 0.5,
+                "y": 0.5
+              },
+              "receive2DShadows": false,
+              "repeatForever": {
+                "x": false,
+                "y": false
+              },
+              "size": {
+                "x": 1.0,
+                "y": 0.89
+              },
+              "sortingLayer": "Default",
+              "sourceRect": {
+                "height": 0.0,
+                "width": 0.0,
+                "x": 0.0,
+                "y": 0.0
+              },
+              "texturePath": "Assets/Art/Asteroids/asteroid-small.png",
+              "tileSize": {
+                "x": 1.0,
+                "y": 1.0
+              },
+              "type": "SpriteRenderer"
+            },
+            {
+              "bodyType": "Kinematic",
+              "collisionDetection": "Discrete",
+              "enabled": true,
+              "freezeRotation": false,
+              "gravityScale": 1.0,
+              "id": "rigidbody2d",
+              "interpolation": "None",
+              "linearDrag": 0.0,
+              "type": "Rigidbody2D",
+              "useGravity": false,
+              "velocity": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              }
+            },
+            {
+              "enabled": true,
+              "id": "circlecollider2d",
+              "isTrigger": false,
+              "materialPath": "",
+              "offset": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.42,
+              "type": "CircleCollider2D"
+            },
+            {
+              "class": "Blasters\\Game\\Scripts\\Enemies\\Enemy",
+              "enabled": true,
+              "id": "behaviour",
+              "properties": {
+                "amplitude": 1.2,
+                "contactDamage": 1,
+                "despawnX": -11.0,
+                "drift": null,
+                "drop": null,
+                "firesRevenge": false,
+                "frequency": 0.5,
+                "guardedByParts": false,
+                "health": 2,
+                "pattern": "none",
+                "playerTag": "Player",
+                "removeOnDefeat": true,
+                "scoreValue": 100,
+                "speed": 0.0,
+                "survivesContact": false
+              },
+              "type": "Behaviour"
+            },
+            {
+              "class": "Blasters\\Game\\Scripts\\Motion\\Spin",
+              "enabled": true,
+              "id": "behaviour-1",
+              "properties": {
+                "maxDegreesPerSecond": 90.0,
+                "minDegreesPerSecond": 20.0
+              },
+              "type": "Behaviour"
+            },
+            {
+              "class": "Blasters\\Game\\Scripts\\Enemies\\DefeatEffect",
+              "enabled": true,
+              "id": "behaviour-2",
+              "properties": {
+                "effect": {
+                  "__lengaAssetReference": 1,
+                  "__lengaRefKind": "PrefabAsset",
+                  "assetId": "0af4da1b9365dcede182a3d431bc6679",
+                  "assetKind": "Prefab",
+                  "assetPath": "Assets/Prefabs/Explosion.prefab.json",
+                  "name": "Explosion"
+                }
+              },
+              "type": "Behaviour"
+            },
+            {
+              "class": "Blasters\\Game\\Scripts\\Enemies\\DefeatEffect",
+              "enabled": true,
+              "id": "behaviour-3",
+              "properties": {
+                "effect": {
+                  "__lengaRefKind": "PrefabAsset",
+                  "assetPath": "Assets/Prefabs/AsteroidDebris.prefab.json",
+                  "name": "AsteroidDebris"
+                }
+              },
+              "type": "Behaviour"
+            }
+          ],
+          "layer": 0,
+          "name": "Worm Segment #3",
+          "tag": "Enemy"
+        },
+        {
+          "active": true,
+          "children": [],
+          "components": [
+            {
+              "id": "transform",
+              "localEulerAngles": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "localPosition": {
+                "x": 2.8,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "localScale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+              },
+              "type": "Transform"
+            },
+            {
+              "color": "#C04A20",
+              "drawMode": "Simple",
+              "enabled": true,
+              "flipX": false,
+              "flipY": false,
+              "id": "spriterenderer",
+              "materialPaths": [],
+              "orderInLayer": 0,
+              "pivot": {
+                "x": 0.5,
+                "y": 0.5
+              },
+              "receive2DShadows": false,
+              "repeatForever": {
+                "x": false,
+                "y": false
+              },
+              "size": {
+                "x": 1.0,
+                "y": 0.89
+              },
+              "sortingLayer": "Default",
+              "sourceRect": {
+                "height": 0.0,
+                "width": 0.0,
+                "x": 0.0,
+                "y": 0.0
+              },
+              "texturePath": "Assets/Art/Asteroids/asteroid-small.png",
+              "tileSize": {
+                "x": 1.0,
+                "y": 1.0
+              },
+              "type": "SpriteRenderer"
+            },
+            {
+              "bodyType": "Kinematic",
+              "collisionDetection": "Discrete",
+              "enabled": true,
+              "freezeRotation": false,
+              "gravityScale": 1.0,
+              "id": "rigidbody2d",
+              "interpolation": "None",
+              "linearDrag": 0.0,
+              "type": "Rigidbody2D",
+              "useGravity": false,
+              "velocity": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              }
+            },
+            {
+              "enabled": true,
+              "id": "circlecollider2d",
+              "isTrigger": false,
+              "materialPath": "",
+              "offset": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.42,
+              "type": "CircleCollider2D"
+            },
+            {
+              "class": "Blasters\\Game\\Scripts\\Enemies\\Enemy",
+              "enabled": true,
+              "id": "behaviour",
+              "properties": {
+                "amplitude": 1.2,
+                "contactDamage": 1,
+                "despawnX": -11.0,
+                "drift": null,
+                "drop": null,
+                "firesRevenge": false,
+                "frequency": 0.5,
+                "guardedByParts": false,
+                "health": 2,
+                "pattern": "none",
+                "playerTag": "Player",
+                "removeOnDefeat": true,
+                "scoreValue": 100,
+                "speed": 0.0,
+                "survivesContact": false
+              },
+              "type": "Behaviour"
+            },
+            {
+              "class": "Blasters\\Game\\Scripts\\Motion\\Spin",
+              "enabled": true,
+              "id": "behaviour-1",
+              "properties": {
+                "maxDegreesPerSecond": 90.0,
+                "minDegreesPerSecond": 20.0
+              },
+              "type": "Behaviour"
+            },
+            {
+              "class": "Blasters\\Game\\Scripts\\Enemies\\DefeatEffect",
+              "enabled": true,
+              "id": "behaviour-2",
+              "properties": {
+                "effect": {
+                  "__lengaAssetReference": 1,
+                  "__lengaRefKind": "PrefabAsset",
+                  "assetId": "0af4da1b9365dcede182a3d431bc6679",
+                  "assetKind": "Prefab",
+                  "assetPath": "Assets/Prefabs/Explosion.prefab.json",
+                  "name": "Explosion"
+                }
+              },
+              "type": "Behaviour"
+            },
+            {
+              "class": "Blasters\\Game\\Scripts\\Enemies\\DefeatEffect",
+              "enabled": true,
+              "id": "behaviour-3",
+              "properties": {
+                "effect": {
+                  "__lengaRefKind": "PrefabAsset",
+                  "assetPath": "Assets/Prefabs/AsteroidDebris.prefab.json",
+                  "name": "AsteroidDebris"
+                }
+              },
+              "type": "Behaviour"
+            }
+          ],
+          "layer": 0,
+          "name": "Worm Segment #4",
+          "tag": "Enemy"
+        }
+      ],
+      "components": [
+        {
+          "id": "transform",
+          "localEulerAngles": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localPosition": {
+            "x": -2.418472,
+            "y": 1.0,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "type": "Transform"
+        },
+        {
+          "bodyType": "Kinematic",
+          "collisionDetection": "Discrete",
+          "enabled": true,
+          "freezeRotation": false,
+          "gravityScale": 1.0,
+          "id": "rigidbody2d",
+          "interpolation": "None",
+          "linearDrag": 0.0,
+          "type": "Rigidbody2D",
+          "useGravity": false,
+          "velocity": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          }
+        },
+        {
+          "class": "Blasters\\Game\\Scripts\\Enemies\\Enemy",
+          "enabled": true,
+          "id": "behaviour",
+          "properties": {
+            "amplitude": 1.2,
+            "contactDamage": 1,
+            "despawnX": -18.0,
+            "drift": null,
+            "drop": null,
+            "firesRevenge": true,
+            "frequency": 0.5,
+            "guardedByParts": false,
+            "health": 1,
+            "pattern": "sine",
+            "playerTag": "Player",
+            "removeOnDefeat": true,
+            "scoreValue": 100,
+            "speed": 4.0,
+            "survivesContact": false
+          },
+          "type": "Behaviour"
+        },
+        {
+          "class": "Blasters\\Game\\Scripts\\Enemies\\DefeatEffect",
+          "enabled": true,
+          "id": "behaviour-1",
+          "properties": {
+            "effect": {
+              "__lengaAssetReference": 1,
+              "__lengaRefKind": "PrefabAsset",
+              "assetId": "0af4da1b9365dcede182a3d431bc6679",
+              "assetKind": "Prefab",
+              "assetPath": "Assets/Prefabs/Explosion.prefab.json",
+              "name": "Explosion"
+            }
+          },
+          "type": "Behaviour"
+        },
+        {
+          "class": "Blasters\\Game\\Scripts\\Motion\\SegmentTrail",
+          "enabled": true,
+          "id": "behaviour-2",
+          "properties": {
+            "leadGap": 0.0,
+            "removedWithLastSegment": true,
+            "spacing": 0.7,
+            "trailDirection": null
+          },
+          "type": "Behaviour"
+        }
+      ],
+      "layer": 0,
+      "name": "Magma Worm",
+      "tag": "Enemy"
+    },
+    "version": 5
+  }
+}

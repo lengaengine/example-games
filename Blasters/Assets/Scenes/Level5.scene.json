@@ -3091,7 +3091,7 @@
             "enemyTag": "Enemy",
             "entryX": 10.5,
             "finalStage": false,
-            "nextStageScene": "",
+            "nextStageScene": "Level6",
             "stageNumber": 5,
             "waves": [
               {

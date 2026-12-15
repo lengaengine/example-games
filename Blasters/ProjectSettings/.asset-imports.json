@@ -1999,6 +1999,30 @@
       },
       {
         "content": {
+          "sha256": "0a3b9e8bdce832a77b191de32ae37e6484fb33a6f9178b997f4e5504247fa6e8",
+          "size": 4549,
+          "stamp": "mac:1797366214:576239705"
+        },
+        "identity": {
+          "assetId": "a3cf4e08da143ae675396a76c1ba6be8",
+          "type": "Prefab"
+        },
+        "path": "Assets/Prefabs/LavaRock.prefab.json"
+      },
+      {
+        "content": {
+          "sha256": "7b0b71d041b298d50b997b5facb042b0c97c7291340633991f5fa8a8da1f199d",
+          "size": 2487,
+          "stamp": "mac:1797366415:809020754"
+        },
+        "identity": {
+          "assetId": "5f0fe167e5d5840bff863740b8a10541",
+          "type": "Prefab"
+        },
+        "path": "Assets/Prefabs/LavaVent.prefab.json"
+      },
+      {
+        "content": {
           "sha256": "b3d8897179a376b4f679f2495d63071c2b1f40641798db30f89f0d12740b8eb7",
           "size": 2620,
           "stamp": "mac:1797365405:507273090"
@@ -2008,6 +2032,30 @@
           "type": "Prefab"
         },
         "path": "Assets/Prefabs/LightningLane.prefab.json"
+      },
+      {
+        "content": {
+          "sha256": "047fa3363e8133ec6c8b6e050420e1e772e257fb771569cd4da1eda0c60a7ecc",
+          "size": 26459,
+          "stamp": "mac:1797370387:247448106"
+        },
+        "identity": {
+          "assetId": "76bb1aa561a2a62b72368e31dd3126cd",
+          "type": "Prefab"
+        },
+        "path": "Assets/Prefabs/MagmaWorm.prefab.json"
+      },
+      {
+        "content": {
+          "sha256": "ee607b1b3fc8f5f3f4d0b503eb0d03369e03afa8a18231db5be27472d001a087",
+          "size": 77906,
+          "stamp": "mac:1797371849:365358412"
+        },
+        "identity": {
+          "assetId": "85cd6a2d01dd5a1dcd4bce1f9eb7472d",
+          "type": "Prefab"
+        },
+        "path": "Assets/Prefabs/MagmaWyrm.prefab.json"
       },
       {
         "content": {
@@ -2032,6 +2080,18 @@
           "type": "Prefab"
         },
         "path": "Assets/Prefabs/Mine.prefab.json"
+      },
+      {
+        "content": {
+          "sha256": "52b0df4d0b63e6990b33ae5e34b41ce36fcf0b2b625d0852721080b9084f0ac5",
+          "size": 43523,
+          "stamp": "mac:1797371000:828020203"
+        },
+        "identity": {
+          "assetId": "fe5570378d42ce1271cd90d71765595c",
+          "type": "Prefab"
+        },
+        "path": "Assets/Prefabs/MiningBarge.prefab.json"
       },
       {
         "content": {
@@ -2155,6 +2215,42 @@
       },
       {
         "content": {
+          "sha256": "cdc915229730424b58963e1e323b36ec58e738f20b0701240e203c8e0c336cc0",
+          "size": 4253,
+          "stamp": "mac:1797370036:49275582"
+        },
+        "identity": {
+          "assetId": "7bb20f5b582789737ce063f173cf37fe",
+          "type": "Prefab"
+        },
+        "path": "Assets/Prefabs/WormSegment.prefab.json"
+      },
+      {
+        "content": {
+          "sha256": "0cb8c190bc930ea408bd3616e212753404df3a905c560f0b3f004786a11b5fa4",
+          "size": 4806,
+          "stamp": "mac:1797371343:237179871"
+        },
+        "identity": {
+          "assetId": "16284d77c3268dc156afbd93388d2e5a",
+          "type": "Prefab"
+        },
+        "path": "Assets/Prefabs/WyrmGunSegment.prefab.json"
+      },
+      {
+        "content": {
+          "sha256": "59ab5c364e21038d2f8bb4fc307cb385dd572520cbd5e1fd536339468bf01ae2",
+          "size": 3965,
+          "stamp": "mac:1797371234:435528179"
+        },
+        "identity": {
+          "assetId": "4ec5e1de29475af3b0d9e5af98256a98",
+          "type": "Prefab"
+        },
+        "path": "Assets/Prefabs/WyrmSegment.prefab.json"
+      },
+      {
+        "content": {
           "sha256": "f726477aa06196f4c0e3cf7526e00e260761da6063e5c6fa8cc495f8c6097450",
           "size": 288710,
           "stamp": "mac:1797350963:60880665"
@@ -2224,6 +2320,18 @@
           "type": "Scene"
         },
         "path": "Assets/Scenes/Level5.scene.json"
+      },
+      {
+        "content": {
+          "sha256": "5db29d1211105316d964196d1db706a72efb553ac721656d88b6ea873c160745",
+          "size": 436694,
+          "stamp": "mac:1797371952:857750483"
+        },
+        "identity": {
+          "assetId": "3a52c9e316da78a78eeaa6816262f270",
+          "type": "Scene"
+        },
+        "path": "Assets/Scenes/Level6.scene.json"
       },
       {
         "content": {

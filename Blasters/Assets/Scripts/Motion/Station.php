@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Blasters\Game\Scripts\Motion;
 
+use Blasters\Game\Scripts\Enemies\Enemy;
 use Blasters\Game\Scripts\Level\StageScrollRequested;
 use Lenga\Engine\Attributes\Header;
 use Lenga\Engine\Attributes\Tooltip;
@@ -20,7 +21,8 @@ use Lenga\Engine\Core\Vector3;
  * A ship placed in the scrolling scenery, such as a rig set in the terrain,
  * can be carried in instead: the scenery brings it on screen, and the stage
  * stops scrolling when it reaches its holding position. If it has a holding
- * time, the stage scrolls again and carries it away.
+ * time, the stage scrolls again and carries it away, when that time is up or
+ * as soon as the player destroys it, whichever comes first.
  *
  * Use it for mid-bosses and bosses. Needs a kinematic Rigidbody2D. Set the
  * ship's Enemy flight pattern to None so the two do not both steer it.
@@ -44,7 +46,7 @@ final class Station extends Behaviour
     public float $swayAmplitude = 0.0;
     #[Tooltip("Full sways per second.")]
     public float $swayFrequency = 0.1;
-    #[Tooltip("Seconds it holds before leaving. 0 holds until it is destroyed.")]
+    #[Tooltip("Seconds it holds before leaving. Destroying it ends the hold early. 0 holds until it is destroyed.")]
     public float $holdTime = 0.0;
 
     #[Header("Leave")]
@@ -71,6 +73,20 @@ final class Station extends Behaviour
     public function start(): void
     {
         $this->body = $this->gameObject->getComponent(Rigidbody2D::class);
+        $this->gameObject->getComponent(Enemy::class)?->onDefeated->add($this->onDestroyedByPlayer(...));
+    }
+
+    /** A carried visitor destroyed while it holds lets the stage scroll on. */
+    private function onDestroyedByPlayer(): void
+    {
+        if ($this->currentPhase !== StationPhase::Hold || $this->holdTime <= 0.0) {
+            return;
+        }
+
+        $this->currentPhase = StationPhase::Leave;
+        if ($this->carriedByScenery) {
+            $this->emitEvent(StageScrollRequested::EVENT, new StageScrollRequested(1.0));
+        }
     }
 
     public function fixedUpdate(): void
