@@ -19,7 +19,9 @@ use Lenga\Engine\Core\Vector3;
  * bullets at a steady interval while it is on screen.
  *
  * Set Facing Degrees to the direction the barrel's art points; Traverse
- * Degrees limits how far it turns from there.
+ * Degrees limits how far it turns from there. Both follow the rotation of
+ * whatever the barrel is mounted on, so a gun turned upside down to hang
+ * from a ceiling aims downwards.
  */
 final class Turret extends Behaviour
 {
@@ -30,7 +32,7 @@ final class Turret extends Behaviour
     public ?Transform $barrel = null;
     #[Tooltip("Where bullets leave the gun. Defaults to the barrel.")]
     public ?Transform $muzzle = null;
-    #[Tooltip("The direction the barrel's art points, in degrees. 0 is right, 180 is left.")]
+    #[Tooltip("The direction the barrel's art points, in degrees, before the mount turns it. 0 is right, 180 is left.")]
     public float $facingDegrees = 0.0;
     #[Tooltip("How far the barrel turns either side of its facing to follow the ship. 180 turns all the way round.")]
     #[Range(0, 180)]
@@ -68,11 +70,13 @@ final class Turret extends Behaviour
             return;
         }
 
+        $mountDegrees = $barrel->parent?->eulerAngles->z ?? 0.0;
+        $facing = $this->facingDegrees + $mountDegrees;
         $toTarget = $this->directionTo($target, $barrel);
-        $turn = $this->wrapDegrees(rad2deg(atan2($toTarget->y, $toTarget->x)) - $this->facingDegrees);
+        $turn = $this->wrapDegrees(rad2deg(atan2($toTarget->y, $toTarget->x)) - $facing);
         $turn = max(-$this->traverseDegrees, min($this->traverseDegrees, $turn));
-        $barrel->eulerAngles = new Vector3(0.0, 0.0, $turn);
-        $heading = deg2rad($this->facingDegrees + $turn);
+        $barrel->eulerAngles = new Vector3(0.0, 0.0, $mountDegrees + $turn);
+        $heading = deg2rad($facing + $turn);
         $aim = new Vector2(cos($heading), sin($heading));
 
         if ($barrel->position->x > $this->fireFromX) {

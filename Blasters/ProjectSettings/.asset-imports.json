@@ -1729,6 +1729,18 @@
       },
       {
         "content": {
+          "sha256": "c1f9f2cfb5614f3bb94b37fd7c74ab2c4bf797f5b9761030f61c513f488d8707",
+          "size": 52673,
+          "stamp": "mac:1797293652:431346940"
+        },
+        "identity": {
+          "assetId": "118dd864c5cf09c45f33f98dbb75289d",
+          "type": "Prefab"
+        },
+        "path": "Assets/Prefabs/DrillRig.prefab.json"
+      },
+      {
+        "content": {
           "sha256": "b351f0a2d9f95ac3e1a7c10a57def407065c3f7969dea27cc4dd1faf684b0996",
           "size": 3176,
           "stamp": "mac:1797181578:654175500"
@@ -1774,6 +1786,30 @@
           "type": "Prefab"
         },
         "path": "Assets/Prefabs/ExplosionChain.prefab.json"
+      },
+      {
+        "content": {
+          "sha256": "ef3585f2f76e438e75740e833575f2f03d6f4e73a359e3fe0785c697763a4e60",
+          "size": 7192,
+          "stamp": "mac:1797294350:953121638"
+        },
+        "identity": {
+          "assetId": "c71dcdf5d6e1fa0b4725fee1c4cdf946",
+          "type": "Prefab"
+        },
+        "path": "Assets/Prefabs/GroundTank.prefab.json"
+      },
+      {
+        "content": {
+          "sha256": "34a90ab4bc77c4445607dfce923aefd0ef7f9d6b82857b7174f875b55019d27e",
+          "size": 42847,
+          "stamp": "mac:1797293491:688784035"
+        },
+        "identity": {
+          "assetId": "ba0239733bc133a0252d7e57e74e7c48",
+          "type": "Prefab"
+        },
+        "path": "Assets/Prefabs/IceWalker.prefab.json"
       },
       {
         "content": {
@@ -1921,15 +1957,27 @@
       },
       {
         "content": {
-          "sha256": "b3b9d460f3294c621bfbff898366a79942efd21bbebf730957566ace7981e13e",
-          "size": 228084,
-          "stamp": "mac:1797279399:987580297"
+          "sha256": "26cf347266b89104c321ef6ddb75d4f6489e356c587e833bf1b67cb5103fafea",
+          "size": 228090,
+          "stamp": "mac:1797294048:380599889"
         },
         "identity": {
           "assetId": "6e2e317f8db3f4ce9bd73ff4c564ae3b",
           "type": "Scene"
         },
         "path": "Assets/Scenes/Level2.scene.json"
+      },
+      {
+        "content": {
+          "sha256": "7d98a87fb5ded9ab6a05128a63bd654716fea276054277efa373f34540ee98f5",
+          "size": 314355,
+          "stamp": "mac:1797294587:450545760"
+        },
+        "identity": {
+          "assetId": "e821b84ce4855185aa5f6af6879d5d33",
+          "type": "Scene"
+        },
+        "path": "Assets/Scenes/Level3.scene.json"
       },
       {
         "content": {
@@ -2473,9 +2521,9 @@
       },
       {
         "content": {
-          "sha256": "2591679c59ed0b89f97c6f222834e8485eb0023bbaef7b157577afde91faef0e",
-          "size": 4038,
-          "stamp": "mac:1797181578:667328460"
+          "sha256": "9bbe11a08d4349422894ebe11a2161e48fc2194979b84a9d368d3b72044016e8",
+          "size": 4312,
+          "stamp": "mac:1797291007:841662618"
         },
         "identity": {
           "assetId": "7a433181fa0c1de88fcf7f6b33301ff5",
@@ -2533,9 +2581,9 @@
       },
       {
         "content": {
-          "sha256": "21b50dbe19e0fa3d35b4faa7cdefe690c64c780df33ec7214318ec9c5568d701",
-          "size": 4008,
-          "stamp": "mac:1797234116:351146131"
+          "sha256": "2a0f1b92ef245bacb58927ca1c522283369058176d1be11f5ec522a6f1861ae7",
+          "size": 5037,
+          "stamp": "mac:1797294759:280643142"
         },
         "identity": {
           "assetId": "daae2e3c17dda9b24c65f792ecb35baf",
@@ -2569,9 +2617,9 @@
       },
       {
         "content": {
-          "sha256": "a3ffd587c0f7eb213a6fc7f2d1a1ebe861e0acc68b58afbabc12dec80c79598e",
-          "size": 1573,
-          "stamp": "mac:1797181578:669310610"
+          "sha256": "bcab0bd7ac3f50d13a02bad5abf49c2376abdaba09138425688e922a2f34ad75",
+          "size": 1615,
+          "stamp": "mac:1797294759:288090167"
         },
         "identity": {
           "assetId": "5c7c450dc3402f8029002c6cf4b0ff8e",
@@ -2929,9 +2977,9 @@
       },
       {
         "content": {
-          "sha256": "b49ee86eca2fc96a0dd6065988dc5b3e46750dc91a8568a00ea6ab7faa2d421c",
-          "size": 3636,
-          "stamp": "mac:1797181578:675260228"
+          "sha256": "dcd76ccabac111516d829ae85bde0d64b01a3eb88a9bd6da5c005ba194d88944",
+          "size": 4014,
+          "stamp": "mac:1797282543:34417278"
         },
         "identity": {
           "assetId": "bd9bffc0fb8ef34c290032c769e88868",
@@ -3492,6 +3540,18 @@
           "stamp": "mac:1776328703:188071734"
         },
         "path": "Assets/Sprites/SpaceQuestAssets/critter1_sprite.png"
+      },
+      {
+        "content": {
+          "sha256": "71e5586bbec714601b8a4d8f54f7fb7ad47b92617e8d66d9bb5696a2e4df0887",
+          "size": 8078,
+          "stamp": "mac:1797291084:735172116"
+        },
+        "identity": {
+          "assetId": "b8fb497d48b8d27cac51ccb5f840c931",
+          "type": "Prefab"
+        },
+        "path": "Assets/Prefabs/GroundTank.prefab.json"
       },
       {
         "assetImport": {

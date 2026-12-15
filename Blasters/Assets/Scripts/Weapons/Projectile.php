@@ -40,6 +40,8 @@ final class Projectile extends Behaviour
     public string $targetTag = 'Enemy';
     #[Tooltip("Keeps flying after a hit.")]
     public bool $piercing = false;
+    #[Tooltip("Objects with this tag stop it without taking damage, such as terrain. Leave it empty to fly through everything.")]
+    public string $blockedByTag = 'Terrain';
     #[Tooltip("Vanishes when enemy fire is cleared, for example when the player loses a life. Set it on enemy bullets.")]
     public bool $clearable = false;
     #[Tooltip("Score item left in its place when fire is cleared for points, such as when a boss phase breaks.")]
@@ -83,7 +85,17 @@ final class Projectile extends Behaviour
     public function onTriggerEnter2D(Collision2D $collision): void
     {
         $target = $collision->otherGameObject;
-        if ($target === null || !$target->compareTag($this->targetTag)) {
+        if ($target === null) {
+            return;
+        }
+
+        if ($this->blockedByTag !== '' && $target->compareTag($this->blockedByTag)) {
+            $this->gameObject->destroy();
+
+            return;
+        }
+
+        if (!$target->compareTag($this->targetTag)) {
             return;
         }
 

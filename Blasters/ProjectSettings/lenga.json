@@ -42,6 +42,16 @@
             },
             {
                 "enabled": true,
+                "name": "Level3",
+                "path": {
+                    "__lengaAssetReference": 1,
+                    "assetId": "e821b84ce4855185aa5f6af6879d5d33",
+                    "assetKind": "Scene",
+                    "assetPath": "Assets/Scenes/Level3.scene.json"
+                }
+            },
+            {
+                "enabled": true,
                 "name": "HighScores",
                 "path": {
                     "__lengaAssetReference": 1,
@@ -401,7 +411,8 @@
     "tags": [
         "Untagged",
         "Player",
-        "Enemy"
+        "Enemy",
+        "Terrain"
     ],
     "targetFps": 60,
     "uncappedFrameRate": false,
