@@ -1050,16 +1050,16 @@
           "assetId": "53fc2b271169fdad0ae76672544f7a24",
           "texture": {
             "alphaIsTransparency": false,
-            "filter": "Bilinear",
-            "generateMipmaps": false
+            "filter": "Trilinear",
+            "generateMipmaps": true
           },
           "type": "Texture2D",
           "version": 4
         },
         "content": {
-          "sha256": "fde7879b5e68770bc87b4bf5999b2c4a9cf0da9714752b7974c38143639200a3",
-          "size": 19062,
-          "stamp": "mac:1796974068:740576014"
+          "sha256": "c2089cd5d4a474f182d83747bdec872a67da2443c3df95c7f8be971bf4bc9ec3",
+          "size": 830699,
+          "stamp": "mac:1797366884:937042469"
         },
         "path": "Assets/Art/Player/player-ship.png"
       },
@@ -2167,9 +2167,9 @@
       },
       {
         "content": {
-          "sha256": "574e7a6a6bca15a3b30fcdd5f2e59832b367578cf2a91df4850a787c21d419ad",
-          "size": 226233,
-          "stamp": "mac:1797365722:606649073"
+          "sha256": "7808232c5bb58c3e2934b424a707ddbac4a38f69b60002e60f5175a8cefea26c",
+          "size": 226234,
+          "stamp": "mac:1797367023:402848650"
         },
         "identity": {
           "assetId": "13baba8b90316941f4cccce80d19419d",
@@ -2179,9 +2179,9 @@
       },
       {
         "content": {
-          "sha256": "6931e1672b8cbebb1c1b9eb02e61aa9d9620e35bd5d74895fd8f3b2ede20f8aa",
-          "size": 228133,
-          "stamp": "mac:1797365827:136481236"
+          "sha256": "d635eeba293a2361a410f3f5955696b659f38162ff1c079b18604cd9259203e2",
+          "size": 228134,
+          "stamp": "mac:1797367077:252992948"
         },
         "identity": {
           "assetId": "6e2e317f8db3f4ce9bd73ff4c564ae3b",
@@ -2191,9 +2191,9 @@
       },
       {
         "content": {
-          "sha256": "9eafe1c5353d909296a7bc99e4040df92d1748da1587e4304e0fadcad9e25cc7",
-          "size": 370911,
-          "stamp": "mac:1797365886:34329569"
+          "sha256": "40815e459527acc272b221f2f4036f21d2b9ddfa26ced77820c6b95370afbb43",
+          "size": 370912,
+          "stamp": "mac:1797367128:30927280"
         },
         "identity": {
           "assetId": "e821b84ce4855185aa5f6af6879d5d33",
@@ -2203,9 +2203,9 @@
       },
       {
         "content": {
-          "sha256": "2c9309bdbe9df7f4c7c2d6f2b0f6a06f1285ec9ea1075d892b7303caaad7f73c",
-          "size": 265212,
-          "stamp": "mac:1797365944:505474369"
+          "sha256": "62f76351eaaced82e63e8a976c88594d42c2e1ceb2232632fcbb984c0fd2d0f6",
+          "size": 265213,
+          "stamp": "mac:1797367179:681086660"
         },
         "identity": {
           "assetId": "eca0224f4131d5ecd84837d096973d9c",
@@ -2215,9 +2215,9 @@
       },
       {
         "content": {
-          "sha256": "a8a43d9a09f2a00ab27e6ab6207cf88c17bfc1adce2e9474f2cc09b681f2e90d",
-          "size": 431361,
-          "stamp": "mac:1797365405:509266592"
+          "sha256": "ef72dff1a310f2071b73c47822f8fc7d6c54c9b6c26613d2042d818312cf9f51",
+          "size": 431504,
+          "stamp": "mac:1797367228:23769951"
         },
         "identity": {
           "assetId": "bc5ea037b52003a6326b788e4390f58d",

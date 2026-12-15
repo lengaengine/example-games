@@ -3766,8 +3766,8 @@
           "id": "spriterenderer",
           "orderInLayer": 0,
           "size": {
-            "x": 1.64,
-            "y": 0.7
+            "x": 1.9,
+            "y": 0.633
           },
           "sortingLayer": "Default",
           "sourceRect": {
