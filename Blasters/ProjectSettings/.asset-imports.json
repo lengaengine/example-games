@@ -1705,6 +1705,30 @@
       },
       {
         "content": {
+          "sha256": "eaec792ae577dd9797a006811b9583ddc7e1a60f2981f82a7853f091380b31eb",
+          "size": 2428,
+          "stamp": "mac:1797360201:995758954"
+        },
+        "identity": {
+          "assetId": "c67ea4b15268b7e8c3ba42d5eb96c8fe",
+          "type": "Prefab"
+        },
+        "path": "Assets/Prefabs/Bulkhead.prefab.json"
+      },
+      {
+        "content": {
+          "sha256": "e26ed6e18835f265fd4fe927baeba99b4b9f6d88904fbee09b73f40415baf4a1",
+          "size": 4484,
+          "stamp": "mac:1797362328:797856991"
+        },
+        "identity": {
+          "assetId": "d2fe7a1266781e9b4c40bda4dd95a51b",
+          "type": "Prefab"
+        },
+        "path": "Assets/Prefabs/CargoContainer.prefab.json"
+      },
+      {
+        "content": {
           "sha256": "8fa385bcc3716cd67f9e9420b342eacf238821eda0375e157b91b3d0aa8d79a3",
           "size": 54551,
           "stamp": "mac:1797350963:69499095"
@@ -1714,6 +1738,30 @@
           "type": "Prefab"
         },
         "path": "Assets/Prefabs/Carrier.prefab.json"
+      },
+      {
+        "content": {
+          "sha256": "1fc9af203e3d121d6025e3a61835dc626defcb8e0f5674c724cf910a4771a794",
+          "size": 52425,
+          "stamp": "mac:1797362151:401335283"
+        },
+        "identity": {
+          "assetId": "3f11812f089d33981552f91bcd398a7f",
+          "type": "Prefab"
+        },
+        "path": "Assets/Prefabs/CraneMech.prefab.json"
+      },
+      {
+        "content": {
+          "sha256": "0e9a7b323bc4ba2051553e0f08650c41e0130ea18d8116623d51f1408014de05",
+          "size": 43416,
+          "stamp": "mac:1797362359:164776741"
+        },
+        "identity": {
+          "assetId": "36d7db909948771bdbdac16e262fe452",
+          "type": "Prefab"
+        },
+        "path": "Assets/Prefabs/DockLoader.prefab.json"
       },
       {
         "content": {
@@ -1813,9 +1861,21 @@
       },
       {
         "content": {
-          "sha256": "91a6dd8564cbe613da64706ca98c22d2f7e7546af564d4a6f771b3d297850850",
-          "size": 2624,
-          "stamp": "mac:1797350963:73929163"
+          "sha256": "2e27dc280224b0815c9a09438f8ac38c96feb90e7580fb146cecc7bd42c9e10f",
+          "size": 2644,
+          "stamp": "mac:1797360114:767250115"
+        },
+        "identity": {
+          "assetId": "2153be47db0ce49a8468ae75d21817a9",
+          "type": "Prefab"
+        },
+        "path": "Assets/Prefabs/LaserGate.prefab.json"
+      },
+      {
+        "content": {
+          "sha256": "b3d8897179a376b4f679f2495d63071c2b1f40641798db30f89f0d12740b8eb7",
+          "size": 2620,
+          "stamp": "mac:1797359307:244234595"
         },
         "identity": {
           "assetId": "906bcc101751fcc9987698732da40fca",
@@ -1909,9 +1969,9 @@
       },
       {
         "content": {
-          "sha256": "6acaaac47c64d6705abf9ea4fa6a1cd76161ba1d0e6c022dad0cb68f8126cb0f",
-          "size": 61509,
-          "stamp": "mac:1797352677:951540718"
+          "sha256": "acd17ce7ce9895c3c8cd66c1b63bf16693d9bf2f462370807a1ee0712e9dcb54",
+          "size": 61497,
+          "stamp": "mac:1797359307:243660389"
         },
         "identity": {
           "assetId": "916c2bd145ee434fa70465fafeadbeb1",
@@ -2017,15 +2077,27 @@
       },
       {
         "content": {
-          "sha256": "73034534150616676bf68870417c4de9e44d3eb2eaed1ed2fca5d276e318dacb",
-          "size": 265244,
-          "stamp": "mac:1797354236:743219955"
+          "sha256": "ac73ebda190e23f82e594c398245e47d91aaf28efa4f6fac37cff379f69c22dd",
+          "size": 265206,
+          "stamp": "mac:1797359459:566709703"
         },
         "identity": {
           "assetId": "eca0224f4131d5ecd84837d096973d9c",
           "type": "Scene"
         },
         "path": "Assets/Scenes/Level4.scene.json"
+      },
+      {
+        "content": {
+          "sha256": "a8a43d9a09f2a00ab27e6ab6207cf88c17bfc1adce2e9474f2cc09b681f2e90d",
+          "size": 431361,
+          "stamp": "mac:1797363009:152684456"
+        },
+        "identity": {
+          "assetId": "bc5ea037b52003a6326b788e4390f58d",
+          "type": "Scene"
+        },
+        "path": "Assets/Scenes/Level5.scene.json"
       },
       {
         "content": {
@@ -2497,9 +2569,9 @@
       },
       {
         "content": {
-          "sha256": "41ea6233e8a7b540c38814fed5db27799862b41d4c7dc1aea999513faec340d7",
-          "size": 3284,
-          "stamp": "mac:1797350963:46347922"
+          "sha256": "d5051fd7aef9d5f1887e98d2c2732b95118f7fb33e757967eb8ae0048631e864",
+          "size": 4464,
+          "stamp": "mac:1797358916:374681719"
         },
         "identity": {
           "assetId": "69b0abaa6e587c0fb4874c796849d541",
@@ -2521,9 +2593,9 @@
       },
       {
         "content": {
-          "sha256": "0bc73ba21487f29bc3492717e8dff3b70244d4120988df0558023e053ba78fda",
-          "size": 938,
-          "stamp": "mac:1797350963:46899254"
+          "sha256": "311077bc94a9148a33d9646f000003fa996c6852fe4ac0b1b64c987df24d974d",
+          "size": 992,
+          "stamp": "mac:1797358920:622731663"
         },
         "identity": {
           "assetId": "cee3f6f9ed8e0a429f06dbea9a286eaa",
@@ -2533,9 +2605,9 @@
       },
       {
         "content": {
-          "sha256": "46a8e6551f75c16f36f46b67a60b6dfb501ffd0359858ca0d464b06eba8529dc",
-          "size": 4714,
-          "stamp": "mac:1797350963:47197253"
+          "sha256": "0ae7e371422f995c759cf0b6fd338da451796c71f3b87c0827927ea9762cd2d7",
+          "size": 5005,
+          "stamp": "mac:1797361106:338420322"
         },
         "identity": {
           "assetId": "f54986bce8682771a38c807af5530150",
@@ -2593,27 +2665,63 @@
       },
       {
         "content": {
-          "sha256": "08e4883991d9229f818c8e71547ec10e1276d4ecd052ae0ca4e517d7f9ab4701",
-          "size": 6157,
-          "stamp": "mac:1797352291:592729814"
+          "sha256": "ed45f19c64a2ab5b07b4f6a984185d6861e27127669927516bd8072cb4badf31",
+          "size": 5234,
+          "stamp": "mac:1797358946:319473284"
+        },
+        "identity": {
+          "assetId": "afc59ee72dbe090aa72246b0e282639e",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Hazards/Bulkhead.php"
+      },
+      {
+        "content": {
+          "sha256": "b8fb2622821eb2a0a7379d48639fa29ebb21d5029a2bd08da18432d33c8a99cf",
+          "size": 440,
+          "stamp": "mac:1797358939:496838455"
+        },
+        "identity": {
+          "assetId": "229dd2d8d4103ce856c6eae744240731",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Hazards/BulkheadPhase.php"
+      },
+      {
+        "content": {
+          "sha256": "0ed7a94a144bde57a2036779b43d59d09a22c2a6d7b4c1884da79a19d46f48c0",
+          "size": 6083,
+          "stamp": "mac:1797359358:812832802"
         },
         "identity": {
           "assetId": "483dcc136c22d371c6f570b4ed2934fb",
           "type": "Script"
         },
-        "path": "Assets/Scripts/Hazards/LightningLane.php"
+        "path": "Assets/Scripts/Hazards/TimedBeam.php"
       },
       {
         "content": {
-          "sha256": "4f9ce4d9441338596438dcbaf4e2196072fe34d84c60f3a2a5efe601dce1d2bc",
-          "size": 507,
-          "stamp": "mac:1797350963:49038872"
+          "sha256": "a980a4489062f55c010cb8377d5f3824691b1a87a9ac36ec664d8404a3ca53ab",
+          "size": 494,
+          "stamp": "mac:1797359358:813007134"
         },
         "identity": {
           "assetId": "589afad5f1b4e3137a6f9855e54df2a6",
           "type": "Script"
         },
-        "path": "Assets/Scripts/Hazards/LightningLanePhase.php"
+        "path": "Assets/Scripts/Hazards/TimedBeamPhase.php"
+      },
+      {
+        "content": {
+          "sha256": "5d7f61314850f8b28dc84ed030bcdbced76025f174296271e68b8842fb133fad",
+          "size": 6516,
+          "stamp": "mac:1797363260:106315220"
+        },
+        "identity": {
+          "assetId": "b123e074d1a81495062cb2eacea92344",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Hazards/Vent.php"
       },
       {
         "content": {
@@ -2809,6 +2917,18 @@
       },
       {
         "content": {
+          "sha256": "543ca1a054f083ebe3af2bdd52736de0952d67b22cdf0da29779583fb65a6667",
+          "size": 1987,
+          "stamp": "mac:1797363234:600806955"
+        },
+        "identity": {
+          "assetId": "c119563cf1c3dc1d2bb3f3c6ac26ed0b",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Motion/Arc.php"
+      },
+      {
+        "content": {
           "sha256": "b401eec0013444ddc747207367b8a2c68d41cd3f0c949de1e04aeafb00f2f5c0",
           "size": 1875,
           "stamp": "mac:1797350963:53796981"
@@ -2818,6 +2938,18 @@
           "type": "Script"
         },
         "path": "Assets/Scripts/Motion/Crawler.php"
+      },
+      {
+        "content": {
+          "sha256": "6d1423fe8543c39cbfc7ff531084cb034a5b07fa89810901b90eb18749750aa6",
+          "size": 5667,
+          "stamp": "mac:1797364773:288563261"
+        },
+        "identity": {
+          "assetId": "cc1e3c4fe3915e6459bf3e6d3e8a3d38",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Motion/SegmentTrail.php"
       },
       {
         "content": {
@@ -2833,9 +2965,9 @@
       },
       {
         "content": {
-          "sha256": "8c4efd600df7476c9181ba9af133f0ef0af74c11eecfa993579c9dcbd9b486ba",
-          "size": 4160,
-          "stamp": "mac:1797350963:54377770"
+          "sha256": "0badad3b557280d30fb57806f0ec5d9599a95b63ecdc11fedd7aa808add3269f",
+          "size": 4582,
+          "stamp": "mac:1797363225:510658179"
         },
         "identity": {
           "assetId": "0548904b649402de97df876e7978f9b8",
@@ -2854,6 +2986,30 @@
           "type": "Script"
         },
         "path": "Assets/Scripts/Motion/StationPhase.php"
+      },
+      {
+        "content": {
+          "sha256": "6e464885449b9a71b4d08d97e082f5eae8a330fc41c75012d374668abc7bef13",
+          "size": 5710,
+          "stamp": "mac:1797358968:108722148"
+        },
+        "identity": {
+          "assetId": "3c2dde78012e28e5ebc408c2770b57f7",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Motion/Swing.php"
+      },
+      {
+        "content": {
+          "sha256": "086075a96f951fdc06a7b56cfb62bcc3e7fe01460fab3369a1b6440f66b64d92",
+          "size": 514,
+          "stamp": "mac:1797358968:105060454"
+        },
+        "identity": {
+          "assetId": "322ee86a54f471b0b6b06a0ffbb0e602",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Motion/SwingPhase.php"
       },
       {
         "content": {

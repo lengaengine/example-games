@@ -13,12 +13,12 @@ use Lenga\Engine\Core\Time;
 use Lenga\Engine\Core\Vector3;
 
 /**
- * A drifting mine that bursts into a ring of bullets.
+ * A drifting mine, or a dropped container, that bursts into a ring of bullets.
  *
- * It bursts when the player destroys it, or by itself once it drifts past
- * Fuse X, after a warning pulse. When the burst happens close to the ship,
- * the ring leaves a gap facing it, so a mine shot at point-blank range is
- * never a certain hit.
+ * It bursts when the player destroys it, or by itself once it drifts left of
+ * Fuse X or falls below Fuse Y, after a warning pulse. When the burst happens
+ * close to the ship, the ring leaves a gap facing it, so a mine shot at
+ * point-blank range is never a certain hit.
  *
  * Needs an {@see Enemy} on the same object.
  */
@@ -39,6 +39,8 @@ final class Mine extends Behaviour
     #[Header("Fuse")]
     #[Tooltip("Bursts by itself once it drifts left of this world X. Set it below the despawn X to turn the fuse off.")]
     public float $fuseX = -2.0;
+    #[Tooltip("Bursts by itself once it falls below this world Y, where positive Y is down. Set it below the screen to turn this fuse off.")]
+    public float $fuseY = 100.0;
     #[Tooltip("Seconds of warning pulse before it bursts by itself.")]
     public float $warningTime = 0.8;
     #[Tooltip("Pulses per second during the warning.")]
@@ -69,7 +71,8 @@ final class Mine extends Behaviour
         }
 
         if ($this->warningLeft < 0.0) {
-            if ($this->transform->position->x < $this->fuseX) {
+            $position = $this->transform->position;
+            if ($position->x < $this->fuseX || $position->y > $this->fuseY) {
                 $this->warningLeft = $this->warningTime;
             }
 

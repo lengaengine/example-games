@@ -3099,7 +3099,7 @@
             "enemyTag": "Enemy",
             "entryX": 10.5,
             "finalStage": false,
-            "nextStageScene": "",
+            "nextStageScene": "Level5",
             "stageNumber": 4,
             "waves": [
               {
@@ -8104,7 +8104,7 @@
           "type": "BoxCollider2D"
         },
         {
-          "class": "Blasters\\Game\\Scripts\\Hazards\\LightningLane",
+          "class": "Blasters\\Game\\Scripts\\Hazards\\TimedBeam",
           "enabled": true,
           "id": "behaviour",
           "properties": {
@@ -8216,7 +8216,7 @@
           "type": "BoxCollider2D"
         },
         {
-          "class": "Blasters\\Game\\Scripts\\Hazards\\LightningLane",
+          "class": "Blasters\\Game\\Scripts\\Hazards\\TimedBeam",
           "enabled": true,
           "id": "behaviour",
           "properties": {
@@ -8328,7 +8328,7 @@
           "type": "BoxCollider2D"
         },
         {
-          "class": "Blasters\\Game\\Scripts\\Hazards\\LightningLane",
+          "class": "Blasters\\Game\\Scripts\\Hazards\\TimedBeam",
           "enabled": true,
           "id": "behaviour",
           "properties": {
@@ -8440,7 +8440,7 @@
           "type": "BoxCollider2D"
         },
         {
-          "class": "Blasters\\Game\\Scripts\\Hazards\\LightningLane",
+          "class": "Blasters\\Game\\Scripts\\Hazards\\TimedBeam",
           "enabled": true,
           "id": "behaviour",
           "properties": {
@@ -8552,7 +8552,7 @@
           "type": "BoxCollider2D"
         },
         {
-          "class": "Blasters\\Game\\Scripts\\Hazards\\LightningLane",
+          "class": "Blasters\\Game\\Scripts\\Hazards\\TimedBeam",
           "enabled": true,
           "id": "behaviour",
           "properties": {
@@ -8664,7 +8664,7 @@
           "type": "BoxCollider2D"
         },
         {
-          "class": "Blasters\\Game\\Scripts\\Hazards\\LightningLane",
+          "class": "Blasters\\Game\\Scripts\\Hazards\\TimedBeam",
           "enabled": true,
           "id": "behaviour",
           "properties": {
@@ -8776,7 +8776,7 @@
           "type": "BoxCollider2D"
         },
         {
-          "class": "Blasters\\Game\\Scripts\\Hazards\\LightningLane",
+          "class": "Blasters\\Game\\Scripts\\Hazards\\TimedBeam",
           "enabled": true,
           "id": "behaviour",
           "properties": {
@@ -8888,7 +8888,7 @@
           "type": "BoxCollider2D"
         },
         {
-          "class": "Blasters\\Game\\Scripts\\Hazards\\LightningLane",
+          "class": "Blasters\\Game\\Scripts\\Hazards\\TimedBeam",
           "enabled": true,
           "id": "behaviour",
           "properties": {
@@ -9000,7 +9000,7 @@
           "type": "BoxCollider2D"
         },
         {
-          "class": "Blasters\\Game\\Scripts\\Hazards\\LightningLane",
+          "class": "Blasters\\Game\\Scripts\\Hazards\\TimedBeam",
           "enabled": true,
           "id": "behaviour",
           "properties": {
@@ -9112,7 +9112,7 @@
           "type": "BoxCollider2D"
         },
         {
-          "class": "Blasters\\Game\\Scripts\\Hazards\\LightningLane",
+          "class": "Blasters\\Game\\Scripts\\Hazards\\TimedBeam",
           "enabled": true,
           "id": "behaviour",
           "properties": {
@@ -9224,7 +9224,7 @@
           "type": "BoxCollider2D"
         },
         {
-          "class": "Blasters\\Game\\Scripts\\Hazards\\LightningLane",
+          "class": "Blasters\\Game\\Scripts\\Hazards\\TimedBeam",
           "enabled": true,
           "id": "behaviour",
           "properties": {

@@ -59,7 +59,7 @@
           "type": "BoxCollider2D"
         },
         {
-          "class": "Blasters\\Game\\Scripts\\Hazards\\LightningLane",
+          "class": "Blasters\\Game\\Scripts\\Hazards\\TimedBeam",
           "enabled": true,
           "id": "behaviour",
           "properties": {

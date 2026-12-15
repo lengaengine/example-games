@@ -1,0 +1,105 @@
+{
+  "prefab": {
+    "name": "Bulkhead",
+    "rootGameObject": {
+      "active": true,
+      "children": [],
+      "components": [
+        {
+          "id": "transform",
+          "localEulerAngles": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localPosition": {
+            "x": 0.0,
+            "y": -6.9,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.2,
+            "y": 6.0,
+            "z": 1.0
+          },
+          "type": "Transform"
+        },
+        {
+          "color": "#5C6270",
+          "enabled": true,
+          "id": "rectanglerenderer",
+          "materialPaths": [],
+          "orderInLayer": -1,
+          "receive2DShadows": false,
+          "size": {
+            "x": 1.0,
+            "y": 1.0
+          },
+          "sortingLayer": "Default",
+          "type": "RectangleRenderer"
+        },
+        {
+          "enabled": true,
+          "id": "boxcollider2d",
+          "isTrigger": false,
+          "materialPath": "",
+          "offset": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "size": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 0.0
+          },
+          "type": "BoxCollider2D"
+        },
+        {
+          "bodyType": "Kinematic",
+          "collisionDetection": "Discrete",
+          "enabled": true,
+          "freezeRotation": false,
+          "gravityScale": 1.0,
+          "id": "rigidbody2d",
+          "interpolation": "None",
+          "linearDrag": 0.0,
+          "type": "Rigidbody2D",
+          "useGravity": false,
+          "velocity": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          }
+        },
+        {
+          "class": "Blasters\\Game\\Scripts\\Hazards\\Bulkhead",
+          "enabled": true,
+          "id": "behaviour",
+          "properties": {
+            "activeFromX": 9.0,
+            "blinkInterval": 0.125,
+            "closeSeconds": 0.6,
+            "firstDelay": 0.0,
+            "travel": {
+              "x": 0.0,
+              "y": 6.0
+            },
+            "warningColor": {
+              "a": 255,
+              "b": 48,
+              "g": 58,
+              "r": 216
+            },
+            "warningSeconds": 1.0
+          },
+          "type": "Behaviour"
+        }
+      ],
+      "layer": 0,
+      "name": "Bulkhead",
+      "tag": "Terrain"
+    },
+    "version": 5
+  }
+}

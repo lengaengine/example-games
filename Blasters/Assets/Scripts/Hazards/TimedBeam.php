@@ -17,22 +17,22 @@ use Lenga\Engine\Core\Renderer2D;
 use Lenga\Engine\Core\Time;
 
 /**
- * A lane of lightning that warns, then strikes, then goes quiet, over and
- * over while it is on screen.
+ * A beam that warns, then fires, then goes quiet, over and over while it is
+ * on screen, such as a lane of lightning or a laser gate.
  *
- * The lane's trigger collider is the area the bolt hits, and its 2D
- * renderer, such as a Rectangle or Sprite, draws it. Scale the object to set
- * the lane's length and thickness, across the screen or down it. The renderer
- * blinks in the Warning Color during the warning, when the lane does no harm,
- * and shows in the Bolt Color while it strikes. It is hidden while quiet.
+ * The beam's trigger collider is the area it hits, and its 2D renderer, such
+ * as a Rectangle or Sprite, draws it. Scale the object to set the beam's
+ * length and thickness, across the screen or down it. The renderer blinks in
+ * the Warning Color during the warning, when the beam does no harm, and shows
+ * in the Bolt Color while it fires. It is hidden while quiet.
  *
  * Placed on an enemy, such as a boss that calls lightning, it moves with the
  * enemy and stops for good as soon as that enemy is defeated.
  */
-final class LightningLane extends Behaviour
+final class TimedBeam extends Behaviour
 {
     #[Header("Look")]
-    #[Tooltip("Tint while the lane warns. It blinks and does no harm.")]
+    #[Tooltip("Tint while the beam warns. It blinks and does no harm.")]
     public Color $warningColor;
     #[Tooltip("Tint while the bolt strikes.")]
     public Color $boltColor;
@@ -63,14 +63,14 @@ final class LightningLane extends Behaviour
     #[Header("Hit")]
     public string $playerTag = 'Player';
 
-    private LightningLanePhase $phase = LightningLanePhase::Waiting;
+    private TimedBeamPhase $phase = TimedBeamPhase::Waiting;
     private float $phaseTimeLeft = 0.0;
     private float $blinkTimeLeft = 0.0;
     private ?Renderer2D $renderer = null;
 
     /** Whether the bolt is striking now. */
     public bool $striking {
-        get => $this->phase === LightningLanePhase::Strike;
+        get => $this->phase === TimedBeamPhase::Strike;
     }
 
     public function start(): void
@@ -94,22 +94,22 @@ final class LightningLane extends Behaviour
             return;
         }
 
-        if ($this->phase === LightningLanePhase::Spent) {
+        if ($this->phase === TimedBeamPhase::Spent) {
             return;
         }
 
-        if ($this->phase === LightningLanePhase::Waiting) {
+        if ($this->phase === TimedBeamPhase::Waiting) {
             if ($this->transform->position->x > $this->activeFromX) {
                 return;
             }
 
-            $this->enter(LightningLanePhase::Quiet, $this->firstDelay);
+            $this->enter(TimedBeamPhase::Quiet, $this->firstDelay);
         }
 
         $step = Time::deltaTime();
         $this->phaseTimeLeft -= $step;
 
-        if ($this->phase === LightningLanePhase::Warning) {
+        if ($this->phase === TimedBeamPhase::Warning) {
             $this->blinkTimeLeft -= $step;
             if ($this->blinkTimeLeft <= 0.0) {
                 $this->blinkTimeLeft = $this->blinkInterval;
@@ -144,22 +144,22 @@ final class LightningLane extends Behaviour
 
     private function stop(): void
     {
-        $this->enter(LightningLanePhase::Spent, 0.0);
+        $this->enter(TimedBeamPhase::Spent, 0.0);
     }
 
     private function advance(): void
     {
         match ($this->phase) {
-            LightningLanePhase::Quiet => $this->enter(LightningLanePhase::Warning, $this->warningSeconds),
-            LightningLanePhase::Warning => $this->enter(LightningLanePhase::Strike, $this->strikeSeconds),
-            LightningLanePhase::Strike => $this->repeats
-                ? $this->enter(LightningLanePhase::Quiet, $this->quietSeconds)
-                : $this->enter(LightningLanePhase::Spent, 0.0),
-            LightningLanePhase::Waiting, LightningLanePhase::Spent => null,
+            TimedBeamPhase::Quiet => $this->enter(TimedBeamPhase::Warning, $this->warningSeconds),
+            TimedBeamPhase::Warning => $this->enter(TimedBeamPhase::Strike, $this->strikeSeconds),
+            TimedBeamPhase::Strike => $this->repeats
+                ? $this->enter(TimedBeamPhase::Quiet, $this->quietSeconds)
+                : $this->enter(TimedBeamPhase::Spent, 0.0),
+            TimedBeamPhase::Waiting, TimedBeamPhase::Spent => null,
         };
     }
 
-    private function enter(LightningLanePhase $phase, float $seconds): void
+    private function enter(TimedBeamPhase $phase, float $seconds): void
     {
         $this->phase = $phase;
         $this->phaseTimeLeft = $seconds;
@@ -167,16 +167,16 @@ final class LightningLane extends Behaviour
         $this->show($phase);
     }
 
-    private function show(LightningLanePhase $phase): void
+    private function show(TimedBeamPhase $phase): void
     {
         if ($this->renderer === null) {
             return;
         }
 
-        $this->renderer->enabled = $phase === LightningLanePhase::Warning || $phase === LightningLanePhase::Strike;
-        if ($phase === LightningLanePhase::Warning) {
+        $this->renderer->enabled = $phase === TimedBeamPhase::Warning || $phase === TimedBeamPhase::Strike;
+        if ($phase === TimedBeamPhase::Warning) {
             $this->renderer->color = $this->warningColor;
-        } elseif ($phase === LightningLanePhase::Strike) {
+        } elseif ($phase === TimedBeamPhase::Strike) {
             $this->renderer->color = $this->boltColor;
         }
     }

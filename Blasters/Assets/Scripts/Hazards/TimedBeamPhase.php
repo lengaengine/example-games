@@ -5,18 +5,18 @@ declare(strict_types=1);
 namespace Blasters\Game\Scripts\Hazards;
 
 /**
- * Where a lightning lane is in its cycle.
+ * Where a {@see TimedBeam} is in its cycle.
  */
-enum LightningLanePhase
+enum TimedBeamPhase
 {
     /** Not on screen yet; the cycle has not started. */
     case Waiting;
     /** Nothing shows and nothing hurts. */
     case Quiet;
-    /** The warning blinks; the lane does no harm yet. */
+    /** The warning blinks; the beam does no harm yet. */
     case Warning;
-    /** The bolt strikes; touching the lane costs a life. */
+    /** The beam fires; touching it costs a life. */
     case Strike;
-    /** A lane that strikes once has struck. */
+    /** A beam that fires once has fired. */
     case Spent;
 }
