@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Blasters\Game\Scripts\Motion;
 
+use Blasters\Game\Scripts\Level\StageScrollRequested;
 use Lenga\Engine\Attributes\Header;
 use Lenga\Engine\Attributes\Tooltip;
 use Lenga\Engine\Core\Behaviour;
@@ -16,15 +17,22 @@ use Lenga\Engine\Core\Vector3;
  * Flies a large ship in from the right, holds it on screen bobbing up and
  * down, and, if it has a holding time, flies it off to the left afterwards.
  *
+ * A ship placed in the scrolling scenery, such as a rig set in the terrain,
+ * can be carried in instead: the scenery brings it on screen, and the stage
+ * stops scrolling when it reaches its holding position. If it has a holding
+ * time, the stage scrolls again and carries it away.
+ *
  * Use it for mid-bosses and bosses. Needs a kinematic Rigidbody2D. Set the
  * ship's Enemy flight pattern to None so the two do not both steer it.
  */
 final class Station extends Behaviour
 {
     #[Header("Approach")]
+    #[Tooltip("Carried on screen by the scenery it is placed in, instead of flying. The stage stops scrolling when it reaches Hold X, so it settles a little to the left as the scroll eases to a stop.")]
+    public bool $carriedByScenery = false;
     #[Tooltip("World X where it stops and holds.")]
     public float $holdX = 5.0;
-    #[Tooltip("World units per second while it flies in.")]
+    #[Tooltip("World units per second while it flies in. Not used when carried by the scenery.")]
     public float $approachSpeed = 3.0;
 
     #[Header("Hold")]
@@ -36,7 +44,7 @@ final class Station extends Behaviour
     public float $holdTime = 0.0;
 
     #[Header("Leave")]
-    #[Tooltip("World units per second while it flies off to the left.")]
+    #[Tooltip("World units per second while it flies off to the left. Not used when carried by the scenery.")]
     public float $leaveSpeed = 3.5;
 
     /** Dispatched once, when it reaches its holding position. */
@@ -70,18 +78,21 @@ final class Station extends Behaviour
         $this->body->velocity = match ($this->currentPhase) {
             StationPhase::Approach => $this->approach(),
             StationPhase::Hold => $this->hold(),
-            StationPhase::Leave => new Vector3(-$this->leaveSpeed, 0.0, 0.0),
+            StationPhase::Leave => $this->leave(),
         };
     }
 
     private function approach(): Vector3
     {
         if ($this->transform->position->x > $this->holdX) {
-            return new Vector3(-$this->approachSpeed, 0.0, 0.0);
+            return $this->carriedByScenery ? Vector3::zero() : new Vector3(-$this->approachSpeed, 0.0, 0.0);
         }
 
         $this->currentPhase = StationPhase::Hold;
         $this->holdAge = 0.0;
+        if ($this->carriedByScenery) {
+            $this->emitEvent(StageScrollRequested::EVENT, new StageScrollRequested(0.0));
+        }
         $this->onArrived->dispatch();
 
         return $this->hold();
@@ -92,12 +103,20 @@ final class Station extends Behaviour
         $this->holdAge += Time::fixedDeltaTime();
         if ($this->holdTime > 0.0 && $this->holdAge >= $this->holdTime) {
             $this->currentPhase = StationPhase::Leave;
+            if ($this->carriedByScenery) {
+                $this->emitEvent(StageScrollRequested::EVENT, new StageScrollRequested(1.0));
+            }
 
-            return new Vector3(-$this->leaveSpeed, 0.0, 0.0);
+            return $this->leave();
         }
 
         $turn = 2.0 * M_PI * $this->bobFrequency;
 
         return new Vector3(0.0, $this->bobAmplitude * $turn * cos($turn * $this->holdAge), 0.0);
+    }
+
+    private function leave(): Vector3
+    {
+        return $this->carriedByScenery ? Vector3::zero() : new Vector3(-$this->leaveSpeed, 0.0, 0.0);
     }
 }

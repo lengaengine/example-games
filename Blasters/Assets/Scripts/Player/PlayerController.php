@@ -11,6 +11,7 @@ use Lenga\Engine\Attributes\Range;
 use Lenga\Engine\Attributes\SerializeField;
 use Lenga\Engine\Attributes\Tooltip;
 use Lenga\Engine\Core\Behaviour;
+use Lenga\Engine\Core\BoxCollider2D;
 use Lenga\Engine\Core\Input;
 use Lenga\Engine\Core\MathUtil;
 use Lenga\Engine\Core\Rigidbody2D;
@@ -21,6 +22,9 @@ use Lenga\Engine\Core\Vector3;
 
 final class PlayerController extends Behaviour
 {
+    /** How close to the back edge, in world units, the ship counts as pinned there. */
+    private const float PINNED_TOLERANCE = 0.05;
+
     #[Header("Movement")]
     #[Range(5, 20)]
     public float $speed = 5.0;
@@ -36,10 +40,15 @@ final class PlayerController extends Behaviour
     private ?Vector3 $minBoundary = null;
     private ?Vector3 $maxBoundary = null;
 
+    #[Header("Terrain")]
+    #[Tooltip("Tag of the scenery that blocks the ship. Scenery that pins the ship against the back edge of the screen slides it out into open space, so the ship is never crushed.")]
+    public string $terrainTag = 'Terrain';
+
     #[Header("Input")]
     public float $deadZone = 0.1;
 
     private ?Rigidbody2D $body = null;
+    private ?BoxCollider2D $hitbox = null;
     private ?SpriteAnimation $animation = null;
     private ?Gun $gun = null;
     private ?ChargeShot $chargeShot = null;
@@ -59,6 +68,7 @@ final class PlayerController extends Behaviour
     public function start(): void
     {
         $this->body = $this->gameObject->getComponent(Rigidbody2D::class);
+        $this->hitbox = $this->gameObject->getComponent(BoxCollider2D::class);
         $this->animation = $this->gameObject->getComponent(SpriteAnimation::class);
         $this->gun = $this->gameObject->getComponent(Gun::class);
         $this->chargeShot = $this->gameObject->getComponent(ChargeShot::class);
@@ -102,9 +112,93 @@ final class PlayerController extends Behaviour
         $position = $this->transform->position;
         $speed = $this->speed * ($this->isBoosting ? $this->boostSpeedMultiplier : 1.0);
 
+        // Scenery pinning the ship against the back edge takes over: the ship stops pressing
+        // into it and slides out to the nearer open side.
+        $escape = $this->escapeFromPinningTerrain($position);
+        if ($escape !== 0.0) {
+            $this->body->velocity = new Vector3(
+                0,
+                self::boundedSpeed($position->y, $escape * $speed, $this->minBoundary->y, $this->maxBoundary->y, $step),
+                0
+            );
+
+            return;
+        }
+
         $this->body->velocity = new Vector3(
             self::boundedSpeed($position->x, $this->direction->x * $speed, $this->minBoundary->x, $this->maxBoundary->x, $step),
             self::boundedSpeed($position->y, $this->direction->y * $speed, $this->minBoundary->y, $this->maxBoundary->y, $step),
+            0
+        );
+    }
+
+    /**
+     * The vertical direction (-1 or 1) that takes the ship out from scenery
+     * pinning it against the back edge of its bounds, or 0 when nothing pins it.
+     *
+     * Scenery pins the ship when the ship is at the back edge and a terrain
+     * piece it touches lies ahead of it. The ship leaves past whichever end of
+     * that piece is nearer and still inside its bounds.
+     */
+    private function escapeFromPinningTerrain(Vector3 $position): float
+    {
+        if ($this->hitbox === null || $this->terrainTag === '' || $position->x > $this->minBoundary->x + self::PINNED_TOLERANCE) {
+            return 0.0;
+        }
+
+        $shipHalfHeight = self::halfExtents($this->hitbox)->y;
+        $nearest = null;
+
+        foreach ($this->hitbox->getContacts(false) as $contact) {
+            $piece = $contact->collider;
+            if (!$piece instanceof BoxCollider2D || !$piece->gameObject->compareTag($this->terrainTag)) {
+                continue;
+            }
+
+            $center = self::worldCenter($piece);
+            $half = self::halfExtents($piece);
+            if ($center->x - $half->x <= $position->x) {
+                // Scenery beside or behind the ship, such as the floor under it, does not pin it.
+                continue;
+            }
+
+            foreach ([$center->y - $half->y - $shipHalfHeight, $center->y + $half->y + $shipHalfHeight] as $exitY) {
+                if ($exitY < $this->minBoundary->y || $exitY > $this->maxBoundary->y) {
+                    continue;
+                }
+
+                if ($nearest === null || abs($exitY - $position->y) < abs($nearest - $position->y)) {
+                    $nearest = $exitY;
+                }
+            }
+        }
+
+        if ($nearest === null) {
+            return 0.0;
+        }
+
+        return $nearest < $position->y ? -1.0 : 1.0;
+    }
+
+    private static function worldCenter(BoxCollider2D $collider): Vector3
+    {
+        $scale = $collider->transform->lossyScale;
+        $position = $collider->transform->position;
+
+        return new Vector3(
+            $position->x + ($collider->offset->x * $scale->x),
+            $position->y + ($collider->offset->y * $scale->y),
+            0
+        );
+    }
+
+    private static function halfExtents(BoxCollider2D $collider): Vector3
+    {
+        $scale = $collider->transform->lossyScale;
+
+        return new Vector3(
+            abs($collider->size->x * $scale->x) / 2,
+            abs($collider->size->y * $scale->y) / 2,
             0
         );
     }

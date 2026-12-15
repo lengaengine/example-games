@@ -109,6 +109,7 @@
                 "drop": null,
                 "firesRevenge": false,
                 "frequency": 0.5,
+                "guardedByParts": false,
                 "health": 40,
                 "pattern": "none",
                 "playerTag": "Player",
@@ -271,6 +272,7 @@
                 "drop": null,
                 "firesRevenge": false,
                 "frequency": 0.5,
+                "guardedByParts": false,
                 "health": 40,
                 "pattern": "none",
                 "playerTag": "Player",
@@ -1515,6 +1517,7 @@
             "drop": null,
             "firesRevenge": false,
             "frequency": 0.5,
+            "guardedByParts": true,
             "health": 400,
             "pattern": "none",
             "playerTag": "Player",
@@ -1531,10 +1534,11 @@
           "id": "behaviour-1",
           "properties": {
             "approachSpeed": 3.0,
-            "bobAmplitude": 0.6,
+            "bobAmplitude": 0.0,
             "bobFrequency": 0.2,
+            "carriedByScenery": true,
             "holdTime": 0.0,
-            "holdX": 5.0,
+            "holdX": 7.2,
             "leaveSpeed": 3.5
           },
           "type": "Behaviour"

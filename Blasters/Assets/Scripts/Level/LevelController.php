@@ -70,13 +70,22 @@ final class LevelController extends Behaviour
     /**
      * Sets how fast the stage scrolls, as a multiple of the normal speed. The
      * starfield eases to it over the stage scroll change time. Boost never
-     * scrolls slower than the stage.
+     * scrolls slower than the stage, and it does not move a stage that has
+     * stopped, as for a boss fight.
      */
     public function changeStageScroll(float $multiplier): void
     {
         $this->stageScrollFrom = $this->stageScrollMultiplier;
         $this->stageScrollTarget = max(0.0, $multiplier);
         $this->stageScrollElapsed = 0.0;
+    }
+
+    public function onEnable(): void
+    {
+        $this->onEvent(
+            StageScrollRequested::EVENT,
+            fn (StageScrollRequested $request) => $this->changeStageScroll($request->multiplier)
+        );
     }
 
     public function update(): void
@@ -88,7 +97,8 @@ final class LevelController extends Behaviour
 
         $scrollMultiplier = $this->stageScrollMultiplier;
         if ($isBoosting) {
-            $scrollMultiplier = max($scrollMultiplier, $this->boostScrollMultiplier);
+            // Boost speeds up a moving stage; a stage slowing to a stop takes Boost down with it.
+            $scrollMultiplier = max($scrollMultiplier, $this->boostScrollMultiplier * min(1.0, $scrollMultiplier));
         } elseif ($horizontal < 0.0) {
             $scrollMultiplier *= $this->reverseScrollMultiplier;
         }

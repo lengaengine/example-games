@@ -40,6 +40,8 @@ final class Enemy extends Behaviour implements Damageable
     public ?GameObject $drop = null;
     #[Tooltip("On the harder difficulties it fires a last shot at the ship when destroyed. Leave it off for rocks and bosses.")]
     public bool $firesRevenge = false;
+    #[Tooltip("Takes no damage while any enemy part attached to it, such as a boss's arms, is still in play.")]
+    public bool $guardedByParts = false;
 
     #[Header("Flight")]
     public FlightPattern $pattern = FlightPattern::Straight;
@@ -101,7 +103,7 @@ final class Enemy extends Behaviour implements Damageable
 
     public function takeDamage(int $amount, DamageKind $kind): void
     {
-        if ($this->defeated) {
+        if ($this->defeated || $this->isGuarded()) {
             return;
         }
 
@@ -122,6 +124,22 @@ final class Enemy extends Behaviour implements Damageable
         if ($this->removeOnDefeat) {
             $this->gameObject->destroy();
         }
+    }
+
+    /** Whether a part that guards it is still in play. */
+    private function isGuarded(): bool
+    {
+        if (!$this->guardedByParts) {
+            return false;
+        }
+
+        foreach ($this->gameObject->getComponentsInChildren(self::class) as $part) {
+            if ($part->gameObject->getInstanceId() !== $this->gameObject->getInstanceId() && !$part->isDefeated) {
+                return true;
+            }
+        }
+
+        return false;
     }
 
     /** True once the player has destroyed it. */

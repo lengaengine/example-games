@@ -44,6 +44,8 @@ final class BossDirector extends Behaviour
     public string $playerTag = 'Player';
     #[Tooltip("Sounds the boss warning and plays the boss music as it enters. Turn it off for a boss that arrives unannounced.")]
     public bool $announced = true;
+    #[Tooltip("World X where the warning sounds as the boss comes into view, for a boss carried in by the scenery. A boss that enters further left is announced as it appears.")]
+    public float $announceX = 11.0;
 
     #[Header("Destruction")]
     #[Tooltip("Seconds from the final hit until the boss is gone.")]
@@ -70,13 +72,12 @@ final class BossDirector extends Behaviour
     private int $fightGeneration = 0;
     private ?int $shownHealth = null;
     private bool $fighting = false;
+    private bool $hasAnnounced = false;
 
     public function start(): void
     {
         $this->enemy = $this->gameObject->getComponent(Enemy::class);
-        if ($this->announced) {
-            $this->emitEvent(BossApproaching::EVENT, new BossApproaching());
-        }
+        $this->announceWhenInView();
         $this->player = GameObject::findWithTag($this->playerTag);
         usort($this->phases, static fn (BossPhase $a, BossPhase $b): int => $b->healthShare <=> $a->healthShare);
 
@@ -92,6 +93,7 @@ final class BossDirector extends Behaviour
 
     public function update(): void
     {
+        $this->announceWhenInView();
         if (!$this->fighting || $this->enemy === null || $this->enemy->isDefeated) {
             return;
         }
@@ -109,6 +111,16 @@ final class BossDirector extends Behaviour
         if ($phase > $this->phaseIndex) {
             $this->enterPhase($phase);
         }
+    }
+
+    private function announceWhenInView(): void
+    {
+        if (!$this->announced || $this->hasAnnounced || $this->transform->position->x > $this->announceX) {
+            return;
+        }
+
+        $this->hasAnnounced = true;
+        $this->emitEvent(BossApproaching::EVENT, new BossApproaching());
     }
 
     private function engage(): void
