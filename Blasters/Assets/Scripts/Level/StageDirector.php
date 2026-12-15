@@ -20,7 +20,9 @@ use Lenga\Engine\Core\WaitUntil;
  * Sends a stage's enemy waves on one stage clock.
  *
  * Each {@see Wave} starts at its start time; a wave marked "wait until clear"
- * also waits until no enemies are left. The clock runs on gameplay time and
+ * also waits until no enemies are left, and the clock stops while it waits,
+ * so the waves after it keep their spacing. Enemies placed in the scene, such
+ * as turrets on the terrain, belong to the level: they never hold back a wave. The clock runs on gameplay time and
  * is independent of the scroll speed, so Boost does not change when waves
  * arrive. A wave can also change the starfield speed as it starts, through
  * the {@see LevelController} on the same object.
@@ -43,27 +45,38 @@ final class StageDirector extends Behaviour
     #[Header("Entry")]
     #[Tooltip("World X where waves appear, just past the right edge of the screen.")]
     public float $entryX = 10.5;
-    #[Tooltip("Tag the enemies carry; a clear screen has none left.")]
+    #[Tooltip("Tag the enemies carry; a clear screen has none left, apart from those placed in the scene.")]
     public string $enemyTag = 'Enemy';
 
-    /** Seconds since the stage started. */
+    /** Seconds of stage time so far, not counting waits for a clear screen. */
     public float $stageTime {
         get => $this->clock;
     }
 
     private float $clock = 0.0;
     private int $membersStillToSpawn = 0;
+    private bool $waitingForClear = false;
+    /** @var array<int, true> Instance ids of the enemies placed in the scene, keyed for lookup. */
+    private array $placedEnemies = [];
     private ?LevelController $levelController = null;
 
     public function start(): void
     {
         $this->levelController = $this->gameObject->getComponent(LevelController::class);
+        foreach (GameObject::findGameObjectsWithTag($this->enemyTag) as $placed) {
+            $id = $placed->getInstanceId();
+            if ($id !== null) {
+                $this->placedEnemies[$id] = true;
+            }
+        }
         $this->startCoroutine($this->runStage());
     }
 
     public function update(): void
     {
-        $this->clock += Time::deltaTime();
+        if (!$this->waitingForClear) {
+            $this->clock += Time::deltaTime();
+        }
     }
 
     private function runStage(): Generator
@@ -74,7 +87,9 @@ final class StageDirector extends Behaviour
         foreach ($schedule as $wave) {
             yield new WaitUntil(fn (): bool => $this->clock >= $wave->startTime);
             if ($wave->waitUntilClear) {
+                $this->waitingForClear = true;
                 yield new WaitUntil($this->isClear(...));
+                $this->waitingForClear = false;
             }
 
             if ($wave->changesScroll) {
@@ -114,7 +129,16 @@ final class StageDirector extends Behaviour
 
     private function isClear(): bool
     {
-        return $this->membersStillToSpawn === 0
-            && GameObject::findGameObjectsWithTag($this->enemyTag) === [];
+        if ($this->membersStillToSpawn > 0) {
+            return false;
+        }
+
+        foreach (GameObject::findGameObjectsWithTag($this->enemyTag) as $enemy) {
+            if (!isset($this->placedEnemies[$enemy->getInstanceId() ?? -1])) {
+                return false;
+            }
+        }
+
+        return true;
     }
 }
