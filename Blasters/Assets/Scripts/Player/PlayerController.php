@@ -59,6 +59,14 @@ final class PlayerController extends Behaviour
         get => $this->isBoosting;
     }
 
+    /** Whether the ship is flying in, with the player's input ignored until it arrives. */
+    public bool $flyingIn {
+        get => $this->flightTarget !== null;
+    }
+
+    private ?Vector3 $flightTarget = null;
+    private float $flightTimeLeft = 0.0;
+
     public function awake(): void
     {
         $this->min ??= Vector2::zero();
@@ -77,10 +85,26 @@ final class PlayerController extends Behaviour
         $this->maxBoundary = new Vector3($this->max->x, $this->max->y, 0);
     }
 
+    /**
+     * Puts the ship at `$from` and flies it straight to `$to` over
+     * `$seconds`, as when it enters a stage or comes back after a hit. The
+     * player's input is ignored until it arrives. A new flight replaces one
+     * under way.
+     */
+    public function flyIn(Vector3 $from, Vector3 $to, float $seconds): void
+    {
+        $this->transform->position = $from;
+        $this->flightTarget = $to;
+        $this->flightTimeLeft = max(0.0, $seconds);
+        $this->direction = Vector2::zero();
+        $this->isBoosting = false;
+    }
+
     public function update(): void
     {
-        // A pause menu or the continue countdown owns the controls while gameplay is paused.
-        if (Time::isGameplayPaused()) {
+        // A pause menu or the continue countdown owns the controls while gameplay is
+        // paused, and the ship flies itself while it flies in.
+        if (Time::isGameplayPaused() || $this->flyingIn) {
             return;
         }
 
@@ -110,6 +134,13 @@ final class PlayerController extends Behaviour
     {
         $step = Time::fixedDeltaTime();
         $position = $this->transform->position;
+
+        if ($this->flightTarget !== null) {
+            $this->body->velocity = $this->flightVelocity($position, $step);
+
+            return;
+        }
+
         $speed = $this->speed * ($this->isBoosting ? $this->boostSpeedMultiplier : 1.0);
 
         // Scenery pinning the ship against the back edge takes over: the ship stops pressing
@@ -130,6 +161,27 @@ final class PlayerController extends Behaviour
             self::boundedSpeed($position->y, $this->direction->y * $speed, $this->minBoundary->y, $this->maxBoundary->y, $step),
             0
         );
+    }
+
+    /**
+     * The velocity that brings the ship to the end of its flight in the time
+     * left, arriving exactly on the last step. The player steers again from
+     * the step after.
+     */
+    private function flightVelocity(Vector3 $position, float $step): Vector3
+    {
+        $target = $this->flightTarget;
+        $span = max($this->flightTimeLeft, $step);
+        $this->flightTimeLeft -= $step;
+        if ($this->flightTimeLeft <= 0.0) {
+            $this->flightTarget = null;
+        }
+
+        if ($span <= 0.0) {
+            return Vector3::zero();
+        }
+
+        return new Vector3(($target->x - $position->x) / $span, ($target->y - $position->y) / $span, 0.0);
     }
 
     /**
