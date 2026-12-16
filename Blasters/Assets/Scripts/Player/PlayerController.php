@@ -8,6 +8,7 @@ use Blasters\Game\Scripts\Weapons\ChargeShot;
 use Blasters\Game\Scripts\Weapons\Gun;
 use Lenga\Engine\Attributes\Header;
 use Lenga\Engine\Attributes\Range;
+use Lenga\Engine\Attributes\RequireComponent;
 use Lenga\Engine\Attributes\SerializeField;
 use Lenga\Engine\Attributes\Tooltip;
 use Lenga\Engine\Core\Behaviour;
@@ -20,6 +21,7 @@ use Lenga\Engine\Core\Time;
 use Lenga\Engine\Core\Vector2;
 use Lenga\Engine\Core\Vector3;
 
+#[RequireComponent(Rigidbody2D::class)]
 final class PlayerController extends Behaviour
 {
     /** How close to the back edge, in world units, the ship counts as pinned there. */
