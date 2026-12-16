@@ -92,6 +92,26 @@
             },
             {
                 "enabled": true,
+                "name": "Level8",
+                "path": {
+                    "__lengaAssetReference": 1,
+                    "assetId": "356c3feda9c7a1c516849d91c177f7e6",
+                    "assetKind": "Scene",
+                    "assetPath": "Assets/Scenes/Level8.scene.json"
+                }
+            },
+            {
+                "enabled": true,
+                "name": "Ending",
+                "path": {
+                    "__lengaAssetReference": 1,
+                    "assetId": "3c9da742a39e472dafb28219539e9778",
+                    "assetKind": "Scene",
+                    "assetPath": "Assets/Scenes/Ending.scene.json"
+                }
+            },
+            {
+                "enabled": true,
                 "name": "HighScores",
                 "path": {
                     "__lengaAssetReference": 1,

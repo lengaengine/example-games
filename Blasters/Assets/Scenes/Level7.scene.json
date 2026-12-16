@@ -3093,7 +3093,7 @@
             "enemyTag": "Enemy",
             "entryX": 10.5,
             "finalStage": false,
-            "nextStageScene": "",
+            "nextStageScene": "Level8",
             "stageNumber": 7,
             "waves": [
               {
@@ -11999,6 +11999,7 @@
               "assetPath": "Assets/Prefabs/EnemyBullet.prefab.json",
               "name": "EnemyBullet"
             },
+            "deathVolleys": [],
             "destructionTime": 2.5,
             "explosion": {
               "__lengaAssetReference": 1,

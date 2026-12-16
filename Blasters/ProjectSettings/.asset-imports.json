@@ -1873,6 +1873,18 @@
       },
       {
         "content": {
+          "sha256": "d4b656c491f279b9fcd8534672213fa4a6739b5d57d8e8721e5e9f0d54324874",
+          "size": 1901,
+          "stamp": "mac:1797415467:53382724"
+        },
+        "identity": {
+          "assetId": "0b141a34e04a9769ff3ae9dd95a7f6ab",
+          "type": "Prefab"
+        },
+        "path": "Assets/Prefabs/CreditsRoll.prefab.json"
+      },
+      {
+        "content": {
           "sha256": "0e9a7b323bc4ba2051553e0f08650c41e0130ea18d8116623d51f1408014de05",
           "size": 43416,
           "stamp": "mac:1797365405:506660798"
@@ -1954,6 +1966,18 @@
           "type": "Prefab"
         },
         "path": "Assets/Prefabs/ExplosionChain.prefab.json"
+      },
+      {
+        "content": {
+          "sha256": "9a86f7edf30f82c5076b8a401bc1ab4fcde71eaa0586d9ba0f8973a289965ff8",
+          "size": 52829,
+          "stamp": "mac:1797411961:887561158"
+        },
+        "identity": {
+          "assetId": "4be017a884ffbd1856827b25e76fad9e",
+          "type": "Prefab"
+        },
+        "path": "Assets/Prefabs/FortressCore.prefab.json"
       },
       {
         "content": {
@@ -2257,6 +2281,18 @@
       },
       {
         "content": {
+          "sha256": "16e5b5610fb9b4e25e7b93d694245e36069364d7f7dc145f2072c16c41659e1f",
+          "size": 25287,
+          "stamp": "mac:1797415640:759896119"
+        },
+        "identity": {
+          "assetId": "3c9da742a39e472dafb28219539e9778",
+          "type": "Scene"
+        },
+        "path": "Assets/Scenes/Ending.scene.json"
+      },
+      {
+        "content": {
           "sha256": "f726477aa06196f4c0e3cf7526e00e260761da6063e5c6fa8cc495f8c6097450",
           "size": 288710,
           "stamp": "mac:1797350963:60880665"
@@ -2329,9 +2365,9 @@
       },
       {
         "content": {
-          "sha256": "b632af055c6abc1fe478871d2c89cfd816d5f04f43e0b969ccdcdfad8cb821b0",
-          "size": 437784,
-          "stamp": "mac:1797407359:43094380"
+          "sha256": "14deefea57af3b646a8c886799fd649df8d16e73e42c9f7f876e993a022d4657",
+          "size": 437025,
+          "stamp": "mac:1797408157:854256358"
         },
         "identity": {
           "assetId": "3a52c9e316da78a78eeaa6816262f270",
@@ -2341,9 +2377,9 @@
       },
       {
         "content": {
-          "sha256": "9286edcbf6d3d1a4264237b68b93d9c8506d39e7016f56fe20dc226842239f8e",
-          "size": 386764,
-          "stamp": "mac:1797408038:372204507"
+          "sha256": "5a7ac5f6fd4c1110d1ffd47c56429e94ce2f6386ff1aa74654532afa4b11d15a",
+          "size": 386802,
+          "stamp": "mac:1797414534:804937486"
         },
         "identity": {
           "assetId": "555c41bd6df1979a2177e6af3c9f17bb",
@@ -2353,9 +2389,21 @@
       },
       {
         "content": {
-          "sha256": "31c49add31826151fe2aa56eb66d8b74ec287a5cf2de22427b7d5c1424a73716",
-          "size": 314203,
-          "stamp": "mac:1797350963:61582621"
+          "sha256": "9cddc5561fe953cc76e730b2efa7db81171b58fbb2e9cb9d088d510d9e21adf9",
+          "size": 365953,
+          "stamp": "mac:1797414472:141596784"
+        },
+        "identity": {
+          "assetId": "356c3feda9c7a1c516849d91c177f7e6",
+          "type": "Scene"
+        },
+        "path": "Assets/Scenes/Level8.scene.json"
+      },
+      {
+        "content": {
+          "sha256": "0f8b68f53bdb3a27856affdbc2e3c26bbc8f60a2c447110a4426cea9343c4d82",
+          "size": 331851,
+          "stamp": "mac:1797416150:714754500"
         },
         "identity": {
           "assetId": "0c5b3b01d0a0876ceda74044be09c02e",
@@ -2773,9 +2821,9 @@
       },
       {
         "content": {
-          "sha256": "132ea8a8e9b7f5a76d28ab6b6844b53bbdb802cb211f7a72f91220f500c6f358",
-          "size": 15105,
-          "stamp": "mac:1797404721:711774494"
+          "sha256": "4dd23d6dacf08b95ce270190b56d55a70c4e2dbc3c7e9258e133c5507962efbe",
+          "size": 16327,
+          "stamp": "mac:1797408482:497885073"
         },
         "identity": {
           "assetId": "3df3cef3c3889900891d5ac8f5d66d34",
@@ -3085,9 +3133,9 @@
       },
       {
         "content": {
-          "sha256": "bcab0bd7ac3f50d13a02bad5abf49c2376abdaba09138425688e922a2f34ad75",
-          "size": 1615,
-          "stamp": "mac:1797350963:51105656"
+          "sha256": "f4f92711e46a10e944b9a5923bee8130a1d1aa47e2c8d6346d322a0052dab99f",
+          "size": 1778,
+          "stamp": "mac:1797408423:662048359"
         },
         "identity": {
           "assetId": "5c7c450dc3402f8029002c6cf4b0ff8e",

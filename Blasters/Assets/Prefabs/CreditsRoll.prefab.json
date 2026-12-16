@@ -1,0 +1,70 @@
+{
+  "prefab": {
+    "name": "Credits Roll",
+    "rootGameObject": {
+      "active": true,
+      "children": [],
+      "components": [
+        {
+          "id": "transform",
+          "localEulerAngles": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "type": "Transform"
+        },
+        {
+          "class": "Blasters\\Game\\Scripts\\Menus\\CreditsRoll",
+          "enabled": true,
+          "id": "behaviour",
+          "properties": {
+            "bodyLabel": null,
+            "cancelInput": "",
+            "fadeSeconds": 0.25,
+            "fireInput": "Fire",
+            "frame": null,
+            "headingLabel": null,
+            "minimumPageSeconds": 0.35,
+            "nextScene": "",
+            "page": null,
+            "pageSeconds": 4.0,
+            "pages": [
+              {
+                "__className": "Blasters\\Game\\Scripts\\Menus\\CreditsPage",
+                "body": "Thank you for playing",
+                "heading": "BLASTERS"
+              },
+              {
+                "__className": "Blasters\\Game\\Scripts\\Menus\\CreditsPage",
+                "body": "Roboto Mono\nCopyright 2015 The Roboto Mono Project Authors\nSIL Open Font License 1.1",
+                "heading": "FONT"
+              },
+              {
+                "__className": "Blasters\\Game\\Scripts\\Menus\\CreditsPage",
+                "body": "Made with the Lenga Engine",
+                "heading": "ENGINE"
+              }
+            ],
+            "playOnStart": false
+          },
+          "type": "Behaviour"
+        }
+      ],
+      "layer": 0,
+      "name": "Credits Roll",
+      "tag": "Untagged"
+    },
+    "version": 5
+  }
+}

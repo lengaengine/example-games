@@ -1120,7 +1120,7 @@
                 },
                 "anchoredPosition": {
                   "x": 92.0,
-                  "y": 452.0
+                  "y": 514.0
                 },
                 "pivot": {
                   "x": 0.0,
@@ -1591,6 +1591,76 @@
               "type": "Text",
               "underline": false,
               "useSdf": false,
+              "visible": true
+            },
+            {
+              "backgroundColor": "#244E82",
+              "children": [],
+              "disabledColor": "#384252B4",
+              "disabledImagePath": "Assets/Art/UI/button-disabled.png",
+              "disabledOutlineColor": "#767676",
+              "disabledTextColor": "#767676",
+              "enabled": true,
+              "fontPath": "",
+              "fontSize": 22.0,
+              "group": {
+                "alpha": 1.0,
+                "blocksRaycasts": true,
+                "interactable": true
+              },
+              "hoverColor": "#3066A8",
+              "hoverImagePath": "Assets/Art/UI/button-focused.png",
+              "id": "options-back-button-1",
+              "imagePath": "Assets/Art/UI/button-normal.png",
+              "interactable": true,
+              "labelAlignment": "left",
+              "labelPaddingLeft": 18.0,
+              "letterSpacing": 0.0,
+              "name": "Credits Button",
+              "navigation": {
+                "down": "",
+                "left": "",
+                "right": "",
+                "up": ""
+              },
+              "navigationMode": "Automatic",
+              "onClick": [],
+              "outlineColor": "#FFFFFF",
+              "outlineWidth": 0.0,
+              "pressedColor": "#183A61",
+              "pressedImagePath": "Assets/Art/UI/button-focused.png",
+              "rectTransform": {
+                "anchorMax": {
+                  "x": 0.0,
+                  "y": 0.0
+                },
+                "anchorMin": {
+                  "x": 0.0,
+                  "y": 0.0
+                },
+                "anchoredPosition": {
+                  "x": 92.0,
+                  "y": 452.0
+                },
+                "pivot": {
+                  "x": 0.0,
+                  "y": 0.0
+                },
+                "rotation": 0.0,
+                "scale": {
+                  "x": 1.0,
+                  "y": 1.0
+                },
+                "sizeDelta": {
+                  "x": 294.0,
+                  "y": 51.0
+                }
+              },
+              "showFocusRing": false,
+              "sortOrder": 0,
+              "text": "CREDITS",
+              "textColor": "#F3F8FF",
+              "type": "Button",
               "visible": true
             }
           ],
@@ -8574,6 +8644,410 @@
           "spritePath": "Assets/Art/UI/pause-menu-panel.png",
           "type": "Image",
           "visible": true
+        },
+        {
+          "children": [
+            {
+              "alignment": "center",
+              "allCaps": false,
+              "allLower": false,
+              "bold": false,
+              "children": [],
+              "color": "#FFFFFF",
+              "enabled": true,
+              "fontPath": "",
+              "fontSize": 22.0,
+              "group": {
+                "alpha": 1.0,
+                "blocksRaycasts": false,
+                "interactable": true
+              },
+              "id": "attract-heading-1",
+              "italic": false,
+              "letterSpacing": 0.0,
+              "name": "Credits Prompt",
+              "outlineColor": "#000000",
+              "outlineDistance": {
+                "x": 1.0,
+                "y": 1.0
+              },
+              "outlineWidth": 0.0,
+              "overflow": "Overflow",
+              "rectTransform": {
+                "anchorMax": {
+                  "x": 0.5,
+                  "y": 0.5
+                },
+                "anchorMin": {
+                  "x": 0.5,
+                  "y": 0.5
+                },
+                "anchoredPosition": {
+                  "x": 0.0,
+                  "y": 180.0
+                },
+                "pivot": {
+                  "x": 0.5,
+                  "y": 0.5
+                },
+                "rotation": 0.0,
+                "scale": {
+                  "x": 1.0,
+                  "y": 1.0
+                },
+                "sizeDelta": {
+                  "x": 500.0,
+                  "y": 40.0
+                }
+              },
+              "sdfOutlineWidth": 0.0,
+              "sdfSoftness": 0.5,
+              "sortOrder": 0,
+              "text": "PRESS FIRE",
+              "type": "Text",
+              "underline": false,
+              "useSdf": false,
+              "visible": true
+            },
+            {
+              "alignment": "left",
+              "allCaps": false,
+              "allLower": false,
+              "bold": false,
+              "children": [
+                {
+                  "alignment": "center",
+                  "allCaps": false,
+                  "allLower": false,
+                  "bold": false,
+                  "children": [],
+                  "color": "#FFFFFF",
+                  "enabled": true,
+                  "fixedGlyphAdvance": 0.0,
+                  "fontPath": "",
+                  "fontSize": 30.0,
+                  "group": {
+                    "alpha": 1.0,
+                    "blocksRaycasts": true,
+                    "interactable": true
+                  },
+                  "id": "text-13",
+                  "italic": false,
+                  "layoutElement": {
+                    "height": {
+                      "flexible": 0.0,
+                      "minimum": -1.0,
+                      "preferred": -1.0
+                    },
+                    "ignoreLayout": false,
+                    "width": {
+                      "flexible": 0.0,
+                      "minimum": -1.0,
+                      "preferred": -1.0
+                    }
+                  },
+                  "layoutGroup": {
+                    "cellSize": {
+                      "x": 100.0,
+                      "y": 30.0
+                    },
+                    "constraintCount": 1,
+                    "controlHeight": true,
+                    "controlWidth": true,
+                    "gridConstraint": "Auto",
+                    "horizontalAlignment": "Start",
+                    "mode": "None",
+                    "padding": {
+                      "bottom": 0.0,
+                      "left": 0.0,
+                      "right": 0.0,
+                      "top": 0.0
+                    },
+                    "spacing": {
+                      "x": 0.0,
+                      "y": 0.0
+                    },
+                    "verticalAlignment": "Start"
+                  },
+                  "letterSpacing": 0.0,
+                  "name": "Page Heading",
+                  "outlineColor": "#000000",
+                  "outlineDistance": {
+                    "x": 1.0,
+                    "y": 1.0
+                  },
+                  "outlineWidth": 0.0,
+                  "overflow": "Overflow",
+                  "rectTransform": {
+                    "anchorMax": {
+                      "x": 0.5,
+                      "y": 0.5
+                    },
+                    "anchorMin": {
+                      "x": 0.5,
+                      "y": 0.5
+                    },
+                    "anchoredPosition": {
+                      "x": 0.0,
+                      "y": -180.0
+                    },
+                    "pivot": {
+                      "x": 0.5,
+                      "y": 0.5
+                    },
+                    "rotation": 0.0,
+                    "scale": {
+                      "x": 1.0,
+                      "y": 1.0
+                    },
+                    "sizeDelta": {
+                      "x": 500.0,
+                      "y": 40.0
+                    }
+                  },
+                  "sdfOutlineWidth": 0.0,
+                  "sdfSoftness": 0.5,
+                  "sortOrder": 0,
+                  "text": "CREDITS",
+                  "type": "Text",
+                  "underline": false,
+                  "useSdf": false,
+                  "visible": true
+                },
+                {
+                  "alignment": "center",
+                  "allCaps": false,
+                  "allLower": false,
+                  "bold": false,
+                  "children": [],
+                  "color": "#FFFFFF",
+                  "enabled": true,
+                  "fixedGlyphAdvance": 0.0,
+                  "fontPath": "",
+                  "fontSize": 22.0,
+                  "group": {
+                    "alpha": 1.0,
+                    "blocksRaycasts": true,
+                    "interactable": true
+                  },
+                  "id": "page-heading-1",
+                  "italic": false,
+                  "layoutElement": {
+                    "height": {
+                      "flexible": 0.0,
+                      "minimum": -1.0,
+                      "preferred": -1.0
+                    },
+                    "ignoreLayout": false,
+                    "width": {
+                      "flexible": 0.0,
+                      "minimum": -1.0,
+                      "preferred": -1.0
+                    }
+                  },
+                  "layoutGroup": {
+                    "cellSize": {
+                      "x": 100.0,
+                      "y": 30.0
+                    },
+                    "constraintCount": 1,
+                    "controlHeight": true,
+                    "controlWidth": true,
+                    "gridConstraint": "Auto",
+                    "horizontalAlignment": "Start",
+                    "mode": "None",
+                    "padding": {
+                      "bottom": 0.0,
+                      "left": 0.0,
+                      "right": 0.0,
+                      "top": 0.0
+                    },
+                    "spacing": {
+                      "x": 0.0,
+                      "y": 0.0
+                    },
+                    "verticalAlignment": "Start"
+                  },
+                  "letterSpacing": 0.0,
+                  "name": "Body Label",
+                  "outlineColor": "#000000",
+                  "outlineDistance": {
+                    "x": 1.0,
+                    "y": 1.0
+                  },
+                  "outlineWidth": 0.0,
+                  "overflow": "Overflow",
+                  "rectTransform": {
+                    "anchorMax": {
+                      "x": 0.5,
+                      "y": 0.5
+                    },
+                    "anchorMin": {
+                      "x": 0.5,
+                      "y": 0.5
+                    },
+                    "anchoredPosition": {
+                      "x": 0.0,
+                      "y": 5.0
+                    },
+                    "pivot": {
+                      "x": 0.5,
+                      "y": 0.5
+                    },
+                    "rotation": 0.0,
+                    "scale": {
+                      "x": 1.0,
+                      "y": 1.0
+                    },
+                    "sizeDelta": {
+                      "x": 500.0,
+                      "y": 290.0
+                    }
+                  },
+                  "sdfOutlineWidth": 0.0,
+                  "sdfSoftness": 0.5,
+                  "sortOrder": 0,
+                  "text": "BLASTERS",
+                  "type": "Text",
+                  "underline": false,
+                  "useSdf": false,
+                  "visible": true
+                }
+              ],
+              "color": "#FFFFFF",
+              "enabled": true,
+              "fixedGlyphAdvance": 0.0,
+              "fontPath": "",
+              "fontSize": 24.0,
+              "group": {
+                "alpha": 1.0,
+                "blocksRaycasts": true,
+                "interactable": true
+              },
+              "id": "text-12",
+              "italic": false,
+              "layoutElement": {
+                "height": {
+                  "flexible": 0.0,
+                  "minimum": -1.0,
+                  "preferred": -1.0
+                },
+                "ignoreLayout": false,
+                "width": {
+                  "flexible": 0.0,
+                  "minimum": -1.0,
+                  "preferred": -1.0
+                }
+              },
+              "layoutGroup": {
+                "cellSize": {
+                  "x": 100.0,
+                  "y": 30.0
+                },
+                "constraintCount": 1,
+                "controlHeight": true,
+                "controlWidth": true,
+                "gridConstraint": "Auto",
+                "horizontalAlignment": "Start",
+                "mode": "None",
+                "padding": {
+                  "bottom": 0.0,
+                  "left": 0.0,
+                  "right": 0.0,
+                  "top": 0.0
+                },
+                "spacing": {
+                  "x": 0.0,
+                  "y": 0.0
+                },
+                "verticalAlignment": "Start"
+              },
+              "letterSpacing": 0.0,
+              "name": "Page",
+              "outlineColor": "#000000",
+              "outlineDistance": {
+                "x": 1.0,
+                "y": 1.0
+              },
+              "outlineWidth": 0.0,
+              "overflow": "Overflow",
+              "rectTransform": {
+                "anchorMax": {
+                  "x": 0.5,
+                  "y": 0.5
+                },
+                "anchorMin": {
+                  "x": 0.5,
+                  "y": 0.5
+                },
+                "anchoredPosition": {
+                  "x": 0.0,
+                  "y": 0.0
+                },
+                "pivot": {
+                  "x": 0.5,
+                  "y": 0.5
+                },
+                "rotation": 0.0,
+                "scale": {
+                  "x": 1.0,
+                  "y": 1.0
+                },
+                "sizeDelta": {
+                  "x": 500.0,
+                  "y": 400.0
+                }
+              },
+              "sdfOutlineWidth": 0.0,
+              "sdfSoftness": 0.5,
+              "sortOrder": 0,
+              "text": "",
+              "type": "Text",
+              "underline": false,
+              "useSdf": false,
+              "visible": true
+            }
+          ],
+          "color": "#FFFFFF",
+          "enabled": true,
+          "group": {
+            "alpha": 1.0,
+            "blocksRaycasts": false,
+            "interactable": true
+          },
+          "id": "attract-scores-panel-1",
+          "name": "Credits Frame",
+          "rectTransform": {
+            "anchorMax": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "anchorMin": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "anchoredPosition": {
+              "x": 297.0,
+              "y": 0.0
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "rotation": 0.0,
+            "scale": {
+              "x": 1.0,
+              "y": 1.0
+            },
+            "sizeDelta": {
+              "x": 560.0,
+              "y": 433.0
+            }
+          },
+          "sortOrder": 0,
+          "spritePath": "Assets/Art/UI/pause-menu-panel.png",
+          "type": "Image",
+          "visible": true
         }
       ],
       "enabled": true,
@@ -8688,6 +9162,16 @@
             "canvas": {
               "__lengaRefKind": "Canvas",
               "canvasId": "canvas"
+            },
+            "credits": {
+              "__lengaRefKind": "Behaviour",
+              "className": "Blasters\\Game\\Scripts\\Menus\\CreditsRoll",
+              "componentSceneId": "behaviour",
+              "sceneObjectId": "credits-roll"
+            },
+            "creditsButton": {
+              "__lengaRefKind": "UIElement",
+              "elementId": "options-back-button-1"
             },
             "difficultyButton": {
               "__lengaRefKind": "UIElement",
@@ -9011,6 +9495,89 @@
       "name": "Menu Cancel",
       "parentId": null,
       "prefabSource": "",
+      "tag": "Untagged"
+    },
+    {
+      "active": true,
+      "components": [
+        {
+          "id": "transform",
+          "localEulerAngles": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "type": "Transform"
+        },
+        {
+          "class": "Blasters\\Game\\Scripts\\Menus\\CreditsRoll",
+          "enabled": true,
+          "id": "behaviour",
+          "properties": {
+            "bodyLabel": {
+              "__lengaRefKind": "UIElement",
+              "elementId": "page-heading-1"
+            },
+            "cancelInput": "",
+            "fadeSeconds": 0.25,
+            "fireInput": "Fire",
+            "frame": {
+              "__lengaRefKind": "UIElement",
+              "elementId": "attract-scores-panel-1"
+            },
+            "headingLabel": {
+              "__lengaRefKind": "UIElement",
+              "elementId": "text-13"
+            },
+            "minimumPageSeconds": 0.35,
+            "nextScene": "",
+            "page": {
+              "__lengaRefKind": "UIElement",
+              "elementId": "text-12"
+            },
+            "pageSeconds": 4.0,
+            "pages": [
+              {
+                "__className": "Blasters\\Game\\Scripts\\Menus\\CreditsPage",
+                "body": "Thank you for playing",
+                "heading": "BLASTERS"
+              },
+              {
+                "__className": "Blasters\\Game\\Scripts\\Menus\\CreditsPage",
+                "body": "Roboto Mono\nCopyright 2015 The Roboto Mono Project Authors\nSIL Open Font License 1.1",
+                "heading": "FONT"
+              },
+              {
+                "__className": "Blasters\\Game\\Scripts\\Menus\\CreditsPage",
+                "body": "Made with the Lenga Engine",
+                "heading": "ENGINE"
+              }
+            ],
+            "playOnStart": false
+          },
+          "type": "Behaviour"
+        }
+      ],
+      "id": "credits-roll",
+      "layer": 0,
+      "name": "Credits Roll",
+      "parentId": null,
+      "prefabSource": {
+        "__lengaAssetReference": 1,
+        "assetId": "0b141a34e04a9769ff3ae9dd95a7f6ab",
+        "assetKind": "Prefab",
+        "assetPath": "Assets/Prefabs/CreditsRoll.prefab.json"
+      },
       "tag": "Untagged"
     }
   ],
