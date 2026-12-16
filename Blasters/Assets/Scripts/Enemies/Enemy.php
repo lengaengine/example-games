@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Blasters\Game\Scripts\Enemies;
 
+use Blasters\Game\Scripts\Arcade\BossBreakingUp;
 use Blasters\Game\Scripts\Arcade\EnemyDestroyed;
 use Blasters\Game\Scripts\Arcade\EnemyHit;
 use Blasters\Game\Scripts\Weapons\Damageable;
@@ -77,9 +78,29 @@ final class Enemy extends Behaviour implements Damageable
         $this->initialHealth = max(1, $this->health);
     }
 
+    public function onEnable(): void
+    {
+        $this->onEvent(BossBreakingUp::EVENT, $this->fallWithBoss(...));
+    }
+
     public function start(): void
     {
         $this->body = $this->gameObject->getComponent(Rigidbody2D::class);
+    }
+
+    /**
+     * Destroys it when the stage's boss breaks up, with its defeat effect and
+     * no score, as when it rams the ship. The boss itself is already defeated.
+     */
+    private function fallWithBoss(): void
+    {
+        if ($this->defeated) {
+            return;
+        }
+
+        $this->defeated = true;
+        $this->onDefeated->dispatch($this->transform->position);
+        $this->gameObject->destroy();
     }
 
     public function fixedUpdate(): void

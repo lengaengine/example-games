@@ -6,8 +6,10 @@ namespace Blasters\Game\Scripts\Level;
 
 use Blasters\Game\Scripts\Player\PlayerController;
 use Generator;
+use LogicException;
 use Lenga\Engine\Attributes\Header;
 use Lenga\Engine\Attributes\Range;
+use Lenga\Engine\Attributes\RequireComponent;
 use Lenga\Engine\Attributes\Tooltip;
 use Lenga\Engine\Core\Behaviour;
 use Lenga\Engine\Core\GameObject;
@@ -21,8 +23,11 @@ use Lenga\Engine\UI\UIElement;
  * Opens a stage: the ship flies in from the left while the stage's name
  * shows, then the player takes the controls.
  *
- * Assign the ship and the Text that holds the stage's name in the Inspector.
+ * The name is "STAGE" and the stage number set on the {@see StageDirector}
+ * on the same object. Assign the ship and the Text that shows the name in the
+ * Inspector.
  */
+#[RequireComponent(StageDirector::class)]
 final class StageIntro extends Behaviour
 {
     #[Header("Ship")]
@@ -35,7 +40,7 @@ final class StageIntro extends Behaviour
     public float $flightSeconds = 1.2;
 
     #[Header("Stage name")]
-    #[Tooltip("Text that holds the stage's name.")]
+    #[Tooltip("Text that shows the stage's name, filled in from the stage number on the Stage Director.")]
     public ?UIElement $label = null;
     #[Tooltip("Seconds the name shows before it fades.")]
     #[Range(0.5, 5)]
@@ -58,6 +63,9 @@ final class StageIntro extends Behaviour
 
     private function showLabel(UIElement $label): Generator
     {
+        $director = $this->gameObject->getComponent(StageDirector::class)
+            ?? throw new LogicException('StageIntro needs a StageDirector on the same object.');
+        $label->text = sprintf('STAGE %d', $director->stageNumber);
         $label->visible = true;
         Tween::uiGroupAlphaTo($label, 1.0, $this->fadeSeconds, from: 0.0);
         yield new WaitForSeconds($this->fadeSeconds + $this->labelSeconds);

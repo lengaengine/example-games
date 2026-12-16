@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace Blasters\Game\Scripts\Enemies;
 
 use Blasters\Game\Scripts\Arcade\BossApproaching;
+use Blasters\Game\Scripts\Arcade\BossBreakingUp;
 use Blasters\Game\Scripts\Arcade\BossDefeated;
 use Blasters\Game\Scripts\Arcade\BossHealthChanged;
 use Blasters\Game\Scripts\Arcade\BossPhaseBroken;
@@ -346,6 +347,7 @@ final class BossDirector extends Behaviour
         $this->fightGeneration++;
         $this->reportHealth(0.0);
         $this->emitEvent(EnemyFireCleared::EVENT, new EnemyFireCleared(leavesScore: true));
+        $this->emitEvent(BossBreakingUp::EVENT, new BossBreakingUp());
 
         $normalScale = Time::timeScale();
         Time::setTimeScale($this->hitStopScale);

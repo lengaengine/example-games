@@ -42,18 +42,23 @@
             "pages": [
               {
                 "__className": "Blasters\\Game\\Scripts\\Menus\\CreditsPage",
-                "body": "Thank you for playing",
-                "heading": "BLASTERS"
+                "body": "Andrew Masiye",
+                "heading": "DESIGN AND DIRECTION"
               },
               {
                 "__className": "Blasters\\Game\\Scripts\\Menus\\CreditsPage",
-                "body": "Roboto Mono\nCopyright 2015 The Roboto Mono Project Authors\nSIL Open Font License 1.1",
-                "heading": "FONT"
+                "body": "Andrew Masiye",
+                "heading": "MUSIC"
               },
               {
                 "__className": "Blasters\\Game\\Scripts\\Menus\\CreditsPage",
                 "body": "Made with the Lenga Engine",
                 "heading": "ENGINE"
+              },
+              {
+                "__className": "Blasters\\Game\\Scripts\\Menus\\CreditsPage",
+                "body": "Thank you for playing",
+                "heading": "BLASTERS"
               }
             ],
             "playOnStart": false
@@ -61,6 +66,7 @@
           "type": "Behaviour"
         }
       ],
+      "id": "prefab-object-1",
       "layer": 0,
       "name": "Credits Roll",
       "tag": "Untagged"
