@@ -1299,24 +1299,6 @@
       },
       {
         "assetImport": {
-          "assetId": "e8417b0978d98ca377d64f671bbbc49a",
-          "texture": {
-            "alphaIsTransparency": false,
-            "filter": "Trilinear",
-            "generateMipmaps": true
-          },
-          "type": "Texture2D",
-          "version": 4
-        },
-        "content": {
-          "sha256": "10a33ac39fa2b4dc887d24d0190780aac9f6e61db6246459cf946064ad41599c",
-          "size": 1106,
-          "stamp": "mac:1797181578:572217203"
-        },
-        "path": "Assets/Art/UI/boss-health-track.png"
-      },
-      {
-        "assetImport": {
           "assetId": "5aa1e6ac9cc91ee5324c2a813df8c8f0",
           "texture": {
             "alphaIsTransparency": false,
@@ -1831,6 +1813,18 @@
       },
       {
         "content": {
+          "sha256": "4df9cb81bf4502f820c3e44559277c3db2944acd9055df490fc46e746d61e1f8",
+          "size": 58823,
+          "stamp": "mac:1797408098:77744705"
+        },
+        "identity": {
+          "assetId": "dba0658d7aa17971e044e4a42e9d2309",
+          "type": "Prefab"
+        },
+        "path": "Assets/Prefabs/BridgeTower.prefab.json"
+      },
+      {
+        "content": {
           "sha256": "eaec792ae577dd9797a006811b9583ddc7e1a60f2981f82a7853f091380b31eb",
           "size": 2428,
           "stamp": "mac:1797365405:505683755"
@@ -1960,6 +1954,18 @@
           "type": "Prefab"
         },
         "path": "Assets/Prefabs/ExplosionChain.prefab.json"
+      },
+      {
+        "content": {
+          "sha256": "eefcd70a4a6fac913479edb2f4532324d7f07cf337ca8082663785231cbb0f35",
+          "size": 47508,
+          "stamp": "mac:1797408072:783678102"
+        },
+        "identity": {
+          "assetId": "c0d37955d4678404ebdb1dccbd4728f6",
+          "type": "Prefab"
+        },
+        "path": "Assets/Prefabs/Frigate.prefab.json"
       },
       {
         "content": {
@@ -2311,9 +2317,9 @@
       },
       {
         "content": {
-          "sha256": "ef72dff1a310f2071b73c47822f8fc7d6c54c9b6c26613d2042d818312cf9f51",
-          "size": 431504,
-          "stamp": "mac:1797367228:23769951"
+          "sha256": "960c235a55486896aa90235613ffc7456406b34606d84d510c97a7396e735380",
+          "size": 431510,
+          "stamp": "mac:1797372222:834278621"
         },
         "identity": {
           "assetId": "bc5ea037b52003a6326b788e4390f58d",
@@ -2323,15 +2329,27 @@
       },
       {
         "content": {
-          "sha256": "5db29d1211105316d964196d1db706a72efb553ac721656d88b6ea873c160745",
-          "size": 436694,
-          "stamp": "mac:1797371952:857750483"
+          "sha256": "b632af055c6abc1fe478871d2c89cfd816d5f04f43e0b969ccdcdfad8cb821b0",
+          "size": 437784,
+          "stamp": "mac:1797407359:43094380"
         },
         "identity": {
           "assetId": "3a52c9e316da78a78eeaa6816262f270",
           "type": "Scene"
         },
         "path": "Assets/Scenes/Level6.scene.json"
+      },
+      {
+        "content": {
+          "sha256": "9286edcbf6d3d1a4264237b68b93d9c8506d39e7016f56fe20dc226842239f8e",
+          "size": 386764,
+          "stamp": "mac:1797408038:372204507"
+        },
+        "identity": {
+          "assetId": "555c41bd6df1979a2177e6af3c9f17bb",
+          "type": "Scene"
+        },
+        "path": "Assets/Scenes/Level7.scene.json"
       },
       {
         "content": {
@@ -2416,6 +2434,18 @@
           "type": "Script"
         },
         "path": "Assets/Scripts/Arcade/BossHealthChanged.php"
+      },
+      {
+        "content": {
+          "sha256": "352a76e3fc73425be6803e7c6d3678e8ea54b65259b25b7c10f81b3d9668d8fd",
+          "size": 325,
+          "stamp": "mac:1797404635:830675721"
+        },
+        "identity": {
+          "assetId": "a127a1a4c8539beb4039c44d5cd8aa01",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Arcade/BossPhaseBroken.php"
       },
       {
         "content": {
@@ -2587,9 +2617,9 @@
       },
       {
         "content": {
-          "sha256": "dfbe8c1bca6aa3cb26847fcdfe5911f8814be100450e0e38d145c0773c83fa0c",
-          "size": 4064,
-          "stamp": "mac:1797350963:41779146"
+          "sha256": "d3ddcc4ed18aca48986d8e27e12962154fab8fd6b8f36426c8f64cd3f8480e4f",
+          "size": 4524,
+          "stamp": "mac:1797404766:324470131"
         },
         "identity": {
           "assetId": "ce4cb9651445b15b7bc06304355d4f9b",
@@ -2635,9 +2665,9 @@
       },
       {
         "content": {
-          "sha256": "64fa30e4d4bf657bcf1180dbb11607e0306158c0857aa5f73af332b7100883e4",
-          "size": 4010,
-          "stamp": "mac:1797350963:42709435"
+          "sha256": "681ae38df03cf23ce0b513be475d44294fd03a0a460fadf16b5d898b99bc93cb",
+          "size": 5757,
+          "stamp": "mac:1797404778:693790700"
         },
         "identity": {
           "assetId": "b19228fb6449012c7976b4f886de3d15",
@@ -2671,9 +2701,9 @@
       },
       {
         "content": {
-          "sha256": "5a2dc6674cda84b4b638b4ffd5bf7cce8ffb7054548f18a36c2e256cf8de0548",
-          "size": 1315,
-          "stamp": "mac:1797350963:43386057"
+          "sha256": "075536281331976f06ee3d2c749f3018442e81c33102c01acec4b49a51478539",
+          "size": 1744,
+          "stamp": "mac:1797404651:215938104"
         },
         "identity": {
           "assetId": "d4e5ab59567ec4569e1ea3c15adf6516",
@@ -2683,9 +2713,9 @@
       },
       {
         "content": {
-          "sha256": "04cc2e4a11ea085f830e25567e423ad9d8145c30e7bce57cb0bfc7b9c055fe43",
-          "size": 1938,
-          "stamp": "mac:1797350963:43655265"
+          "sha256": "d6b9bdaf72f9cc752d5d557d752ae0ec321ad265df8c1ce2afe7379e4a41c0db",
+          "size": 2668,
+          "stamp": "mac:1797405282:391088208"
         },
         "identity": {
           "assetId": "eb700866ba2f429b3e431096dfb63eb8",
@@ -2731,9 +2761,9 @@
       },
       {
         "content": {
-          "sha256": "eb67ee72590af517e2ec2132dbb0a15808f55d50610d97b6b63a163f0b6ac56c",
-          "size": 1727,
-          "stamp": "mac:1797350963:44703511"
+          "sha256": "e655c7dc323014667868375d4d4de3ce15f418682844783bc1fb096154252933",
+          "size": 2209,
+          "stamp": "mac:1797404641:683407026"
         },
         "identity": {
           "assetId": "5a84cdbf62c394b06a5a2fca7f36f5ab",
@@ -2743,9 +2773,9 @@
       },
       {
         "content": {
-          "sha256": "0749b74af9db1d3dfac677a322d6bc41f867b8c6248e63d392af546633ff7de1",
-          "size": 9667,
-          "stamp": "mac:1797350963:44995802"
+          "sha256": "132ea8a8e9b7f5a76d28ab6b6844b53bbdb802cb211f7a72f91220f500c6f358",
+          "size": 15105,
+          "stamp": "mac:1797404721:711774494"
         },
         "identity": {
           "assetId": "3df3cef3c3889900891d5ac8f5d66d34",
@@ -2779,9 +2809,9 @@
       },
       {
         "content": {
-          "sha256": "dfb9d236f7b01910783d10e1c91b380d562e00208e2282b361b83aec7e35bd9b",
-          "size": 5907,
-          "stamp": "mac:1797350963:45822507"
+          "sha256": "949aba25d3d05406eda6747912963825a8bee25cd17b41b69dec2d0590c42497",
+          "size": 6935,
+          "stamp": "mac:1797407681:484595819"
         },
         "identity": {
           "assetId": "3567bcef34aa54971e8b6a399dbce6c5",
@@ -2851,6 +2881,18 @@
       },
       {
         "content": {
+          "sha256": "e57a25f9e9ede1b3b910b1c38b56fd3a4b51a9e2471a56f594c7479cf3ab8ee8",
+          "size": 864,
+          "stamp": "mac:1797404696:387343942"
+        },
+        "identity": {
+          "assetId": "ff71698543805f3f92750722356762ee",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Enemies/PhasePart.php"
+      },
+      {
+        "content": {
           "sha256": "801637eb322e269bf4696cd6aad8f9b7dcb8138367925d42411eab3795f6464e",
           "size": 1639,
           "stamp": "mac:1797350963:47472669"
@@ -2875,9 +2917,9 @@
       },
       {
         "content": {
-          "sha256": "9bbe11a08d4349422894ebe11a2161e48fc2194979b84a9d368d3b72044016e8",
-          "size": 4312,
-          "stamp": "mac:1797350963:48045083"
+          "sha256": "e72bd5048583c3724a277eb3eb7369e709034b36c9969f947f30d55ac2866991",
+          "size": 4685,
+          "stamp": "mac:1797404662:764998480"
         },
         "identity": {
           "assetId": "7a433181fa0c1de88fcf7f6b33301ff5",
@@ -2887,9 +2929,9 @@
       },
       {
         "content": {
-          "sha256": "45938cd653b9883f0cd684d2ce090da019ebffa333c01226d9e6c108d1b9b2d7",
-          "size": 1371,
-          "stamp": "mac:1797350963:48341582"
+          "sha256": "b4c74ab625c195f37d76e0bf534194884bfa2a3567db759c7d80d91e238227d7",
+          "size": 1632,
+          "stamp": "mac:1797404631:827481450"
         },
         "identity": {
           "assetId": "0fcdac5e3c760b512b79e40b49c7ac0f",
@@ -3055,6 +3097,30 @@
       },
       {
         "content": {
+          "sha256": "63b367e8f4b0758125c8974569ea8c6865be21f5483d9e253da907a6aababcba",
+          "size": 437,
+          "stamp": "mac:1797404810:939403212"
+        },
+        "identity": {
+          "assetId": "0fc294bf3320c954b781a3a8c21621d1",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Menus/CreditsPage.php"
+      },
+      {
+        "content": {
+          "sha256": "ba93079ad4eeada10dd62616c2bf4ab1a1852ba9efe3f2aab9dac0c3fa58098f",
+          "size": 5497,
+          "stamp": "mac:1797405273:783226625"
+        },
+        "identity": {
+          "assetId": "500b6a5097d50881def05b08d26da164",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Menus/CreditsRoll.php"
+      },
+      {
+        "content": {
           "sha256": "d9ad15cb3b47937d25c68a392585b42657350077fb696c6d3e93cafe10a786fb",
           "size": 2456,
           "stamp": "mac:1797350963:51401114"
@@ -3115,9 +3181,9 @@
       },
       {
         "content": {
-          "sha256": "9315c01a51b4c259413a89a218ce1bea302d3fa03c08c62a9754f51b3451f10b",
-          "size": 11634,
-          "stamp": "mac:1797350963:52694318"
+          "sha256": "9d81f6234db6f65a7b64ddb6decc40bea711077656d00c3e0ddfac12271ec24d",
+          "size": 12898,
+          "stamp": "mac:1797405273:783427997"
         },
         "identity": {
           "assetId": "3b486e7dbe5d039cc75049f0110f0adc",
@@ -3139,9 +3205,9 @@
       },
       {
         "content": {
-          "sha256": "134134f46f148e7c36deb29075da36093dc89a571c59bcd9f828ebabccccebbb",
-          "size": 838,
-          "stamp": "mac:1797350963:53497482"
+          "sha256": "06d3d380878fdb58a27b54c465798865973bd5f8b5b26a48ac025b3b2ca9752b",
+          "size": 950,
+          "stamp": "mac:1797404856:343483566"
         },
         "identity": {
           "assetId": "c4b71f0732e43a40079e5ff9b6f9b416",

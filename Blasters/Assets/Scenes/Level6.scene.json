@@ -2924,7 +2924,9 @@
             "bossDuration": 0.9,
             "bossStrength": 0.35,
             "lifeLostDuration": 0.35,
-            "lifeLostStrength": 0.15
+            "lifeLostStrength": 0.15,
+            "phaseDuration": 0.5,
+            "phaseStrength": 0.25
           },
           "type": "Behaviour"
         }
@@ -3091,7 +3093,7 @@
             "enemyTag": "Enemy",
             "entryX": 10.5,
             "finalStage": false,
-            "nextStageScene": "",
+            "nextStageScene": "Level7",
             "stageNumber": 6,
             "waves": [
               {
@@ -3508,6 +3510,7 @@
           "id": "behaviour-5",
           "properties": {
             "delay": 1.5,
+            "lifeInStockBonus": 30000,
             "lineInterval": 0.6,
             "noMissBonus": 20000,
             "panel": {
@@ -3617,6 +3620,7 @@
           "enabled": true,
           "id": "behaviour-8",
           "properties": {
+            "endingScene": "Ending",
             "gun": {
               "__lengaRefKind": "Behaviour",
               "className": "Blasters\\Game\\Scripts\\Weapons\\Gun",
@@ -3711,6 +3715,7 @@
               "__lengaRefKind": "UIElement",
               "elementId": "image-7"
             },
+            "phaseStrength": 0.5,
             "strength": 0.85
           },
           "type": "Behaviour"
@@ -13253,6 +13258,7 @@
           "properties": {
             "announceX": 11.0,
             "announced": true,
+            "breaksBetweenPhases": false,
             "bullet": {
               "__lengaAssetReference": 1,
               "__lengaRefKind": "PrefabAsset",
@@ -13275,8 +13281,11 @@
               "y": 1.1
             },
             "explosionCount": 8,
+            "finalExplosion": null,
             "hitStopScale": 0.15,
             "hitStopTime": 0.3,
+            "phaseExplosionCount": 4,
+            "phaseParts": [],
             "phases": [
               {
                 "__className": "Blasters\\Game\\Scripts\\Enemies\\BossPhase",
