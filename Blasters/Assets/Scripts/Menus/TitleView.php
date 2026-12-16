@@ -18,14 +18,16 @@ enum TitleView
     case Main;
     /** Arcade, the locked modes and Back. */
     case Mode;
-    /** The volume sliders, Difficulty and Back. */
+    /** The volume sliders, Difficulty, Credits and Back. */
     case Options;
+    /** The credit pages and licence notices, played from Options. */
+    case Credits;
 
     /** Whether the screen is one of the menus, with the Focus Cursor and the smaller Wordmark. */
     public function hasMenuControls(): bool
     {
         return match ($this) {
-            self::Main, self::Mode, self::Options => true,
+            self::Main, self::Mode, self::Options, self::Credits => true,
             self::Start, self::Attract => false,
         };
     }

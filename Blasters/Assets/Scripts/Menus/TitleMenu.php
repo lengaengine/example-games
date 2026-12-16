@@ -25,8 +25,8 @@ use Lenga\Engine\UI\UIElement;
  * The title screen.
  *
  * It opens on Press Start. Start, Submit, Fire or the Start Button opens the
- * main menu: Play leads to the mode choice, Options holds the volume sliders and
- * the difficulty, and Quit closes the game. Cancel goes back one screen.
+ * main menu: Play leads to the mode choice, Options holds the volume sliders,
+ * the difficulty and the credits, and Quit closes the game. Cancel goes back one screen.
  *
  * Story and Time Attack are locked: they take focus like any button, and
  * choosing one plays the cancel sound and leaves the screen as it is.
@@ -110,6 +110,10 @@ final class TitleMenu extends Behaviour
     public ?Text $sfxValue = null;
     public ?Button $difficultyButton = null;
     public ?Text $difficultyValue = null;
+    #[Tooltip("Plays the credits, which return to Options when they end.")]
+    public ?Button $creditsButton = null;
+    #[Tooltip("The credit pages the Credits button plays.")]
+    public ?CreditsRoll $credits = null;
     public ?Button $optionsBackButton = null;
 
     private ?HighScoreRows $attractScores = null;
@@ -117,6 +121,7 @@ final class TitleMenu extends Behaviour
     private ?int $cursorRowId = null;
     private ?MenuSounds $sounds = null;
     private TitleView $view = TitleView::Start;
+    private bool $creditsEnded = false;
     /** Seconds the current view has been showing. */
     private float $viewTime = 0.0;
 
@@ -127,6 +132,10 @@ final class TitleMenu extends Behaviour
         $this->attractScores = new HighScoreRows($this->attractHeading, $this->attractTable);
 
         VolumeSliders::bind($this->musicSlider, $this->sfxSlider, $this->musicValue, $this->sfxValue);
+
+        $this->credits?->onFinished->add(function (): void {
+            $this->creditsEnded = true;
+        });
 
         $this->showDifficulty();
         $this->show($this->startPanel !== null ? TitleView::Start : TitleView::Main);
@@ -142,6 +151,7 @@ final class TitleMenu extends Behaviour
             TitleView::Main => $this->updateMain(),
             TitleView::Mode => $this->updateMode(),
             TitleView::Options => $this->updateOptions(),
+            TitleView::Credits => $this->updateCredits(),
         };
 
         $this->followFocus();
@@ -199,12 +209,32 @@ final class TitleMenu extends Behaviour
         }
     }
 
+    /**
+     * Cancel ends the credits; when they end, Options returns on the next
+     * frame, so the press that ended them does nothing more.
+     */
+    private function updateCredits(): void
+    {
+        if ($this->creditsEnded) {
+            $this->creditsEnded = false;
+            $this->show(TitleView::Options, $this->creditsButton);
+        } elseif (Input::getButtonDown($this->cancelInput)) {
+            $this->sounds?->cancel();
+            $this->credits?->stop();
+        }
+    }
+
     private function updateOptions(): void
     {
         if ($this->difficultyButton?->clicked) {
             $this->sounds?->confirm();
             GameSettings::setDifficulty(GameSettings::getDifficulty()->next());
             $this->showDifficulty();
+        } elseif ($this->creditsButton?->clicked && $this->credits !== null) {
+            $this->sounds?->confirm();
+            $this->creditsEnded = false;
+            $this->show(TitleView::Credits);
+            $this->credits->play();
         } elseif ($this->optionsBackButton?->clicked || Input::getButtonDown($this->cancelInput)) {
             $this->sounds?->cancel();
             GameSettings::save();
@@ -269,6 +299,7 @@ final class TitleMenu extends Behaviour
             TitleView::Main => $this->mainPanel,
             TitleView::Mode => $this->modePanel,
             TitleView::Options => $this->optionsPanel,
+            TitleView::Credits => null,
         };
     }
 
@@ -280,6 +311,7 @@ final class TitleMenu extends Behaviour
             TitleView::Main => $this->playButton,
             TitleView::Mode => $this->arcadeButton,
             TitleView::Options => $this->musicSlider,
+            TitleView::Credits => null,
         };
     }
 

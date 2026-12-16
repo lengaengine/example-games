@@ -19,7 +19,8 @@ use LogicException;
  * Carries the run from stage to stage. When a stage is cleared and the
  * {@see StageDirector} names a next stage, the score, credits, lives and
  * Blaster level go on to that stage's scene. Otherwise the run is over, and
- * its score and the stage reached go to the high score screen.
+ * its score and the stage reached go to the high score screen, by way of the
+ * ending when the final stage was cleared.
  *
  * Put it on the object that holds the {@see ScoreKeeper} and the
  * {@see StageDirector}, and assign the ship's lives and Blaster.
@@ -36,6 +37,13 @@ final class RunResults extends Behaviour
     #[Header("Afterwards")]
     #[Tooltip("Scene that shows the score when the run is over.")]
     public string $resultsScene = 'HighScores';
+    #[Tooltip("Scene that plays after the final stage is cleared, before the score. It goes on to the score itself.")]
+    public string $endingScene = 'Ending';
+
+    /** Lives the ship holds beyond the one in play. */
+    public int $livesInStock {
+        get => max(0, $this->ship()->lives - 1);
+    }
 
     private ?ScoreKeeper $scoreKeeper = null;
     private ?StageDirector $stageDirector = null;
@@ -62,13 +70,14 @@ final class RunResults extends Behaviour
                 return;
             }
 
+            $allClear = $ended->cleared && $director->finalStage;
             FinishedRun::record(new FinishedRun(
                 $this->scoreKeeper?->score ?? 0,
                 $this->scoreKeeper?->credits ?? 1,
                 GameSettings::getDifficulty(),
-                new StageReached($director->stageNumber, $ended->cleared && $director->finalStage),
+                new StageReached($director->stageNumber, $allClear),
             ));
-            SceneManager::loadScene($this->resultsScene);
+            SceneManager::loadScene($allClear && $this->endingScene !== '' ? $this->endingScene : $this->resultsScene);
         });
     }
 
