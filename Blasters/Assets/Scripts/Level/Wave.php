@@ -13,9 +13,9 @@ use Lenga\Engine\Core\GameObject;
  */
 final class Wave
 {
-    #[Tooltip("Seconds on the stage clock when the wave starts.")]
+    #[Tooltip("Seconds on the stage clock when the wave starts. The clock stops while a Wait Until Clear wave waits.")]
     public float $startTime = 0.0;
-    #[Tooltip("Wait until no enemies are left before starting, even after the start time. Enemies placed in the scene do not count.")]
+    #[Tooltip("Wait until no enemies are left before starting, even after the start time. Enemies placed in the scene do not count. The stage clock stops while it waits, so the waves after it keep their spacing however long the player takes.")]
     public bool $waitUntilClear = false;
 
     #[Tooltip("The enemy prefab each member is made from.")]
