@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace Blasters\Game\Scripts\Level;
 
-use Blasters\Game\Scripts\Player\PlayerController;
+use Blasters\Game\Scripts\Player\ShipEntry;
 use Generator;
 use LogicException;
 use Lenga\Engine\Attributes\Header;
@@ -13,15 +13,13 @@ use Lenga\Engine\Attributes\RequireComponent;
 use Lenga\Engine\Attributes\Tooltip;
 use Lenga\Engine\Core\Behaviour;
 use Lenga\Engine\Core\GameObject;
-use Lenga\Engine\Core\Rigidbody2D;
-use Lenga\Engine\Core\Vector3;
 use Lenga\Engine\Core\WaitForSeconds;
 use Lenga\Engine\Tweening\Tween;
 use Lenga\Engine\UI\UIElement;
 
 /**
- * Opens a stage: the ship flies in from the left while the stage's name
- * shows, then the player takes the controls.
+ * Opens a stage: the ship flies in from the left, through its
+ * {@see ShipEntry}, while the stage's name shows.
  *
  * The name is "STAGE" and the stage number set on the {@see StageDirector}
  * on the same object. Assign the ship and the Text that shows the name in the
@@ -31,13 +29,8 @@ use Lenga\Engine\UI\UIElement;
 final class StageIntro extends Behaviour
 {
     #[Header("Ship")]
-    #[Tooltip("The player's ship, which flies in.")]
+    #[Tooltip("The player's ship, which flies in. Its Ship Entry sets how far and how fast.")]
     public ?GameObject $ship = null;
-    #[Tooltip("World units left of its place in the scene where the ship starts.")]
-    public float $entryDistance = 5.0;
-    #[Tooltip("Seconds the ship takes to fly in.")]
-    #[Range(0.2, 4)]
-    public float $flightSeconds = 1.2;
 
     #[Header("Stage name")]
     #[Tooltip("Text that shows the stage's name, filled in from the stage number on the Stage Director.")]
@@ -55,9 +48,10 @@ final class StageIntro extends Behaviour
             $this->startCoroutine($this->showLabel($this->label));
         }
 
-        $body = $this->ship?->getComponent(Rigidbody2D::class);
-        if ($this->ship !== null && $body !== null) {
-            $this->startCoroutine($this->flyIn($this->ship, $body));
+        if ($this->ship !== null) {
+            $entry = $this->ship->getComponent(ShipEntry::class)
+                ?? throw new LogicException('The ship needs a ShipEntry to fly in.');
+            $entry->flyIn();
         }
     }
 
@@ -72,23 +66,5 @@ final class StageIntro extends Behaviour
         Tween::uiGroupAlphaTo($label, 0.0, $this->fadeSeconds);
         yield new WaitForSeconds($this->fadeSeconds);
         $label->visible = false;
-    }
-
-    private function flyIn(GameObject $ship, Rigidbody2D $body): Generator
-    {
-        $controller = $ship->getComponent(PlayerController::class);
-        $place = $ship->transform->position;
-        if ($controller !== null) {
-            $controller->enabled = false;
-        }
-
-        $ship->transform->position = new Vector3($place->x - $this->entryDistance, $place->y, $place->z);
-        $body->velocity = new Vector3($this->entryDistance / $this->flightSeconds, 0.0, 0.0);
-        yield new WaitForSeconds($this->flightSeconds);
-
-        $body->velocity = Vector3::zero();
-        if ($controller !== null) {
-            $controller->enabled = true;
-        }
     }
 }

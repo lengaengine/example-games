@@ -24,6 +24,9 @@ use Lenga\Engine\Core\Vector3;
  * time, the stage scrolls again and carries it away, when that time is up or
  * as soon as the player destroys it, whichever comes first.
  *
+ * It and its parts take no damage until it reaches its holding position, so
+ * it cannot be destroyed before its fight starts.
+ *
  * Use it for mid-bosses and bosses. Needs a kinematic Rigidbody2D. Set the
  * ship's Enemy flight pattern to None so the two do not both steer it.
  */

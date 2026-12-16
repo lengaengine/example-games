@@ -20,7 +20,8 @@ use Lenga\Engine\Core\Time;
 
 /**
  * The player's lives. Any hit costs one life and clears all enemy fire;
- * the ship then blinks and ignores hits for a short time. When the last
+ * the ship's {@see ShipEntry} flies it back in from the left, and it
+ * blinks and ignores hits for a short time. When the last
  * life goes the ship leaves play until the player continues.
  */
 final class PlayerLives extends Behaviour implements Damageable

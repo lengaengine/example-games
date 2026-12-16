@@ -2305,9 +2305,9 @@
       },
       {
         "content": {
-          "sha256": "7808232c5bb58c3e2934b424a707ddbac4a38f69b60002e60f5175a8cefea26c",
-          "size": 226234,
-          "stamp": "mac:1797367023:402848650"
+          "sha256": "bf4964c0fbd7e664454c7399b0c869921844a3944eb4ea05a638e73668d06fe4",
+          "size": 226956,
+          "stamp": "mac:1797425877:423421689"
         },
         "identity": {
           "assetId": "13baba8b90316941f4cccce80d19419d",
@@ -2317,9 +2317,9 @@
       },
       {
         "content": {
-          "sha256": "d635eeba293a2361a410f3f5955696b659f38162ff1c079b18604cd9259203e2",
-          "size": 228134,
-          "stamp": "mac:1797367077:252992948"
+          "sha256": "12fb6a70bab668e37b656d00b5b7b3d358b0caedc4c70e7a207649886dca3e5c",
+          "size": 228856,
+          "stamp": "mac:1797425963:454692814"
         },
         "identity": {
           "assetId": "6e2e317f8db3f4ce9bd73ff4c564ae3b",
@@ -2329,9 +2329,9 @@
       },
       {
         "content": {
-          "sha256": "40815e459527acc272b221f2f4036f21d2b9ddfa26ced77820c6b95370afbb43",
-          "size": 370912,
-          "stamp": "mac:1797367128:30927280"
+          "sha256": "0a11895afcb6bd072d851e624e431db352acb23fafd6b28891c7ad3f2061b3a5",
+          "size": 371876,
+          "stamp": "mac:1797426037:266110910"
         },
         "identity": {
           "assetId": "e821b84ce4855185aa5f6af6879d5d33",
@@ -2341,9 +2341,9 @@
       },
       {
         "content": {
-          "sha256": "62f76351eaaced82e63e8a976c88594d42c2e1ceb2232632fcbb984c0fd2d0f6",
-          "size": 265213,
-          "stamp": "mac:1797367179:681086660"
+          "sha256": "a014f85306a6040b760940c0770d5e6d32e4d982bf20d7522378dc661b2b9707",
+          "size": 265935,
+          "stamp": "mac:1797426110:119517007"
         },
         "identity": {
           "assetId": "eca0224f4131d5ecd84837d096973d9c",
@@ -2353,9 +2353,9 @@
       },
       {
         "content": {
-          "sha256": "960c235a55486896aa90235613ffc7456406b34606d84d510c97a7396e735380",
-          "size": 431510,
-          "stamp": "mac:1797372222:834278621"
+          "sha256": "84c80ea4eebf298af387b9e5a8d38e8463cb312a39ca6c9d1663106626bb0563",
+          "size": 432474,
+          "stamp": "mac:1797426182:735262395"
         },
         "identity": {
           "assetId": "bc5ea037b52003a6326b788e4390f58d",
@@ -2365,9 +2365,9 @@
       },
       {
         "content": {
-          "sha256": "14deefea57af3b646a8c886799fd649df8d16e73e42c9f7f876e993a022d4657",
-          "size": 437025,
-          "stamp": "mac:1797408157:854256358"
+          "sha256": "f7969ca67a50bf7ae762236901e32ea4e6015408d0f1e52327a355b1ae2088ad",
+          "size": 437600,
+          "stamp": "mac:1797426256:211053320"
         },
         "identity": {
           "assetId": "3a52c9e316da78a78eeaa6816262f270",
@@ -2377,9 +2377,9 @@
       },
       {
         "content": {
-          "sha256": "5a7ac5f6fd4c1110d1ffd47c56429e94ce2f6386ff1aa74654532afa4b11d15a",
-          "size": 386802,
-          "stamp": "mac:1797414534:804937486"
+          "sha256": "a0d548d7ad316cb4b49165344bfec78c7d4f8809ddab0fbdc2841a1c83241ca1",
+          "size": 387345,
+          "stamp": "mac:1797425708:488457974"
         },
         "identity": {
           "assetId": "555c41bd6df1979a2177e6af3c9f17bb",
@@ -2389,9 +2389,9 @@
       },
       {
         "content": {
-          "sha256": "9cddc5561fe953cc76e730b2efa7db81171b58fbb2e9cb9d088d510d9e21adf9",
-          "size": 365953,
-          "stamp": "mac:1797414472:141596784"
+          "sha256": "b2e8dc60f2aa02fe07ec52b21998debae3467fcded001be591e6139d76c79d61",
+          "size": 366496,
+          "stamp": "mac:1797425793:263920682"
         },
         "identity": {
           "assetId": "356c3feda9c7a1c516849d91c177f7e6",
@@ -2869,9 +2869,9 @@
       },
       {
         "content": {
-          "sha256": "34249d64eb64049bbe267802bd1f3833f2f8bc88f587b85e6b07df925a563e80",
-          "size": 7534,
-          "stamp": "mac:1797422486:914348823"
+          "sha256": "7e4c8b1fbb86d3cbf344df0c59469ff05bce37413277c602768d17dc42c9b894",
+          "size": 8088,
+          "stamp": "mac:1797425285:579065930"
         },
         "identity": {
           "assetId": "3567bcef34aa54971e8b6a399dbce6c5",
@@ -3109,9 +3109,9 @@
       },
       {
         "content": {
-          "sha256": "bf53dd23a3d4c282bef6b10ea599246ab6a0526b31539fcfd5f6731cf33e196e",
-          "size": 3389,
-          "stamp": "mac:1797422416:440638791"
+          "sha256": "ed44fd14c683d6cd65ab8bb65181e10f77502264b6c604f9333b0f4d6114ddfd",
+          "size": 2470,
+          "stamp": "mac:1797425345:588020087"
         },
         "identity": {
           "assetId": "55fe989f10da38fc33617da2ac6cd231",
@@ -3325,9 +3325,9 @@
       },
       {
         "content": {
-          "sha256": "50641a66593bf02ea133276e65031c702b5d371b04ae9e6a7183f4ea5d7f6468",
-          "size": 5296,
-          "stamp": "mac:1797365470:807713076"
+          "sha256": "eaa616cba78ad0c3795ce900012ccaad640530224189315fde089427864b9d4c",
+          "size": 5427,
+          "stamp": "mac:1797425350:166807755"
         },
         "identity": {
           "assetId": "0548904b649402de97df876e7978f9b8",
@@ -3421,9 +3421,9 @@
       },
       {
         "content": {
-          "sha256": "a00bfac22dcc351f4fc9d2c09acc373d705a8a58634c07b59f02178f54b19924",
-          "size": 4573,
-          "stamp": "mac:1797350963:56120931"
+          "sha256": "83160744f03e06859cd4c0de813d614831bc9dbbcab2c00fa6c1609c9a76c810",
+          "size": 4629,
+          "stamp": "mac:1797425345:588406758"
         },
         "identity": {
           "assetId": "a0f1a15c4e5891aa4b48cb35b5d1dccd",
@@ -3442,6 +3442,18 @@
           "type": "Script"
         },
         "path": "Assets/Scripts/Player/ThrusterFlame.php"
+      },
+      {
+        "content": {
+          "sha256": "6aab5c8d5513c5bf22422410d8607b14d7c3ce02fcedce8a98ad0d3f5168f1ca",
+          "size": 3264,
+          "stamp": "mac:1797425329:121135388"
+        },
+        "identity": {
+          "assetId": "0d965d7e02aef921340bd0d6f23befb1",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Player/ShipEntry.php"
       },
       {
         "content": {

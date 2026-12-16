@@ -2924,7 +2924,9 @@
             "bossDuration": 0.9,
             "bossStrength": 0.35,
             "lifeLostDuration": 0.35,
-            "lifeLostStrength": 0.15
+            "lifeLostStrength": 0.15,
+            "phaseDuration": 0.5,
+            "phaseStrength": 0.25
           },
           "type": "Behaviour"
         }
@@ -3507,6 +3509,7 @@
           "id": "behaviour-5",
           "properties": {
             "delay": 1.5,
+            "lifeInStockBonus": 30000,
             "lineInterval": 0.6,
             "noMissBonus": 20000,
             "panel": {
@@ -3616,6 +3619,7 @@
           "enabled": true,
           "id": "behaviour-8",
           "properties": {
+            "endingScene": "Ending",
             "gun": {
               "__lengaRefKind": "Behaviour",
               "className": "Blasters\\Game\\Scripts\\Weapons\\Gun",
@@ -3685,9 +3689,7 @@
           "enabled": true,
           "id": "behaviour-11",
           "properties": {
-            "entryDistance": 5.0,
             "fadeSeconds": 0.35,
-            "flightSeconds": 1.2,
             "label": {
               "__lengaRefKind": "UIElement",
               "elementId": "text-7"
@@ -3710,6 +3712,7 @@
               "__lengaRefKind": "UIElement",
               "elementId": "image-7"
             },
+            "phaseStrength": 0.5,
             "strength": 0.85
           },
           "type": "Behaviour"
@@ -3956,6 +3959,24 @@
               "sceneObjectId": "charge-sound-1"
             },
             "ringSpinSpeed": 240.0
+          },
+          "type": "Behaviour"
+        },
+        {
+          "class": "Blasters\\Game\\Scripts\\Player\\ShipEntry",
+          "enabled": true,
+          "id": "behaviour-4",
+          "properties": {
+            "entryDistance": 5.0,
+            "flightSeconds": 1.2,
+            "lossEffect": {
+              "__lengaAssetReference": 1,
+              "__lengaRefKind": "PrefabAsset",
+              "assetId": "0af4da1b9365dcede182a3d431bc6679",
+              "assetKind": "Prefab",
+              "assetPath": "Assets/Prefabs/Explosion.prefab.json",
+              "name": "Explosion"
+            }
           },
           "type": "Behaviour"
         }
@@ -11776,6 +11797,7 @@
           "properties": {
             "announceX": 11.0,
             "announced": true,
+            "breaksBetweenPhases": false,
             "bullet": {
               "__lengaAssetReference": 1,
               "__lengaRefKind": "PrefabAsset",
@@ -11784,6 +11806,7 @@
               "assetPath": "Assets/Prefabs/EnemyBullet.prefab.json",
               "name": "EnemyBullet"
             },
+            "deathVolleys": [],
             "destructionTime": 2.5,
             "explosion": {
               "__lengaAssetReference": 1,
@@ -11798,8 +11821,11 @@
               "y": 1.1
             },
             "explosionCount": 8,
+            "finalExplosion": null,
             "hitStopScale": 0.15,
             "hitStopTime": 0.3,
+            "phaseExplosionCount": 4,
+            "phaseParts": [],
             "phases": [
               {
                 "__className": "Blasters\\Game\\Scripts\\Enemies\\BossPhase",
@@ -12311,6 +12337,7 @@
           "enabled": true,
           "id": "behaviour",
           "properties": {
+            "breaksAtPhase": 0,
             "delay": 0.5,
             "drift": {
               "x": 1.5,
@@ -12393,6 +12420,7 @@
           "enabled": true,
           "id": "behaviour",
           "properties": {
+            "breaksAtPhase": 0,
             "delay": 0.5,
             "drift": {
               "x": 1.5,

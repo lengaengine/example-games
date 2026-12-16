@@ -3690,9 +3690,7 @@
           "enabled": true,
           "id": "behaviour-11",
           "properties": {
-            "entryDistance": 5.0,
             "fadeSeconds": 0.35,
-            "flightSeconds": 1.2,
             "label": {
               "__lengaRefKind": "UIElement",
               "elementId": "text-7"
@@ -3962,6 +3960,24 @@
               "sceneObjectId": "charge-sound-1"
             },
             "ringSpinSpeed": 240.0
+          },
+          "type": "Behaviour"
+        },
+        {
+          "class": "Blasters\\Game\\Scripts\\Player\\ShipEntry",
+          "enabled": true,
+          "id": "behaviour-4",
+          "properties": {
+            "entryDistance": 5.0,
+            "flightSeconds": 1.2,
+            "lossEffect": {
+              "__lengaAssetReference": 1,
+              "__lengaRefKind": "PrefabAsset",
+              "assetId": "0af4da1b9365dcede182a3d431bc6679",
+              "assetKind": "Prefab",
+              "assetPath": "Assets/Prefabs/Explosion.prefab.json",
+              "name": "Explosion"
+            }
           },
           "type": "Behaviour"
         }
@@ -13267,6 +13283,7 @@
               "assetPath": "Assets/Prefabs/EnemyBullet.prefab.json",
               "name": "EnemyBullet"
             },
+            "deathVolleys": [],
             "destructionTime": 2.5,
             "explosion": {
               "__lengaAssetReference": 1,

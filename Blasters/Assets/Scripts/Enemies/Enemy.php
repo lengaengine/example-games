@@ -7,6 +7,8 @@ namespace Blasters\Game\Scripts\Enemies;
 use Blasters\Game\Scripts\Arcade\BossBreakingUp;
 use Blasters\Game\Scripts\Arcade\EnemyDestroyed;
 use Blasters\Game\Scripts\Arcade\EnemyHit;
+use Blasters\Game\Scripts\Motion\Station;
+use Blasters\Game\Scripts\Motion\StationPhase;
 use Blasters\Game\Scripts\Weapons\Damageable;
 use Blasters\Game\Scripts\Weapons\DamageKind;
 use Lenga\Engine\Attributes\Header;
@@ -68,6 +70,7 @@ final class Enemy extends Behaviour implements Damageable
     public Signal $onDefeated;
 
     private ?Rigidbody2D $body = null;
+    private ?Station $station = null;
     private float $age = 0.0;
     private bool $defeated = false;
     private ?int $initialHealth = null;
@@ -86,6 +89,7 @@ final class Enemy extends Behaviour implements Damageable
     public function start(): void
     {
         $this->body = $this->gameObject->getComponent(Rigidbody2D::class);
+        $this->station = $this->gameObject->getComponentInParent(Station::class);
     }
 
     /**
@@ -125,7 +129,7 @@ final class Enemy extends Behaviour implements Damageable
 
     public function takeDamage(int $amount, DamageKind $kind): void
     {
-        if ($this->defeated || $this->isShielded || $this->isGuarded()) {
+        if ($this->defeated || $this->isShielded || $this->isArriving() || $this->isGuarded()) {
             return;
         }
 
@@ -146,6 +150,16 @@ final class Enemy extends Behaviour implements Damageable
         if ($this->removeOnDefeat) {
             $this->gameObject->destroy();
         }
+    }
+
+    /**
+     * Whether it, or the mid-boss or boss it is part of, is still flying in.
+     * A visitor takes no damage until it settles, so it cannot be destroyed
+     * before its fight starts.
+     */
+    private function isArriving(): bool
+    {
+        return $this->station?->phase === StationPhase::Approach;
     }
 
     /** Whether a part that guards it is still in play. */
