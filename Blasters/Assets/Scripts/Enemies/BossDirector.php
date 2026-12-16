@@ -39,6 +39,9 @@ use Lenga\Engine\Core\WaitForSecondsRealtime;
  * Parts can follow the phases: Phase Parts switch a part on or off as a
  * phase begins (see {@see PhasePart}), and {@see \Blasters\Game\Scripts\Effects\BreakAway} can shed
  * armour as a phase begins.
+ *
+ * Death Volleys fire once as the break-up begins, a last burst of bullets
+ * while the boss explodes; what is left turns into score items at the end.
  */
 final class BossDirector extends Behaviour
 {
@@ -82,6 +85,10 @@ final class BossDirector extends Behaviour
     public ?Vector2 $explosionArea = null;
     #[Tooltip("A larger blast at the boss's centre as the break-up ends. Empty for none.")]
     public ?GameObject $finalExplosion = null;
+    /** @var array<int, Volley> */
+    #[ListOf(Volley::class)]
+    #[Tooltip("Volleys fired once each as the break-up begins, a last threat while it explodes. Their Phase is not used. The bullets left when the break-up ends turn into score items.")]
+    public array $deathVolleys = [];
 
     /** Dispatched with the new phase number, counting from 1, each time a later phase begins. */
     public Signal $onPhaseChanged;
@@ -254,24 +261,46 @@ final class BossDirector extends Behaviour
         $fireIntervalScale = EnemyFire::tier()->fireIntervalScale;
         while ($generation === $this->fightGeneration) {
             foreach ($volleys as $volley) {
-                $aim = null;
-                for ($burst = 0; $burst < max(1, $volley->bursts); $burst++) {
-                    if ($generation !== $this->fightGeneration) {
-                        return;
-                    }
-
-                    // A turning volley keeps its first burst's aim and turns from it; others aim afresh each burst.
-                    if ($aim === null || $volley->turnDegrees === 0.0) {
-                        $aim = $this->aimFor($volley);
-                    }
-                    $this->fire($volley, $aim + deg2rad($volley->turnDegrees * $burst));
-                    if ($burst < $volley->bursts - 1) {
-                        yield new WaitForSeconds($volley->burstInterval * $fireIntervalScale);
-                    }
+                yield from $this->fireBursts($volley, fn (): bool => $generation === $this->fightGeneration);
+                if ($generation !== $this->fightGeneration) {
+                    return;
                 }
 
                 yield new WaitForSeconds(max(0.05, $volley->restAfter * $fireIntervalScale));
             }
+        }
+    }
+
+    /**
+     * Fires every burst of a volley while it may go on.
+     *
+     * @param callable(): bool $mayContinue
+     */
+    private function fireBursts(Volley $volley, callable $mayContinue): Generator
+    {
+        $fireIntervalScale = EnemyFire::tier()->fireIntervalScale;
+        $aim = null;
+        for ($burst = 0; $burst < max(1, $volley->bursts); $burst++) {
+            if (!$mayContinue()) {
+                return;
+            }
+
+            // A turning volley keeps its first burst's aim and turns from it; others aim afresh each burst.
+            if ($aim === null || $volley->turnDegrees === 0.0) {
+                $aim = $this->aimFor($volley);
+            }
+            $this->fire($volley, $aim + deg2rad($volley->turnDegrees * $burst));
+            if ($burst < $volley->bursts - 1) {
+                yield new WaitForSeconds($volley->burstInterval * $fireIntervalScale);
+            }
+        }
+    }
+
+    /** Fires the death volleys one after another while the boss breaks up. */
+    private function deathBurst(): Generator
+    {
+        foreach ($this->deathVolleys as $volley) {
+            yield from $this->fireBursts($volley, fn (): bool => $this->gameObject->activeInHierarchy);
         }
     }
 
@@ -322,6 +351,10 @@ final class BossDirector extends Behaviour
         Time::setTimeScale($this->hitStopScale);
         yield new WaitForSecondsRealtime($this->hitStopTime);
         Time::setTimeScale($normalScale);
+
+        if ($this->deathVolleys !== []) {
+            $this->startCoroutine($this->deathBurst());
+        }
 
         $count = max(0, $this->explosionCount);
         $interval = $count > 0 ? $this->destructionTime / $count : $this->destructionTime;
