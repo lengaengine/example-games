@@ -22,6 +22,9 @@ use Lenga\Engine\Core\Vector3;
  * Degrees limits how far it turns from there. Both follow the rotation of
  * whatever the barrel is mounted on, so a gun turned upside down to hang
  * from a ceiling aims downwards.
+ *
+ * It stops firing for good as soon as the enemy it belongs to is destroyed,
+ * such as a boss gun during the boss's break-up.
  */
 final class Turret extends Behaviour
 {
@@ -56,14 +59,22 @@ final class Turret extends Behaviour
     private ?GameObject $player = null;
     private float $cooldown = 0.0;
     private bool $armed = false;
+    private bool $stopped = false;
 
     public function start(): void
     {
         $this->player = GameObject::findWithTag($this->playerTag);
+        $this->gameObject->getComponentInParent(Enemy::class)?->onDefeated->add(function (): void {
+            $this->stopped = true;
+        });
     }
 
     public function update(): void
     {
+        if ($this->stopped) {
+            return;
+        }
+
         $target = $this->player !== null && $this->player->activeInHierarchy ? $this->player : null;
         $barrel = $this->barrel ?? $this->transform;
         if ($target === null) {

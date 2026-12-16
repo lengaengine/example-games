@@ -29,6 +29,8 @@ final class Volley
     public int $bursts = 1;
     #[Tooltip("Seconds between bursts.")]
     public float $burstInterval = 0.2;
+    #[Tooltip("Degrees each burst turns from the one before, so the bursts sweep or, with many bursts, spiral. Positive turns clockwise on screen. A turning volley aims only its first burst; at 0 every burst aims afresh.")]
+    public float $turnDegrees = 0.0;
     #[Tooltip("Seconds of quiet after the last burst, before the next volley.")]
     public float $restAfter = 1.0;
     #[Tooltip("Where bullets leave the boss, in world units from its centre.")]

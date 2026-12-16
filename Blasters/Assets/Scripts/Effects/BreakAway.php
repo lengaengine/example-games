@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Blasters\Game\Scripts\Effects;
 
+use Blasters\Game\Scripts\Enemies\BossDirector;
 use Blasters\Game\Scripts\Enemies\Enemy;
 use Lenga\Engine\Attributes\Tooltip;
 use Lenga\Engine\Core\Behaviour;
@@ -13,7 +14,8 @@ use Lenga\Engine\Core\Vector3;
 
 /**
  * Makes a piece of hull, such as an armour plate, break off and tumble away
- * when the enemy it belongs to is destroyed.
+ * when the enemy it belongs to is destroyed, or, on a boss, as a chosen phase
+ * begins.
  *
  * Put it on a child of the {@see Enemy} that holds only the piece's sprite.
  */
@@ -27,16 +29,35 @@ final class BreakAway extends Behaviour
     public float $delay = 0.5;
     #[Tooltip("Seconds it stays in play after it breaks off.")]
     public float $lifetime = 3.0;
+    #[Tooltip("On a boss: the phase, counting from 1, whose start breaks it off, or the first later phase the boss reaches. 0 breaks it off when the enemy it belongs to is destroyed.")]
+    public int $breaksAtPhase = 0;
 
     private bool $released = false;
     private float $age = 0.0;
 
     public function start(): void
     {
-        $this->gameObject->getComponentInParent(Enemy::class)?->onDefeated->add(function (): void {
-            $this->released = true;
-            $this->transform->setParent(null);
-        });
+        if ($this->breaksAtPhase > 0) {
+            $this->gameObject->getComponentInParent(BossDirector::class)?->onPhaseChanged->add(function (int $phase): void {
+                if ($phase >= $this->breaksAtPhase) {
+                    $this->release();
+                }
+            });
+
+            return;
+        }
+
+        $this->gameObject->getComponentInParent(Enemy::class)?->onDefeated->add($this->release(...));
+    }
+
+    private function release(): void
+    {
+        if ($this->released) {
+            return;
+        }
+
+        $this->released = true;
+        $this->transform->setParent(null);
     }
 
     public function update(): void

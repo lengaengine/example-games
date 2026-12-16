@@ -7,6 +7,7 @@ namespace Blasters\Game\Scripts\Enemies;
 use Blasters\Game\Scripts\Arcade\BossApproaching;
 use Blasters\Game\Scripts\Arcade\BossDefeated;
 use Blasters\Game\Scripts\Arcade\BossHealthChanged;
+use Blasters\Game\Scripts\Arcade\BossPhaseBroken;
 use Blasters\Game\Scripts\Arcade\EnemyFireCleared;
 use Blasters\Game\Scripts\Motion\Station;
 use Generator;
@@ -16,6 +17,7 @@ use Lenga\Engine\Attributes\Tooltip;
 use Lenga\Engine\Core\Behaviour;
 use Lenga\Engine\Core\GameObject;
 use Lenga\Engine\Core\Random;
+use Lenga\Engine\Core\Signal;
 use Lenga\Engine\Core\Time;
 use Lenga\Engine\Core\Vector2;
 use Lenga\Engine\Core\Vector3;
@@ -29,6 +31,14 @@ use Lenga\Engine\Core\WaitForSecondsRealtime;
  * Put it on the boss with an {@see Enemy} (Remove On Defeat off, flight
  * pattern None) and, usually, a {@see Station}. Firing starts when the
  * Station reaches its holding position.
+ *
+ * A boss with Guarded By Parts counts its guarding parts' health with its
+ * own, including parts that join in a later phase: the health bar falls from
+ * the first hit on a guard, and phases change as that whole pool falls.
+ *
+ * Parts can follow the phases: Phase Parts switch a part on or off as a
+ * phase begins (see {@see PhasePart}), and {@see \Blasters\Game\Scripts\Effects\BreakAway} can shed
+ * armour as a phase begins.
  */
 final class BossDirector extends Behaviour
 {
@@ -41,11 +51,21 @@ final class BossDirector extends Behaviour
     /** @var array<int, Volley> */
     #[ListOf(Volley::class)]
     public array $volleys = [];
+    /** @var array<int, PhasePart> */
+    #[ListOf(PhasePart::class)]
+    #[Tooltip("Parts present only in some phases. A part waits switched off until its first phase, and blows up when its last phase ends. A part that leaves on its own does not count towards the health bar.")]
+    public array $phaseParts = [];
     public string $playerTag = 'Player';
     #[Tooltip("Sounds the boss warning and plays the boss music as it enters. Turn it off for a boss that arrives unannounced.")]
     public bool $announced = true;
     #[Tooltip("World X where the warning sounds as the boss comes into view, for a boss carried in by the scenery. A boss that enters further left is announced as it appears.")]
     public float $announceX = 11.0;
+
+    #[Header("Phase change")]
+    #[Tooltip("At each new phase the boss breaks: it takes no damage during the phase's lull, explosions go off on its hull, and the screen flashes and shakes.")]
+    public bool $breaksBetweenPhases = false;
+    #[Tooltip("Explosions on the hull as each new phase begins, when the boss breaks between phases.")]
+    public int $phaseExplosionCount = 4;
 
     #[Header("Destruction")]
     #[Tooltip("Seconds from the final hit until the boss is gone.")]
@@ -60,6 +80,11 @@ final class BossDirector extends Behaviour
     public int $explosionCount = 8;
     #[Tooltip("World units from the centre that explosions may appear.")]
     public ?Vector2 $explosionArea = null;
+    #[Tooltip("A larger blast at the boss's centre as the break-up ends. Empty for none.")]
+    public ?GameObject $finalExplosion = null;
+
+    /** Dispatched with the new phase number, counting from 1, each time a later phase begins. */
+    public Signal $onPhaseChanged;
 
     /** The phase being fought, counting from 1; 0 before the fight starts and after the boss is destroyed. */
     public int $phaseNumber {
@@ -71,12 +96,23 @@ final class BossDirector extends Behaviour
     private int $phaseIndex = -1;
     private int $fightGeneration = 0;
     private ?int $shownHealth = null;
+    private int $startingPool = 1;
     private bool $fighting = false;
     private bool $hasAnnounced = false;
+
+    public function awake(): void
+    {
+        $this->onPhaseChanged = $this->createSignal();
+    }
 
     public function start(): void
     {
         $this->enemy = $this->gameObject->getComponent(Enemy::class);
+        $this->showPartsFor(1, explode: false);
+        $this->startingPool = max(1, array_sum(array_map(
+            static fn (Enemy $member): int => $member->startingHealth,
+            $this->poolMembers()
+        )));
         $this->announceWhenInView();
         $this->player = GameObject::findWithTag($this->playerTag);
         usort($this->phases, static fn (BossPhase $a, BossPhase $b): int => $b->healthShare <=> $a->healthShare);
@@ -98,7 +134,7 @@ final class BossDirector extends Behaviour
             return;
         }
 
-        $health = $this->enemy->health;
+        $health = $this->poolHealth();
         if ($health === $this->shownHealth) {
             return;
         }
@@ -130,7 +166,7 @@ final class BossDirector extends Behaviour
         }
 
         $this->fighting = true;
-        $this->shownHealth = $this->enemy?->health;
+        $this->shownHealth = $this->poolHealth();
         $share = $this->healthShare();
         $this->reportHealth($share);
         $this->enterPhase(max(0, $this->phaseFor($share)));
@@ -143,10 +179,60 @@ final class BossDirector extends Behaviour
         $this->fightGeneration++;
         if (!$isFirst) {
             $this->emitEvent(EnemyFireCleared::EVENT, new EnemyFireCleared(leavesScore: true));
+            if ($this->breaksBetweenPhases) {
+                $this->breakForPhase();
+            }
+            $this->showPartsFor($phase + 1, explode: true);
+            $this->onPhaseChanged->dispatch($phase + 1);
         }
 
         $lull = $this->phases[$phase]->lull ?? 0.0;
         $this->startCoroutine($this->fight($this->fightGeneration, $phase + 1, $lull));
+    }
+
+    /** Shields the boss and its parts for the lull and plays the break: explosions, a flash and a shake. */
+    private function breakForPhase(): void
+    {
+        $this->setPoolShielded(true);
+        for ($blast = 0; $blast < max(0, $this->phaseExplosionCount); $blast++) {
+            $this->placeExplosion();
+        }
+        $this->emitEvent(BossPhaseBroken::EVENT, new BossPhaseBroken());
+    }
+
+    /** Switches on the phase parts that a phase brings, and blows up those it ends. */
+    private function showPartsFor(int $phase, bool $explode): void
+    {
+        foreach ($this->phaseParts as $entry) {
+            $part = $entry->part;
+            if ($part === null) {
+                continue;
+            }
+
+            $present = $entry->presentIn($phase);
+            if ($part->activeSelf === $present) {
+                continue;
+            }
+
+            if ($present || $phase < $entry->fromPhase) {
+                $part->setActive($present);
+
+                continue;
+            }
+
+            if ($explode && $this->explosion !== null) {
+                GameObject::instantiate($this->explosion, $part->transform->position);
+            }
+            $part->destroy();
+            $entry->part = null;
+        }
+    }
+
+    private function setPoolShielded(bool $shielded): void
+    {
+        foreach ($this->poolMembers() as $member) {
+            $member->isShielded = $shielded;
+        }
     }
 
     private function fight(int $generation, int $phaseNumber, float $lull): Generator
@@ -155,6 +241,11 @@ final class BossDirector extends Behaviour
             yield new WaitForSeconds($lull);
         }
 
+        if ($generation !== $this->fightGeneration) {
+            return;
+        }
+
+        $this->setPoolShielded(false);
         $volleys = array_values(array_filter($this->volleys, static fn (Volley $volley): bool => $volley->phase === $phaseNumber));
         if ($volleys === []) {
             return;
@@ -163,12 +254,17 @@ final class BossDirector extends Behaviour
         $fireIntervalScale = EnemyFire::tier()->fireIntervalScale;
         while ($generation === $this->fightGeneration) {
             foreach ($volleys as $volley) {
+                $aim = null;
                 for ($burst = 0; $burst < max(1, $volley->bursts); $burst++) {
                     if ($generation !== $this->fightGeneration) {
                         return;
                     }
 
-                    $this->fire($volley);
+                    // A turning volley keeps its first burst's aim and turns from it; others aim afresh each burst.
+                    if ($aim === null || $volley->turnDegrees === 0.0) {
+                        $aim = $this->aimFor($volley);
+                    }
+                    $this->fire($volley, $aim + deg2rad($volley->turnDegrees * $burst));
                     if ($burst < $volley->bursts - 1) {
                         yield new WaitForSeconds($volley->burstInterval * $fireIntervalScale);
                     }
@@ -179,29 +275,40 @@ final class BossDirector extends Behaviour
         }
     }
 
-    private function fire(Volley $volley): void
+    /** The centre angle of a volley's first burst, in radians. */
+    private function aimFor(Volley $volley): float
+    {
+        $baseAngle = deg2rad($volley->directionDegrees);
+        // Harder difficulties turn some volleys with a set direction towards the ship.
+        $aimed = $volley->aimed || Random::rangeFloat(0.0, 1.0) < EnemyFire::tier()->aimedShare;
+        if ($aimed && $this->player !== null && $this->player->activeInHierarchy) {
+            $origin = $this->volleyOrigin($volley);
+            $target = $this->player->transform->position;
+            $baseAngle = atan2($target->y - $origin->y, $target->x - $origin->x);
+        }
+
+        return $baseAngle;
+    }
+
+    private function fire(Volley $volley, float $angle): void
     {
         $bullet = $volley->bullet ?? $this->bullet;
         if ($bullet === null) {
             return;
         }
 
+        EnemyFire::fan($bullet, $this->volleyOrigin($volley), EnemyFire::burstSize($volley->count), $angle, deg2rad($volley->spreadDegrees));
+    }
+
+    private function volleyOrigin(Volley $volley): Vector3
+    {
         $centre = $this->transform->position;
-        $origin = new Vector3(
+
+        return new Vector3(
             $centre->x + ($volley->offset->x ?? 0.0),
             $centre->y + ($volley->offset->y ?? 0.0),
             0.0
         );
-
-        $baseAngle = deg2rad($volley->directionDegrees);
-        // Harder difficulties turn some volleys with a set direction towards the ship.
-        $aimed = $volley->aimed || Random::rangeFloat(0.0, 1.0) < EnemyFire::tier()->aimedShare;
-        if ($aimed && $this->player !== null && $this->player->activeInHierarchy) {
-            $target = $this->player->transform->position;
-            $baseAngle = atan2($target->y - $origin->y, $target->x - $origin->x);
-        }
-
-        EnemyFire::fan($bullet, $origin, EnemyFire::burstSize($volley->count), $baseAngle, deg2rad($volley->spreadDegrees));
     }
 
     private function breakUp(): Generator
@@ -227,6 +334,10 @@ final class BossDirector extends Behaviour
             yield new WaitForSeconds($this->destructionTime);
         }
 
+        if ($this->finalExplosion !== null) {
+            GameObject::instantiate($this->finalExplosion, $this->transform->position);
+        }
+
         $this->emitEvent(EnemyFireCleared::EVENT, new EnemyFireCleared(leavesScore: true));
         $this->emitEvent(BossDefeated::EVENT, new BossDefeated());
         $this->gameObject->destroy();
@@ -249,11 +360,43 @@ final class BossDirector extends Behaviour
 
     private function healthShare(): float
     {
+        return $this->poolHealth() / $this->startingPool;
+    }
+
+    /** Health left in the boss and its guarding parts. */
+    private function poolHealth(): int
+    {
+        return array_sum(array_map(static fn (Enemy $member): int => max(0, $member->health), $this->poolMembers()));
+    }
+
+    /**
+     * The boss and, when its parts guard it, every part still to destroy,
+     * including parts that join in a later phase. Parts that leave on their
+     * own at a later phase are left out.
+     *
+     * @return list<Enemy>
+     */
+    private function poolMembers(): array
+    {
         if ($this->enemy === null) {
-            return 0.0;
+            return [];
         }
 
-        return max(0.0, $this->enemy->health / $this->enemy->startingHealth);
+        if (!$this->enemy->guardedByParts) {
+            return [$this->enemy];
+        }
+
+        $leaving = [];
+        foreach ($this->phaseParts as $entry) {
+            if ($entry->part !== null && $entry->untilPhase > 0) {
+                $leaving[$entry->part->getInstanceId()] = true;
+            }
+        }
+
+        return [$this->enemy, ...array_values(array_filter(
+            $this->enemy->parts,
+            static fn (Enemy $part): bool => !isset($leaving[$part->gameObject->getInstanceId()])
+        ))];
     }
 
     private function phaseFor(float $share): int

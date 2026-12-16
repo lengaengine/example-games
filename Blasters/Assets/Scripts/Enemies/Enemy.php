@@ -9,6 +9,7 @@ use Blasters\Game\Scripts\Arcade\EnemyHit;
 use Blasters\Game\Scripts\Weapons\Damageable;
 use Blasters\Game\Scripts\Weapons\DamageKind;
 use Lenga\Engine\Attributes\Header;
+use Lenga\Engine\Attributes\NonSerialized;
 use Lenga\Engine\Attributes\Range;
 use Lenga\Engine\Attributes\Tooltip;
 use Lenga\Engine\Core\Behaviour;
@@ -40,7 +41,7 @@ final class Enemy extends Behaviour implements Damageable
     public ?GameObject $drop = null;
     #[Tooltip("On the harder difficulties it fires a last shot at the ship when destroyed. Leave it off for rocks and bosses.")]
     public bool $firesRevenge = false;
-    #[Tooltip("Takes no damage while any enemy part attached to it, such as a boss's arms, is still in play.")]
+    #[Tooltip("Takes no damage while any enemy part attached to it, such as a boss's arms, is still in play. A boss's health bar counts those parts' health too.")]
     public bool $guardedByParts = false;
 
     #[Header("Flight")]
@@ -68,7 +69,7 @@ final class Enemy extends Behaviour implements Damageable
     private ?Rigidbody2D $body = null;
     private float $age = 0.0;
     private bool $defeated = false;
-    private int $initialHealth = 1;
+    private ?int $initialHealth = null;
 
     public function awake(): void
     {
@@ -103,7 +104,7 @@ final class Enemy extends Behaviour implements Damageable
 
     public function takeDamage(int $amount, DamageKind $kind): void
     {
-        if ($this->defeated || $this->isGuarded()) {
+        if ($this->defeated || $this->isShielded || $this->isGuarded()) {
             return;
         }
 
@@ -129,17 +130,27 @@ final class Enemy extends Behaviour implements Damageable
     /** Whether a part that guards it is still in play. */
     private function isGuarded(): bool
     {
-        if (!$this->guardedByParts) {
-            return false;
-        }
+        return $this->guardingParts !== [];
+    }
 
-        foreach ($this->gameObject->getComponentsInChildren(self::class) as $part) {
-            if ($part->gameObject->getInstanceId() !== $this->gameObject->getInstanceId() && !$part->isDefeated) {
-                return true;
-            }
-        }
+    /**
+     * The enemy parts attached to it that still guard it, such as a boss's
+     * guns. Empty unless Guarded By Parts is on.
+     *
+     * @var list<Enemy>
+     */
+    public array $guardingParts {
+        get => $this->guardedByParts ? $this->partsInPlay(includeHidden: false) : [];
+    }
 
-        return false;
+    /**
+     * Every enemy part attached to it that the player has not destroyed,
+     * including parts switched off until a later boss phase.
+     *
+     * @var list<Enemy>
+     */
+    public array $parts {
+        get => $this->partsInPlay(includeHidden: true);
     }
 
     /** True once the player has destroyed it. */
@@ -147,9 +158,26 @@ final class Enemy extends Behaviour implements Damageable
         get => $this->defeated;
     }
 
-    /** Health at the start, for health bars. */
+    /** Health at the start, for health bars. A part not yet switched on starts with the health it has. */
     public int $startingHealth {
-        get => $this->initialHealth;
+        get => $this->initialHealth ?? max(1, $this->health);
+    }
+
+    /** While true it takes no damage, such as a boss between two phases. */
+    #[NonSerialized]
+    public bool $isShielded = false;
+
+    /** @return list<Enemy> */
+    private function partsInPlay(bool $includeHidden): array
+    {
+        $parts = [];
+        foreach ($this->gameObject->getComponentsInChildren(self::class, $includeHidden) as $part) {
+            if ($part->gameObject->getInstanceId() !== $this->gameObject->getInstanceId() && !$part->isDefeated) {
+                $parts[] = $part;
+            }
+        }
+
+        return $parts;
     }
 
     public function onCollisionEnter2D(Collision2D $collision): void
