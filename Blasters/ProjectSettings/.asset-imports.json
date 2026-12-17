@@ -2,70 +2,3668 @@
   "assetImports": {
     "assets": [
       {
-        "assetImport": {
-          "assetId": "296e254bb593e74972735a8f6bfebe62",
-          "texture": {
-            "filter": "Bilinear"
-          },
-          "type": "Texture2D",
-          "version": 2
+        "content": {
+          "sha256": "ee473aefce5207073a7e5c67da26ad1020fe0405058b037adc9e818678f631e0",
+          "size": 8241,
+          "stamp": "mac:1796877958:125421785"
         },
-        "path": "Assets/Images/Space BG.png"
+        "identity": {
+          "assetId": "3e7d3140f18a6b027da81bd44eb78ce9",
+          "type": "AnimationController"
+        },
+        "path": "Assets/Animations/Player/PlayerAnimationController.controller"
+      },
+      {
+        "content": {
+          "sha256": "6dc6528568389b36640a92d4564492de5083398647c5d4bb7af6c12468c91af2",
+          "size": 640,
+          "stamp": "mac:1796974576:7135092"
+        },
+        "identity": {
+          "assetId": "9c88d5a799880f20d6908379db84a0a1",
+          "type": "AnimationClip"
+        },
+        "path": "Assets/Animations/Player/PlayerBoost.anim"
+      },
+      {
+        "content": {
+          "sha256": "ccc9a0117b43ef26ba0bd1e50d7c65bc0cd389df1213b3b54a8f6d4f97da5acc",
+          "size": 636,
+          "stamp": "mac:1796974626:911776083"
+        },
+        "identity": {
+          "assetId": "cfff680b76fb7bb97450f622e1009b88",
+          "type": "AnimationClip"
+        },
+        "path": "Assets/Animations/Player/PlayerFlyBack.anim"
+      },
+      {
+        "content": {
+          "sha256": "19999b5c71d65be396f86dd0e0c6e7350329ead9a8975d9dd8cfa01e5eef12b5",
+          "size": 659,
+          "stamp": "mac:1796974674:438006597"
+        },
+        "identity": {
+          "assetId": "a6f9b7af9ce7860ef9815e59b89989a3",
+          "type": "AnimationClip"
+        },
+        "path": "Assets/Animations/Player/PlayerFlyDown.anim"
+      },
+      {
+        "content": {
+          "sha256": "bf0b9ea2f9dd583f877f4a21087f4fd9741cc14ca504a4c2f86b65685878510f",
+          "size": 642,
+          "stamp": "mac:1796974516:579713348"
+        },
+        "identity": {
+          "assetId": "a13166efc906ca48574fcaef909aee3b",
+          "type": "AnimationClip"
+        },
+        "path": "Assets/Animations/Player/PlayerFlyForward.anim"
+      },
+      {
+        "content": {
+          "sha256": "77a4b510c0f0c7bff6857a5b878d2e523037df15c9f7f9e4f9d3a7a10406c91a",
+          "size": 653,
+          "stamp": "mac:1796974721:226871293"
+        },
+        "identity": {
+          "assetId": "2a397645c185f614a751114773b2e592",
+          "type": "AnimationClip"
+        },
+        "path": "Assets/Animations/Player/PlayerFlyUp.anim"
+      },
+      {
+        "content": {
+          "sha256": "c2d1d2f8750cbf6453a631220e1da0e206e1bfdf844072841782d7add802ec3d",
+          "size": 1769,
+          "stamp": "mac:1796979712:123615472"
+        },
+        "identity": {
+          "assetId": "3b1aa9ac4cd23dc8efe48f1aba9c47a8",
+          "type": "AnimationController"
+        },
+        "path": "Assets/Animations/Player/ThrusterAnimationController.controller"
+      },
+      {
+        "content": {
+          "sha256": "eecb910c2cddb43c24832e086d138874034ab1552d1e08915dd5ae1cd67288cc",
+          "size": 229,
+          "stamp": "mac:1796979518:206446776"
+        },
+        "identity": {
+          "assetId": "2c62cc5a72398b050daf68a6304c30f7",
+          "type": "AnimationClip"
+        },
+        "path": "Assets/Animations/Player/ThrusterBoost.anim"
+      },
+      {
+        "content": {
+          "sha256": "462311fdbb73759e994676ac15a6a72d893e04eae393525f59ffed2f80c91e55",
+          "size": 309,
+          "stamp": "mac:1796979465:994877777"
+        },
+        "identity": {
+          "assetId": "b4e65de64483e4e206eb17c4e941ac09",
+          "type": "AnimationClip"
+        },
+        "path": "Assets/Animations/Player/ThrusterIdle.anim"
       },
       {
         "assetImport": {
-          "assetId": "c388520093cab8cb71f393930e4208d6",
+          "assetId": "139d6a5f0ada2551ecb0dc6cc4b48027",
           "texture": {
-            "filter": "Bilinear"
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 2
+          "version": 4
         },
-        "path": "Assets/Sprites/Player Ship/spritesheet.png"
+        "content": {
+          "sha256": "e727df234826e3722760d3afa7255dd510e3610f72bc32bc8e2831505aebbdfd",
+          "size": 151608,
+          "stamp": "mac:1796916936:982651226"
+        },
+        "path": "Assets/Art/Asteroids/asteroid-large.png"
       },
       {
         "assetImport": {
-          "assetId": "6fc57b08b414e16e29c67d9e2f2a7ace",
+          "assetId": "523b378556b388097896abb7583daa32",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "9c8bc73e8a55aa854f3c54844fa947bd7a8e5da2c5d202852a772b311a01712b",
+          "size": 67601,
+          "stamp": "mac:1796916936:988934616"
+        },
+        "path": "Assets/Art/Asteroids/asteroid-medium.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "be1c2bd2bf165adfe9033295ed26caeb",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "7eca8dbe018cd9cec4fd31b4c8a7c956ded1482400f56226292e20b45745a3aa",
+          "size": 24265,
+          "stamp": "mac:1796916936:995069837"
+        },
+        "path": "Assets/Art/Asteroids/asteroid-small.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "06d0363000bf80815c905d41f24d698e",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "be5bf6dc7b676a766e9a193aac777c8c077fda61d5d0123fd8fed0446f8f2f58",
+          "size": 3885,
+          "stamp": "mac:1796916937:1786772"
+        },
+        "path": "Assets/Art/Asteroids/debris-chip.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "9dfc9cc949fcd806d23304900f6a7dbe",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "147366eda468a135b16066aa530abc5edf12e9fec82f75564fefbfa11e6bc012",
+          "size": 8265,
+          "stamp": "mac:1796916937:7494489"
+        },
+        "path": "Assets/Art/Asteroids/debris-jagged.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "3c6095232a403ad478b29e93f664909a",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "2c6e0c886c54406db1c523c5a972302c139ce39d71c559cfb7732cf440e9968f",
+          "size": 8492,
+          "stamp": "mac:1796916937:13381500"
+        },
+        "path": "Assets/Art/Asteroids/debris-shard.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "bc4877021d8bc0914be16a2cbb45cf4a",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "d1ba2a7ccbfc5c0d9d20c5205bb31fe2bfa8b21e8efc69a36ff9c469910ea188",
+          "size": 11217,
+          "stamp": "mac:1796916937:19956725"
+        },
+        "path": "Assets/Art/Asteroids/debris-wide.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "4493de4cc0afee70be6557dd539ab893",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "61141d50054c20c566c55269606731fd11099a2e3e9bc10af61082dbcbb670ac",
+          "size": 101639,
+          "stamp": "mac:1797365446:354419193"
+        },
+        "path": "Assets/Art/Backgrounds/Stage1/stage1-01-far-stars.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "2de891176c56bbd7ede961961d13fc44",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "1c4e615890495a04ea73d3ff1e10c60462314e6bb814b7ba63846333f29dacf7",
+          "size": 640025,
+          "stamp": "mac:1797365446:355441360"
+        },
+        "path": "Assets/Art/Backgrounds/Stage1/stage1-02-cosmic-dust.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "194c13e96487c3bc9f5cc2e22c4fa63a",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "6e5008cd3a87be889638f7c4a6e2e75d5e23b4d11ffbf28add00ad24c2a18f0f",
+          "size": 103219,
+          "stamp": "mac:1797365446:356107444"
+        },
+        "path": "Assets/Art/Backgrounds/Stage1/stage1-03-distant-rocks.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "7a886e557e7aa86488f2ac086abf6a26",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "f43fa6c74d06d08ec4edcd959eb68aaf5a416673789647b5e721c7b85f8b8f5b",
+          "size": 108102,
+          "stamp": "mac:1797365446:356791903"
+        },
+        "path": "Assets/Art/Backgrounds/Stage1/stage1-04-asteroid-belt.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "c09f5743854cb06692311b3b09069d22",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "84abf2fee1bf48cf616f71fdcc19743968654fefc723b3e4def41025d5fe8419",
+          "size": 7158,
+          "stamp": "mac:1797365446:357297821"
+        },
+        "path": "Assets/Art/Backgrounds/Stage1/stage1-05-near-dust.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "ad62ce9e9b164bb85fe0f97084f00214",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "eac76e482df22e910dabedf670b3e2b20c2648073fd2d299846bdbeac8269bd0",
+          "size": 37441,
+          "stamp": "mac:1797365446:357787279"
+        },
+        "path": "Assets/Art/Backgrounds/Stage1/stage1-06-foreground.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "38bbd21781d8a7418ab8cdf7c5e7e581",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "cf07a33f3377c0a03de1106377849418e3f8b0f8fe621a873b3926cd30db9b50",
+          "size": 10794,
+          "stamp": "mac:1796970197:236164382"
+        },
+        "path": "Assets/Art/Backgrounds/backdrop-layer1.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "61bd73fcfb03e89416813afb262c5ea0",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "7973efa71e53ffd644802a508eed64c6460a0503867f01190a5b880acfac3e7c",
+          "size": 74526,
+          "stamp": "mac:1796970199:949681870"
+        },
+        "path": "Assets/Art/Backgrounds/backdrop-layer2.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "cd3edf9328057e6521a327ef3c27404a",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "0935aaec2f0a68191dfab633250d095a653188e49c9d1f81093763a27615aedd",
+          "size": 18564,
+          "stamp": "mac:1796970202:506953529"
+        },
+        "path": "Assets/Art/Backgrounds/backdrop-layer3.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "e5c431fe07182d208a51078a0a43f701",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "cea770a20dcb39d6fdbceca9baec5edcaa2e750aace2f4d5339e6a6fbe7b8645",
+          "size": 30924,
+          "stamp": "mac:1796970205:74151018"
+        },
+        "path": "Assets/Art/Backgrounds/backdrop-layer4.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "df2aff2a40d831c4ca253ed5b00fde40",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "69513fa1a7699840ed2fe3dbe14cf4f24d42df2ad59fc96e8cd4a0ce2fb5da1e",
+          "size": 13010,
+          "stamp": "mac:1796916839:688373582"
+        },
+        "path": "Assets/Art/Backgrounds/far-stars.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "49c0347fff8a5baf7da0041ff94ae69e",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "4964fc64f1935bfe25c262bf7e7c1249ada4d95c4da64692e19802c1eff89944",
+          "size": 4242,
+          "stamp": "mac:1796916839:694427928"
+        },
+        "path": "Assets/Art/Backgrounds/foreground-silhouettes.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "a06b799a2562a3a06120bbc3949e6f66",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "6b4d0decd03d24f75c5f6c0eeb19ec9f5ff0322dc290bfd8af232f43d0344f04",
+          "size": 8206,
+          "stamp": "mac:1796916839:699227887"
+        },
+        "path": "Assets/Art/Backgrounds/near-dust.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "55cf80dd8a99a5fc80d7e180cd18ee4d",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "7745d8b36d40abe76fb9b81e92e0e1323ccc3150de8b562d1af5bf1d6f214b23",
+          "size": 54954,
+          "stamp": "mac:1796916997:967714063"
+        },
+        "path": "Assets/Art/Backgrounds/nebula-clouds.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "c2bc9beb4833fa50d23a3db3ee16e177",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "17a84ab987f314554f94de7b85b8610f4c597e398a0a982fe7e1ab77fc447e87",
+          "size": 342935,
+          "stamp": "mac:1796916936:932798491"
+        },
+        "path": "Assets/Art/Boss/boss-core-hull.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "03468fef12e7252e3105c233436d8f1d",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "95d336b4b9443ebee3a9376d321cc6cbb38bbbdb672168da750be0589ebb43fb",
+          "size": 61111,
+          "stamp": "mac:1796916936:941977698"
+        },
+        "path": "Assets/Art/Boss/boss-lower-armor.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "41fe81581e8b696dd8ec55f4133acd70",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "ce49f871ca64e9f4238cbbd9d4faf9a61c5a19a1fe28cc198a7b311b7412be1a",
+          "size": 146353,
+          "stamp": "mac:1796916936:950663275"
+        },
+        "path": "Assets/Art/Boss/boss-lower-cannon.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "db42d2bc4d8a556a284069dbba0737ed",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "1a2822368e384ee2242d47c039689e5d18ccad235d526707de3e3721648d2dc7",
+          "size": 76390,
+          "stamp": "mac:1796916936:957326459"
+        },
+        "path": "Assets/Art/Boss/boss-upper-armor.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "131b8e2363e233c7a05f3db32a1848cf",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "cc896a231bd5bdfea46934db7236cc87bcee67ed5e2b41dc4e205c9279456707",
+          "size": 120517,
+          "stamp": "mac:1796916936:965555491"
+        },
+        "path": "Assets/Art/Boss/boss-upper-cannon.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "623cc519efdd303f03b9cbec2c634e6d",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "2246130d87f22e6fa5b25e87e185abf79d14e5cac62faaf140b77db05d813a04",
+          "size": 27884,
+          "stamp": "mac:1796916936:972237092"
+        },
+        "path": "Assets/Art/Boss/boss-weak-point.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "cd1365da7500162c0a64570c54bc3269",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "0c038ee21311082d6e4ba4c9912d70aa7c02b4d2ecca8752d11d0daf5257872e",
+          "size": 2016705,
+          "stamp": "mac:1796974068:754077592"
+        },
+        "path": "Assets/Art/Branding/blasters-title-art.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "58d40f2c85abee6c896af8c12c7fe81d",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "5776f58fad281317b1e78446e62785994033070b484f32dfe1fca2580c38ce6b",
+          "size": 2294768,
+          "stamp": "mac:1797181578:563404340"
+        },
+        "path": "Assets/Art/Branding/blasters-title-orbital-dawn-1080p.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "3452c4005048de59c64aa283de432187",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "4acc734d290ce955bba0a973a046ba9490bf3e324bc06300cb585a9b2f8429cd",
+          "size": 1129601,
+          "stamp": "mac:1797181578:569435001"
+        },
+        "path": "Assets/Art/Branding/blasters-title-orbital-dawn.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "e67f417eb0af5f6cec0013e0e4ff153a",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "a77d76ad6dc76ebc80971c0f377ffa0a4e56e97ba21d57aeb1fa849a9fd19987",
+          "size": 764356,
+          "stamp": "mac:1796916937:66303305"
+        },
+        "path": "Assets/Art/Branding/blasters-wordmark-glow.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "f9e4d16716c9ca29a6b8418a6b12ac09",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "df5833a6a064cc4b476189b2b5e1b99fff2d6b44379d247d080161050086a96e",
+          "size": 901557,
+          "stamp": "mac:1796916589:151846014"
+        },
+        "path": "Assets/Art/Branding/blasters-wordmark.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "c1ed9bac357ab86ef41fc9c934739f18",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "03b907f34a3d47dc00787f42cb903896db2d57187029f5be90c7c1071a0ae9a3",
+          "size": 273,
+          "stamp": "mac:1797181578:569857923"
+        },
+        "path": "Assets/Art/Branding/title-focus-cursor.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "5d0588086d2689db3a48765939fd9342",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "c325922e989ca2dd724de76f52362e7dc4c4fa5a70f4814703f91f11d0363791",
+          "size": 377,
+          "stamp": "mac:1797181578:570094967"
+        },
+        "path": "Assets/Art/Branding/title-mode-lock.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "a1cab5ff7a708b137b95cd8aa51ffddf",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "18b3268fc4e028b235827944078a849e4c413167000f2061209c4976450be56c",
+          "size": 170769,
+          "stamp": "mac:1796916974:638937592"
+        },
+        "path": "Assets/Art/Enemies/midboss-hull.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "f34fb1a0d266d960541fccef34e561b9",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "258842dc49a47a37cb95d45bfb0c06b9b95307e521891171b32fac7bb13776a4",
+          "size": 41766,
+          "stamp": "mac:1796916974:651849857"
+        },
+        "path": "Assets/Art/Enemies/midboss-lower-cannon.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "35304b6c8d56b60e5341e3a86f8c63fe",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "0279e2b8a1be00395a0d5c70c99674636cb3d0c9c9377c94d9e5bd806337bc47",
+          "size": 29730,
+          "stamp": "mac:1796916974:659075963"
+        },
+        "path": "Assets/Art/Enemies/midboss-upper-cannon.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "3448e1e5fe74ec2ee8d6906157716c12",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "b2e0af3c74c8c31506c336cf843e378b5024149f23247654f444fac52665cedc",
+          "size": 10897,
+          "stamp": "mac:1796916589:165951348"
+        },
+        "path": "Assets/Art/Enemies/popcorn-fighter-olive.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "1d1990580b3d65c69d8ad309ece30219",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "7dc060364858ac35a30f227dead09d40bca48f5cae18cdbcedf6397c9afcee12",
+          "size": 10849,
+          "stamp": "mac:1796916589:173629209"
+        },
+        "path": "Assets/Art/Enemies/popcorn-fighter.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "8385f96d7d739b8dc3cddb6121ad4880",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "5adda2a339e10e15e7174281e485a51b8220669644ca74f7cd5db65c6ecded3a",
+          "size": 14144,
+          "stamp": "mac:1796916589:185067019"
+        },
+        "path": "Assets/Art/Enemies/sine-drone.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "6035eadeb82efde2ad87872e66b6ea2c",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "800f0ecd01c70509e0858be5129d48cceefa04582325436df4e7e58bd84160f1",
+          "size": 11359,
+          "stamp": "mac:1796916974:682313349"
+        },
+        "path": "Assets/Art/Enemies/turret-barrel.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "7e3e8cdb05db1da066b8af015a002831",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "e10b37a85100a6a0ccbe941eef928557fcc03a0ac716207a3c5dd0ee014d4624",
+          "size": 19079,
+          "stamp": "mac:1796916974:691811986"
+        },
+        "path": "Assets/Art/Enemies/turret-base.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "afef6ca50faaf36728c90dfa643a527c",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "9d1f6a09fedfb220421f0e5a972779c62ea72ad6e967a0c2115c69e51879041b",
+          "size": 381,
+          "stamp": "mac:1796916589:239196169"
+        },
+        "path": "Assets/Art/Particles/debris-shard.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "d8a4a27c13e6baa6aa05a676e92da6fa",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "cc87c2fd0898881c34ccfe440f7960887c949e9b16277b875e98dfd9221d84c1",
+          "size": 2827,
+          "stamp": "mac:1796916589:244368840"
+        },
+        "path": "Assets/Art/Particles/shockwave-ring.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "261b03a15d0cb43378800201d697bfe7",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "9d62ee610c87cf470041bec56585e0c17b13686a8d83456c321fa8d1e931e2c4",
+          "size": 1413,
+          "stamp": "mac:1796916589:249868098"
+        },
+        "path": "Assets/Art/Particles/smoke-puff.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "555177996af12301218754b84bcf33a8",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "1d8cd4158e323ccb2a7212402842759532ae52711dd257778671c56f56944e8e",
+          "size": 883,
+          "stamp": "mac:1796916589:254693933"
+        },
+        "path": "Assets/Art/Particles/soft-glow-dot.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "c52d882ee37b23f9033fb3684246c88e",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "0cad74ccef034a1325efda39d53c50d67c48fbcf322d7669991ae0414b2727f4",
+          "size": 282,
+          "stamp": "mac:1796916589:262231625"
+        },
+        "path": "Assets/Art/Particles/spark-streak.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "3d157338f10c6cb61cc9d9df8245c1d4",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "006ad3d9fbb7e33cf56fad30733672a086f13851305dcad47c43f0f723f4b887",
+          "size": 9764,
+          "stamp": "mac:1796916937:28771054"
+        },
+        "path": "Assets/Art/Pickups/power-up-capsule.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "ae4a5cf6c1a4e995a3ad91ad2c6a0a90",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "afb37369d3c381979ec435f98fab50a2c35aea759b17ade872b712ce781694aa",
+          "size": 9562,
+          "stamp": "mac:1796916937:39931778"
+        },
+        "path": "Assets/Art/Pickups/score-medal.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "8d6c02fbedb270d58ea264a39d9a266d",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "0e367759b2d8f5d736f86ca54ec4d15d1d1436431765a84ac99bd12e24fd5b78",
+          "size": 2174,
+          "stamp": "mac:1797181578:570449764"
+        },
+        "path": "Assets/Art/Player/hitbox-dot.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "6d1b975b34334ef0df66c08313b4b23c",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "8b2ca787e65a4aac70c27ee6f4924a02c5e285996e766d0020212500c1c42c8f",
+          "size": 22903,
+          "stamp": "mac:1796974068:746845996"
+        },
+        "path": "Assets/Art/Player/player-ship-bank-down.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "b83fa79306a109c1f055468b0d02107a",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "f3db8e543cb070162b782bbcd407d060d84440f77317c57892dfc5d3311fe621",
+          "size": 21407,
+          "stamp": "mac:1796974068:743647901"
+        },
+        "path": "Assets/Art/Player/player-ship-bank-up.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "53fc2b271169fdad0ae76672544f7a24",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Trilinear",
+            "generateMipmaps": true
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "c2089cd5d4a474f182d83747bdec872a67da2443c3df95c7f8be971bf4bc9ec3",
+          "size": 830699,
+          "stamp": "mac:1797366884:937042469"
+        },
+        "path": "Assets/Art/Player/player-ship.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "46b4f986a4441f5dbeb5eee5936805ca",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "47c07e7156b4a87fa5c09ab5a74cc9f1699c3a8805a89e19b6934734deab7486",
+          "size": 1466,
+          "stamp": "mac:1796916679:714861824"
+        },
+        "path": "Assets/Art/Player/thruster-flame-boost.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "e97a5b0b068ff19ed53192bc692a5938",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "18515e3cf180ba38831e36f304a6f6efba5a8c42c30e4663da4e87e6ab044cb2",
+          "size": 1061,
+          "stamp": "mac:1796916679:723770987"
+        },
+        "path": "Assets/Art/Player/thruster-flame-flicker.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "778411a144d170295bcac37f0c0660d0",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "05884f8576d6437fbfe00c72bb16f148771cf32fb66c29e9442cc7fa16187898",
+          "size": 807,
+          "stamp": "mac:1796916679:731692432"
+        },
+        "path": "Assets/Art/Player/thruster-flame.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "b6639f78313cee3b234afd20063a943a",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "21400bb5389fea622b6ad9c27521aa8ee213d9822b434529e8289e5ca3d8b0aa",
+          "size": 1060,
+          "stamp": "mac:1796916589:207135633"
+        },
+        "path": "Assets/Art/Projectiles/enemy-long-bullet.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "f8a56a14396f9ef62ef3d8448f69f7f7",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "b38d622518fa31328fb1ffb44d9702c1ab323a07fc2365c7ad8e535a84d9584c",
+          "size": 1088,
+          "stamp": "mac:1796916589:214152654"
+        },
+        "path": "Assets/Art/Projectiles/enemy-round-bullet.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "0a0818321ae93309bddb15a71603743d",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "85c61a17561dd25c9b3c240e9123dca64d0794b63135924e4ef58849644f522f",
+          "size": 2305,
+          "stamp": "mac:1796916589:222080808"
+        },
+        "path": "Assets/Art/Projectiles/player-charge-bolt.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "0077ea8f50117f649964993fc85504cb",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "65c463030b1a868c5c8166ea80ea3db2f22c9e31f19687cb190206e728deb61e",
+          "size": 752,
+          "stamp": "mac:1796916589:229245747"
+        },
+        "path": "Assets/Art/Projectiles/player-shot.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "e7e7f5cf34c07db7070617007c2ff487",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Trilinear",
+            "generateMipmaps": true
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "626d372f89f2e49e7c8d5466f89289568082e71f49e4bbeb20ecddd7d4ef576a",
+          "size": 379,
+          "stamp": "mac:1797181578:570925353"
+        },
+        "path": "Assets/Art/UI/blastar-cell-lit.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "d0bff53aba7e8a90842ee65bdd316aa1",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Trilinear",
+            "generateMipmaps": true
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "4129a41ccc606937341042cbcfc402f69a14e1cda773954e5bf2a1ca44d033ae",
+          "size": 338,
+          "stamp": "mac:1797181578:571210690"
+        },
+        "path": "Assets/Art/UI/blastar-cell-unlit.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "7c6065c0695c8dc7c3885ef39a53dd1a",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Trilinear",
+            "generateMipmaps": true
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "20c5a610cccbf06454dd214340afcf249c51e87939fecd26a511535cc401c08e",
+          "size": 785,
+          "stamp": "mac:1797181578:571548903"
+        },
+        "path": "Assets/Art/UI/blastar-gauge-panel.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "13f418d221a7371d3e0e70d644da0f17",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "41cde60309d0bb62a37efd727c26ff2f09b17156739a6b3e62834fb9f406fcba",
+          "size": 302,
+          "stamp": "mac:1796974733:289703617"
+        },
+        "path": "Assets/Art/UI/blaster-level-pip.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "06b9eced3e23ce0a4ff26ba0dac2cc84",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Trilinear",
+            "generateMipmaps": true
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "a865477191401fce7fa36fc8ea1651b20fd59c0c40153244d962bc8d6c7f006e",
+          "size": 236,
+          "stamp": "mac:1797181578:572037367"
+        },
+        "path": "Assets/Art/UI/boss-health-fill.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "7f3b0f0c924cabc83674e98800aef974",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "decd433b1ddd3cc1476e1dfc30406ff8e33250f1ba161d5bce88d9e8ccc7cc2b",
+          "size": 823,
+          "stamp": "mac:1797365446:361067616"
+        },
+        "path": "Assets/Art/UI/boss-health-track-plain.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "5aa1e6ac9cc91ee5324c2a813df8c8f0",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "1a9f7ab6533a753507bc35067e54c69c662c84c057e0a0bac9508c4df3dbf411",
+          "size": 894,
+          "stamp": "mac:1796916839:717370299"
+        },
+        "path": "Assets/Art/UI/button-disabled.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "80cb13acd9ef4b09dccf8175181c5a01",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "1bcdda6a98e08e9496fda71154495a0237ffb0b8caded0ded42cda8a8b20f584",
+          "size": 984,
+          "stamp": "mac:1796916839:723023224"
+        },
+        "path": "Assets/Art/UI/button-focused.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "c24d28ff0e0bd437c259a345d123c83f",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "8026e0b7e166f3adbbe4df6df48e95daf27126879138a12a41c9256dd9d5d58b",
+          "size": 900,
+          "stamp": "mac:1796916839:728530065"
+        },
+        "path": "Assets/Art/UI/button-normal.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "8304ec85262f49b89f655e54fe90641d",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "fcd151ab06dd6ed057a4be219c6168c3024df1a9b935eb23e4d28820e7a356df",
+          "size": 1100,
+          "stamp": "mac:1796916839:732913563"
+        },
+        "path": "Assets/Art/UI/hud-panel.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "470ba5759b19bf6fa09c4d5a1247b34c",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "60858ff36717ad72844d0bb5b7da18557ccbcf66d3dbf023f6e7ec31f9da8b44",
+          "size": 2208,
+          "stamp": "mac:1796974068:749570886"
+        },
+        "path": "Assets/Art/UI/life-icon.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "7c64e7f3d28b80a95d6d5c506fe0d31b",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Trilinear",
+            "generateMipmaps": true
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "1e0339efa498589cb70eab6cbe399c289016f0d3d0e06df5ddcb356b69abffb9",
+          "size": 8085,
+          "stamp": "mac:1797181578:572559124"
+        },
+        "path": "Assets/Art/UI/pause-menu-panel.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "3b3aa32b9ebea4b743a765ab900d8877",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Trilinear",
+            "generateMipmaps": true
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "27bf4586d05e4224d72d657f18289dc5ad9c94af386a905bf634045fb7664871",
+          "size": 182,
+          "stamp": "mac:1797181578:572726001"
+        },
+        "path": "Assets/Art/UI/pause-volume-fill.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "1ee545edfba8a569cc6933b6ca5c0e83",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Trilinear",
+            "generateMipmaps": true
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "734c807133983391b046fce1ab7855d49fb50374ead01635091ec383ed41b016",
+          "size": 979,
+          "stamp": "mac:1797181578:572903295"
+        },
+        "path": "Assets/Art/UI/pause-volume-handle.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "f6e828126ec888659eeb27d754ceb922",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Trilinear",
+            "generateMipmaps": true
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "255af04a2db67823f66387da8c174921fa84db0562e8d613ea9d916b3406d1d2",
+          "size": 582,
+          "stamp": "mac:1797181578:573073631"
+        },
+        "path": "Assets/Art/UI/pause-volume-track.png"
+      },
+      {
+        "content": {
+          "sha256": "57b60a5abd6faaebb92828805c182b14b990037170534046cdcea18dd572d936",
+          "size": 2731,
+          "stamp": "mac:1797181578:573390301"
+        },
+        "identity": {
+          "assetId": "0324de6816aafabf37e1b6317e787c11",
+          "type": "AudioMixer"
+        },
+        "path": "Assets/Audio/MainAudioMixer.lenga-audiomixer.json"
+      },
+      {
+        "assetImport": {
+          "assetId": "06252c2e8cced4e70c2e74d51cfbbf72",
           "audio": {
             "usage": "SoundEffect"
           },
           "type": "Audio",
-          "version": 2
+          "version": 4
         },
-        "path": "Assets/Sprites/SpaceQuestAssets/Boss_Spawn.mp3"
+        "content": {
+          "sha256": "daf25d9c1eb0e78812f7852392116589036ca052ceb3d95a5c9e7b037071c6a9",
+          "size": 2935344,
+          "stamp": "mac:1797181578:590581771"
+        },
+        "path": "Assets/Audio/Music/boss.mp3"
       },
       {
         "assetImport": {
-          "assetId": "a48746a9545d9172a35ae19078fec12c",
+          "assetId": "5996ea2055a90df22c89129a03c82cb7",
           "audio": {
             "usage": "SoundEffect"
           },
           "type": "Audio",
-          "version": 2
+          "version": 4
         },
-        "path": "Assets/Sprites/SpaceQuestAssets/Swipe.mp3"
+        "content": {
+          "sha256": "1725a386bb8c998eb6a50bbaffd18fd0fd7b6efb0466f7c48ff0f01c51a5ea97",
+          "size": 2830560,
+          "stamp": "mac:1797181578:610159438"
+        },
+        "path": "Assets/Audio/Music/stage-1.mp3"
       },
       {
         "assetImport": {
-          "assetId": "97b5e231ae642dcb011ed1c2bd3d819b",
+          "assetId": "21de1052e0c4a430a5e20546ac25aa5d",
+          "audio": {
+            "usage": "SoundEffect"
+          },
+          "type": "Audio",
+          "version": 4
+        },
+        "content": {
+          "sha256": "341688ff205a0f38b161e1f4db6f70391404ee1a7cb456d8ce88db237f4cf98f",
+          "size": 1693344,
+          "stamp": "mac:1797181578:625197463"
+        },
+        "path": "Assets/Audio/Music/title.mp3"
+      },
+      {
+        "assetImport": {
+          "assetId": "6edc22e66f04d5fe749f3bd579251c6d",
+          "audio": {
+            "usage": "SoundEffect"
+          },
+          "type": "Audio",
+          "version": 4
+        },
+        "content": {
+          "sha256": "05f179e15e2e4afe243aec8127823e9694f72476009d7b883ddc16884bf7a8ef",
+          "size": 7724,
+          "stamp": "mac:1797181578:631607753"
+        },
+        "path": "Assets/Audio/SFX/blaster-shot.wav"
+      },
+      {
+        "assetImport": {
+          "assetId": "83a49531eeef6d311477cd993df02bec",
+          "audio": {
+            "usage": "SoundEffect"
+          },
+          "type": "Audio",
+          "version": 4
+        },
+        "content": {
+          "sha256": "d704014ee2612b5b64ae876b7ed8af3c07730521161338c1d835a9262ba913a4",
+          "size": 297644,
+          "stamp": "mac:1797181578:634015326"
+        },
+        "path": "Assets/Audio/SFX/boss-warning.wav"
+      },
+      {
+        "assetImport": {
+          "assetId": "55c3bf6269d9cb3ec7f9441e38e7e7ff",
+          "audio": {
+            "usage": "SoundEffect"
+          },
+          "type": "Audio",
+          "version": 4
+        },
+        "content": {
+          "sha256": "d87a44e7aa6319aa5189969b08d2067cfbedf84284c36b6a1ef35a6f39d92755",
+          "size": 76844,
+          "stamp": "mac:1797181578:635194299"
+        },
+        "path": "Assets/Audio/SFX/charge-release.wav"
+      },
+      {
+        "assetImport": {
+          "assetId": "057700502732becc4d190f688031ff05",
+          "audio": {
+            "usage": "SoundEffect"
+          },
+          "type": "Audio",
+          "version": 4
+        },
+        "content": {
+          "sha256": "a0e3e30bc0f446003621d5702478b3312ca26f552d0cbeca8e762462cdd92825",
+          "size": 134444,
+          "stamp": "mac:1797181578:636470107"
+        },
+        "path": "Assets/Audio/SFX/charge.wav"
+      },
+      {
+        "assetImport": {
+          "assetId": "9b0cdeb7f0d34065d5a2bb76712439d1",
+          "audio": {
+            "usage": "SoundEffect"
+          },
+          "type": "Audio",
+          "version": 4
+        },
+        "content": {
+          "sha256": "3272dc5a7f454d887fd7bce652f8463a1152fc22cf964fbb307690bb92e0829d",
+          "size": 6764,
+          "stamp": "mac:1797181578:637064781"
+        },
+        "path": "Assets/Audio/SFX/enemy-hit.wav"
+      },
+      {
+        "assetImport": {
+          "assetId": "a0d8b8e5602cce3f790d109b380e420d",
+          "audio": {
+            "usage": "SoundEffect"
+          },
+          "type": "Audio",
+          "version": 4
+        },
+        "content": {
+          "sha256": "d7ce21a12b736c8d539af038c212051679a417257859f35a37d497639d9188ac",
+          "size": 288044,
+          "stamp": "mac:1797181578:640720828"
+        },
+        "path": "Assets/Audio/SFX/explosion-large.wav"
+      },
+      {
+        "assetImport": {
+          "assetId": "dc034302c0f062fd288f2c495b453a37",
+          "audio": {
+            "usage": "SoundEffect"
+          },
+          "type": "Audio",
+          "version": 4
+        },
+        "content": {
+          "sha256": "08567ad039eda5f4ccef866ccff03736d0885bca7cb350a684caa40564d1ed5b",
+          "size": 86444,
+          "stamp": "mac:1797181578:642518643"
+        },
+        "path": "Assets/Audio/SFX/explosion-small.wav"
+      },
+      {
+        "assetImport": {
+          "assetId": "d56bd39d8f6caefb1909c9e2e50f274f",
+          "audio": {
+            "usage": "SoundEffect"
+          },
+          "type": "Audio",
+          "version": 4
+        },
+        "content": {
+          "sha256": "67f5ebc138fc022c2cf836b08a895f49e908ab0f1a229880e45c4dfff936eabf",
+          "size": 230444,
+          "stamp": "mac:1797181578:644785963"
+        },
+        "path": "Assets/Audio/SFX/extra-life.wav"
+      },
+      {
+        "assetImport": {
+          "assetId": "da1c65f9147b1b58b57a44c24cf69905",
+          "audio": {
+            "usage": "SoundEffect"
+          },
+          "type": "Audio",
+          "version": 4
+        },
+        "content": {
+          "sha256": "d8fbfaecb1561eff48e62093eadfec543abaf568ca431c6ead33455ada014eb0",
+          "size": 23084,
+          "stamp": "mac:1797181578:645630391"
+        },
+        "path": "Assets/Audio/SFX/menu-cancel.wav"
+      },
+      {
+        "assetImport": {
+          "assetId": "2add9579e6cce65bf849b702af0c476e",
+          "audio": {
+            "usage": "SoundEffect"
+          },
+          "type": "Audio",
+          "version": 4
+        },
+        "content": {
+          "sha256": "ce0671b1e1f8b678e579338fc047e65eafb95294d40da8a99db2f798d588b569",
+          "size": 45164,
+          "stamp": "mac:1797181578:646412359"
+        },
+        "path": "Assets/Audio/SFX/menu-confirm.wav"
+      },
+      {
+        "assetImport": {
+          "assetId": "086ca24d831c9132cf10b6ee43f60539",
+          "audio": {
+            "usage": "SoundEffect"
+          },
+          "type": "Audio",
+          "version": 4
+        },
+        "content": {
+          "sha256": "9f78ec22206b49159e7baa58ab15ad129e6027cca74d7bceb8ace9edd27124f0",
+          "size": 8684,
+          "stamp": "mac:1797181578:647500040"
+        },
+        "path": "Assets/Audio/SFX/menu-focus.wav"
+      },
+      {
+        "assetImport": {
+          "assetId": "cff6f871bbc4ca785e39e6126c3b9b5c",
+          "audio": {
+            "usage": "SoundEffect"
+          },
+          "type": "Audio",
+          "version": 4
+        },
+        "content": {
+          "sha256": "e3c72ffa9790f055d2fc26af7b7347fe959c0d0bd16dee811e76973c8bd3672f",
+          "size": 20204,
+          "stamp": "mac:1797181578:648320592"
+        },
+        "path": "Assets/Audio/SFX/pickup.wav"
+      },
+      {
+        "assetImport": {
+          "assetId": "51cd0a0621b2ba8db363b63215ecda02",
+          "audio": {
+            "usage": "SoundEffect"
+          },
+          "type": "Audio",
+          "version": 4
+        },
+        "content": {
+          "sha256": "446ee81a499704f3be4918f48b3047a7a9fb5890a3d9a33553de65cf2808dcd7",
+          "size": 192044,
+          "stamp": "mac:1797181578:649759152"
+        },
+        "path": "Assets/Audio/SFX/player-explosion.wav"
+      },
+      {
+        "content": {
+          "sha256": "af0bff7599c3df3831755c16e39b3c496df74b8c8d8a1161b14dc8461be17cb4",
+          "size": 125748,
+          "stamp": "mac:1797181578:651171586"
+        },
+        "identity": {
+          "assetId": "d6d3fc06946314512d9fcf36d189addc",
+          "type": "Font"
+        },
+        "path": "Assets/Fonts/roboto-mono/RobotoMono-Regular.ttf"
+      },
+      {
+        "content": {
+          "sha256": "65d940f724c250951bb5ad4b16a71b0ce89e1e3534f084d16091595d8326389d",
+          "size": 1323,
+          "stamp": "mac:1797181578:651505257"
+        },
+        "identity": {
+          "assetId": "45d6d07ba30386450e28f0c9676288e8",
+          "type": "PostProcessingProfile"
+        },
+        "path": "Assets/Level1PostProcessing.postprocessing.json"
+      },
+      {
+        "content": {
+          "sha256": "0353039e604d00e8060c2617606eefc17595a28e6c92cd5b697ff8a2aa2a04f3",
+          "size": 30073,
+          "stamp": "mac:1797181578:651793344"
+        },
+        "identity": {
+          "assetId": "fb8db9fc77ebc52194b8646e5ab3e2d1",
+          "type": "Prefab"
+        },
+        "path": "Assets/Prefabs/AsteroidDebris.prefab.json"
+      },
+      {
+        "content": {
+          "sha256": "ba314b92bd5ea34fbe47c77351d2a04ed0e62edc1b139d683006536da9a0f528",
+          "size": 9319,
+          "stamp": "mac:1797350963:68204807"
+        },
+        "identity": {
+          "assetId": "56fcd3daf14af3605619e3f1da19a11e",
+          "type": "Prefab"
+        },
+        "path": "Assets/Prefabs/AsteroidLarge.prefab.json"
+      },
+      {
+        "content": {
+          "sha256": "2fdb6344d0792f349ff9aff3b45045cd1257dd70bfebd619ac9ced95c282d81b",
+          "size": 4824,
+          "stamp": "mac:1797350963:72904250"
+        },
+        "identity": {
+          "assetId": "12278f3391cf0ee46830273c07492360",
+          "type": "Prefab"
+        },
+        "path": "Assets/Prefabs/AsteroidMedium.prefab.json"
+      },
+      {
+        "content": {
+          "sha256": "a425a3e488a00721ee79b0fca7237e1e885b95f313c9bfcf701c73ee60d2487a",
+          "size": 4220,
+          "stamp": "mac:1797350963:65204026"
+        },
+        "identity": {
+          "assetId": "2c6a45675b51f1138b24595807b3a4e5",
+          "type": "Prefab"
+        },
+        "path": "Assets/Prefabs/AsteroidSmall.prefab.json"
+      },
+      {
+        "content": {
+          "sha256": "413ba0301360b384d773550d3d0da523cdcf3e98e39a14c6facd43051d3a6916",
+          "size": 52428,
+          "stamp": "mac:1797350963:71203506"
+        },
+        "identity": {
+          "assetId": "d133d59b006e3ee4715b678182208b6e",
+          "type": "Prefab"
+        },
+        "path": "Assets/Prefabs/Boss.prefab.json"
+      },
+      {
+        "content": {
+          "sha256": "4df9cb81bf4502f820c3e44559277c3db2944acd9055df490fc46e746d61e1f8",
+          "size": 58823,
+          "stamp": "mac:1797408098:77744705"
+        },
+        "identity": {
+          "assetId": "dba0658d7aa17971e044e4a42e9d2309",
+          "type": "Prefab"
+        },
+        "path": "Assets/Prefabs/BridgeTower.prefab.json"
+      },
+      {
+        "content": {
+          "sha256": "eaec792ae577dd9797a006811b9583ddc7e1a60f2981f82a7853f091380b31eb",
+          "size": 2428,
+          "stamp": "mac:1797365405:505683755"
+        },
+        "identity": {
+          "assetId": "c67ea4b15268b7e8c3ba42d5eb96c8fe",
+          "type": "Prefab"
+        },
+        "path": "Assets/Prefabs/Bulkhead.prefab.json"
+      },
+      {
+        "content": {
+          "sha256": "e26ed6e18835f265fd4fe927baeba99b4b9f6d88904fbee09b73f40415baf4a1",
+          "size": 4484,
+          "stamp": "mac:1797365405:505945672"
+        },
+        "identity": {
+          "assetId": "d2fe7a1266781e9b4c40bda4dd95a51b",
+          "type": "Prefab"
+        },
+        "path": "Assets/Prefabs/CargoContainer.prefab.json"
+      },
+      {
+        "content": {
+          "sha256": "8fa385bcc3716cd67f9e9420b342eacf238821eda0375e157b91b3d0aa8d79a3",
+          "size": 54551,
+          "stamp": "mac:1797350963:69499095"
+        },
+        "identity": {
+          "assetId": "cbc051a50e0f2593495b3191b88d0e23",
+          "type": "Prefab"
+        },
+        "path": "Assets/Prefabs/Carrier.prefab.json"
+      },
+      {
+        "content": {
+          "sha256": "1fc9af203e3d121d6025e3a61835dc626defcb8e0f5674c724cf910a4771a794",
+          "size": 52425,
+          "stamp": "mac:1797365405:506295630"
+        },
+        "identity": {
+          "assetId": "3f11812f089d33981552f91bcd398a7f",
+          "type": "Prefab"
+        },
+        "path": "Assets/Prefabs/CraneMech.prefab.json"
+      },
+      {
+        "content": {
+          "sha256": "509a418fa27085025efa431972593d41c618e14cfa1a8b94aea81edfdd4bdf88",
+          "size": 2062,
+          "stamp": "mac:1797422826:743021752"
+        },
+        "identity": {
+          "assetId": "0b141a34e04a9769ff3ae9dd95a7f6ab",
+          "type": "Prefab"
+        },
+        "path": "Assets/Prefabs/CreditsRoll.prefab.json"
+      },
+      {
+        "content": {
+          "sha256": "0e9a7b323bc4ba2051553e0f08650c41e0130ea18d8116623d51f1408014de05",
+          "size": 43416,
+          "stamp": "mac:1797365405:506660798"
+        },
+        "identity": {
+          "assetId": "36d7db909948771bdbdac16e262fe452",
+          "type": "Prefab"
+        },
+        "path": "Assets/Prefabs/DockLoader.prefab.json"
+      },
+      {
+        "content": {
+          "sha256": "d51c11663b80b4a1cd416e792365cb1940ba6dc07af663bee7f7e52ed22f550c",
+          "size": 42043,
+          "stamp": "mac:1797350963:65662608"
+        },
+        "identity": {
+          "assetId": "dee2ce091513b993f85ae474e18335a3",
+          "type": "Prefab"
+        },
+        "path": "Assets/Prefabs/DriftingHull.prefab.json"
+      },
+      {
+        "content": {
+          "sha256": "9a86f7edf30f82c5076b8a401bc1ab4fcde71eaa0586d9ba0f8973a289965ff8",
+          "size": 52829,
+          "stamp": "mac:1797350963:71642879"
+        },
+        "identity": {
+          "assetId": "118dd864c5cf09c45f33f98dbb75289d",
+          "type": "Prefab"
+        },
+        "path": "Assets/Prefabs/DrillRig.prefab.json"
+      },
+      {
+        "content": {
+          "sha256": "7a0e80aaee9f24c8d7ac204401485d2831fe86331986b1913d3ec9dc82e0d765",
+          "size": 3215,
+          "stamp": "mac:1797354289:114034457"
+        },
+        "identity": {
+          "assetId": "03088e74b7fbde4d79c0795dfacd4ac7",
+          "type": "Prefab"
+        },
+        "path": "Assets/Prefabs/EnemyBullet.prefab.json"
+      },
+      {
+        "content": {
+          "sha256": "c6e329ea15381b32aa822f086a083bb161f3cef3712107be723babd92e323975",
+          "size": 3217,
+          "stamp": "mac:1797354289:119249438"
+        },
+        "identity": {
+          "assetId": "e5c3cccac40d37c73583cdddb1e1d6e9",
+          "type": "Prefab"
+        },
+        "path": "Assets/Prefabs/EnemyLongBullet.prefab.json"
+      },
+      {
+        "content": {
+          "sha256": "3fbf2ad4211d2cb590182a28ed8e7b37962857a0a9d4a71f9531094a70921780",
+          "size": 59854,
+          "stamp": "mac:1797181578:655425224"
+        },
+        "identity": {
+          "assetId": "0af4da1b9365dcede182a3d431bc6679",
+          "type": "Prefab"
+        },
+        "path": "Assets/Prefabs/Explosion.prefab.json"
+      },
+      {
+        "content": {
+          "sha256": "be3d0075b9571faa9418b99e5b0e82981251137bbcbde8de3370c14b6f63aa40",
+          "size": 1332,
+          "stamp": "mac:1797350963:70665257"
+        },
+        "identity": {
+          "assetId": "a994132ebfbdec7f47ea1bf13280ee5b",
+          "type": "Prefab"
+        },
+        "path": "Assets/Prefabs/ExplosionChain.prefab.json"
+      },
+      {
+        "content": {
+          "sha256": "9a86f7edf30f82c5076b8a401bc1ab4fcde71eaa0586d9ba0f8973a289965ff8",
+          "size": 52829,
+          "stamp": "mac:1797411961:887561158"
+        },
+        "identity": {
+          "assetId": "4be017a884ffbd1856827b25e76fad9e",
+          "type": "Prefab"
+        },
+        "path": "Assets/Prefabs/FortressCore.prefab.json"
+      },
+      {
+        "content": {
+          "sha256": "eefcd70a4a6fac913479edb2f4532324d7f07cf337ca8082663785231cbb0f35",
+          "size": 47508,
+          "stamp": "mac:1797408072:783678102"
+        },
+        "identity": {
+          "assetId": "c0d37955d4678404ebdb1dccbd4728f6",
+          "type": "Prefab"
+        },
+        "path": "Assets/Prefabs/Frigate.prefab.json"
+      },
+      {
+        "content": {
+          "sha256": "ef3585f2f76e438e75740e833575f2f03d6f4e73a359e3fe0785c697763a4e60",
+          "size": 7192,
+          "stamp": "mac:1797350963:67896142"
+        },
+        "identity": {
+          "assetId": "c71dcdf5d6e1fa0b4725fee1c4cdf946",
+          "type": "Prefab"
+        },
+        "path": "Assets/Prefabs/GroundTank.prefab.json"
+      },
+      {
+        "content": {
+          "sha256": "34a90ab4bc77c4445607dfce923aefd0ef7f9d6b82857b7174f875b55019d27e",
+          "size": 42847,
+          "stamp": "mac:1797350963:68783139"
+        },
+        "identity": {
+          "assetId": "ba0239733bc133a0252d7e57e74e7c48",
+          "type": "Prefab"
+        },
+        "path": "Assets/Prefabs/IceWalker.prefab.json"
+      },
+      {
+        "content": {
+          "sha256": "2e27dc280224b0815c9a09438f8ac38c96feb90e7580fb146cecc7bd42c9e10f",
+          "size": 2644,
+          "stamp": "mac:1797365405:506936965"
+        },
+        "identity": {
+          "assetId": "2153be47db0ce49a8468ae75d21817a9",
+          "type": "Prefab"
+        },
+        "path": "Assets/Prefabs/LaserGate.prefab.json"
+      },
+      {
+        "content": {
+          "sha256": "0a3b9e8bdce832a77b191de32ae37e6484fb33a6f9178b997f4e5504247fa6e8",
+          "size": 4549,
+          "stamp": "mac:1797366214:576239705"
+        },
+        "identity": {
+          "assetId": "a3cf4e08da143ae675396a76c1ba6be8",
+          "type": "Prefab"
+        },
+        "path": "Assets/Prefabs/LavaRock.prefab.json"
+      },
+      {
+        "content": {
+          "sha256": "7b0b71d041b298d50b997b5facb042b0c97c7291340633991f5fa8a8da1f199d",
+          "size": 2487,
+          "stamp": "mac:1797366415:809020754"
+        },
+        "identity": {
+          "assetId": "5f0fe167e5d5840bff863740b8a10541",
+          "type": "Prefab"
+        },
+        "path": "Assets/Prefabs/LavaVent.prefab.json"
+      },
+      {
+        "content": {
+          "sha256": "b3d8897179a376b4f679f2495d63071c2b1f40641798db30f89f0d12740b8eb7",
+          "size": 2620,
+          "stamp": "mac:1797365405:507273090"
+        },
+        "identity": {
+          "assetId": "906bcc101751fcc9987698732da40fca",
+          "type": "Prefab"
+        },
+        "path": "Assets/Prefabs/LightningLane.prefab.json"
+      },
+      {
+        "content": {
+          "sha256": "047fa3363e8133ec6c8b6e050420e1e772e257fb771569cd4da1eda0c60a7ecc",
+          "size": 26459,
+          "stamp": "mac:1797370387:247448106"
+        },
+        "identity": {
+          "assetId": "76bb1aa561a2a62b72368e31dd3126cd",
+          "type": "Prefab"
+        },
+        "path": "Assets/Prefabs/MagmaWorm.prefab.json"
+      },
+      {
+        "content": {
+          "sha256": "ee607b1b3fc8f5f3f4d0b503eb0d03369e03afa8a18231db5be27472d001a087",
+          "size": 77906,
+          "stamp": "mac:1797371849:365358412"
+        },
+        "identity": {
+          "assetId": "85cd6a2d01dd5a1dcd4bce1f9eb7472d",
+          "type": "Prefab"
+        },
+        "path": "Assets/Prefabs/MagmaWyrm.prefab.json"
+      },
+      {
+        "content": {
+          "sha256": "2ba5f50d0450677ea87075e03df63fa54cb2402a6b3a4812b03bea325de5d196",
+          "size": 42435,
+          "stamp": "mac:1797350963:67062603"
+        },
+        "identity": {
+          "assetId": "a50c511dced43503ec36cfd0728f1ee3",
+          "type": "Prefab"
+        },
+        "path": "Assets/Prefabs/MidBoss.prefab.json"
+      },
+      {
+        "content": {
+          "sha256": "5348966c08a45aaf791f411cf2e3ad22779be31756304ddb7bcb0cba19de7ac3",
+          "size": 4356,
+          "stamp": "mac:1797350963:70061384"
+        },
+        "identity": {
+          "assetId": "6fce1f975788dfc0f0ef591f31d1a25b",
+          "type": "Prefab"
+        },
+        "path": "Assets/Prefabs/Mine.prefab.json"
+      },
+      {
+        "content": {
+          "sha256": "52b0df4d0b63e6990b33ae5e34b41ce36fcf0b2b625d0852721080b9084f0ac5",
+          "size": 43523,
+          "stamp": "mac:1797371000:828020203"
+        },
+        "identity": {
+          "assetId": "fe5570378d42ce1271cd90d71765595c",
+          "type": "Prefab"
+        },
+        "path": "Assets/Prefabs/MiningBarge.prefab.json"
+      },
+      {
+        "content": {
+          "sha256": "df27700b07d0c77d3f7a5bc3a9d41ffbdd5ddc6d57977f790c691b39d8260cfe",
+          "size": 3480,
+          "stamp": "mac:1797350963:65433525"
+        },
+        "identity": {
+          "assetId": "59389f54864672350e75c94ede6e533f",
+          "type": "Prefab"
+        },
+        "path": "Assets/Prefabs/PlayerChargeBolt.prefab.json"
+      },
+      {
+        "content": {
+          "sha256": "2069d119505f37b9599467a19da80b95811778b57052f326f69b0ebb9380499b",
+          "size": 3457,
+          "stamp": "mac:1797350963:70285300"
+        },
+        "identity": {
+          "assetId": "375c0eb336418d60e1433f89a43162d6",
+          "type": "Prefab"
+        },
+        "path": "Assets/Prefabs/PlayerShot.prefab.json"
+      },
+      {
+        "content": {
+          "sha256": "4df7ab76459a0f9b1dee22725de344aa543c4bc2cc7c6693424d96914b72e129",
+          "size": 3586,
+          "stamp": "mac:1797350963:73616956"
+        },
+        "identity": {
+          "assetId": "d206b87201629a1a770dde00d4cfc49d",
+          "type": "Prefab"
+        },
+        "path": "Assets/Prefabs/PopcornFighter.prefab.json"
+      },
+      {
+        "content": {
+          "sha256": "8c9e4a47c78abcccc23e7a8af86bfe4020185511e896be4a17fe0020ad2cf009",
+          "size": 3597,
+          "stamp": "mac:1797350963:71981878"
+        },
+        "identity": {
+          "assetId": "f71c1dbda699954b7e92a088e944e1d7",
+          "type": "Prefab"
+        },
+        "path": "Assets/Prefabs/PopcornFighterOlive.prefab.json"
+      },
+      {
+        "content": {
+          "sha256": "876fed5e0e83db84f4bfc25a0931b7ec7158e4dff12e16baa4dfe8d1edb36eae",
+          "size": 2712,
+          "stamp": "mac:1797350963:67662226"
+        },
+        "identity": {
+          "assetId": "6e7a73d43ac4053858c7abe012ae8a29",
+          "type": "Prefab"
+        },
+        "path": "Assets/Prefabs/PowerCapsule.prefab.json"
+      },
+      {
+        "content": {
+          "sha256": "acd17ce7ce9895c3c8cd66c1b63bf16693d9bf2f462370807a1ee0712e9dcb54",
+          "size": 61497,
+          "stamp": "mac:1797365405:507614798"
+        },
+        "identity": {
+          "assetId": "916c2bd145ee434fa70465fafeadbeb1",
+          "type": "Prefab"
+        },
+        "path": "Assets/Prefabs/Refinery.prefab.json"
+      },
+      {
+        "content": {
+          "sha256": "7771b32fbe2c2715df9ae5e6833e6b5723f965e2cf55bdf51855afef01211f17",
+          "size": 42852,
+          "stamp": "mac:1797350963:72282502"
+        },
+        "identity": {
+          "assetId": "2f4820572f2852b719e89ec3a30ced9c",
+          "type": "Prefab"
+        },
+        "path": "Assets/Prefabs/SalvageCrawler.prefab.json"
+      },
+      {
+        "content": {
+          "sha256": "b9cbe39564f38655814139c5cd1a68ab9070d8ba0510c1e53a843505ac549e48",
+          "size": 2783,
+          "stamp": "mac:1797350963:64928443"
+        },
+        "identity": {
+          "assetId": "87a6a2d6637ea25e5dca8060d1f653b0",
+          "type": "Prefab"
+        },
+        "path": "Assets/Prefabs/ScoreMedal.prefab.json"
+      },
+      {
+        "content": {
+          "sha256": "c0e734792a54395bb64b5ba0e73bedfcd507e2ed45b82c747aee8e364899b711",
+          "size": 3572,
+          "stamp": "mac:1797350963:67423560"
+        },
+        "identity": {
+          "assetId": "d11fde1115959fdb567aba0e7a074b51",
+          "type": "Prefab"
+        },
+        "path": "Assets/Prefabs/SineDrone.prefab.json"
+      },
+      {
+        "content": {
+          "sha256": "698ed39c786db2454e53caff2ee511cdec3a43e1ee3fc12bbcef4a70a79afb17",
+          "size": 67265,
+          "stamp": "mac:1797353669:913749168"
+        },
+        "identity": {
+          "assetId": "fe22fc84230c62fe309e2e1eeee8fd63",
+          "type": "Prefab"
+        },
+        "path": "Assets/Prefabs/StormCluster.prefab.json"
+      },
+      {
+        "content": {
+          "sha256": "cdc915229730424b58963e1e323b36ec58e738f20b0701240e203c8e0c336cc0",
+          "size": 4253,
+          "stamp": "mac:1797370036:49275582"
+        },
+        "identity": {
+          "assetId": "7bb20f5b582789737ce063f173cf37fe",
+          "type": "Prefab"
+        },
+        "path": "Assets/Prefabs/WormSegment.prefab.json"
+      },
+      {
+        "content": {
+          "sha256": "0cb8c190bc930ea408bd3616e212753404df3a905c560f0b3f004786a11b5fa4",
+          "size": 4806,
+          "stamp": "mac:1797371343:237179871"
+        },
+        "identity": {
+          "assetId": "16284d77c3268dc156afbd93388d2e5a",
+          "type": "Prefab"
+        },
+        "path": "Assets/Prefabs/WyrmGunSegment.prefab.json"
+      },
+      {
+        "content": {
+          "sha256": "59ab5c364e21038d2f8bb4fc307cb385dd572520cbd5e1fd536339468bf01ae2",
+          "size": 3965,
+          "stamp": "mac:1797371234:435528179"
+        },
+        "identity": {
+          "assetId": "4ec5e1de29475af3b0d9e5af98256a98",
+          "type": "Prefab"
+        },
+        "path": "Assets/Prefabs/WyrmSegment.prefab.json"
+      },
+      {
+        "content": {
+          "sha256": "87a423385ac22a972d8590be1d060c0a7c7d98b97b547b379348aa747882acc5",
+          "size": 23610,
+          "stamp": "mac:1797423090:607360491"
+        },
+        "identity": {
+          "assetId": "3c9da742a39e472dafb28219539e9778",
+          "type": "Scene"
+        },
+        "path": "Assets/Scenes/Ending.scene.json"
+      },
+      {
+        "content": {
+          "sha256": "f726477aa06196f4c0e3cf7526e00e260761da6063e5c6fa8cc495f8c6097450",
+          "size": 288710,
+          "stamp": "mac:1797350963:60880665"
+        },
+        "identity": {
+          "assetId": "72fe8c20f9b8c042980295329b095307",
+          "type": "Scene"
+        },
+        "path": "Assets/Scenes/HighScores.scene.json"
+      },
+      {
+        "content": {
+          "sha256": "bf4964c0fbd7e664454c7399b0c869921844a3944eb4ea05a638e73668d06fe4",
+          "size": 226956,
+          "stamp": "mac:1797425877:423421689"
+        },
+        "identity": {
+          "assetId": "13baba8b90316941f4cccce80d19419d",
+          "type": "Scene"
+        },
+        "path": "Assets/Scenes/Level1.scene.json"
+      },
+      {
+        "content": {
+          "sha256": "12fb6a70bab668e37b656d00b5b7b3d358b0caedc4c70e7a207649886dca3e5c",
+          "size": 228856,
+          "stamp": "mac:1797425963:454692814"
+        },
+        "identity": {
+          "assetId": "6e2e317f8db3f4ce9bd73ff4c564ae3b",
+          "type": "Scene"
+        },
+        "path": "Assets/Scenes/Level2.scene.json"
+      },
+      {
+        "content": {
+          "sha256": "0a11895afcb6bd072d851e624e431db352acb23fafd6b28891c7ad3f2061b3a5",
+          "size": 371876,
+          "stamp": "mac:1797426037:266110910"
+        },
+        "identity": {
+          "assetId": "e821b84ce4855185aa5f6af6879d5d33",
+          "type": "Scene"
+        },
+        "path": "Assets/Scenes/Level3.scene.json"
+      },
+      {
+        "content": {
+          "sha256": "a014f85306a6040b760940c0770d5e6d32e4d982bf20d7522378dc661b2b9707",
+          "size": 265935,
+          "stamp": "mac:1797426110:119517007"
+        },
+        "identity": {
+          "assetId": "eca0224f4131d5ecd84837d096973d9c",
+          "type": "Scene"
+        },
+        "path": "Assets/Scenes/Level4.scene.json"
+      },
+      {
+        "content": {
+          "sha256": "84c80ea4eebf298af387b9e5a8d38e8463cb312a39ca6c9d1663106626bb0563",
+          "size": 432474,
+          "stamp": "mac:1797426182:735262395"
+        },
+        "identity": {
+          "assetId": "bc5ea037b52003a6326b788e4390f58d",
+          "type": "Scene"
+        },
+        "path": "Assets/Scenes/Level5.scene.json"
+      },
+      {
+        "content": {
+          "sha256": "f7969ca67a50bf7ae762236901e32ea4e6015408d0f1e52327a355b1ae2088ad",
+          "size": 437600,
+          "stamp": "mac:1797426256:211053320"
+        },
+        "identity": {
+          "assetId": "3a52c9e316da78a78eeaa6816262f270",
+          "type": "Scene"
+        },
+        "path": "Assets/Scenes/Level6.scene.json"
+      },
+      {
+        "content": {
+          "sha256": "a0d548d7ad316cb4b49165344bfec78c7d4f8809ddab0fbdc2841a1c83241ca1",
+          "size": 387345,
+          "stamp": "mac:1797425708:488457974"
+        },
+        "identity": {
+          "assetId": "555c41bd6df1979a2177e6af3c9f17bb",
+          "type": "Scene"
+        },
+        "path": "Assets/Scenes/Level7.scene.json"
+      },
+      {
+        "content": {
+          "sha256": "b2e8dc60f2aa02fe07ec52b21998debae3467fcded001be591e6139d76c79d61",
+          "size": 366496,
+          "stamp": "mac:1797425793:263920682"
+        },
+        "identity": {
+          "assetId": "356c3feda9c7a1c516849d91c177f7e6",
+          "type": "Scene"
+        },
+        "path": "Assets/Scenes/Level8.scene.json"
+      },
+      {
+        "content": {
+          "sha256": "d180e0360c0e87b56c7f9cce7c394fd8bb5db7e31ea91f880d5612e958096267",
+          "size": 331981,
+          "stamp": "mac:1797422966:175622671"
+        },
+        "identity": {
+          "assetId": "0c5b3b01d0a0876ceda74044be09c02e",
+          "type": "Scene"
+        },
+        "path": "Assets/Scenes/Title.scene.json"
+      },
+      {
+        "content": {
+          "sha256": "26b40ef76d2c64f1b2a9c82370d7260357acaf05487ae909806e46ddee993ead",
+          "size": 3727,
+          "stamp": "mac:1797350963:35893499"
+        },
+        "identity": {
+          "assetId": "998f133523c3a4316e707bca3091e16f",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Arcade/ArcadeHud.php"
+      },
+      {
+        "content": {
+          "sha256": "e553abdd09bb686a183a076335ccbbf016dec4d7cac5e9f03e8408a642c35aa8",
+          "size": 2156,
+          "stamp": "mac:1797350963:36304123"
+        },
+        "identity": {
+          "assetId": "c4d53d57d838e96844e932566c3578c7",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Arcade/ArcadeSounds.php"
+      },
+      {
+        "content": {
+          "sha256": "210e62b69a3e2c6b07504f94414662d85fa413d07b8c1ddd2c84392413a9085b",
+          "size": 321,
+          "stamp": "mac:1797350963:36586414"
+        },
+        "identity": {
+          "assetId": "9f355457841b704388d5d0147a896c42",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Arcade/BossApproaching.php"
+      },
+      {
+        "content": {
+          "sha256": "ae563ab2e34637a81512a52ad33034fd0266233dd6179ffb91f372965974ec8d",
+          "size": 471,
+          "stamp": "mac:1797422486:730477113"
+        },
+        "identity": {
+          "assetId": "ac1f95fadd6ea8922f19007eacbf29df",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Arcade/BossBreakingUp.php"
+      },
+      {
+        "content": {
+          "sha256": "2a1b9a5c2d1591f3a464c0b4093166a59c46f14e2dd8764f0d017dbcaf76eb6b",
+          "size": 291,
+          "stamp": "mac:1797350963:36840538"
+        },
+        "identity": {
+          "assetId": "b312ea2c0d27c92e53feb0ada6d7aa6e",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Arcade/BossDefeated.php"
+      },
+      {
+        "content": {
+          "sha256": "c619759f8d92dd96e1006b651e9c1e0e7e06d87f2a12067e7532427159ffe329",
+          "size": 2667,
+          "stamp": "mac:1797350963:37172662"
+        },
+        "identity": {
+          "assetId": "e66407645cf6c807101b3e38dcccb710",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Arcade/BossHealthBar.php"
+      },
+      {
+        "content": {
+          "sha256": "3580aa2aada73d35e1a6e597a66a9bf75957317076e9b084e121885d9fe7ee19",
+          "size": 578,
+          "stamp": "mac:1797350963:37426744"
+        },
+        "identity": {
+          "assetId": "5a403c0cf8620f5cd8371f4f280d66e7",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Arcade/BossHealthChanged.php"
+      },
+      {
+        "content": {
+          "sha256": "352a76e3fc73425be6803e7c6d3678e8ea54b65259b25b7c10f81b3d9668d8fd",
+          "size": 325,
+          "stamp": "mac:1797404635:830675721"
+        },
+        "identity": {
+          "assetId": "a127a1a4c8539beb4039c44d5cd8aa01",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Arcade/BossPhaseBroken.php"
+      },
+      {
+        "content": {
+          "sha256": "07a1a4558f4e23750cdf7b1a520ac7bee49f0a1391132e6ee3b1c821bc450492",
+          "size": 1114,
+          "stamp": "mac:1797350963:37733410"
+        },
+        "identity": {
+          "assetId": "c8ff8ee237a4279a12761718d96c3442",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Arcade/CarriedRun.php"
+      },
+      {
+        "content": {
+          "sha256": "bbe86897cdbf92ba3465bab1a64eea5a9af851c7037de960974eb462568f896b",
+          "size": 1855,
+          "stamp": "mac:1797350963:38023534"
+        },
+        "identity": {
+          "assetId": "8fe1f4e04e3240d791b191407b7371b2",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Arcade/ChargeGauge.php"
+      },
+      {
+        "content": {
+          "sha256": "5500823cbcb8122b4fe0f480e6184eec671a454e3de3e980de659296dfe6a9fa",
+          "size": 5948,
+          "stamp": "mac:1797350963:38311908"
+        },
+        "identity": {
+          "assetId": "04a7dd440e1bee494221c0e624b22f69",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Arcade/ContinueCountdown.php"
+      },
+      {
+        "content": {
+          "sha256": "86d8c855ebb15c3133f78375612c038b2239e644e86d48efbd3d8b2a8f4e2788",
+          "size": 525,
+          "stamp": "mac:1797350963:38607115"
+        },
+        "identity": {
+          "assetId": "e862013dce90f4ebefa57ed259281172",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Arcade/ContinuePhase.php"
+      },
+      {
+        "content": {
+          "sha256": "1dd5376359c3bac2c27c8c986edf2421f6d9715abd8b1f005477dbaca9c07b56",
+          "size": 819,
+          "stamp": "mac:1797350963:38895364"
+        },
+        "identity": {
+          "assetId": "9ef3e34a54524cdf546e1fcc33777342",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Arcade/EnemyDestroyed.php"
+      },
+      {
+        "content": {
+          "sha256": "28816699d4e658953b778e00c3b42c12dfe65def190a0ee8e05ab2ec1002a8f6",
+          "size": 675,
+          "stamp": "mac:1797350963:39152572"
+        },
+        "identity": {
+          "assetId": "b60a1d59ce9e104aacb78d1856f106b0",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Arcade/EnemyFireCleared.php"
+      },
+      {
+        "content": {
+          "sha256": "fa05014e1c13f595bc7c235e7bda200072c67fe84826170e0c985b580dc1a779",
+          "size": 272,
+          "stamp": "mac:1797350963:39373113"
+        },
+        "identity": {
+          "assetId": "3555dd7e08bb2ede9c894443387bb419",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Arcade/EnemyHit.php"
+      },
+      {
+        "content": {
+          "sha256": "375e02643b0354b78316250ca040696ad87d032d6b94218cde2b55c2b4cf0e2f",
+          "size": 277,
+          "stamp": "mac:1797350963:39763028"
+        },
+        "identity": {
+          "assetId": "13630609f4e36bc0c9a18a29d06d7386",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Arcade/ExtraLifeEarned.php"
+      },
+      {
+        "content": {
+          "sha256": "7c0d8a7d842f71feaf2de7fb9a12994977829133611197e12a2a7a57b8862c22",
+          "size": 879,
+          "stamp": "mac:1797350963:40055902"
+        },
+        "identity": {
+          "assetId": "99841bcd8810df8d5a9e041e6dc4f178",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Arcade/FinishedRun.php"
+      },
+      {
+        "content": {
+          "sha256": "6a282b8a0c6d0128248b509b8472f6c2be6d56c6998156179714dc11289ac910",
+          "size": 498,
+          "stamp": "mac:1797350963:40345609"
+        },
+        "identity": {
+          "assetId": "8e45ca21d111919e669be56670d16e33",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Arcade/HighScore.php"
+      },
+      {
+        "content": {
+          "sha256": "01e6988d6b07217d093fb88758a027489ea94f04e45b24ebc6bc143722423310",
+          "size": 3946,
+          "stamp": "mac:1797350963:40600358"
+        },
+        "identity": {
+          "assetId": "7faa00dcbc007b977bd56d40b562daad",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Arcade/HighScoreTable.php"
+      },
+      {
+        "content": {
+          "sha256": "b0fed2ab8c8f91b96d353024282aa103cec7bbc10974600b7a203e1f28cf600f",
+          "size": 443,
+          "stamp": "mac:1797350963:40895857"
+        },
+        "identity": {
+          "assetId": "75c2129c0752ae3130dc3d2ef4ff77ef",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Arcade/PlayerContinued.php"
+      },
+      {
+        "content": {
+          "sha256": "5893a828b2cb8543bd138f270721754afaf801806c84be528839a04b7a735fd5",
+          "size": 517,
+          "stamp": "mac:1797350963:41187523"
+        },
+        "identity": {
+          "assetId": "00ff10aa4e0de494983ed536c3c7a048",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Arcade/PlayerLifeLost.php"
+      },
+      {
+        "content": {
+          "sha256": "da7582f591e02a45332f8be24fbb0db2dc63d4c708d4cf0eec1d77151c6bf468",
+          "size": 274,
+          "stamp": "mac:1797350963:41478730"
+        },
+        "identity": {
+          "assetId": "fa0e98bdab08a860905bdd60edd7f81c",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Arcade/PowerUpCollected.php"
+      },
+      {
+        "content": {
+          "sha256": "d3ddcc4ed18aca48986d8e27e12962154fab8fd6b8f36426c8f64cd3f8480e4f",
+          "size": 4524,
+          "stamp": "mac:1797404766:324470131"
+        },
+        "identity": {
+          "assetId": "ce4cb9651445b15b7bc06304355d4f9b",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Arcade/RunResults.php"
+      },
+      {
+        "content": {
+          "sha256": "f9b769d8e3c662911f68f2439959d95d74660939ff1cdb61d63118d454f103a1",
+          "size": 454,
+          "stamp": "mac:1797350963:42011104"
+        },
+        "identity": {
+          "assetId": "2867dc4f7abb695962ff4688c7a0456f",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Arcade/ScoreItemCollected.php"
+      },
+      {
+        "content": {
+          "sha256": "a26bea130d598610992e68fcba4920c63cfb80d9cb632114f17a26d2b7889b42",
+          "size": 5635,
+          "stamp": "mac:1797350963:42267936"
+        },
+        "identity": {
+          "assetId": "9d634a2d0d41da6f48edf4bbfe7ea335",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Arcade/ScoreKeeper.php"
+      },
+      {
+        "content": {
+          "sha256": "a4b009197a5907b7ea4e8df1319f8c485c96b9d1f088a4f9d9510e4755b018c8",
+          "size": 542,
+          "stamp": "mac:1797350963:42490269"
+        },
+        "identity": {
+          "assetId": "f7a4db15e9a092dce2c49dfb788a568b",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Arcade/ShotLanded.php"
+      },
+      {
+        "content": {
+          "sha256": "681ae38df03cf23ce0b513be475d44294fd03a0a460fadf16b5d898b99bc93cb",
+          "size": 5757,
+          "stamp": "mac:1797404778:693790700"
+        },
+        "identity": {
+          "assetId": "b19228fb6449012c7976b4f886de3d15",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Arcade/StageClear.php"
+      },
+      {
+        "content": {
+          "sha256": "4eb46ca28cf8ff3c1007e991746af7e6539f1516e2c84cc0ad65c2ab90586c28",
+          "size": 446,
+          "stamp": "mac:1797350963:42920059"
+        },
+        "identity": {
+          "assetId": "6ef9204570ca5e0a38a2fc3ee7e5ed96",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Arcade/StageEnded.php"
+      },
+      {
+        "content": {
+          "sha256": "499b329b1ffdc37114b4b3da61570c7876356ad10305a26b95b01dab27a6146a",
+          "size": 623,
+          "stamp": "mac:1797350963:43133475"
+        },
+        "identity": {
+          "assetId": "bcd705e5aaed34c22a824d035d5c8437",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Arcade/StageReached.php"
+      },
+      {
+        "content": {
+          "sha256": "075536281331976f06ee3d2c749f3018442e81c33102c01acec4b49a51478539",
+          "size": 1744,
+          "stamp": "mac:1797404651:215938104"
+        },
+        "identity": {
+          "assetId": "d4e5ab59567ec4569e1ea3c15adf6516",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Effects/BossFlash.php"
+      },
+      {
+        "content": {
+          "sha256": "d6b9bdaf72f9cc752d5d557d752ae0ec321ad265df8c1ce2afe7379e4a41c0db",
+          "size": 2668,
+          "stamp": "mac:1797405282:391088208"
+        },
+        "identity": {
+          "assetId": "eb700866ba2f429b3e431096dfb63eb8",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Effects/BreakAway.php"
+      },
+      {
+        "content": {
+          "sha256": "b6b9cd0972b4b1d18ea31e5431368de38cbf063ab2c5286b4e24603daac21365",
+          "size": 1221,
+          "stamp": "mac:1797350963:43914639"
+        },
+        "identity": {
+          "assetId": "f2d565674391806d2361d4e605067666",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Effects/DamageSmoke.php"
+      },
+      {
+        "content": {
+          "sha256": "4d3e33e8d3052f8171e56999687ff6c9e6f96523f598378342ba79465cb9f92d",
+          "size": 2123,
+          "stamp": "mac:1797350963:44170846"
+        },
+        "identity": {
+          "assetId": "d5e7c9cf54d273c882de588d497814af",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Effects/ExplosionChain.php"
+      },
+      {
+        "content": {
+          "sha256": "0bc263e01ad4e0188d10f352e6c8b89fb728ad18c14a92b023a5c62127156f76",
+          "size": 1265,
+          "stamp": "mac:1797350963:44441887"
+        },
+        "identity": {
+          "assetId": "7fafcf97a70e4c5e62e65eef0fac91db",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Effects/HitSparks.php"
+      },
+      {
+        "content": {
+          "sha256": "e655c7dc323014667868375d4d4de3ce15f418682844783bc1fb096154252933",
+          "size": 2209,
+          "stamp": "mac:1797404641:683407026"
+        },
+        "identity": {
+          "assetId": "5a84cdbf62c394b06a5a2fca7f36f5ab",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Effects/ScreenShake.php"
+      },
+      {
+        "content": {
+          "sha256": "d3c8ceada00fabcdf1111a044b7292992b483a88a2fd27fb128336653e60a6c4",
+          "size": 16447,
+          "stamp": "mac:1797422486:913998903"
+        },
+        "identity": {
+          "assetId": "3df3cef3c3889900891d5ac8f5d66d34",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Enemies/BossDirector.php"
+      },
+      {
+        "content": {
+          "sha256": "87f7dc07e0223e0b9c12bb8f9141b830c7cb30ea8126571d5e8f2f506fc07b03",
+          "size": 540,
+          "stamp": "mac:1797350963:45281468"
+        },
+        "identity": {
+          "assetId": "094264de5034f4e4605cf16c0badba34",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Enemies/BossPhase.php"
+      },
+      {
+        "content": {
+          "sha256": "8f9fb9dc33e4a82d2288d7a59848a77feb9e3c63cbd5ba6ef0f39a34787fcdfa",
+          "size": 900,
+          "stamp": "mac:1797350963:45545883"
+        },
+        "identity": {
+          "assetId": "69a3f23ac36359562b585508944a55e7",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Enemies/DefeatEffect.php"
+      },
+      {
+        "content": {
+          "sha256": "7e4c8b1fbb86d3cbf344df0c59469ff05bce37413277c602768d17dc42c9b894",
+          "size": 8088,
+          "stamp": "mac:1797425285:579065930"
+        },
+        "identity": {
+          "assetId": "3567bcef34aa54971e8b6a399dbce6c5",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Enemies/Enemy.php"
+      },
+      {
+        "content": {
+          "sha256": "8fe89a8a6204aa752303050349431ea94922c9dac22c8f80d24761a6a5cf5e02",
+          "size": 1917,
+          "stamp": "mac:1797350963:46077590"
+        },
+        "identity": {
+          "assetId": "2ab58dd7ff64873ee9f1311613c4d5da",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Enemies/EnemyFire.php"
+      },
+      {
+        "content": {
+          "sha256": "d5051fd7aef9d5f1887e98d2c2732b95118f7fb33e757967eb8ae0048631e864",
+          "size": 4464,
+          "stamp": "mac:1797365405:509799509"
+        },
+        "identity": {
+          "assetId": "69b0abaa6e587c0fb4874c796849d541",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Enemies/FighterBay.php"
+      },
+      {
+        "content": {
+          "sha256": "f3df0ddc914f09e9ac222c1d0f1903f59ce609afa509a35b926a12d13e05c286",
+          "size": 1272,
+          "stamp": "mac:1797350963:46609338"
+        },
+        "identity": {
+          "assetId": "a85868cf31c19292ad31080fe0acdc88",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Enemies/FlightPattern.php"
+      },
+      {
+        "content": {
+          "sha256": "311077bc94a9148a33d9646f000003fa996c6852fe4ac0b1b64c987df24d974d",
+          "size": 992,
+          "stamp": "mac:1797365405:510032217"
+        },
+        "identity": {
+          "assetId": "cee3f6f9ed8e0a429f06dbea9a286eaa",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Enemies/Launch.php"
+      },
+      {
+        "content": {
+          "sha256": "0ae7e371422f995c759cf0b6fd338da451796c71f3b87c0827927ea9762cd2d7",
+          "size": 5005,
+          "stamp": "mac:1797365405:510313009"
+        },
+        "identity": {
+          "assetId": "f54986bce8682771a38c807af5530150",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Enemies/Mine.php"
+      },
+      {
+        "content": {
+          "sha256": "e57a25f9e9ede1b3b910b1c38b56fd3a4b51a9e2471a56f594c7479cf3ab8ee8",
+          "size": 864,
+          "stamp": "mac:1797404696:387343942"
+        },
+        "identity": {
+          "assetId": "ff71698543805f3f92750722356762ee",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Enemies/PhasePart.php"
+      },
+      {
+        "content": {
+          "sha256": "801637eb322e269bf4696cd6aad8f9b7dcb8138367925d42411eab3795f6464e",
+          "size": 1639,
+          "stamp": "mac:1797350963:47472669"
+        },
+        "identity": {
+          "assetId": "7392539fbabb50639d79e4dea2488024",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Enemies/RevengeFire.php"
+      },
+      {
+        "content": {
+          "sha256": "1a998c42745eecb3dcbda723783a2bf0933270ac775ae8b7b7057af848678806",
+          "size": 1831,
+          "stamp": "mac:1797350963:47736876"
+        },
+        "identity": {
+          "assetId": "3eb60077e9667c3030c0f9abae4b243d",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Enemies/Shatter.php"
+      },
+      {
+        "content": {
+          "sha256": "e72bd5048583c3724a277eb3eb7369e709034b36c9969f947f30d55ac2866991",
+          "size": 4685,
+          "stamp": "mac:1797404662:764998480"
+        },
+        "identity": {
+          "assetId": "7a433181fa0c1de88fcf7f6b33301ff5",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Enemies/Turret.php"
+      },
+      {
+        "content": {
+          "sha256": "b4c74ab625c195f37d76e0bf534194884bfa2a3567db759c7d80d91e238227d7",
+          "size": 1632,
+          "stamp": "mac:1797404631:827481450"
+        },
+        "identity": {
+          "assetId": "0fcdac5e3c760b512b79e40b49c7ac0f",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Enemies/Volley.php"
+      },
+      {
+        "content": {
+          "sha256": "ed45f19c64a2ab5b07b4f6a984185d6861e27127669927516bd8072cb4badf31",
+          "size": 5234,
+          "stamp": "mac:1797365405:510616510"
+        },
+        "identity": {
+          "assetId": "afc59ee72dbe090aa72246b0e282639e",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Hazards/Bulkhead.php"
+      },
+      {
+        "content": {
+          "sha256": "b8fb2622821eb2a0a7379d48639fa29ebb21d5029a2bd08da18432d33c8a99cf",
+          "size": 440,
+          "stamp": "mac:1797365405:510849593"
+        },
+        "identity": {
+          "assetId": "229dd2d8d4103ce856c6eae744240731",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Hazards/BulkheadPhase.php"
+      },
+      {
+        "content": {
+          "sha256": "0ed7a94a144bde57a2036779b43d59d09a22c2a6d7b4c1884da79a19d46f48c0",
+          "size": 6083,
+          "stamp": "mac:1797365405:511460135"
+        },
+        "identity": {
+          "assetId": "483dcc136c22d371c6f570b4ed2934fb",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Hazards/TimedBeam.php"
+      },
+      {
+        "content": {
+          "sha256": "a980a4489062f55c010cb8377d5f3824691b1a87a9ac36ec664d8404a3ca53ab",
+          "size": 494,
+          "stamp": "mac:1797365405:511629594"
+        },
+        "identity": {
+          "assetId": "589afad5f1b4e3137a6f9855e54df2a6",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Hazards/TimedBeamPhase.php"
+      },
+      {
+        "content": {
+          "sha256": "5d7f61314850f8b28dc84ed030bcdbced76025f174296271e68b8842fb133fad",
+          "size": 6516,
+          "stamp": "mac:1797365405:511888053"
+        },
+        "identity": {
+          "assetId": "b123e074d1a81495062cb2eacea92344",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Hazards/Vent.php"
+      },
+      {
+        "content": {
+          "sha256": "2bae6c26ab5be780337b6f8c2b1c31ee81cb6c243891774ec93e735788d5c1c9",
+          "size": 1907,
+          "stamp": "mac:1797350963:49322246"
+        },
+        "identity": {
+          "assetId": "cef9bc5ae7d0537398186f31785c8bfe",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Level/Formation.php"
+      },
+      {
+        "content": {
+          "sha256": "d2779066bdefd9f42824f06fbf77e2bf8836682e4b2b9962c4a9a4d0c77c2f9e",
+          "size": 5818,
+          "stamp": "mac:1797350963:49603411"
+        },
+        "identity": {
+          "assetId": "80a2c47452bca739ae5d92fde0a2bc46",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Level/LevelController.php"
+      },
+      {
+        "content": {
+          "sha256": "4c7446fc26a39caa83fc9ca7c6095472ced360105ff39a9c2ef04fccfc03ee27",
+          "size": 473,
+          "stamp": "mac:1797350963:49825202"
+        },
+        "identity": {
+          "assetId": "04da9ae45b7b487f7e38825f60d3550b",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Level/ParallaxLayer.php"
+      },
+      {
+        "content": {
+          "sha256": "2a0f1b92ef245bacb58927ca1c522283369058176d1be11f5ec522a6f1861ae7",
+          "size": 5037,
+          "stamp": "mac:1797350963:50122368"
+        },
+        "identity": {
+          "assetId": "daae2e3c17dda9b24c65f792ecb35baf",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Level/StageDirector.php"
+      },
+      {
+        "content": {
+          "sha256": "ed44fd14c683d6cd65ab8bb65181e10f77502264b6c604f9333b0f4d6114ddfd",
+          "size": 2470,
+          "stamp": "mac:1797425345:588020087"
+        },
+        "identity": {
+          "assetId": "55fe989f10da38fc33617da2ac6cd231",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Level/StageIntro.php"
+      },
+      {
+        "content": {
+          "sha256": "09d187c11647e0ac2968f72a146f2295e2600136304b8b71e9c88b59df24f954",
+          "size": 1418,
+          "stamp": "mac:1797350963:50589950"
+        },
+        "identity": {
+          "assetId": "c8bdaf779e5e99610db266468ea64b73",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Level/StageMusic.php"
+      },
+      {
+        "content": {
+          "sha256": "e0d04ae0ca57a3fa610203161d134b5e0b77ca3d1038212c3f5478fef3c0c318",
+          "size": 627,
+          "stamp": "mac:1797350963:50827282"
+        },
+        "identity": {
+          "assetId": "a4abeaca2474956ff51cba62f53f1f4f",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Level/StageScrollRequested.php"
+      },
+      {
+        "content": {
+          "sha256": "f4f92711e46a10e944b9a5923bee8130a1d1aa47e2c8d6346d322a0052dab99f",
+          "size": 1778,
+          "stamp": "mac:1797408423:662048359"
+        },
+        "identity": {
+          "assetId": "5c7c450dc3402f8029002c6cf4b0ff8e",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Level/Wave.php"
+      },
+      {
+        "content": {
+          "sha256": "63b367e8f4b0758125c8974569ea8c6865be21f5483d9e253da907a6aababcba",
+          "size": 437,
+          "stamp": "mac:1797404810:939403212"
+        },
+        "identity": {
+          "assetId": "0fc294bf3320c954b781a3a8c21621d1",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Menus/CreditsPage.php"
+      },
+      {
+        "content": {
+          "sha256": "ba93079ad4eeada10dd62616c2bf4ab1a1852ba9efe3f2aab9dac0c3fa58098f",
+          "size": 5497,
+          "stamp": "mac:1797405273:783226625"
+        },
+        "identity": {
+          "assetId": "500b6a5097d50881def05b08d26da164",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Menus/CreditsRoll.php"
+      },
+      {
+        "content": {
+          "sha256": "d9ad15cb3b47937d25c68a392585b42657350077fb696c6d3e93cafe10a786fb",
+          "size": 2456,
+          "stamp": "mac:1797350963:51401114"
+        },
+        "identity": {
+          "assetId": "8b647485a75dce7fd3694d235e8bd825",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Menus/HighScoreRow.php"
+      },
+      {
+        "content": {
+          "sha256": "42c3b8739a781a20be0a833dcc5aeeca601ec1ded11efb1cec34489901a5453b",
+          "size": 1905,
+          "stamp": "mac:1797350963:51675863"
+        },
+        "identity": {
+          "assetId": "9ab5aa48ac122db84105770976b95a36",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Menus/HighScoreRows.php"
+      },
+      {
+        "content": {
+          "sha256": "be1285cb1da8aa42d595f0e79bfedf97a88e48bcace5297eb1649965f34a292f",
+          "size": 7627,
+          "stamp": "mac:1797350963:51951320"
+        },
+        "identity": {
+          "assetId": "3504a27c6dd0f2190109a3cfb941fd05",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Menus/HighScoreScreen.php"
+      },
+      {
+        "content": {
+          "sha256": "f5ad91e7bcb3c3dbde658842e815006a82eb0b2e3bfc7ec0b0fef9fefdb998ca",
+          "size": 1951,
+          "stamp": "mac:1797350963:52187986"
+        },
+        "identity": {
+          "assetId": "b52b2af9bd773b1e06badb448f1c4496",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Menus/MenuSounds.php"
+      },
+      {
+        "content": {
+          "sha256": "23bfe5705b2502d5ccb56e17e0f588e5d8b0542a9904158b022e3f931245ee95",
+          "size": 4068,
+          "stamp": "mac:1797350963:52423569"
+        },
+        "identity": {
+          "assetId": "eb3757b8117bde55b75ea6a97b9d7a75",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Menus/PauseMenu.php"
+      },
+      {
+        "content": {
+          "sha256": "9d81f6234db6f65a7b64ddb6decc40bea711077656d00c3e0ddfac12271ec24d",
+          "size": 12898,
+          "stamp": "mac:1797405273:783427997"
+        },
+        "identity": {
+          "assetId": "3b486e7dbe5d039cc75049f0110f0adc",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Menus/TitleMenu.php"
+      },
+      {
+        "content": {
+          "sha256": "2391a68d1d7e22d97127dd0568d203647d0e1fc120623f95c94bc5e6bb94ea7e",
+          "size": 5205,
+          "stamp": "mac:1797350963:53135483"
+        },
+        "identity": {
+          "assetId": "0f836bc7f90f67c1099fd60476643127",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Menus/TitleMotion.php"
+      },
+      {
+        "content": {
+          "sha256": "06d3d380878fdb58a27b54c465798865973bd5f8b5b26a48ac025b3b2ca9752b",
+          "size": 950,
+          "stamp": "mac:1797404856:343483566"
+        },
+        "identity": {
+          "assetId": "c4b71f0732e43a40079e5ff9b6f9b416",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Menus/TitleView.php"
+      },
+      {
+        "content": {
+          "sha256": "543ca1a054f083ebe3af2bdd52736de0952d67b22cdf0da29779583fb65a6667",
+          "size": 1987,
+          "stamp": "mac:1797365405:512118386"
+        },
+        "identity": {
+          "assetId": "c119563cf1c3dc1d2bb3f3c6ac26ed0b",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Motion/Arc.php"
+      },
+      {
+        "content": {
+          "sha256": "b401eec0013444ddc747207367b8a2c68d41cd3f0c949de1e04aeafb00f2f5c0",
+          "size": 1875,
+          "stamp": "mac:1797350963:53796981"
+        },
+        "identity": {
+          "assetId": "7c1ae57d792f2d304a1165b8696efd80",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Motion/Crawler.php"
+      },
+      {
+        "content": {
+          "sha256": "6d1423fe8543c39cbfc7ff531084cb034a5b07fa89810901b90eb18749750aa6",
+          "size": 5667,
+          "stamp": "mac:1797365405:512377886"
+        },
+        "identity": {
+          "assetId": "cc1e3c4fe3915e6459bf3e6d3e8a3d38",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Motion/SegmentTrail.php"
+      },
+      {
+        "content": {
+          "sha256": "bf732a1ca5fe0554121dfeeda2fadc43dfc4be0aa31708e5339db7c2e1e74d1a",
+          "size": 986,
+          "stamp": "mac:1797350963:54089188"
+        },
+        "identity": {
+          "assetId": "6d33f8872010dca210c92054b521c939",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Motion/Spin.php"
+      },
+      {
+        "content": {
+          "sha256": "eaa616cba78ad0c3795ce900012ccaad640530224189315fde089427864b9d4c",
+          "size": 5427,
+          "stamp": "mac:1797425350:166807755"
+        },
+        "identity": {
+          "assetId": "0548904b649402de97df876e7978f9b8",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Motion/Station.php"
+      },
+      {
+        "content": {
+          "sha256": "3fd63bfef013ba7605194a40259379c7cc80143ab77bc0154097462b62b70bf7",
+          "size": 397,
+          "stamp": "mac:1797350963:54652311"
+        },
+        "identity": {
+          "assetId": "76400f3bf911abc88191fb7d83c6a701",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Motion/StationPhase.php"
+      },
+      {
+        "content": {
+          "sha256": "6e464885449b9a71b4d08d97e082f5eae8a330fc41c75012d374668abc7bef13",
+          "size": 5710,
+          "stamp": "mac:1797365405:512881678"
+        },
+        "identity": {
+          "assetId": "3c2dde78012e28e5ebc408c2770b57f7",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Motion/Swing.php"
+      },
+      {
+        "content": {
+          "sha256": "086075a96f951fdc06a7b56cfb62bcc3e7fe01460fab3369a1b6440f66b64d92",
+          "size": 514,
+          "stamp": "mac:1797365405:513105220"
+        },
+        "identity": {
+          "assetId": "322ee86a54f471b0b6b06a0ffbb0e602",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Motion/SwingPhase.php"
+      },
+      {
+        "content": {
+          "sha256": "ec67e63f7efdc0469586a558c9e795a7d7458d341a3797eaf04a0f603e015f53",
+          "size": 1598,
+          "stamp": "mac:1797350963:54935185"
+        },
+        "identity": {
+          "assetId": "2a184eff2f6ff80c42bf1af783b92bfa",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Pickups/PowerCapsule.php"
+      },
+      {
+        "content": {
+          "sha256": "4ffa90814901d038bd5c30a1c977a117b68070e191e57cc746bb3ec5eda8e078",
+          "size": 2875,
+          "stamp": "mac:1797350963:55248643"
+        },
+        "identity": {
+          "assetId": "1b9c92e2ec85711b1b2e8682d5aac360",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Pickups/ScoreMedal.php"
+      },
+      {
+        "content": {
+          "sha256": "7dc9c2e7882cf09c70045af3410d10ee21eba89ab3d877d19601ad154a57965e",
+          "size": 965,
+          "stamp": "mac:1797350963:55527225"
+        },
+        "identity": {
+          "assetId": "de5d3bf2e3631403cff472d3e357f189",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Player/BoostTrail.php"
+      },
+      {
+        "content": {
+          "sha256": "5392b9c60eb38e6f8468998191d73b29ce971c0010812a92d2a2814950f57a43",
+          "size": 7845,
+          "stamp": "mac:1797350963:55832349"
+        },
+        "identity": {
+          "assetId": "e33ef23efc5718afb3dae4b2f67f52d9",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Player/PlayerController.php"
+      },
+      {
+        "content": {
+          "sha256": "83160744f03e06859cd4c0de813d614831bc9dbbcab2c00fa6c1609c9a76c810",
+          "size": 4629,
+          "stamp": "mac:1797425345:588406758"
+        },
+        "identity": {
+          "assetId": "a0f1a15c4e5891aa4b48cb35b5d1dccd",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Player/PlayerLives.php"
+      },
+      {
+        "content": {
+          "sha256": "ac639b134462892b1ab091f40ec9a95907c6b80a5b7407bd0ea2bd402834c39f",
+          "size": 1253,
+          "stamp": "mac:1797350963:56389555"
+        },
+        "identity": {
+          "assetId": "b9319738190e873dc846747c66ecc52e",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Player/ThrusterFlame.php"
+      },
+      {
+        "content": {
+          "sha256": "6aab5c8d5513c5bf22422410d8607b14d7c3ce02fcedce8a98ad0d3f5168f1ca",
+          "size": 3264,
+          "stamp": "mac:1797425329:121135388"
+        },
+        "identity": {
+          "assetId": "0d965d7e02aef921340bd0d6f23befb1",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Player/ShipEntry.php"
+      },
+      {
+        "content": {
+          "sha256": "88c9a5eaa67f73d729a6e7d4fcb999c7abdbd43a0853647a779be77730aaa4ba",
+          "size": 1480,
+          "stamp": "mac:1797350963:56664221"
+        },
+        "identity": {
+          "assetId": "bd0198aca491b0d4a9a680c82dc76f61",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Settings/Difficulty.php"
+      },
+      {
+        "content": {
+          "sha256": "7031f713bcfaf7c19d7fb32f97eb8cff243304ca93791ad50af883f2e927af33",
+          "size": 1099,
+          "stamp": "mac:1797350963:56940387"
+        },
+        "identity": {
+          "assetId": "f5682683c0451808fc5e8c03e3fd6f6a",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Settings/DifficultyTier.php"
+      },
+      {
+        "content": {
+          "sha256": "13ef888e4385c72550681eef794f60af2999fe66458c9b6d78e04bea99d483e8",
+          "size": 1994,
+          "stamp": "mac:1797350963:57224802"
+        },
+        "identity": {
+          "assetId": "52d335d8907e49db8c1d641899f6438a",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Settings/GameSettings.php"
+      },
+      {
+        "content": {
+          "sha256": "a9ddd4023a12eb9410739cf881a74f60eb73b0af59b62a42a31a1973d7fe74f0",
+          "size": 323,
+          "stamp": "mac:1797350963:57489802"
+        },
+        "identity": {
+          "assetId": "c07493cf57871ff8694c4882b00aa4b1",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Settings/VolumeChanged.php"
+      },
+      {
+        "content": {
+          "sha256": "87355923359b73e156138da0b37fdaaf524a51c73f22369bdd5f095a3bc8befc",
+          "size": 1310,
+          "stamp": "mac:1797350963:57763967"
+        },
+        "identity": {
+          "assetId": "80f75156cf20fa49a5387717afabd559",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Settings/VolumeSettings.php"
+      },
+      {
+        "content": {
+          "sha256": "db9966ab50157ba9e9de77a7a20fa5b3d036f0865f24a7181664d2fb2d19a7d7",
+          "size": 1800,
+          "stamp": "mac:1797350963:58055008"
+        },
+        "identity": {
+          "assetId": "5bee9d4052f57b4b8335c6a96726e772",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Settings/VolumeSliders.php"
+      },
+      {
+        "content": {
+          "sha256": "8248fba5003806382d7948b46707d14c2c8d83654e2dcc08dba6ead576b80c0e",
+          "size": 846,
+          "stamp": "mac:1797350963:58350465"
+        },
+        "identity": {
+          "assetId": "e91b4b92dc9231c6b364d8f95cd036eb",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Weapons/BlasterLevel.php"
+      },
+      {
+        "content": {
+          "sha256": "cc61bb78d6f87ea2091c749b2612e8955bf3665c38bd151b44885c8c504f234c",
+          "size": 4965,
+          "stamp": "mac:1797350963:58616798"
+        },
+        "identity": {
+          "assetId": "19371dccb6be9799ca19e97f1ea5e9fc",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Weapons/ChargeShot.php"
+      },
+      {
+        "content": {
+          "sha256": "7bd7a4fc70a3a8ea31054ecee92dd01a09755f6768ab2961bb6026679e20781d",
+          "size": 363,
+          "stamp": "mac:1797350963:58994297"
+        },
+        "identity": {
+          "assetId": "068e956e1bb46a1ccc0fc7a94a8fb768",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Weapons/DamageKind.php"
+      },
+      {
+        "content": {
+          "sha256": "ebf586478c35bb2e2d716df4e28b761bc4f284f9397a3bd7d7796ca6ce121553",
+          "size": 270,
+          "stamp": "mac:1797350963:59281962"
+        },
+        "identity": {
+          "assetId": "53f046f7fe7668bdaedde0761e59e847",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Weapons/Damageable.php"
+      },
+      {
+        "content": {
+          "sha256": "fe67d326c83b167c5ef07c156a56aabd51ec6468a2a0a343a62e4a7a479e9695",
+          "size": 5068,
+          "stamp": "mac:1797350963:59557711"
+        },
+        "identity": {
+          "assetId": "10fb978621bfbe1d2718a2c1fa6fda2a",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Weapons/Gun.php"
+      },
+      {
+        "content": {
+          "sha256": "dcd76ccabac111516d829ae85bde0d64b01a3eb88a9bd6da5c005ba194d88944",
+          "size": 4014,
+          "stamp": "mac:1797350963:59815544"
+        },
+        "identity": {
+          "assetId": "bd9bffc0fb8ef34c290032c769e88868",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Weapons/Projectile.php"
+      }
+    ],
+    "missing": [
+      {
+        "assetImport": {
+          "assetId": "08d58699a4a3fc7532c000db7b63c323",
+          "audio": {
+            "usage": "SoundEffect"
+          },
+          "type": "Audio",
+          "version": 4
+        },
+        "content": {
+          "sha256": "75ecf0ead5cdf89bfb35b77463bedcdc4e2c0a2ac706d774dda30e63ef1d264c",
+          "size": 21008,
+          "stamp": "mac:1776328703:189186500"
+        },
+        "path": "Assets/Sprites/SpaceQuestAssets/locustCharge.mp3"
+      },
+      {
+        "assetImport": {
+          "assetId": "0a0f194ae0424741af159a35d8b13ddd",
           "texture": {
-            "filter": "Bilinear"
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 2
+          "version": 4
         },
-        "path": "Assets/Sprites/SpaceQuestAssets/asteroid_sprite.png"
+        "content": {
+          "sha256": "34123be9da95c87c6e257160f69f9727b6269cc56d8473dcceefce8788ed2a70",
+          "size": 563755,
+          "stamp": "mac:1774839087:289719009"
+        },
+        "path": "Assets/Sprites/enemy-ship-1.png"
       },
       {
         "assetImport": {
-          "assetId": "dc3555c16ee301180d064f44b9d0bbd8",
-          "audio": {
-            "usage": "SoundEffect"
+          "assetId": "0a554ac0db0891e14b15bf1bbaaadf8b",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
           },
-          "type": "Audio",
-          "version": 2
+          "type": "Texture2D",
+          "version": 4
         },
-        "path": "Assets/Sprites/SpaceQuestAssets/beetleDestroy.mp3"
+        "content": {
+          "sha256": "e4557c1e39d4ef64450225bd87fe1f191dd06987924d45a8d3d7da69ef737a88",
+          "size": 13514,
+          "stamp": "mac:1776328703:186941095"
+        },
+        "path": "Assets/Sprites/SpaceQuestAssets/player_sprite.png"
+      },
+      {
+        "content": {
+          "sha256": "8614b2472bc048763f59e42263346227c7c09fe86067edb506f55b0e62ffa757",
+          "size": 466,
+          "stamp": "mac:1797196487:500712909"
+        },
+        "identity": {
+          "assetId": "120c412d8632cec280a901a07d22caa3",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Arcade/RunEnded.php"
       },
       {
         "assetImport": {
@@ -74,229 +3672,176 @@
             "usage": "SoundEffect"
           },
           "type": "Audio",
-          "version": 2
+          "version": 4
+        },
+        "content": {
+          "sha256": "0e04d9d406f1448b1bca6ab207cf986204f16c079c3dd2de4be93c4e97ad461e",
+          "size": 15255,
+          "stamp": "mac:1776328703:193384297"
         },
         "path": "Assets/Sprites/SpaceQuestAssets/beetleHit.mp3"
       },
       {
         "assetImport": {
-          "assetId": "9bb74a3997d2fb8afb6639986c85d4e2",
+          "assetId": "1a0dc37ca24cbda3b78b1172b3281fed",
           "texture": {
-            "filter": "Bilinear"
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 2
+          "version": 4
         },
-        "path": "Assets/Sprites/SpaceQuestAssets/beetle_pop.png"
-      },
-      {
-        "assetImport": {
-          "assetId": "3980c6f2ae85f3fe0ed6ab245ea282e1",
-          "texture": {
-            "filter": "Bilinear"
-          },
-          "type": "Texture2D",
-          "version": 2
+        "content": {
+          "sha256": "301113bc266001cfce4f33b53b0f51f372ef78a1ec0979ac904637148c1e11b4",
+          "size": 245058,
+          "stamp": "mac:1776349431:395879949"
         },
-        "path": "Assets/Sprites/SpaceQuestAssets/beetlemorph.png"
-      },
-      {
-        "assetImport": {
-          "assetId": "31de967bda6b1b066bfe0a3b2a134ab6",
-          "texture": {
-            "filter": "Bilinear"
-          },
-          "type": "Texture2D",
-          "version": 2
-        },
-        "path": "Assets/Sprites/SpaceQuestAssets/boom1.png"
-      },
-      {
-        "assetImport": {
-          "assetId": "5da6402be7b81cf02bad9490a8a18967",
-          "texture": {
-            "filter": "Bilinear"
-          },
-          "type": "Texture2D",
-          "version": 2
-        },
-        "path": "Assets/Sprites/SpaceQuestAssets/boom2.png"
-      },
-      {
-        "assetImport": {
-          "assetId": "4bc589fc7fc6bbd2b6ace8d1b287242d",
-          "texture": {
-            "filter": "Bilinear"
-          },
-          "type": "Texture2D",
-          "version": 2
-        },
-        "path": "Assets/Sprites/SpaceQuestAssets/boom3.png"
-      },
-      {
-        "assetImport": {
-          "assetId": "4558e837506e89cd32ce19f8e430e2c1",
-          "texture": {
-            "filter": "Bilinear"
-          },
-          "type": "Texture2D",
-          "version": 2
-        },
-        "path": "Assets/Sprites/SpaceQuestAssets/boss1.png"
-      },
-      {
-        "assetImport": {
-          "assetId": "d23e500c37623ffc5d5c490523bde8bd",
-          "texture": {
-            "filter": "Bilinear"
-          },
-          "type": "Texture2D",
-          "version": 2
-        },
-        "path": "Assets/Sprites/SpaceQuestAssets/boss2.png"
-      },
-      {
-        "assetImport": {
-          "assetId": "62357ebd434d761299a2cf66ab50e97d",
-          "texture": {
-            "filter": "Bilinear"
-          },
-          "type": "Texture2D",
-          "version": 2
-        },
-        "path": "Assets/Sprites/SpaceQuestAssets/bullet1.png"
-      },
-      {
-        "assetImport": {
-          "assetId": "2dd3d2810d4aecb095b33530059dfa67",
-          "texture": {
-            "filter": "Bilinear"
-          },
-          "type": "Texture2D",
-          "version": 2
-        },
-        "path": "Assets/Sprites/SpaceQuestAssets/critter1_burn.png"
-      },
-      {
-        "assetImport": {
-          "assetId": "b4cbdb11a965d881ed0e1dd490e8fc25",
-          "texture": {
-            "filter": "Bilinear"
-          },
-          "type": "Texture2D",
-          "version": 2
-        },
-        "path": "Assets/Sprites/SpaceQuestAssets/critter1_sprite.png"
-      },
-      {
-        "assetImport": {
-          "assetId": "45ee845e5b9bc02f1662a5c687e66f9b",
-          "texture": {
-            "filter": "Bilinear"
-          },
-          "type": "Texture2D",
-          "version": 2
-        },
-        "path": "Assets/Sprites/SpaceQuestAssets/critter1_zapped.png"
-      },
-      {
-        "assetImport": {
-          "assetId": "cbb8177184fc9049cd32ee14a2f3a48b",
-          "texture": {
-            "filter": "Bilinear"
-          },
-          "type": "Texture2D",
-          "version": 2
-        },
-        "path": "Assets/Sprites/SpaceQuestAssets/layer1.png"
-      },
-      {
-        "assetImport": {
-          "assetId": "9a673fb1676fb0e22d045ba3249c7657",
-          "texture": {
-            "filter": "Bilinear"
-          },
-          "type": "Texture2D",
-          "version": 2
-        },
-        "path": "Assets/Sprites/SpaceQuestAssets/layer2.png"
-      },
-      {
-        "assetImport": {
-          "assetId": "36577f8b236765261ab436803641e265",
-          "texture": {
-            "filter": "Bilinear"
-          },
-          "type": "Texture2D",
-          "version": 2
-        },
-        "path": "Assets/Sprites/SpaceQuestAssets/layer3.png"
+        "path": "Assets/Sprites/particle-material-01.png"
       },
       {
         "assetImport": {
           "assetId": "21d30c8430a6244f79d9e8180e94479e",
           "texture": {
-            "filter": "Bilinear"
+            "alphaIsTransparency": false,
+            "filter": "Point",
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 2
+          "version": 4
+        },
+        "content": {
+          "sha256": "72b9c38384fe0938edc6d673cf73df385241627e92027d39494ddd19f5b1c1fe",
+          "size": 15530,
+          "stamp": "mac:1776328703:186264536"
         },
         "path": "Assets/Sprites/SpaceQuestAssets/layer4.png"
       },
       {
         "assetImport": {
-          "assetId": "08d58699a4a3fc7532c000db7b63c323",
-          "audio": {
-            "usage": "SoundEffect"
-          },
-          "type": "Audio",
-          "version": 2
-        },
-        "path": "Assets/Sprites/SpaceQuestAssets/locustCharge.mp3"
-      },
-      {
-        "assetImport": {
-          "assetId": "e3f97c4d3e34fd76ece0b1b74968afb0",
-          "audio": {
-            "usage": "SoundEffect"
-          },
-          "type": "Audio",
-          "version": 2
-        },
-        "path": "Assets/Sprites/SpaceQuestAssets/locustDestroy.mp3"
-      },
-      {
-        "assetImport": {
-          "assetId": "98319a2e06f20184c30af62a250c99e8",
-          "audio": {
-            "usage": "SoundEffect"
-          },
-          "type": "Audio",
-          "version": 2
-        },
-        "path": "Assets/Sprites/SpaceQuestAssets/locustHit.mp3"
-      },
-      {
-        "assetImport": {
-          "assetId": "c040133f7de559b337ca3bcdfd22d1db",
+          "assetId": "296e254bb593e74972735a8f6bfebe62",
           "texture": {
-            "filter": "Bilinear"
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 2
+          "version": 4
         },
-        "path": "Assets/Sprites/SpaceQuestAssets/locust_pop.png"
+        "content": {
+          "sha256": "60687a118235c3fd4b4caf8d318dbf30943420663f6ddef9e8643fb3b98bd746",
+          "size": 3231094,
+          "stamp": "mac:1774838868:987982799"
+        },
+        "path": "Assets/Images/Space BG.png"
       },
       {
         "assetImport": {
-          "assetId": "d0847c9cd5a37ff7968cb5313bf3f43a",
+          "assetId": "2dd3d2810d4aecb095b33530059dfa67",
           "texture": {
-            "filter": "Bilinear"
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 2
+          "version": 4
         },
-        "path": "Assets/Sprites/SpaceQuestAssets/locustmorph.png"
+        "content": {
+          "sha256": "f491fc82c02bfae2916fbb83c26f59a447bee45bbf9582352686e30cd776da78",
+          "size": 22384,
+          "stamp": "mac:1776328703:192781398"
+        },
+        "path": "Assets/Sprites/SpaceQuestAssets/critter1_burn.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "2f89f912b77b0100288b4480becc23b5",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "84e4bb2ded8f0a5b9f0dedbc9e0087f3bce7a630f20f3421b153fd5ea7a0ec26",
+          "size": 252135,
+          "stamp": "mac:1774839067:859107559"
+        },
+        "path": "Assets/Sprites/ship.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "31de967bda6b1b066bfe0a3b2a134ab6",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "b3a6e81a436cbaecdc8c0e3f6c573dcd74dd511366119cd0a22d191a8831a729",
+          "size": 239547,
+          "stamp": "mac:1776328703:175084299"
+        },
+        "path": "Assets/Sprites/SpaceQuestAssets/boom1.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "32485986338a957010dae718cdad85f7",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "b51d575180c143c2692d0baa9c23389656775bac102c28b9fcc6b2c7885da251",
+          "size": 601,
+          "stamp": "mac:1796916839:745460841"
+        },
+        "path": "Assets/Art/UI/slider-fill.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "36577f8b236765261ab436803641e265",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Point",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "df9280c87970881d734fd6ddffce1a3201e374938d3718fe70d8c7aa95f7b62a",
+          "size": 7100,
+          "stamp": "mac:1776328703:177415862"
+        },
+        "path": "Assets/Sprites/SpaceQuestAssets/layer3.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "3980c6f2ae85f3fe0ed6ab245ea282e1",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "71e1b84fd377c9bf0174e0cc75f53ba7d5c33f069fdd6d79fec61e252ab0190b",
+          "size": 23050,
+          "stamp": "mac:1776328703:188401202"
+        },
+        "path": "Assets/Sprites/SpaceQuestAssets/beetlemorph.png"
       },
       {
         "assetImport": {
@@ -305,7 +3850,12 @@
             "usage": "SoundEffect"
           },
           "type": "Audio",
-          "version": 2
+          "version": 4
+        },
+        "content": {
+          "sha256": "410077aa2daf1d344ed857547f6e7bcf1e6e877df9e0f5c59e1cf5d3c9d619f5",
+          "size": 97274,
+          "stamp": "mac:1776328703:188883113"
         },
         "path": "Assets/Sprites/SpaceQuestAssets/mecha_whale.mp3"
       },
@@ -313,102 +3863,539 @@
         "assetImport": {
           "assetId": "3d9d43f405c3ed83662bed0854be3292",
           "texture": {
-            "filter": "Bilinear"
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 2
+          "version": 4
+        },
+        "content": {
+          "sha256": "00c705c16f9c9ea66354e7d8558adb06f4cd7049907104c6618441fc94e8d996",
+          "size": 29957,
+          "stamp": "mac:1776328703:189892389"
         },
         "path": "Assets/Sprites/SpaceQuestAssets/player_game_over.png"
       },
       {
         "assetImport": {
-          "assetId": "ece4b7f9a192b6c351144d7520fd2908",
+          "assetId": "4558e837506e89cd32ce19f8e430e2c1",
           "texture": {
-            "filter": "Bilinear"
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 2
+          "version": 4
         },
-        "path": "Assets/Sprites/SpaceQuestAssets/player_large.png"
+        "content": {
+          "sha256": "b39bbf4f0de6062172777ddf66b83fd1881960da40f563d42072535f540cc5d5",
+          "size": 2132982,
+          "stamp": "mac:1776328703:174060191"
+        },
+        "path": "Assets/Sprites/SpaceQuestAssets/boss1.png"
       },
       {
         "assetImport": {
-          "assetId": "0a554ac0db0891e14b15bf1bbaaadf8b",
+          "assetId": "45ee845e5b9bc02f1662a5c687e66f9b",
           "texture": {
-            "filter": "Bilinear"
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 2
+          "version": 4
         },
-        "path": "Assets/Sprites/SpaceQuestAssets/player_sprite.png"
+        "content": {
+          "sha256": "818546577b6c60845eb57a8e1deccd3f351a6cc3e4fa5c607c58c33dfed998e9",
+          "size": 47772,
+          "stamp": "mac:1776328703:191906067"
+        },
+        "path": "Assets/Sprites/SpaceQuestAssets/critter1_zapped.png"
       },
       {
         "assetImport": {
-          "assetId": "ba0506f4efe9bf60dbd2c23fbe7fff8f",
+          "assetId": "4bc589fc7fc6bbd2b6ace8d1b287242d",
           "texture": {
-            "filter": "Bilinear"
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 2
+          "version": 4
         },
-        "path": "Assets/Sprites/SpaceQuestAssets/space_whales.png"
+        "content": {
+          "sha256": "4a1bd77adfaff0cdec680ad73a93eacebc994cee3d0e4b7a0c5da4714fa197d1",
+          "size": 748626,
+          "stamp": "mac:1776328703:176063536"
+        },
+        "path": "Assets/Sprites/SpaceQuestAssets/boom3.png"
       },
       {
         "assetImport": {
-          "assetId": "e5ad70891bf1c4748d223b5281a0aa00",
+          "assetId": "5b76afda4476ace34a91ba2c64c1291a",
           "texture": {
-            "filter": "Bilinear"
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 2
+          "version": 4
         },
-        "path": "Assets/Sprites/asteroid-big.png"
+        "content": {
+          "sha256": "3cbc85cf27a6353ccc687da243f0d09a627dc15e19363d3b161ab2cf25dfefec",
+          "size": 465,
+          "stamp": "mac:1796916839:750849222"
+        },
+        "path": "Assets/Art/UI/slider-handle.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "5da6402be7b81cf02bad9490a8a18967",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "dea6814a4de34d710159fff75387f19b3cd643276ec135feabe8d43b2e1b946f",
+          "size": 1038602,
+          "stamp": "mac:1776328703:183266997"
+        },
+        "path": "Assets/Sprites/SpaceQuestAssets/boom2.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "62357ebd434d761299a2cf66ab50e97d",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "52aa26dff1144557d477b3ac42bd045c6b0feed5c8be45d5518f7073eae01028",
+          "size": 1552,
+          "stamp": "mac:1776328703:190163904"
+        },
+        "path": "Assets/Sprites/SpaceQuestAssets/bullet1.png"
+      },
+      {
+        "content": {
+          "sha256": "69e6729a6c8d8e9044371ab892b1d3acc957d209c6cde6e9e8ffa7f311443128",
+          "size": 9108,
+          "stamp": "mac:1796941486:268964405"
+        },
+        "identity": {
+          "assetId": "641650f7fb58c226ab3182a249edc3d3",
+          "type": "Prefab"
+        },
+        "path": "Assets/Prefabs/AsteroidLarge.prefab.json"
+      },
+      {
+        "assetImport": {
+          "assetId": "65ea4a71bba2ded4c212f35ed9b84c59",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "ade54cb48a3a6be77563509be0d27dc98674c5dde434b8560ec2f1f2035f1b07",
+          "size": 592,
+          "stamp": "mac:1796916839:755513264"
+        },
+        "path": "Assets/Art/UI/slider-track.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "6fc57b08b414e16e29c67d9e2f2a7ace",
+          "audio": {
+            "usage": "SoundEffect"
+          },
+          "type": "Audio",
+          "version": 4
+        },
+        "content": {
+          "sha256": "9496f50923ed6af94d6a175a3f2450ae6c5c971a5fbb2af37d6e29e4675b2a6b",
+          "size": 60150,
+          "stamp": "mac:1776328703:184452547"
+        },
+        "path": "Assets/Sprites/SpaceQuestAssets/Boss_Spawn.mp3"
       },
       {
         "assetImport": {
           "assetId": "96c3d345ed100d7d79ef06ddc60203a4",
           "texture": {
-            "filter": "Bilinear"
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 2
+          "version": 4
+        },
+        "content": {
+          "sha256": "5c8a444442973d27556878192aed62d68cf32c1ba5a5c5f6b2f783ba6167ecf7",
+          "size": 177610,
+          "stamp": "mac:1774839094:604549325"
         },
         "path": "Assets/Sprites/bullet.png"
       },
       {
         "assetImport": {
-          "assetId": "0a0f194ae0424741af159a35d8b13ddd",
+          "assetId": "97b5e231ae642dcb011ed1c2bd3d819b",
           "texture": {
-            "filter": "Bilinear"
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 2
+          "version": 4
         },
-        "path": "Assets/Sprites/enemy-ship-1.png"
+        "content": {
+          "sha256": "a019081704466e52b1fc66f9503bcacb4ddf8dee42455421dc5f50749ac32af2",
+          "size": 46256,
+          "stamp": "mac:1776328703:178140500"
+        },
+        "path": "Assets/Sprites/SpaceQuestAssets/asteroid_sprite.png"
       },
       {
         "assetImport": {
-          "assetId": "1a0dc37ca24cbda3b78b1172b3281fed",
-          "texture": {
-            "filter": "Bilinear"
+          "assetId": "98319a2e06f20184c30af62a250c99e8",
+          "audio": {
+            "usage": "SoundEffect"
           },
-          "type": "Texture2D",
-          "version": 2
+          "type": "Audio",
+          "version": 4
         },
-        "path": "Assets/Sprites/particle-material-01.png"
+        "content": {
+          "sha256": "edc54e5d8f800af4e7454794790598be855a655d731182696cc57b05b0effc88",
+          "size": 14430,
+          "stamp": "mac:1776328703:198063255"
+        },
+        "path": "Assets/Sprites/SpaceQuestAssets/locustHit.mp3"
       },
       {
         "assetImport": {
-          "assetId": "2f89f912b77b0100288b4480becc23b5",
+          "assetId": "9a673fb1676fb0e22d045ba3249c7657",
           "texture": {
-            "filter": "Bilinear"
+            "alphaIsTransparency": false,
+            "filter": "Point",
+            "generateMipmaps": false
           },
           "type": "Texture2D",
-          "version": 2
+          "version": 4
         },
-        "path": "Assets/Sprites/ship.png"
+        "content": {
+          "sha256": "05c550d804d8196a9b691b4fe82a0b16f7711b9ec1e68cb0f370d676ff6fd647",
+          "size": 28327,
+          "stamp": "mac:1776328703:180098308"
+        },
+        "path": "Assets/Sprites/SpaceQuestAssets/layer2.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "9bb74a3997d2fb8afb6639986c85d4e2",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "14fbaf7e3b17ce6a5d372f6352c614b3f22e4a1ba5361f376374d5335b310b1b",
+          "size": 40020,
+          "stamp": "mac:1776328703:189546631"
+        },
+        "path": "Assets/Sprites/SpaceQuestAssets/beetle_pop.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "a48746a9545d9172a35ae19078fec12c",
+          "audio": {
+            "usage": "SoundEffect"
+          },
+          "type": "Audio",
+          "version": 4
+        },
+        "content": {
+          "sha256": "244b96090b9d44a6d7e70c5e9568e097b88578032edf36f0a4b473f65cac160f",
+          "size": 19105,
+          "stamp": "mac:1776328703:192219786"
+        },
+        "path": "Assets/Sprites/SpaceQuestAssets/Swipe.mp3"
+      },
+      {
+        "assetImport": {
+          "assetId": "b4cbdb11a965d881ed0e1dd490e8fc25",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "9f6e1899c4b2682b4d0c31f3597cd86673551ce1a3381fd2b6486d10f4d66c51",
+          "size": 11960,
+          "stamp": "mac:1776328703:188071734"
+        },
+        "path": "Assets/Sprites/SpaceQuestAssets/critter1_sprite.png"
+      },
+      {
+        "content": {
+          "sha256": "71e5586bbec714601b8a4d8f54f7fb7ad47b92617e8d66d9bb5696a2e4df0887",
+          "size": 8078,
+          "stamp": "mac:1797291084:735172116"
+        },
+        "identity": {
+          "assetId": "b8fb497d48b8d27cac51ccb5f840c931",
+          "type": "Prefab"
+        },
+        "path": "Assets/Prefabs/GroundTank.prefab.json"
+      },
+      {
+        "assetImport": {
+          "assetId": "ba0506f4efe9bf60dbd2c23fbe7fff8f",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "edce16037782945f0b0466c02c5131b194a1fa3336b0907749a08a298cbc2e96",
+          "size": 2743684,
+          "stamp": "mac:1776328703:196883370"
+        },
+        "path": "Assets/Sprites/SpaceQuestAssets/space_whales.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "c040133f7de559b337ca3bcdfd22d1db",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "a7a9d7f13c6aa2c5a0364145ddb15fac6f6c13ae46d670a756c9a3d256f63f13",
+          "size": 48676,
+          "stamp": "mac:1776328703:192566419"
+        },
+        "path": "Assets/Sprites/SpaceQuestAssets/locust_pop.png"
+      },
+      {
+        "content": {
+          "sha256": "da25af8a799a92386563c27193743075f1f793a4b43724e1512782ba51a97dd2",
+          "size": 4420,
+          "stamp": "mac:1797350488:5885252"
+        },
+        "identity": {
+          "assetId": "c19e2e654179b92e49c2060e3f697c32",
+          "type": "Prefab"
+        },
+        "path": "Assets/LightningLane.prefab.json"
+      },
+      {
+        "assetImport": {
+          "assetId": "c388520093cab8cb71f393930e4208d6",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Point",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "e4091ab391bfffce811d2567030efb5bff93e60478ecaf446ad4c6ca0fbe0701",
+          "size": 5576062,
+          "stamp": "mac:1776934979:973757136"
+        },
+        "path": "Assets/Sprites/Player Ship/spritesheet.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "cbb8177184fc9049cd32ee14a2f3a48b",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Point",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "7c6ca7bff4eaef1004fb8acccc8c7a2f7bf1ddfcd0a87bd1a10f8e52f75993ee",
+          "size": 3852,
+          "stamp": "mac:1776328703:169704035"
+        },
+        "path": "Assets/Sprites/SpaceQuestAssets/layer1.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "d0847c9cd5a37ff7968cb5313bf3f43a",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "61a43c39ad5155a48bd88d708e54d0b8fa57609452afcfaff6fa1b097528e5d6",
+          "size": 41300,
+          "stamp": "mac:1776328703:183672666"
+        },
+        "path": "Assets/Sprites/SpaceQuestAssets/locustmorph.png"
+      },
+      {
+        "content": {
+          "sha256": "da01a7473e7323e9e8fba2fc2505ab471b712b0e8e47f49627fc9d4f41fb4826",
+          "size": 2585,
+          "stamp": "mac:1797196554:387422694"
+        },
+        "identity": {
+          "assetId": "d1b6665d9bc3b37b9a7239c813b29fb2",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Menus/HighScoreColumns.php"
+      },
+      {
+        "assetImport": {
+          "assetId": "d23e500c37623ffc5d5c490523bde8bd",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "43456a7cdbe66b1c3fd4331306a2fbde6dd1c21c9cfbea6f1e022aba79c521d8",
+          "size": 1540100,
+          "stamp": "mac:1776328703:181925629"
+        },
+        "path": "Assets/Sprites/SpaceQuestAssets/boss2.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "d62fae98362c86e5d123eca9cced6b86",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "f765ae698f59c3cb7b70cf252170792baad2ee0610be8e7e3ee544efcae6bf7f",
+          "size": 801,
+          "stamp": "mac:1796916839:712672049"
+        },
+        "path": "Assets/Art/UI/boss-health-frame.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "dc3555c16ee301180d064f44b9d0bbd8",
+          "audio": {
+            "usage": "SoundEffect"
+          },
+          "type": "Audio",
+          "version": 4
+        },
+        "content": {
+          "sha256": "282a1f060007a851f35454b84e55259fea0c8ff925f17f0bd43ea1d16d7e7431",
+          "size": 20415,
+          "stamp": "mac:1776328703:191537603"
+        },
+        "path": "Assets/Sprites/SpaceQuestAssets/beetleDestroy.mp3"
+      },
+      {
+        "assetImport": {
+          "assetId": "e3f97c4d3e34fd76ece0b1b74968afb0",
+          "audio": {
+            "usage": "SoundEffect"
+          },
+          "type": "Audio",
+          "version": 4
+        },
+        "content": {
+          "sha256": "57e72f888ab6767337ec52f2bd9473a158eec016b4e4dda8270f2ce9e75ed8c7",
+          "size": 21959,
+          "stamp": "mac:1776328703:185626307"
+        },
+        "path": "Assets/Sprites/SpaceQuestAssets/locustDestroy.mp3"
+      },
+      {
+        "assetImport": {
+          "assetId": "e5ad70891bf1c4748d223b5281a0aa00",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "7521d66422f3765f5f1fbf8c2129d531bceced476cea3c8e2c4f2a2bd23a0047",
+          "size": 711965,
+          "stamp": "mac:1774839103:635140786"
+        },
+        "path": "Assets/Sprites/asteroid-big.png"
+      },
+      {
+        "assetImport": {
+          "assetId": "ece4b7f9a192b6c351144d7520fd2908",
+          "texture": {
+            "alphaIsTransparency": false,
+            "filter": "Bilinear",
+            "generateMipmaps": false
+          },
+          "type": "Texture2D",
+          "version": 4
+        },
+        "content": {
+          "sha256": "bb62212b038c3280750abc6d9f8d33bf387e47db42e8702a4dfdeb2e4fe868a7",
+          "size": 20273,
+          "stamp": "mac:1776328703:190984990"
+        },
+        "path": "Assets/Sprites/SpaceQuestAssets/player_large.png"
+      },
+      {
+        "content": {
+          "sha256": "f3f95ee758d03eb1ba1f11488fa005a3af0ee2a352dd7a35718729ddef7d95ee",
+          "size": 197,
+          "stamp": "mac:1785971574:326676856"
+        },
+        "identity": {
+          "assetId": "f1698c88510a069118b81cb95bd679f1",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/Weapons/Bullet.php"
       }
     ],
-    "version": 1
+    "version": 2
   }
 }

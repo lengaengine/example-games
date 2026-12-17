@@ -1,0 +1,263 @@
+{
+  "prefab": {
+    "name": "GroundTank",
+    "rootGameObject": {
+      "active": true,
+      "children": [
+        {
+          "active": true,
+          "children": [
+            {
+              "active": true,
+              "children": [],
+              "components": [
+                {
+                  "id": "transform",
+                  "localEulerAngles": {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 90.0
+                  },
+                  "localPosition": {
+                    "x": 0.0,
+                    "y": -0.29,
+                    "z": 0.0
+                  },
+                  "localScale": {
+                    "x": 1.0,
+                    "y": 1.0,
+                    "z": 1.0
+                  },
+                  "type": "Transform"
+                },
+                {
+                  "color": "#FFFFFF",
+                  "drawMode": "Simple",
+                  "enabled": true,
+                  "flipX": false,
+                  "flipY": false,
+                  "id": "spriterenderer",
+                  "materialPaths": [],
+                  "orderInLayer": 0,
+                  "pivot": {
+                    "x": 0.5,
+                    "y": 0.5
+                  },
+                  "receive2DShadows": false,
+                  "repeatForever": {
+                    "x": false,
+                    "y": false
+                  },
+                  "size": {
+                    "x": 0.82,
+                    "y": 0.35
+                  },
+                  "sortingLayer": "Default",
+                  "sourceRect": {
+                    "height": 0.0,
+                    "width": 0.0,
+                    "x": 0.0,
+                    "y": 0.0
+                  },
+                  "texturePath": "Assets/Art/Enemies/turret-barrel.png",
+                  "tileSize": {
+                    "x": 1.0,
+                    "y": 1.0
+                  },
+                  "type": "SpriteRenderer",
+                  "wrap": "By Draw Mode"
+                }
+              ],
+              "layer": 0,
+              "name": "Barrel Art",
+              "tag": "Untagged"
+            }
+          ],
+          "components": [
+            {
+              "id": "transform",
+              "localEulerAngles": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "localPosition": {
+                "x": 0.0,
+                "y": -0.12,
+                "z": 0.0
+              },
+              "localScale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+              },
+              "type": "Transform"
+            },
+            {
+              "class": "Blasters\\Game\\Scripts\\Enemies\\Turret",
+              "enabled": true,
+              "id": "behaviour",
+              "properties": {
+                "barrel": null,
+                "bullet": {
+                  "__lengaAssetReference": 1,
+                  "__lengaRefKind": "PrefabAsset",
+                  "assetId": "03088e74b7fbde4d79c0795dfacd4ac7",
+                  "assetKind": "Prefab",
+                  "assetPath": "Assets/Prefabs/EnemyBullet.prefab.json",
+                  "name": "EnemyBullet"
+                },
+                "facingDegrees": -90.0,
+                "fireFromX": 8.5,
+                "fireInterval": 3.5,
+                "firstShotDelay": 0.8,
+                "muzzle": null,
+                "playerTag": "Player",
+                "spreadDegrees": 16.0,
+                "traverseDegrees": 75.0
+              },
+              "type": "Behaviour"
+            }
+          ],
+          "layer": 0,
+          "name": "Barrel",
+          "tag": "Untagged"
+        }
+      ],
+      "components": [
+        {
+          "id": "transform",
+          "localEulerAngles": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localPosition": {
+            "x": 11.0,
+            "y": 3.7,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "type": "Transform"
+        },
+        {
+          "color": "#FFFFFF",
+          "drawMode": "Simple",
+          "enabled": true,
+          "flipX": false,
+          "flipY": false,
+          "id": "spriterenderer",
+          "materialPaths": [],
+          "orderInLayer": 1,
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "receive2DShadows": false,
+          "repeatForever": {
+            "x": false,
+            "y": false
+          },
+          "size": {
+            "x": 0.88,
+            "y": 0.4
+          },
+          "sortingLayer": "Default",
+          "sourceRect": {
+            "height": 0.0,
+            "width": 0.0,
+            "x": 0.0,
+            "y": 0.0
+          },
+          "texturePath": "Assets/Art/Enemies/turret-base.png",
+          "tileSize": {
+            "x": 1.0,
+            "y": 1.0
+          },
+          "type": "SpriteRenderer",
+          "wrap": "By Draw Mode"
+        },
+        {
+          "bodyType": "Kinematic",
+          "collisionDetection": "Discrete",
+          "enabled": true,
+          "freezeRotation": false,
+          "gravityScale": 1.0,
+          "id": "rigidbody2d",
+          "interpolation": "None",
+          "linearDrag": 0.0,
+          "type": "Rigidbody2D",
+          "useGravity": false,
+          "velocity": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          }
+        },
+        {
+          "enabled": true,
+          "id": "boxcollider2d",
+          "isTrigger": false,
+          "materialPath": "",
+          "offset": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "size": {
+            "x": 0.88,
+            "y": 0.4,
+            "z": 0.0
+          },
+          "type": "BoxCollider2D"
+        },
+        {
+          "class": "Blasters\\Game\\Scripts\\Enemies\\Enemy",
+          "enabled": true,
+          "id": "behaviour",
+          "properties": {
+            "amplitude": 1.2,
+            "contactDamage": 1,
+            "despawnX": -11.0,
+            "drift": null,
+            "drop": null,
+            "firesRevenge": false,
+            "frequency": 0.5,
+            "health": 6,
+            "pattern": "none",
+            "playerTag": "Player",
+            "removeOnDefeat": true,
+            "scoreValue": 400,
+            "speed": 4.0,
+            "survivesContact": true
+          },
+          "type": "Behaviour"
+        },
+        {
+          "class": "Blasters\\Game\\Scripts\\Enemies\\DefeatEffect",
+          "enabled": true,
+          "id": "behaviour-2",
+          "properties": {
+            "effect": {
+              "__lengaAssetReference": 1,
+              "__lengaRefKind": "PrefabAsset",
+              "assetId": "0af4da1b9365dcede182a3d431bc6679",
+              "assetKind": "Prefab",
+              "assetPath": "Assets/Prefabs/Explosion.prefab.json",
+              "name": "Explosion"
+            }
+          },
+          "type": "Behaviour"
+        }
+      ],
+      "layer": 0,
+      "name": "GroundTank",
+      "tag": "Enemy"
+    },
+    "version": 5
+  }
+}

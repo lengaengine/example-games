@@ -1,0 +1,76 @@
+{
+  "prefab": {
+    "name": "Credits Roll",
+    "rootGameObject": {
+      "active": true,
+      "children": [],
+      "components": [
+        {
+          "id": "transform",
+          "localEulerAngles": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "type": "Transform"
+        },
+        {
+          "class": "Blasters\\Game\\Scripts\\Menus\\CreditsRoll",
+          "enabled": true,
+          "id": "behaviour",
+          "properties": {
+            "bodyLabel": null,
+            "cancelInput": "",
+            "fadeSeconds": 0.25,
+            "fireInput": "Fire",
+            "frame": null,
+            "headingLabel": null,
+            "minimumPageSeconds": 0.35,
+            "nextScene": "",
+            "page": null,
+            "pageSeconds": 4.0,
+            "pages": [
+              {
+                "__className": "Blasters\\Game\\Scripts\\Menus\\CreditsPage",
+                "body": "Andrew Masiye",
+                "heading": "DESIGN AND DIRECTION"
+              },
+              {
+                "__className": "Blasters\\Game\\Scripts\\Menus\\CreditsPage",
+                "body": "Andrew Masiye",
+                "heading": "MUSIC"
+              },
+              {
+                "__className": "Blasters\\Game\\Scripts\\Menus\\CreditsPage",
+                "body": "Made with the Lenga Engine",
+                "heading": "ENGINE"
+              },
+              {
+                "__className": "Blasters\\Game\\Scripts\\Menus\\CreditsPage",
+                "body": "Thank you for playing",
+                "heading": "BLASTERS"
+              }
+            ],
+            "playOnStart": false
+          },
+          "type": "Behaviour"
+        }
+      ],
+      "id": "prefab-object-1",
+      "layer": 0,
+      "name": "Credits Roll",
+      "tag": "Untagged"
+    },
+    "version": 5
+  }
+}

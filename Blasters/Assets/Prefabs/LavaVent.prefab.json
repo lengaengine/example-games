@@ -1,0 +1,98 @@
+{
+  "prefab": {
+    "name": "LightningLane",
+    "rootGameObject": {
+      "active": true,
+      "children": [],
+      "components": [
+        {
+          "id": "transform",
+          "localEulerAngles": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 0.4,
+            "z": 1.0
+          },
+          "type": "Transform"
+        },
+        {
+          "bodyType": "Kinematic",
+          "collisionDetection": "Discrete",
+          "enabled": true,
+          "freezeRotation": false,
+          "gravityScale": 1.0,
+          "id": "rigidbody2d",
+          "interpolation": "None",
+          "linearDrag": 0.0,
+          "type": "Rigidbody2D",
+          "useGravity": false,
+          "velocity": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          }
+        },
+        {
+          "color": "#6A2418",
+          "enabled": true,
+          "id": "rectanglerenderer",
+          "materialPaths": [],
+          "orderInLayer": 3,
+          "receive2DShadows": false,
+          "size": {
+            "x": 1.0,
+            "y": 1.0
+          },
+          "sortingLayer": "Default",
+          "type": "RectangleRenderer"
+        },
+        {
+          "class": "Blasters\\Game\\Scripts\\Hazards\\Vent",
+          "enabled": true,
+          "id": "behaviour",
+          "properties": {
+            "activeFromX": 8.5,
+            "blinkInterval": 0.125,
+            "burstSize": 3,
+            "despawnX": -14.0,
+            "firstDelay": 0.5,
+            "quietSeconds": 3.0,
+            "spreadDegrees": 40.0,
+            "throwDegrees": -90.0,
+            "throwSpeed": 7.0,
+            "thrown": {
+              "__lengaAssetReference": 1,
+              "__lengaRefKind": "PrefabAsset",
+              "assetId": "a3cf4e08da143ae675396a76c1ba6be8",
+              "assetKind": "Prefab",
+              "assetPath": "Assets/Prefabs/LavaRock.prefab.json",
+              "name": "LavaRock"
+            },
+            "warningColor": {
+              "a": 255,
+              "b": 64,
+              "g": 160,
+              "r": 255
+            },
+            "warningSeconds": 0.8
+          },
+          "type": "Behaviour"
+        }
+      ],
+      "id": "prefab-object-1",
+      "layer": 0,
+      "name": "Lava Vent",
+      "tag": "Untagged"
+    },
+    "version": 5
+  }
+}

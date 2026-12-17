@@ -3,13 +3,7 @@
     "events": [],
     "frames": [
       {
-        "sourceRect": {
-          "height": 1400.0,
-          "width": 1400.0,
-          "x": 1400.0,
-          "y": 0.0
-        },
-        "texturePath": "Assets/Sprites/Player Ship/spritesheet.png"
+        "texturePath": "Assets/Art/Player/player-ship.png"
       }
     ],
     "framesPerSecond": 12.0,
@@ -23,7 +17,13 @@
       "maxFrames": 1,
       "spacingX": 0,
       "spacingY": 0,
-      "texturePath": "Assets/Sprites/Player Ship/spritesheet.png"
-    }
+      "texturePath": {
+        "__lengaAssetReference": 1,
+        "assetId": "53fc2b271169fdad0ae76672544f7a24",
+        "assetKind": "Texture2D",
+        "assetPath": "Assets/Art/Player/player-ship.png"
+      }
+    },
+    "version": 2
   }
 }

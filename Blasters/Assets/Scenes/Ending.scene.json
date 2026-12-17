@@ -1,0 +1,837 @@
+{
+  "canvases": [
+    {
+      "elements": [
+        {
+          "children": [],
+          "color": "#FFFFFF",
+          "enabled": true,
+          "group": {
+            "alpha": 1.0,
+            "blocksRaycasts": true,
+            "interactable": true
+          },
+          "id": "nebula-1",
+          "name": "Ending Picture",
+          "rectTransform": {
+            "anchorMax": {
+              "x": 1.0,
+              "y": 1.0
+            },
+            "anchorMin": {
+              "x": 0.0,
+              "y": 0.0
+            },
+            "anchoredPosition": {
+              "x": 0.0,
+              "y": 0.0
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "rotation": 0.0,
+            "scale": {
+              "x": 1.0,
+              "y": 1.0
+            },
+            "sizeDelta": {
+              "x": 0.0,
+              "y": 0.0
+            }
+          },
+          "sortOrder": 0,
+          "spritePath": "Assets/Art/Branding/blasters-title-orbital-dawn.png",
+          "type": "Image",
+          "visible": true
+        },
+        {
+          "children": [
+            {
+              "alignment": "center",
+              "allCaps": false,
+              "allLower": false,
+              "bold": false,
+              "children": [],
+              "color": "#FFFFFF",
+              "enabled": true,
+              "fontPath": "",
+              "fontSize": 24.0,
+              "group": {
+                "alpha": 1.0,
+                "blocksRaycasts": true,
+                "interactable": true
+              },
+              "id": "heading-label-1",
+              "italic": false,
+              "letterSpacing": 0.0,
+              "name": "Prompt Label",
+              "outlineColor": "#000000",
+              "outlineDistance": {
+                "x": 1.0,
+                "y": 1.0
+              },
+              "outlineWidth": 0.0,
+              "overflow": "Overflow",
+              "rectTransform": {
+                "anchorMax": {
+                  "x": 0.5,
+                  "y": 0.5
+                },
+                "anchorMin": {
+                  "x": 0.5,
+                  "y": 0.5
+                },
+                "anchoredPosition": {
+                  "x": 0.0,
+                  "y": 250.0
+                },
+                "pivot": {
+                  "x": 0.5,
+                  "y": 0.5
+                },
+                "rotation": 0.0,
+                "scale": {
+                  "x": 1.0,
+                  "y": 1.0
+                },
+                "sizeDelta": {
+                  "x": 700.0,
+                  "y": 40.0
+                }
+              },
+              "sdfOutlineWidth": 0.0,
+              "sdfSoftness": 0.5,
+              "sortOrder": 0,
+              "text": "PRESS FIRE",
+              "type": "Text",
+              "underline": false,
+              "useSdf": false,
+              "visible": true
+            },
+            {
+              "alignment": "left",
+              "allCaps": false,
+              "allLower": false,
+              "bold": false,
+              "children": [
+                {
+                  "alignment": "center",
+                  "allCaps": false,
+                  "allLower": false,
+                  "bold": false,
+                  "children": [],
+                  "color": "#FFFFFF",
+                  "enabled": true,
+                  "fixedGlyphAdvance": 0.0,
+                  "fontPath": "",
+                  "fontSize": 36.0,
+                  "group": {
+                    "alpha": 1.0,
+                    "blocksRaycasts": true,
+                    "interactable": true
+                  },
+                  "id": "text-1",
+                  "italic": false,
+                  "layoutElement": {
+                    "height": {
+                      "flexible": 0.0,
+                      "minimum": -1.0,
+                      "preferred": -1.0
+                    },
+                    "ignoreLayout": false,
+                    "width": {
+                      "flexible": 0.0,
+                      "minimum": -1.0,
+                      "preferred": -1.0
+                    }
+                  },
+                  "layoutGroup": {
+                    "cellSize": {
+                      "x": 100.0,
+                      "y": 30.0
+                    },
+                    "constraintCount": 1,
+                    "controlHeight": true,
+                    "controlWidth": true,
+                    "gridConstraint": "Auto",
+                    "horizontalAlignment": "Start",
+                    "mode": "None",
+                    "padding": {
+                      "bottom": 0.0,
+                      "left": 0.0,
+                      "right": 0.0,
+                      "top": 0.0
+                    },
+                    "spacing": {
+                      "x": 0.0,
+                      "y": 0.0
+                    },
+                    "verticalAlignment": "Start"
+                  },
+                  "letterSpacing": 0.0,
+                  "name": "Page Heading",
+                  "outlineColor": "#000000",
+                  "outlineDistance": {
+                    "x": 1.0,
+                    "y": 1.0
+                  },
+                  "outlineWidth": 0.0,
+                  "overflow": "Overflow",
+                  "rectTransform": {
+                    "anchorMax": {
+                      "x": 0.5,
+                      "y": 0.5
+                    },
+                    "anchorMin": {
+                      "x": 0.5,
+                      "y": 0.5
+                    },
+                    "anchoredPosition": {
+                      "x": 0.0,
+                      "y": -250.0
+                    },
+                    "pivot": {
+                      "x": 0.5,
+                      "y": 0.5
+                    },
+                    "rotation": 0.0,
+                    "scale": {
+                      "x": 1.0,
+                      "y": 1.0
+                    },
+                    "sizeDelta": {
+                      "x": 700.0,
+                      "y": 48.0
+                    }
+                  },
+                  "sdfOutlineWidth": 0.0,
+                  "sdfSoftness": 0.5,
+                  "sortOrder": 0,
+                  "text": "CREDITS",
+                  "type": "Text",
+                  "underline": false,
+                  "useSdf": false,
+                  "visible": true
+                },
+                {
+                  "alignment": "center",
+                  "allCaps": false,
+                  "allLower": false,
+                  "bold": false,
+                  "children": [],
+                  "color": "#FFFFFF",
+                  "enabled": true,
+                  "fixedGlyphAdvance": 0.0,
+                  "fontPath": "",
+                  "fontSize": 24.0,
+                  "group": {
+                    "alpha": 1.0,
+                    "blocksRaycasts": true,
+                    "interactable": true
+                  },
+                  "id": "page-heading-1",
+                  "italic": false,
+                  "layoutElement": {
+                    "height": {
+                      "flexible": 0.0,
+                      "minimum": -1.0,
+                      "preferred": -1.0
+                    },
+                    "ignoreLayout": false,
+                    "width": {
+                      "flexible": 0.0,
+                      "minimum": -1.0,
+                      "preferred": -1.0
+                    }
+                  },
+                  "layoutGroup": {
+                    "cellSize": {
+                      "x": 100.0,
+                      "y": 30.0
+                    },
+                    "constraintCount": 1,
+                    "controlHeight": true,
+                    "controlWidth": true,
+                    "gridConstraint": "Auto",
+                    "horizontalAlignment": "Start",
+                    "mode": "None",
+                    "padding": {
+                      "bottom": 0.0,
+                      "left": 0.0,
+                      "right": 0.0,
+                      "top": 0.0
+                    },
+                    "spacing": {
+                      "x": 0.0,
+                      "y": 0.0
+                    },
+                    "verticalAlignment": "Start"
+                  },
+                  "letterSpacing": 0.0,
+                  "name": "Body Label",
+                  "outlineColor": "#000000",
+                  "outlineDistance": {
+                    "x": 1.0,
+                    "y": 1.0
+                  },
+                  "outlineWidth": 0.0,
+                  "overflow": "Overflow",
+                  "rectTransform": {
+                    "anchorMax": {
+                      "x": 0.5,
+                      "y": 0.5
+                    },
+                    "anchorMin": {
+                      "x": 0.5,
+                      "y": 0.5
+                    },
+                    "anchoredPosition": {
+                      "x": 0.0,
+                      "y": 30.0
+                    },
+                    "pivot": {
+                      "x": 0.5,
+                      "y": 0.5
+                    },
+                    "rotation": 0.0,
+                    "scale": {
+                      "x": 1.0,
+                      "y": 1.0
+                    },
+                    "sizeDelta": {
+                      "x": 680.0,
+                      "y": 280.0
+                    }
+                  },
+                  "sdfOutlineWidth": 0.0,
+                  "sdfSoftness": 0.5,
+                  "sortOrder": 0,
+                  "text": "BLASTERS",
+                  "type": "Text",
+                  "underline": false,
+                  "useSdf": false,
+                  "visible": true
+                }
+              ],
+              "color": "#FFFFFF",
+              "enabled": true,
+              "fixedGlyphAdvance": 0.0,
+              "fontPath": "",
+              "fontSize": 24.0,
+              "group": {
+                "alpha": 1.0,
+                "blocksRaycasts": true,
+                "interactable": true
+              },
+              "id": "text",
+              "italic": false,
+              "layoutElement": {
+                "height": {
+                  "flexible": 0.0,
+                  "minimum": -1.0,
+                  "preferred": -1.0
+                },
+                "ignoreLayout": false,
+                "width": {
+                  "flexible": 0.0,
+                  "minimum": -1.0,
+                  "preferred": -1.0
+                }
+              },
+              "layoutGroup": {
+                "cellSize": {
+                  "x": 100.0,
+                  "y": 30.0
+                },
+                "constraintCount": 1,
+                "controlHeight": true,
+                "controlWidth": true,
+                "gridConstraint": "Auto",
+                "horizontalAlignment": "Start",
+                "mode": "None",
+                "padding": {
+                  "bottom": 0.0,
+                  "left": 0.0,
+                  "right": 0.0,
+                  "top": 0.0
+                },
+                "spacing": {
+                  "x": 0.0,
+                  "y": 0.0
+                },
+                "verticalAlignment": "Start"
+              },
+              "letterSpacing": 0.0,
+              "name": "Page",
+              "outlineColor": "#000000",
+              "outlineDistance": {
+                "x": 1.0,
+                "y": 1.0
+              },
+              "outlineWidth": 0.0,
+              "overflow": "Overflow",
+              "rectTransform": {
+                "anchorMax": {
+                  "x": 0.5,
+                  "y": 0.5
+                },
+                "anchorMin": {
+                  "x": 0.5,
+                  "y": 0.5
+                },
+                "anchoredPosition": {
+                  "x": 0.0,
+                  "y": 0.0
+                },
+                "pivot": {
+                  "x": 0.5,
+                  "y": 0.5
+                },
+                "rotation": 0.0,
+                "scale": {
+                  "x": 1.0,
+                  "y": 1.0
+                },
+                "sizeDelta": {
+                  "x": 700.0,
+                  "y": 420.0
+                }
+              },
+              "sdfOutlineWidth": 0.0,
+              "sdfSoftness": 0.5,
+              "sortOrder": 0,
+              "text": "",
+              "type": "Text",
+              "underline": false,
+              "useSdf": false,
+              "visible": true
+            }
+          ],
+          "color": "#FFFFFF",
+          "enabled": true,
+          "group": {
+            "alpha": 1.0,
+            "blocksRaycasts": false,
+            "interactable": true
+          },
+          "id": "image",
+          "name": "Table Frame",
+          "rectTransform": {
+            "anchorMax": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "anchorMin": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "anchoredPosition": {
+              "x": 0.0,
+              "y": 0.0
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "rotation": 0.0,
+            "scale": {
+              "x": 1.0,
+              "y": 1.0
+            },
+            "sizeDelta": {
+              "x": 776.0,
+              "y": 600.0
+            }
+          },
+          "sortOrder": 0,
+          "spritePath": "Assets/Art/UI/pause-menu-panel.png",
+          "type": "Image",
+          "visible": true
+        }
+      ],
+      "enabled": true,
+      "firstSelectedElementId": "",
+      "id": "canvas",
+      "matchWidthOrHeight": 1.0,
+      "name": "High Scores",
+      "referenceResolution": {
+        "x": 1280.0,
+        "y": 720.0
+      },
+      "renderMode": "ScreenSpaceOverlay",
+      "scaleFactor": 1.0,
+      "scaleMode": "ScaleWithScreenSize",
+      "sortOrder": 0,
+      "visible": true
+    }
+  ],
+  "gameObjects": [
+    {
+      "active": true,
+      "components": [
+        {
+          "id": "transform",
+          "localEulerAngles": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 10.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "type": "Transform"
+        },
+        {
+          "enabled": true,
+          "fieldOfView": 45.0,
+          "id": "camera",
+          "orthographicSize": 10.0,
+          "pixelPerfect": {
+            "enabled": false,
+            "pixelsPerUnit": 16.0,
+            "referenceHeight": 180,
+            "referenceWidth": 320
+          },
+          "postProcessing": true,
+          "primary": true,
+          "projection": "Orthographic",
+          "type": "Camera"
+        }
+      ],
+      "id": "main-camera",
+      "layer": 0,
+      "name": "Main Camera",
+      "parentId": null,
+      "prefabSource": "",
+      "tag": "Untagged"
+    },
+    {
+      "active": true,
+      "components": [
+        {
+          "id": "transform",
+          "localEulerAngles": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "type": "Transform"
+        },
+        {
+          "class": "Blasters\\Game\\Scripts\\Menus\\MenuSounds",
+          "enabled": true,
+          "id": "behaviour-1",
+          "properties": {
+            "cancelSound": {
+              "__lengaRefKind": "Component",
+              "componentSceneId": "audiosource",
+              "componentType": "AudioSource",
+              "sceneObjectId": "menu-confirm-1"
+            },
+            "canvas": null,
+            "confirmSound": {
+              "__lengaRefKind": "Component",
+              "componentSceneId": "audiosource",
+              "componentType": "AudioSource",
+              "sceneObjectId": "menu-focus-1"
+            },
+            "focusSound": {
+              "__lengaRefKind": "Component",
+              "componentSceneId": "audiosource",
+              "componentType": "AudioSource",
+              "sceneObjectId": "audio-source"
+            }
+          },
+          "type": "Behaviour"
+        },
+        {
+          "class": "Blasters\\Game\\Scripts\\Settings\\VolumeSettings",
+          "enabled": true,
+          "id": "behaviour-2",
+          "properties": {
+            "mixer": {
+              "__lengaAssetKind": "AudioMixer",
+              "assetPath": "Assets/Audio/MainAudioMixer.lenga-audiomixer.json"
+            },
+            "musicChannel": "channel-1",
+            "sfxChannel": "channel-2"
+          },
+          "type": "Behaviour"
+        }
+      ],
+      "id": "gameobject",
+      "layer": 0,
+      "name": "Ending Screen",
+      "parentId": null,
+      "prefabSource": "",
+      "tag": "Untagged"
+    },
+    {
+      "active": true,
+      "components": [
+        {
+          "id": "transform",
+          "localEulerAngles": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "type": "Transform"
+        },
+        {
+          "clip": {
+            "__lengaAssetKind": "AudioClip",
+            "assetPath": "Assets/Audio/SFX/menu-focus.wav"
+          },
+          "enabled": true,
+          "id": "audiosource",
+          "loop": false,
+          "outputAudioMixer": {
+            "__lengaAssetKind": "AudioMixer",
+            "assetPath": "Assets/Audio/MainAudioMixer.lenga-audiomixer.json"
+          },
+          "outputChannelId": "channel-2",
+          "pitch": 1.0,
+          "playOnAwake": false,
+          "type": "AudioSource",
+          "volume": 0.6
+        }
+      ],
+      "id": "audio-source",
+      "layer": 0,
+      "name": "Menu Focus",
+      "parentId": "gameobject",
+      "prefabSource": "",
+      "tag": "Untagged"
+    },
+    {
+      "active": true,
+      "components": [
+        {
+          "id": "transform",
+          "localEulerAngles": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "type": "Transform"
+        },
+        {
+          "clip": {
+            "__lengaAssetKind": "AudioClip",
+            "assetPath": "Assets/Audio/SFX/menu-confirm.wav"
+          },
+          "enabled": true,
+          "id": "audiosource",
+          "loop": false,
+          "outputAudioMixer": {
+            "__lengaAssetKind": "AudioMixer",
+            "assetPath": "Assets/Audio/MainAudioMixer.lenga-audiomixer.json"
+          },
+          "outputChannelId": "channel-2",
+          "pitch": 1.0,
+          "playOnAwake": false,
+          "type": "AudioSource",
+          "volume": 0.6
+        }
+      ],
+      "id": "menu-focus-1",
+      "layer": 0,
+      "name": "Menu Confirm",
+      "parentId": "gameobject",
+      "prefabSource": "",
+      "tag": "Untagged"
+    },
+    {
+      "active": true,
+      "components": [
+        {
+          "id": "transform",
+          "localEulerAngles": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "type": "Transform"
+        },
+        {
+          "clip": {
+            "__lengaAssetKind": "AudioClip",
+            "assetPath": "Assets/Audio/SFX/menu-cancel.wav"
+          },
+          "enabled": true,
+          "id": "audiosource",
+          "loop": false,
+          "outputAudioMixer": {
+            "__lengaAssetKind": "AudioMixer",
+            "assetPath": "Assets/Audio/MainAudioMixer.lenga-audiomixer.json"
+          },
+          "outputChannelId": "channel-2",
+          "pitch": 1.0,
+          "playOnAwake": false,
+          "type": "AudioSource",
+          "volume": 0.6
+        }
+      ],
+      "id": "menu-confirm-1",
+      "layer": 0,
+      "name": "Menu Cancel",
+      "parentId": "gameobject",
+      "prefabSource": "",
+      "tag": "Untagged"
+    },
+    {
+      "active": true,
+      "components": [
+        {
+          "id": "transform",
+          "localEulerAngles": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "type": "Transform"
+        },
+        {
+          "class": "Blasters\\Game\\Scripts\\Menus\\CreditsRoll",
+          "enabled": true,
+          "id": "behaviour",
+          "properties": {
+            "bodyLabel": {
+              "__lengaRefKind": "UIElement",
+              "elementId": "page-heading-1"
+            },
+            "cancelInput": "",
+            "fadeSeconds": 0.25,
+            "fireInput": "Fire",
+            "frame": {
+              "__lengaRefKind": "UIElement",
+              "elementId": "image"
+            },
+            "headingLabel": {
+              "__lengaRefKind": "UIElement",
+              "elementId": "text-1"
+            },
+            "minimumPageSeconds": 0.35,
+            "nextScene": "HighScores",
+            "page": {
+              "__lengaRefKind": "UIElement",
+              "elementId": "text"
+            },
+            "pageSeconds": 4.0,
+            "pages": [
+              {
+                "__className": "Blasters\\Game\\Scripts\\Menus\\CreditsPage",
+                "body": "Andrew Masiye",
+                "heading": "DESIGN AND DIRECTION"
+              },
+              {
+                "__className": "Blasters\\Game\\Scripts\\Menus\\CreditsPage",
+                "body": "Andrew Masiye",
+                "heading": "MUSIC"
+              },
+              {
+                "__className": "Blasters\\Game\\Scripts\\Menus\\CreditsPage",
+                "body": "Made with the Lenga Engine",
+                "heading": "ENGINE"
+              },
+              {
+                "__className": "Blasters\\Game\\Scripts\\Menus\\CreditsPage",
+                "body": "Thank you for playing",
+                "heading": "BLASTERS"
+              }
+            ],
+            "playOnStart": true
+          },
+          "type": "Behaviour"
+        }
+      ],
+      "id": "credits-roll",
+      "layer": 0,
+      "name": "Credits Roll",
+      "parentId": null,
+      "prefabSource": {
+        "__lengaAssetReference": 1,
+        "assetId": "0b141a34e04a9769ff3ae9dd95a7f6ab",
+        "assetKind": "Prefab",
+        "assetPath": "Assets/Prefabs/CreditsRoll.prefab.json"
+      },
+      "tag": "Untagged"
+    }
+  ],
+  "scene": {
+    "ambientLightColor": "#FFFFFF",
+    "ambientLightIntensity": 0.22,
+    "backgroundColor": "#434343",
+    "dimension": "2D",
+    "lighting2DEnabled": false,
+    "name": "Ending",
+    "postProcessingProfilePath": "",
+    "skyboxEnabled": true,
+    "skyboxPath": "",
+    "skyboxSettings": {
+      "coverage": "",
+      "groundColor": "",
+      "horizonColor": ""
+    },
+    "version": 7
+  }
+}

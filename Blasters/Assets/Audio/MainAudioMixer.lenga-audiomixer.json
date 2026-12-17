@@ -1,0 +1,121 @@
+{
+  "__lengaAssetKind": "AudioMixer",
+  "audioMixer": {
+    "autoSuspend": false,
+    "channels": [
+      {
+        "color": "#EDABD0FF",
+        "effects": [],
+        "effectsBypassed": false,
+        "equalizer": [
+          {
+            "enabled": true,
+            "frequencyHz": 120.0,
+            "gainDb": 0.0,
+            "name": "Low",
+            "width": 1.0
+          },
+          {
+            "enabled": true,
+            "frequencyHz": 1000.0,
+            "gainDb": 0.0,
+            "name": "Mid",
+            "width": 1.0
+          },
+          {
+            "enabled": true,
+            "frequencyHz": 8000.0,
+            "gainDb": 0.0,
+            "name": "High",
+            "width": 1.0
+          }
+        ],
+        "id": "master",
+        "muted": false,
+        "name": "Master",
+        "output": "",
+        "pan": 0.0,
+        "pitch": 1.0,
+        "solo": false,
+        "volumeDb": 0.0
+      },
+      {
+        "color": "#AB9CECFF",
+        "effects": [],
+        "effectsBypassed": false,
+        "equalizer": [
+          {
+            "enabled": true,
+            "frequencyHz": 120.0,
+            "gainDb": 0.0,
+            "name": "Low",
+            "width": 1.0
+          },
+          {
+            "enabled": true,
+            "frequencyHz": 1000.0,
+            "gainDb": 0.0,
+            "name": "Mid",
+            "width": 1.0
+          },
+          {
+            "enabled": true,
+            "frequencyHz": 8000.0,
+            "gainDb": 0.0,
+            "name": "High",
+            "width": 1.0
+          }
+        ],
+        "id": "channel-1",
+        "muted": false,
+        "name": "Music",
+        "output": "master",
+        "pan": 0.0,
+        "pitch": 1.0,
+        "solo": false,
+        "volumeDb": 0.0
+      },
+      {
+        "color": "#AB9CECFF",
+        "effects": [],
+        "effectsBypassed": false,
+        "equalizer": [
+          {
+            "enabled": true,
+            "frequencyHz": 120.0,
+            "gainDb": 0.0,
+            "name": "Low",
+            "width": 1.0
+          },
+          {
+            "enabled": true,
+            "frequencyHz": 1000.0,
+            "gainDb": 0.0,
+            "name": "Mid",
+            "width": 1.0
+          },
+          {
+            "enabled": true,
+            "frequencyHz": 8000.0,
+            "gainDb": 0.0,
+            "name": "High",
+            "width": 1.0
+          }
+        ],
+        "id": "channel-2",
+        "muted": false,
+        "name": "SFX",
+        "output": "master",
+        "pan": 0.0,
+        "pitch": 1.0,
+        "solo": false,
+        "volumeDb": 0.0
+      }
+    ],
+    "name": "MainAudioMixer",
+    "presets": [],
+    "suspendThresholdDb": -80.0,
+    "updateMode": "Normal",
+    "version": 1
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "animationController": {
+    "defaultState": "Idle",
+    "editorGraph": {
+      "nodes": [
+        {
+          "stateId": "state_1",
+          "x": 205.0,
+          "y": 162.0
+        },
+        {
+          "stateId": "state_2",
+          "x": 205.0,
+          "y": 369.0
+        }
+      ]
+    },
+    "name": "ThrusterAnimationController",
+    "parameters": [
+      {
+        "defaultValue": false,
+        "name": "IsBoosting",
+        "type": "Bool"
+      }
+    ],
+    "states": [
+      {
+        "clipPath": "Assets/Animations/Player/ThrusterIdle.anim",
+        "id": "state_1",
+        "name": "Idle",
+        "transitions": [
+          {
+            "comparison": "If",
+            "conditionType": "Parameter",
+            "conditions": [
+              {
+                "comparison": "If",
+                "conditionType": "Parameter",
+                "parameter": "IsBoosting"
+              }
+            ],
+            "id": "transition_1",
+            "parameter": "IsBoosting",
+            "toState": "Boost",
+            "toStateId": "state_2",
+            "value": true
+          }
+        ]
+      },
+      {
+        "clipPath": "Assets/Animations/Player/ThrusterBoost.anim",
+        "id": "state_2",
+        "name": "Boost",
+        "transitions": [
+          {
+            "comparison": "If Not",
+            "conditionType": "Parameter",
+            "conditions": [
+              {
+                "comparison": "If Not",
+                "conditionType": "Parameter",
+                "parameter": "IsBoosting"
+              }
+            ],
+            "id": "transition_2",
+            "parameter": "IsBoosting",
+            "toState": "Idle",
+            "toStateId": "state_1",
+            "value": true
+          }
+        ]
+      }
+    ]
+  }
+}

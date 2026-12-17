@@ -1,0 +1,68 @@
+{
+  "bloom": {
+    "clamp": 65472.0,
+    "downscale": "Half",
+    "enabled": true,
+    "highQualityFiltering": false,
+    "intensity": 0.8,
+    "maxIterations": 6,
+    "scatter": 0.7,
+    "threshold": 0.9,
+    "tint": "#FFFFFF"
+  },
+  "chromaticAberration": {
+    "enabled": false,
+    "intensity": 0.0
+  },
+  "colorAdjustments": {
+    "colorFilter": "#FFFFFF",
+    "contrast": 0.0,
+    "enabled": false,
+    "postExposure": 0.0,
+    "saturation": 0.0
+  },
+  "filmGrain": {
+    "enabled": false,
+    "intensity": 0.0,
+    "response": 0.8
+  },
+  "lensFlare": {
+    "chromaticSpread": 0.01,
+    "enabled": false,
+    "ghostCount": 4,
+    "ghostSpacing": 0.3,
+    "haloRadius": 0.4,
+    "intensity": 0.0
+  },
+  "peripheralWarp": {
+    "chromaticSeparation": 0.012,
+    "enabled": false,
+    "innerTint": "#96FFD4",
+    "intensity": 0.0,
+    "outerTint": "#C88CFF",
+    "phase": 0.0,
+    "rippleAmplitude": 0.018,
+    "rippleFrequency": 7.0,
+    "safeRadius": 0.66,
+    "smoothness": 0.34
+  },
+  "postProcessing": {
+    "name": "Level1PostProcessing",
+    "version": 1
+  },
+  "tonemapping": {
+    "enabled": false,
+    "mode": "None"
+  },
+  "vignette": {
+    "center": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "color": "#000000",
+    "enabled": false,
+    "intensity": 0.0,
+    "rounded": false,
+    "smoothness": 0.2
+  }
+}

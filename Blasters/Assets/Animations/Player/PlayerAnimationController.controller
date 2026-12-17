@@ -25,18 +25,20 @@
         },
         {
           "stateId": "state_2",
-          "x": 58.0,
-          "y": 159.0
+          "x": 52.788467,
+          "y": 136.85095
         }
       ]
     },
     "name": "PlayerAnimationController",
     "parameters": [
       {
+        "defaultValue": 0.0,
         "name": "HorizontalDirection",
         "type": "Float"
       },
       {
+        "defaultValue": 0.0,
         "name": "VerticalDirection",
         "type": "Float"
       },
@@ -67,7 +69,7 @@
             "parameter": "VerticalDirection",
             "toState": "FlyingUp",
             "toStateId": "state_3",
-            "value": true
+            "value": 0.0
           },
           {
             "comparison": "Less",
@@ -84,7 +86,7 @@
             "parameter": "VerticalDirection",
             "toState": "FlyingDown",
             "toStateId": "state_4",
-            "value": true
+            "value": 0.0
           },
           {
             "comparison": "If",
@@ -99,8 +101,7 @@
             "id": "transition_4",
             "parameter": "IsBoosting",
             "toState": "Boosting",
-            "toStateId": "state_5",
-            "value": true
+            "toStateId": "state_5"
           },
           {
             "comparison": "Greater Or Equal",
@@ -117,7 +118,7 @@
             "parameter": "HorizontalDirection",
             "toState": "FlyingBack",
             "toStateId": "state_2",
-            "value": true
+            "value": 0.0
           }
         ]
       },
@@ -141,7 +142,7 @@
             "parameter": "HorizontalDirection",
             "toState": "FlyingForward",
             "toStateId": "state_1",
-            "value": true
+            "value": 0.0
           },
           {
             "comparison": "If",
@@ -156,8 +157,7 @@
             "id": "transition_10",
             "parameter": "IsBoosting",
             "toState": "Boosting",
-            "toStateId": "state_5",
-            "value": true
+            "toStateId": "state_5"
           }
         ]
       },
@@ -181,7 +181,7 @@
             "parameter": "HorizontalDirection",
             "toState": "FlyingForward",
             "toStateId": "state_1",
-            "value": true
+            "value": 0.0
           },
           {
             "comparison": "Greater",
@@ -198,7 +198,7 @@
             "parameter": "VerticalDirection",
             "toState": "FlyingUp",
             "toStateId": "state_3",
-            "value": true
+            "value": 0.0
           }
         ]
       },
@@ -220,8 +220,7 @@
             "id": "transition_14",
             "parameter": "IsBoosting",
             "toState": "FlyingForward",
-            "toStateId": "state_1",
-            "value": true
+            "toStateId": "state_1"
           },
           {
             "comparison": "If Not",
@@ -242,8 +241,7 @@
             "id": "transition_16",
             "parameter": "IsBoosting",
             "toState": "FlyingUp",
-            "toStateId": "state_3",
-            "value": true
+            "toStateId": "state_3"
           },
           {
             "comparison": "If Not",
@@ -264,8 +262,7 @@
             "id": "transition_17",
             "parameter": "IsBoosting",
             "toState": "FlyingDown",
-            "toStateId": "state_4",
-            "value": true
+            "toStateId": "state_4"
           }
         ]
       },
@@ -289,7 +286,7 @@
             "parameter": "HorizontalDirection",
             "toState": "FlyingForward",
             "toStateId": "state_1",
-            "value": true
+            "value": 0.0
           }
         ]
       }

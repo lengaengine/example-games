@@ -1,7 +1,7 @@
 {
     "build": {
         "allowRestrictedPhpApis": false,
-        "entryScene": "Level1",
+        "entryScene": "Title",
         "output": "build/dist",
         "platforms": {
             "macOS": {
@@ -12,8 +12,113 @@
         "scenes": [
             {
                 "enabled": true,
+                "name": "Title",
+                "path": {
+                    "__lengaAssetReference": 1,
+                    "assetId": "0c5b3b01d0a0876ceda74044be09c02e",
+                    "assetKind": "Scene",
+                    "assetPath": "Assets/Scenes/Title.scene.json"
+                }
+            },
+            {
+                "enabled": true,
                 "name": "Level1",
-                "path": "Assets/Scenes/Level1.scene.json"
+                "path": {
+                    "__lengaAssetReference": 1,
+                    "assetId": "13baba8b90316941f4cccce80d19419d",
+                    "assetKind": "Scene",
+                    "assetPath": "Assets/Scenes/Level1.scene.json"
+                }
+            },
+            {
+                "enabled": true,
+                "name": "Level2",
+                "path": {
+                    "__lengaAssetReference": 1,
+                    "assetId": "6e2e317f8db3f4ce9bd73ff4c564ae3b",
+                    "assetKind": "Scene",
+                    "assetPath": "Assets/Scenes/Level2.scene.json"
+                }
+            },
+            {
+                "enabled": true,
+                "name": "Level3",
+                "path": {
+                    "__lengaAssetReference": 1,
+                    "assetId": "e821b84ce4855185aa5f6af6879d5d33",
+                    "assetKind": "Scene",
+                    "assetPath": "Assets/Scenes/Level3.scene.json"
+                }
+            },
+            {
+                "enabled": true,
+                "name": "Level4",
+                "path": {
+                    "__lengaAssetReference": 1,
+                    "assetId": "eca0224f4131d5ecd84837d096973d9c",
+                    "assetKind": "Scene",
+                    "assetPath": "Assets/Scenes/Level4.scene.json"
+                }
+            },
+            {
+                "enabled": true,
+                "name": "Level5",
+                "path": {
+                    "__lengaAssetReference": 1,
+                    "assetId": "bc5ea037b52003a6326b788e4390f58d",
+                    "assetKind": "Scene",
+                    "assetPath": "Assets/Scenes/Level5.scene.json"
+                }
+            },
+            {
+                "enabled": true,
+                "name": "Level6",
+                "path": {
+                    "__lengaAssetReference": 1,
+                    "assetId": "3a52c9e316da78a78eeaa6816262f270",
+                    "assetKind": "Scene",
+                    "assetPath": "Assets/Scenes/Level6.scene.json"
+                }
+            },
+            {
+                "enabled": true,
+                "name": "Level7",
+                "path": {
+                    "__lengaAssetReference": 1,
+                    "assetId": "555c41bd6df1979a2177e6af3c9f17bb",
+                    "assetKind": "Scene",
+                    "assetPath": "Assets/Scenes/Level7.scene.json"
+                }
+            },
+            {
+                "enabled": true,
+                "name": "Level8",
+                "path": {
+                    "__lengaAssetReference": 1,
+                    "assetId": "356c3feda9c7a1c516849d91c177f7e6",
+                    "assetKind": "Scene",
+                    "assetPath": "Assets/Scenes/Level8.scene.json"
+                }
+            },
+            {
+                "enabled": true,
+                "name": "Ending",
+                "path": {
+                    "__lengaAssetReference": 1,
+                    "assetId": "3c9da742a39e472dafb28219539e9778",
+                    "assetKind": "Scene",
+                    "assetPath": "Assets/Scenes/Ending.scene.json"
+                }
+            },
+            {
+                "enabled": true,
+                "name": "HighScores",
+                "path": {
+                    "__lengaAssetReference": 1,
+                    "assetId": "72fe8c20f9b8c042980295329b095307",
+                    "assetKind": "Scene",
+                    "assetPath": "Assets/Scenes/HighScores.scene.json"
+                }
             }
         ]
     },
@@ -28,10 +133,6 @@
         }
     },
     "editor": {
-        "activeViewportTab": "Scene",
-        "assetBrowser": {
-            "viewMode": "list"
-        },
         "importDefaults": {
             "audio": {
                 "usage": "SoundEffect"
@@ -45,42 +146,11 @@
             "texture2D": {
                 "filter": "Bilinear"
             }
-        },
-        "lastEditedScene": "Assets/Scenes/Level1.scene.json",
-        "sceneView": {
-            "gridSpacing2D": 1.0,
-            "gridSpacing3D": 1.0,
-            "orbitSensitivity": 0.004000000189989805,
-            "selectionBounds": {
-                "color": "#3AD3FF",
-                "thickness": 2.0
-            },
-            "showGrid": true,
-            "showParticlePreview": true,
-            "snap": {
-                "enabled": true,
-                "rotateDegrees": 15.0,
-                "scale": 0.10000000149011612,
-                "translate2D": 1.0,
-                "translate3D": 1.0
-            },
-            "statesByScene": {
-                "Assets/Scenes/Level1.scene.json": {
-                    "distance": 16.0,
-                    "pitch": 0.0,
-                    "roll2D": 0.0,
-                    "target": {
-                        "x": -2.418472,
-                        "y": 0.5,
-                        "z": 0.0
-                    },
-                    "yaw": 0.0
-                }
-            }
         }
     },
+    "engineVersion": "0.11.0",
     "entry": {
-        "scene": "Level1"
+        "scene": "Title"
     },
     "id": "com.lenga.blasters",
     "input": {
@@ -143,7 +213,7 @@
                     },
                     {
                         "code": 0,
-                        "deadzone": 0.20000000298023224,
+                        "deadzone": 0.2,
                         "gamepad": -1,
                         "invert": false,
                         "scale": 1.0,
@@ -151,7 +221,7 @@
                         "threshold": 0.5
                     }
                 ],
-                "deadzone": 0.0010000000474974513,
+                "deadzone": 0.001,
                 "gravity": 1000.0,
                 "invert": false,
                 "name": "Horizontal",
@@ -217,7 +287,7 @@
                     },
                     {
                         "code": 1,
-                        "deadzone": 0.20000000298023224,
+                        "deadzone": 0.2,
                         "gamepad": -1,
                         "invert": false,
                         "scale": 1.0,
@@ -225,7 +295,7 @@
                         "threshold": 0.5
                     }
                 ],
-                "deadzone": 0.0010000000474974513,
+                "deadzone": 0.001,
                 "gravity": 1000.0,
                 "invert": false,
                 "name": "Vertical",
@@ -254,10 +324,135 @@
                         "threshold": 0.5
                     }
                 ],
-                "deadzone": 0.0010000000474974513,
+                "deadzone": 0.001,
                 "gravity": 1000.0,
                 "invert": false,
-                "name": "Jump",
+                "name": "Fire",
+                "pressThreshold": 0.5,
+                "sensitivity": 1000.0,
+                "snap": false
+            },
+            {
+                "bindings": [
+                    {
+                        "code": 340,
+                        "deadzone": 0.0,
+                        "gamepad": 0,
+                        "invert": false,
+                        "scale": 1.0,
+                        "source": "KeyboardKey",
+                        "threshold": 0.5
+                    },
+                    {
+                        "code": 11,
+                        "deadzone": 0.0,
+                        "gamepad": -1,
+                        "invert": false,
+                        "scale": 1.0,
+                        "source": "GamepadButton",
+                        "threshold": 0.5
+                    }
+                ],
+                "deadzone": 0.001,
+                "gravity": 1000.0,
+                "invert": false,
+                "name": "Boost",
+                "pressThreshold": 0.5,
+                "sensitivity": 1000.0,
+                "snap": false
+            },
+            {
+                "bindings": [
+                    {
+                        "code": 257,
+                        "deadzone": 0.0,
+                        "gamepad": 0,
+                        "invert": false,
+                        "scale": 1.0,
+                        "source": "KeyboardKey",
+                        "threshold": 0.5
+                    },
+                    {
+                        "code": 7,
+                        "deadzone": 0.0,
+                        "gamepad": -1,
+                        "invert": false,
+                        "scale": 1.0,
+                        "source": "GamepadButton",
+                        "threshold": 0.5
+                    }
+                ],
+                "deadzone": 0.001,
+                "gravity": 1000.0,
+                "invert": false,
+                "name": "Submit",
+                "pressThreshold": 0.5,
+                "sensitivity": 1000.0,
+                "snap": false
+            },
+            {
+                "bindings": [
+                    {
+                        "code": 256,
+                        "deadzone": 0.0,
+                        "gamepad": 0,
+                        "invert": false,
+                        "scale": 1.0,
+                        "source": "KeyboardKey",
+                        "threshold": 0.5
+                    },
+                    {
+                        "code": 6,
+                        "deadzone": 0.0,
+                        "gamepad": -1,
+                        "invert": false,
+                        "scale": 1.0,
+                        "source": "GamepadButton",
+                        "threshold": 0.5
+                    }
+                ],
+                "deadzone": 0.001,
+                "gravity": 1000.0,
+                "invert": false,
+                "name": "Cancel",
+                "pressThreshold": 0.5,
+                "sensitivity": 1000.0,
+                "snap": false
+            },
+            {
+                "bindings": [
+                    {
+                        "code": 256,
+                        "deadzone": 0.0,
+                        "gamepad": 0,
+                        "invert": false,
+                        "scale": 1.0,
+                        "source": "KeyboardKey",
+                        "threshold": 0.5
+                    },
+                    {
+                        "code": 15,
+                        "deadzone": 0.0,
+                        "gamepad": -1,
+                        "invert": false,
+                        "scale": 1.0,
+                        "source": "GamepadButton",
+                        "threshold": 0.5
+                    },
+                    {
+                        "code": 80,
+                        "deadzone": 0.0,
+                        "gamepad": 0,
+                        "invert": false,
+                        "scale": 1.0,
+                        "source": "KeyboardKey",
+                        "threshold": 0.5
+                    }
+                ],
+                "deadzone": 0.001,
+                "gravity": 1000.0,
+                "invert": false,
+                "name": "Pause",
                 "pressThreshold": 0.5,
                 "sensitivity": 1000.0,
                 "snap": false
@@ -266,6 +461,7 @@
     },
     "name": "Blasters",
     "projectType": "2D",
+    "schemaVersion": 2,
     "sortingLayers": [
         "Background",
         "Default",
@@ -274,7 +470,9 @@
     ],
     "tags": [
         "Untagged",
-        "Player"
+        "Player",
+        "Enemy",
+        "Terrain"
     ],
     "targetFps": 60,
     "uncappedFrameRate": false,
