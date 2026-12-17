@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Blasters\Game\Scripts\Player;
 
+use Blasters\Game\Scripts\Arcade\GameEventType;
 use Blasters\Game\Scripts\Arcade\PlayerContinued;
 use Blasters\Game\Scripts\Arcade\PlayerLifeLost;
 use Lenga\Engine\Attributes\Header;
@@ -47,8 +48,8 @@ final class ShipEntry extends Behaviour
 
     public function onEnable(): void
     {
-        $this->onEvent(PlayerLifeLost::EVENT, $this->onLifeLost(...));
-        $this->onEvent(PlayerContinued::EVENT, fn () => $this->flyIn());
+        $this->onEvent(GameEventType::PlayerLifeLost->value, $this->onLifeLost(...));
+        $this->onEvent(GameEventType::PlayerContinued->value, fn () => $this->flyIn());
     }
 
     /** Puts the ship left of its place and flies it there; the player has no control until it arrives. */

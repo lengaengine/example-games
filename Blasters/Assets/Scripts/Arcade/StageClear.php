@@ -68,7 +68,7 @@ final class StageClear extends Behaviour
 
     public function onEnable(): void
     {
-        $this->onEvent(BossDefeated::EVENT, function (): void {
+        $this->onEvent(GameEventType::BossDefeated->value, function (): void {
             if (!$this->shown) {
                 $this->shown = true;
                 $this->startCoroutine($this->tally());
@@ -110,7 +110,7 @@ final class StageClear extends Behaviour
         $this->showLines($lines);
 
         yield new WaitForSeconds($this->returnDelay);
-        $this->emitEvent(StageEnded::EVENT, new StageEnded(cleared: true));
+        $this->emitEvent(GameEventType::StageEnded->value, new StageEnded(cleared: true));
     }
 
     /**

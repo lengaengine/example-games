@@ -4,8 +4,7 @@ declare(strict_types=1);
 
 namespace Blasters\Game\Scripts\Level;
 
-use Blasters\Game\Scripts\Arcade\BossApproaching;
-use Blasters\Game\Scripts\Arcade\BossDefeated;
+use Blasters\Game\Scripts\Arcade\GameEventType;
 use Lenga\Engine\Attributes\Tooltip;
 use Lenga\Engine\Audio\AudioSource;
 use Lenga\Engine\Core\Behaviour;
@@ -26,11 +25,11 @@ final class StageMusic extends Behaviour
 
     public function onEnable(): void
     {
-        $this->onEvent(BossApproaching::EVENT, fn (BossApproaching $boss) => $this->switchTo($this->bossTheme, $this->stageTheme));
-        $this->onEvent(BossDefeated::EVENT, $this->onBossDefeated(...));
+        $this->onEvent(GameEventType::BossApproaching->value, fn () => $this->switchTo($this->bossTheme, $this->stageTheme));
+        $this->onEvent(GameEventType::BossDefeated->value, $this->onBossDefeated(...));
     }
 
-    private function onBossDefeated(BossDefeated $boss): void
+    private function onBossDefeated(): void
     {
         if ($this->bossTheme?->isPlaying) {
             $this->switchTo($this->stageTheme, $this->bossTheme);

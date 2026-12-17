@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Blasters\Game\Scripts\Settings;
 
+use Blasters\Game\Scripts\Arcade\GameEventType;
 use Lenga\Engine\Core\EventBus;
 use Lenga\Engine\UI\Slider;
 use Lenga\Engine\UI\Text;
@@ -27,7 +28,7 @@ final class VolumeSliders
             $music->valueChanged->add(static function (float $volume) use ($musicValue): void {
                 GameSettings::setMusicVolume($volume);
                 self::showPercent($musicValue, GameSettings::getMusicVolume());
-                EventBus::emit(VolumeChanged::EVENT, new VolumeChanged());
+                EventBus::emit(GameEventType::VolumeChanged->value);
             });
         }
 
@@ -36,7 +37,7 @@ final class VolumeSliders
             $sfx->valueChanged->add(static function (float $volume) use ($sfxValue): void {
                 GameSettings::setSfxVolume($volume);
                 self::showPercent($sfxValue, GameSettings::getSfxVolume());
-                EventBus::emit(VolumeChanged::EVENT, new VolumeChanged());
+                EventBus::emit(GameEventType::VolumeChanged->value);
             });
         }
     }

@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Blasters\Game\Scripts\Weapons;
 
+use Blasters\Game\Scripts\Arcade\GameEventType;
 use Blasters\Game\Scripts\Arcade\PlayerLifeLost;
 use Lenga\Engine\Attributes\Header;
 use Lenga\Engine\Attributes\ListOf;
@@ -76,7 +77,7 @@ final class Gun extends Behaviour
 
     public function onEnable(): void
     {
-        $this->onEvent(PlayerLifeLost::EVENT, $this->onLifeLost(...));
+        $this->onEvent(GameEventType::PlayerLifeLost->value, $this->onLifeLost(...));
     }
 
     public function awake(): void

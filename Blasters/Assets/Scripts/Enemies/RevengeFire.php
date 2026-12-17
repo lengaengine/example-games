@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace Blasters\Game\Scripts\Enemies;
 
 use Blasters\Game\Scripts\Arcade\EnemyDestroyed;
+use Blasters\Game\Scripts\Arcade\GameEventType;
 use Lenga\Engine\Attributes\Range;
 use Lenga\Engine\Attributes\Tooltip;
 use Lenga\Engine\Core\Behaviour;
@@ -35,7 +36,7 @@ final class RevengeFire extends Behaviour
 
     public function onEnable(): void
     {
-        $this->onEvent(EnemyDestroyed::EVENT, function (EnemyDestroyed $kill): void {
+        $this->onEvent(GameEventType::EnemyDestroyed->value, function (EnemyDestroyed $kill): void {
             $count = EnemyFire::tier()->revengeBullets;
             if (!$kill->firesRevenge || $count <= 0 || $this->bullet === null || $this->player === null || !$this->player->activeInHierarchy) {
                 return;

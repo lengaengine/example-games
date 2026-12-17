@@ -90,17 +90,17 @@ final class ScoreKeeper extends Behaviour
 
     public function onEnable(): void
     {
-        $this->onEvent(EnemyDestroyed::EVENT, $this->recordKill(...));
-        $this->onEvent(ScoreItemCollected::EVENT, function (ScoreItemCollected $item): void {
+        $this->onEvent(GameEventType::EnemyDestroyed->value, $this->recordKill(...));
+        $this->onEvent(GameEventType::ScoreItemCollected->value, function (ScoreItemCollected $item): void {
             $this->points += (int) round($item->points * $this->difficultyMultiplier);
             $this->awardExtraLives();
         });
-        $this->onEvent(PlayerLifeLost::EVENT, function (PlayerLifeLost $loss): void {
+        $this->onEvent(GameEventType::PlayerLifeLost->value, function (PlayerLifeLost $loss): void {
             $this->missCount++;
             $this->breakChain();
         });
         // Continuing costs the score, as in an arcade; kills, misses and the best chain stay for the tally.
-        $this->onEvent(PlayerContinued::EVENT, function (PlayerContinued $continue): void {
+        $this->onEvent(GameEventType::PlayerContinued->value, function (PlayerContinued $continue): void {
             $this->points = 0;
             $this->extraLifeThreshold = $this->firstExtraLifeAt;
             $this->creditCount++;
@@ -157,12 +157,12 @@ final class ScoreKeeper extends Behaviour
         $this->chainTimeLeft = $this->chainWindow;
     }
 
-    /** Sends one {@see ExtraLifeEarned} for each threshold the score has passed. */
+    /** Sends one {@see GameEventType::ExtraLifeEarned} for each threshold the score has passed. */
     private function awardExtraLives(): void
     {
         while ($this->extraLifeThreshold > 0 && $this->points >= $this->extraLifeThreshold) {
             $this->extraLifeThreshold += max(1, $this->extraLifeEvery);
-            $this->emitEvent(ExtraLifeEarned::EVENT, new ExtraLifeEarned());
+            $this->emitEvent(GameEventType::ExtraLifeEarned->value);
         }
     }
 }

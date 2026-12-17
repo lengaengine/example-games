@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Blasters\Game\Scripts\Level;
 
+use Blasters\Game\Scripts\Arcade\GameEventType;
 use Lenga\Engine\Attributes\Header;
 use Lenga\Engine\Attributes\ListOf;
 use Lenga\Engine\Attributes\Range;
@@ -83,7 +84,7 @@ final class LevelController extends Behaviour
     public function onEnable(): void
     {
         $this->onEvent(
-            StageScrollRequested::EVENT,
+            GameEventType::StageScrollRequested->value,
             fn (StageScrollRequested $request) => $this->changeStageScroll($request->multiplier)
         );
     }

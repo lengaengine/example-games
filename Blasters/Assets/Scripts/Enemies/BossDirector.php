@@ -4,12 +4,9 @@ declare(strict_types=1);
 
 namespace Blasters\Game\Scripts\Enemies;
 
-use Blasters\Game\Scripts\Arcade\BossApproaching;
-use Blasters\Game\Scripts\Arcade\BossBreakingUp;
-use Blasters\Game\Scripts\Arcade\BossDefeated;
 use Blasters\Game\Scripts\Arcade\BossHealthChanged;
-use Blasters\Game\Scripts\Arcade\BossPhaseBroken;
 use Blasters\Game\Scripts\Arcade\EnemyFireCleared;
+use Blasters\Game\Scripts\Arcade\GameEventType;
 use Blasters\Game\Scripts\Motion\Station;
 use Generator;
 use Lenga\Engine\Attributes\Header;
@@ -164,7 +161,7 @@ final class BossDirector extends Behaviour
         }
 
         $this->hasAnnounced = true;
-        $this->emitEvent(BossApproaching::EVENT, new BossApproaching());
+        $this->emitEvent(GameEventType::BossApproaching->value);
     }
 
     private function engage(): void
@@ -186,7 +183,7 @@ final class BossDirector extends Behaviour
         $this->phaseIndex = $phase;
         $this->fightGeneration++;
         if (!$isFirst) {
-            $this->emitEvent(EnemyFireCleared::EVENT, new EnemyFireCleared(leavesScore: true));
+            $this->emitEvent(GameEventType::EnemyFireCleared->value, new EnemyFireCleared(leavesScore: true));
             if ($this->breaksBetweenPhases) {
                 $this->breakForPhase();
             }
@@ -205,7 +202,7 @@ final class BossDirector extends Behaviour
         for ($blast = 0; $blast < max(0, $this->phaseExplosionCount); $blast++) {
             $this->placeExplosion();
         }
-        $this->emitEvent(BossPhaseBroken::EVENT, new BossPhaseBroken());
+        $this->emitEvent(GameEventType::BossPhaseBroken->value);
     }
 
     /** Switches on the phase parts that a phase brings, and blows up those it ends. */
@@ -346,8 +343,8 @@ final class BossDirector extends Behaviour
         $this->fighting = false;
         $this->fightGeneration++;
         $this->reportHealth(0.0);
-        $this->emitEvent(EnemyFireCleared::EVENT, new EnemyFireCleared(leavesScore: true));
-        $this->emitEvent(BossBreakingUp::EVENT, new BossBreakingUp());
+        $this->emitEvent(GameEventType::EnemyFireCleared->value, new EnemyFireCleared(leavesScore: true));
+        $this->emitEvent(GameEventType::BossBreakingUp->value);
 
         $normalScale = Time::timeScale();
         Time::setTimeScale($this->hitStopScale);
@@ -373,8 +370,8 @@ final class BossDirector extends Behaviour
             GameObject::instantiate($this->finalExplosion, $this->transform->position);
         }
 
-        $this->emitEvent(EnemyFireCleared::EVENT, new EnemyFireCleared(leavesScore: true));
-        $this->emitEvent(BossDefeated::EVENT, new BossDefeated());
+        $this->emitEvent(GameEventType::EnemyFireCleared->value, new EnemyFireCleared(leavesScore: true));
+        $this->emitEvent(GameEventType::BossDefeated->value);
         $this->gameObject->destroy();
     }
 
@@ -449,7 +446,7 @@ final class BossDirector extends Behaviour
     private function reportHealth(float $share): void
     {
         $later = array_slice($this->phases, 1);
-        $this->emitEvent(BossHealthChanged::EVENT, new BossHealthChanged(
+        $this->emitEvent(GameEventType::BossHealthChanged->value, new BossHealthChanged(
             $share,
             array_map(static fn (BossPhase $phase): float => $phase->healthShare, $later)
         ));

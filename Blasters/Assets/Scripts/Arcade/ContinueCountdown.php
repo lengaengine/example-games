@@ -71,7 +71,7 @@ final class ContinueCountdown extends Behaviour
 
     public function onEnable(): void
     {
-        $this->onEvent(PlayerLifeLost::EVENT, function (PlayerLifeLost $loss): void {
+        $this->onEvent(GameEventType::PlayerLifeLost->value, function (PlayerLifeLost $loss): void {
             if ($loss->isGameOver && $this->phase === ContinuePhase::Playing) {
                 $this->phase = ContinuePhase::Waiting;
                 $this->phaseTimeLeft = $this->delay;
@@ -140,7 +140,7 @@ final class ContinueCountdown extends Behaviour
 
         $this->phase = ContinuePhase::Playing;
         Time::resumeGameplay();
-        $this->emitEvent(StageEnded::EVENT, new StageEnded(cleared: false));
+        $this->emitEvent(GameEventType::StageEnded->value, new StageEnded(cleared: false));
     }
 
     private function showGameOver(): void

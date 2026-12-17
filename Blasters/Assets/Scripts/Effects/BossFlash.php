@@ -4,8 +4,7 @@ declare(strict_types=1);
 
 namespace Blasters\Game\Scripts\Effects;
 
-use Blasters\Game\Scripts\Arcade\BossDefeated;
-use Blasters\Game\Scripts\Arcade\BossPhaseBroken;
+use Blasters\Game\Scripts\Arcade\GameEventType;
 use Lenga\Engine\Attributes\Range;
 use Lenga\Engine\Attributes\Tooltip;
 use Lenga\Engine\Core\Behaviour;
@@ -42,8 +41,8 @@ final class BossFlash extends Behaviour
 
     public function onEnable(): void
     {
-        $this->onEvent(BossPhaseBroken::EVENT, fn () => $this->flash($this->phaseStrength));
-        $this->onEvent(BossDefeated::EVENT, fn () => $this->flash($this->strength));
+        $this->onEvent(GameEventType::BossPhaseBroken->value, fn () => $this->flash($this->phaseStrength));
+        $this->onEvent(GameEventType::BossDefeated->value, fn () => $this->flash($this->strength));
     }
 
     private function flash(float $strength): void

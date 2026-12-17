@@ -61,7 +61,7 @@ final class RunResults extends Behaviour
 
     public function onEnable(): void
     {
-        $this->onEvent(StageEnded::EVENT, function (StageEnded $ended): void {
+        $this->onEvent(GameEventType::StageEnded->value, function (StageEnded $ended): void {
             $director = $this->director();
             if ($ended->cleared && !$director->finalStage && $director->nextStageScene !== '') {
                 CarriedRun::carry($this->carried());

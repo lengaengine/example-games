@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Blasters\Game\Scripts\Motion;
 
+use Blasters\Game\Scripts\Arcade\GameEventType;
 use Blasters\Game\Scripts\Enemies\Enemy;
 use Blasters\Game\Scripts\Level\StageScrollRequested;
 use Lenga\Engine\Attributes\Header;
@@ -88,7 +89,7 @@ final class Station extends Behaviour
 
         $this->currentPhase = StationPhase::Leave;
         if ($this->carriedByScenery) {
-            $this->emitEvent(StageScrollRequested::EVENT, new StageScrollRequested(1.0));
+            $this->emitEvent(GameEventType::StageScrollRequested->value, new StageScrollRequested(1.0));
         }
     }
 
@@ -114,7 +115,7 @@ final class Station extends Behaviour
         $this->currentPhase = StationPhase::Hold;
         $this->holdAge = 0.0;
         if ($this->carriedByScenery) {
-            $this->emitEvent(StageScrollRequested::EVENT, new StageScrollRequested(0.0));
+            $this->emitEvent(GameEventType::StageScrollRequested->value, new StageScrollRequested(0.0));
         }
         $this->onArrived->dispatch();
 
@@ -127,7 +128,7 @@ final class Station extends Behaviour
         if ($this->holdTime > 0.0 && $this->holdAge >= $this->holdTime) {
             $this->currentPhase = StationPhase::Leave;
             if ($this->carriedByScenery) {
-                $this->emitEvent(StageScrollRequested::EVENT, new StageScrollRequested(1.0));
+                $this->emitEvent(GameEventType::StageScrollRequested->value, new StageScrollRequested(1.0));
             }
 
             return $this->leave();

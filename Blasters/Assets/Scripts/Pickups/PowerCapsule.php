@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace Blasters\Game\Scripts\Pickups;
 
-use Blasters\Game\Scripts\Arcade\PowerUpCollected;
+use Blasters\Game\Scripts\Arcade\GameEventType;
 use Blasters\Game\Scripts\Weapons\Gun;
 use Lenga\Engine\Attributes\Tooltip;
 use Lenga\Engine\Core\Behaviour;
@@ -49,7 +49,7 @@ final class PowerCapsule extends Behaviour
         }
 
         $ship->getComponent(Gun::class)?->raiseLevel();
-        $this->emitEvent(PowerUpCollected::EVENT, new PowerUpCollected());
+        $this->emitEvent(GameEventType::PowerUpCollected->value);
         $this->gameObject->destroy();
     }
 }

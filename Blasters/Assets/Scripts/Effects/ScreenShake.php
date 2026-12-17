@@ -4,8 +4,7 @@ declare(strict_types=1);
 
 namespace Blasters\Game\Scripts\Effects;
 
-use Blasters\Game\Scripts\Arcade\BossDefeated;
-use Blasters\Game\Scripts\Arcade\BossPhaseBroken;
+use Blasters\Game\Scripts\Arcade\GameEventType;
 use Blasters\Game\Scripts\Arcade\PlayerLifeLost;
 use Lenga\Engine\Attributes\Header;
 use Lenga\Engine\Attributes\Tooltip;
@@ -49,9 +48,9 @@ final class ScreenShake extends Behaviour
 
     public function onEnable(): void
     {
-        $this->onEvent(PlayerLifeLost::EVENT, fn () => $this->shake($this->lifeLostStrength, $this->lifeLostDuration));
-        $this->onEvent(BossPhaseBroken::EVENT, fn () => $this->shake($this->phaseStrength, $this->phaseDuration));
-        $this->onEvent(BossDefeated::EVENT, fn () => $this->shake($this->bossStrength, $this->bossDuration));
+        $this->onEvent(GameEventType::PlayerLifeLost->value, fn () => $this->shake($this->lifeLostStrength, $this->lifeLostDuration));
+        $this->onEvent(GameEventType::BossPhaseBroken->value, fn () => $this->shake($this->phaseStrength, $this->phaseDuration));
+        $this->onEvent(GameEventType::BossDefeated->value, fn () => $this->shake($this->bossStrength, $this->bossDuration));
     }
 
     private function shake(float $strength, float $duration): void

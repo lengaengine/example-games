@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Blasters\Game\Scripts\Pickups;
 
+use Blasters\Game\Scripts\Arcade\GameEventType;
 use Blasters\Game\Scripts\Arcade\ScoreItemCollected;
 use Lenga\Engine\Attributes\Tooltip;
 use Lenga\Engine\Core\Behaviour;
@@ -76,7 +77,7 @@ final class ScoreMedal extends Behaviour
             return;
         }
 
-        $this->emitEvent(ScoreItemCollected::EVENT, new ScoreItemCollected($this->points));
+        $this->emitEvent(GameEventType::ScoreItemCollected->value, new ScoreItemCollected($this->points));
         $this->gameObject->destroy();
     }
 

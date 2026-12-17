@@ -8,12 +8,10 @@ use Blasters\Game\Scripts\Weapons\DamageKind;
 use Lenga\Engine\Core\Vector3;
 
 /**
- * Sent with {@see EnemyDestroyed::EVENT} when the player destroys an enemy.
+ * Payload of {@see GameEventType::EnemyDestroyed}, sent when the player destroys an enemy.
  */
 final readonly class EnemyDestroyed
 {
-    public const string EVENT = 'blasters.enemy.destroyed';
-
     /**
      * @param int $scoreValue Points before the chain multiplier.
      * @param Vector3 $position Where the enemy was destroyed.

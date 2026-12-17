@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Blasters\Game\Scripts\Effects;
 
+use Blasters\Game\Scripts\Arcade\GameEventType;
 use Blasters\Game\Scripts\Arcade\ShotLanded;
 use Lenga\Engine\Attributes\Range;
 use Lenga\Engine\Attributes\Tooltip;
@@ -33,7 +34,7 @@ final class HitSparks extends Behaviour
 
     public function onEnable(): void
     {
-        $this->onEvent(ShotLanded::EVENT, $this->throwSparks(...));
+        $this->onEvent(GameEventType::ShotLanded->value, $this->throwSparks(...));
     }
 
     private function throwSparks(ShotLanded $shot): void

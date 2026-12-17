@@ -5,7 +5,7 @@ declare(strict_types=1);
 namespace Blasters\Game\Scripts\Player;
 
 use Blasters\Game\Scripts\Arcade\EnemyFireCleared;
-use Blasters\Game\Scripts\Arcade\ExtraLifeEarned;
+use Blasters\Game\Scripts\Arcade\GameEventType;
 use Blasters\Game\Scripts\Arcade\PlayerContinued;
 use Blasters\Game\Scripts\Arcade\PlayerLifeLost;
 use Blasters\Game\Scripts\Settings\GameSettings;
@@ -69,7 +69,7 @@ final class PlayerLives extends Behaviour implements Damageable
 
     public function onEnable(): void
     {
-        $this->onEvent(ExtraLifeEarned::EVENT, function (): void {
+        $this->onEvent(GameEventType::ExtraLifeEarned->value, function (): void {
             if ($this->livesLeft > 0) {
                 $this->livesLeft = min($this->maxLives, $this->livesLeft + 1);
             }
@@ -106,8 +106,8 @@ final class PlayerLives extends Behaviour implements Damageable
         }
 
         $this->livesLeft--;
-        $this->emitEvent(PlayerLifeLost::EVENT, new PlayerLifeLost($this->livesLeft));
-        $this->emitEvent(EnemyFireCleared::EVENT, new EnemyFireCleared());
+        $this->emitEvent(GameEventType::PlayerLifeLost->value, new PlayerLifeLost($this->livesLeft));
+        $this->emitEvent(GameEventType::EnemyFireCleared->value, new EnemyFireCleared());
 
         if ($this->livesLeft <= 0) {
             $this->gameObject->setActive(false);
@@ -129,7 +129,7 @@ final class PlayerLives extends Behaviour implements Damageable
         $this->gameObject->setActive(true);
         $this->invulnerableTimeLeft = $this->invulnerableSeconds;
         $this->blinkTimeLeft = 0.0;
-        $this->emitEvent(PlayerContinued::EVENT, new PlayerContinued($this->livesLeft));
+        $this->emitEvent(GameEventType::PlayerContinued->value, new PlayerContinued($this->livesLeft));
     }
     private function setShipVisible(bool $visible): void
     {

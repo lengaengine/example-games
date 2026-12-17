@@ -41,12 +41,12 @@ final class ArcadeSounds extends Behaviour
 
     public function onEnable(): void
     {
-        $this->onEvent(EnemyHit::EVENT, fn (EnemyHit $hit) => $this->enemyHit?->play());
-        $this->onEvent(BossApproaching::EVENT, fn (BossApproaching $boss) => $this->bossWarning?->play());
-        $this->onEvent(BossDefeated::EVENT, fn (BossDefeated $boss) => $this->bossExplosion?->play());
-        $this->onEvent(PlayerLifeLost::EVENT, fn (PlayerLifeLost $loss) => $this->playerExplosion?->play());
-        $this->onEvent(PowerUpCollected::EVENT, fn (PowerUpCollected $power) => $this->pickup?->play());
-        $this->onEvent(ScoreItemCollected::EVENT, fn (ScoreItemCollected $item) => $this->pickup?->play());
-        $this->onEvent(ExtraLifeEarned::EVENT, fn (ExtraLifeEarned $life) => $this->extraLife?->play());
+        $this->onEvent(GameEventType::EnemyHit->value, fn () => $this->enemyHit?->play());
+        $this->onEvent(GameEventType::BossApproaching->value, fn () => $this->bossWarning?->play());
+        $this->onEvent(GameEventType::BossDefeated->value, fn () => $this->bossExplosion?->play());
+        $this->onEvent(GameEventType::PlayerLifeLost->value, fn (PlayerLifeLost $loss) => $this->playerExplosion?->play());
+        $this->onEvent(GameEventType::PowerUpCollected->value, fn () => $this->pickup?->play());
+        $this->onEvent(GameEventType::ScoreItemCollected->value, fn (ScoreItemCollected $item) => $this->pickup?->play());
+        $this->onEvent(GameEventType::ExtraLifeEarned->value, fn () => $this->extraLife?->play());
     }
 }

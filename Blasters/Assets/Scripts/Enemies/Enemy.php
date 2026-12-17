@@ -4,9 +4,8 @@ declare(strict_types=1);
 
 namespace Blasters\Game\Scripts\Enemies;
 
-use Blasters\Game\Scripts\Arcade\BossBreakingUp;
 use Blasters\Game\Scripts\Arcade\EnemyDestroyed;
-use Blasters\Game\Scripts\Arcade\EnemyHit;
+use Blasters\Game\Scripts\Arcade\GameEventType;
 use Blasters\Game\Scripts\Motion\Station;
 use Blasters\Game\Scripts\Motion\StationPhase;
 use Blasters\Game\Scripts\Weapons\Damageable;
@@ -83,7 +82,7 @@ final class Enemy extends Behaviour implements Damageable
 
     public function onEnable(): void
     {
-        $this->onEvent(BossBreakingUp::EVENT, $this->fallWithBoss(...));
+        $this->onEvent(GameEventType::BossBreakingUp->value, $this->fallWithBoss(...));
     }
 
     public function start(): void
@@ -135,14 +134,14 @@ final class Enemy extends Behaviour implements Damageable
 
         $this->health -= $amount;
         if ($this->health > 0) {
-            $this->emitEvent(EnemyHit::EVENT, new EnemyHit());
+            $this->emitEvent(GameEventType::EnemyHit->value);
 
             return;
         }
 
         $this->defeated = true;
         $position = $this->transform->position;
-        $this->emitEvent(EnemyDestroyed::EVENT, new EnemyDestroyed($this->scoreValue, $position, $kind, $this->firesRevenge));
+        $this->emitEvent(GameEventType::EnemyDestroyed->value, new EnemyDestroyed($this->scoreValue, $position, $kind, $this->firesRevenge));
         if ($this->drop !== null) {
             GameObject::instantiate($this->drop, $position);
         }

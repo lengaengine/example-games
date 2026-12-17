@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Blasters\Game\Scripts\Settings;
 
+use Blasters\Game\Scripts\Arcade\GameEventType;
 use Lenga\Engine\Attributes\Tooltip;
 use Lenga\Engine\Audio\AudioMixer;
 use Lenga\Engine\Core\Behaviour;
@@ -30,7 +31,7 @@ final class VolumeSettings extends Behaviour
 
     public function onEnable(): void
     {
-        $this->onEvent(VolumeChanged::EVENT, fn (VolumeChanged $change) => $this->apply());
+        $this->onEvent(GameEventType::VolumeChanged->value, fn () => $this->apply());
     }
 
     private function apply(): void

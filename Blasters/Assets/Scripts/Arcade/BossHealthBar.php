@@ -40,8 +40,8 @@ final class BossHealthBar extends Behaviour
 
     public function onEnable(): void
     {
-        $this->onEvent(BossHealthChanged::EVENT, $this->show(...));
-        $this->onEvent(BossDefeated::EVENT, fn () => $this->setShown(false));
+        $this->onEvent(GameEventType::BossHealthChanged->value, $this->show(...));
+        $this->onEvent(GameEventType::BossDefeated->value, fn () => $this->setShown(false));
     }
 
     private function show(BossHealthChanged $change): void
